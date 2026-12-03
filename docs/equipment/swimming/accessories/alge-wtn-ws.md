@@ -22,7 +22,7 @@ infobox:
   - label: Weight
     value: '238 g'
   - label: Power
-    value: 'From the display board, or a 12 V battery on cable `292-05`'
+    value: 'From the display board, or a 12 V battery on cable [`292-05`](equipment/common/accessories/alge-cable-292.md)'
   - label: Status
     value: 'Current'
 ---

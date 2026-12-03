@@ -314,7 +314,7 @@ Sources: current manual, 2021 leaflet and product page.[^manual][^leaflet21][^pr
 | Item | Part number | Notes |
 |---|---|---|
 | Display board | `D-LINEhhh-L-n-Ek` | Digit height, indoor or outdoor, digits, spacing |
-| Radio receiver | [`WTN-DB`](../../swimming/accessories/alge-wtn.md) | Radio data input |
+| Radio receiver | [`WTN-DB`](../scoreboard-control/alge-wtn-db.md) | Radio data input |
 | Push button | [`023-02`](../../swimming/semi-automatic/pushbutton/alge-023-02.md) | Stopwatch, countdown and counter |
 | Cable reels | [`KT300`, `KT500`](../../swimming/accessories/alge-kt-cable-reels.md) | Data line extension |
 | Carrying bags | [`GTT15`, `GTT25`](../accessories/alge-gtt-carrying-bags.md) | Six-digit 150 and 250 mm boards |

@@ -1199,6 +1199,8 @@ export const nav: NavNode[] = [
                     children: [
                       { title: 'Cable 010-10', page: 'equipment/common/accessories/alge-cable-010.md' },
                       { title: 'Cable 033', page: 'equipment/common/accessories/alge-cable-033.md' },
+                      { title: 'Cable 292-05', page: 'equipment/common/accessories/alge-cable-292.md' },
+                      { title: 'Cable 324-1.5', page: 'equipment/common/accessories/alge-cable-324.md' },
                     ],
                   },
                   {
@@ -1217,6 +1219,7 @@ export const nav: NavNode[] = [
                     title: 'ALGE-Timing',
                     children: [
                       { title: 'NGAZ/R Power Supply', page: 'equipment/common/accessories/alge-ngaz-r.md' },
+                      { title: 'PS-KP Battery Pack', page: 'equipment/common/accessories/alge-ps-kp.md' },
                     ],
                   },
                 ],

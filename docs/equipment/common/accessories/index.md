@@ -46,6 +46,8 @@ Adapters and receivers that carry data to a board are under
 |---|---|---|
 | [Cable 010](alge-cable-010.md) | ALGE-Timing | Data cable from a Timer S4 to a GAZc display board |
 | [Cable 033](alge-cable-033.md) | ALGE-Timing | Power and data cables between GAZ4 display boards |
+| [Cable 292-05](alge-cable-292.md) | ALGE-Timing | Runs a WTN-DB or WTN-WS radio unit from an external battery |
+| [Cable 324-1.5](alge-cable-324.md) | ALGE-Timing | Powers a D-LINE and a radio unit on its socket from a PS-KP |
 | [RTD cable 0A-1240-0032](daktronics-rtd-cable.md) | Daktronics | Carries an OmniSport 2000's real-time data to a display controller |
 | [Hy-Tek data cable](hy-tek-data-cable.md) | Daktronics | Downloads workouts to the [PC-2001](../pace-clock/pc-2001.md) and [PC-2002](../pace-clock/pc-2002.md) |
 
@@ -54,6 +56,7 @@ Adapters and receivers that carry data to a board are under
 | Item | Manufacturer or seller | Use |
 |---|---|---|
 | [NGAZ/R](alge-ngaz-r.md) | ALGE-Timing | Mains supply for several display boards at once |
+| [PS-KP](alge-ps-kp.md) | ALGE-Timing | Battery pack for running a D-LINE board without mains power |
 
 ### Converters and USB links
 
