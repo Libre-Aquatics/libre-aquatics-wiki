@@ -1268,6 +1268,17 @@ export const nav: NavNode[] = [
                   },
                 ],
               },
+              {
+                title: 'Tools',
+                children: [
+                  {
+                    title: 'ALGE-Timing',
+                    children: [
+                      { title: 'F-WERKZ. 1 Screwdriver', page: 'equipment/common/accessories/alge-f-werkz-1.md' },
+                    ],
+                  },
+                ],
+              },
             ],
           },
         ],
