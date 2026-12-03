@@ -1567,6 +1567,7 @@ export const nav: NavNode[] = [
     index: 'tools/index.md',
     indexTitle: 'Tools Overview',
     children: [
+      { title: 'Maintenance Checklists', page: 'tools/maintenance-checklists.md' },
       { title: 'SDIF File Reader', page: 'tools/sdif-reader.md' },
     ],
   },

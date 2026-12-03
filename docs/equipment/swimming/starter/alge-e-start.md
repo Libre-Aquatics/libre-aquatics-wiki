@@ -29,6 +29,11 @@ infobox:
     value: 'Current'
   - label: Manual
     value: '[e-Start manual (E23-10-31)](https://alge-timing.com/downloads/userGuides/e-Start-BE.pdf)'
+maintenance:
+  - task: Make sure the built-in battery is charged, using the PS12A power supply
+    when: e-Start W only
+    intervals: [before-use]
+    cite: [manualw]
 ---
 
 <!--
@@ -109,6 +114,7 @@ FinishLynx and Freelap products instead); one reseller listing (eternytime.store
 
 Not stubbed: TdC8001/TdC8000, OPTIc2, OCD2, SV4/SM, Start Judge SJ/SJ2 (athletics and multi-sport
 devices, referred to generically in the body, as on alge-su3.md). Stubbed: PS12A.
+Maintenance checklist (3 December 2026): e-Start and e-Start W manuals (E23-10-31) and the swimming system manual 5.8.2 were read; only the W version has a timed step.
 -->
 
 The E-START is a hand-held electronic starting device made by
@@ -252,6 +258,13 @@ team switch and the 2017 catalogue give 15, while the manual's own specification
 brochure give 16.[^manualw][^cat2017][^athl2015] Both manuals also state in their general notes that
 WTN works at 4.2 GHz, which conflicts with the 2.4 GHz given in their specifications and in every
 other ALGE document.[^manual][^manualw]
+
+## Care and maintenance
+
+ALGE asks for the battery inside the wireless e-Start W to be charged on the PS12A power supply
+before the unit is put into service.[^manualw] The cabled e-Start has no care step with a
+stated time; the system manual asks only for occasional cleaning and silicone grease on the
+contacts.[^system]
 
 ## Specifications
 

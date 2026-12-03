@@ -19,6 +19,8 @@ infobox:
     value: '1982'
   - label: Status
     value: 'Discontinued; last advertised 1986, last listed 1991'
+maintenance:
+  needs: "A Kyrotech AutoCoach owner's manual"
 ---
 
 <!--

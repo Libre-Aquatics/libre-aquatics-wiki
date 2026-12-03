@@ -32,7 +32,13 @@ infobox:
     value: Swiss Timing 3481.560.02
     href: >-
       https://www.swisstiming.com/fileadmin/Resources/Instruction_Manuals/3481.560.02_STV_Egun_User_Manual.pdf
+maintenance: none
 ---
+
+<!--
+Maintenance checklist (25 November 2026): the manual (3481.560.02) was searched. Its maintenance chapter
+covers the fuses and states no interval.
+-->
 
 The StartTime V is an electronic starting device made by Swiss Timing Ltd of
 Corgémont, Switzerland, for swimming, athletics, and speed skating. It generates

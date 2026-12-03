@@ -32,6 +32,26 @@ infobox:
     value: CTS F1058
     href: >-
       https://coloradotime.com/hubfs/CTS%20Website%20%20Assets/Manuals/Swim%20Timing%20Components/Gen7/Gen7LegacyTimerUserGuide_F1058.pdf
+maintenance:
+  - task: Look over the back-panel connectors on the timer. Clean them with alcohol on a cotton swab, never with Lime-A-Way
+    intervals: [before-use, start-of-season, end-of-season]
+    cite: [checklist, f1058]
+    supplies: [isopropyl-alcohol, cotton-swabs]
+    note: The guide asks for the inspection every time a harness is plugged in.
+  - task: Clean the back-panel connectors with isopropyl alcohol (90% or stronger) on a cotton swab, as the manual describes, then coat them with Strikehold spray
+    intervals: [monthly, start-of-season, end-of-season]
+    cite: [checklist]
+    supplies: [isopropyl-alcohol-90, cotton-swabs, strikehold]
+  - task: Install any newer firmware and software CTS has released
+    intervals: [monthly, start-of-season, end-of-season]
+    cite: [checklist]
+  - task: Clean the unit, and its keyboard inserts where it has them, following the manual
+    intervals: [start-of-season, end-of-season]
+    cite: [checklist]
+  - task: Check every cable and in-deck connector for corrosion. Clean a corroded jack with rubbing alcohol, rinse and dry it, then grease it
+    intervals: [before-use]
+    cite: [f1058]
+    supplies: [isopropyl-alcohol, cotton-swabs, dielectric-grease]
 ---
 
 <figure class="wiki-figure">
@@ -45,7 +65,9 @@ infobox:
      panel is common to both consoles and is now photographed, lit and unlit, on the
      Gen7 Serial Timer page; the rear multi-pin lane connectors are the only externally
      visible difference, and no picture of them is held. This page reuses the Serial
-     timer's front view meanwhile, which the caption explains. -->
+     timer's front view meanwhile, which the caption explains.
+Maintenance checklist (3 December 2026): the CTS checklist (September 2024) "Timers and controllers (System 6, Gen7, WTTC)" rows and the user guide's Routine Maintenance appendix (connector, case and cable care, plus touchpad plugs) were read.
+-->
 
 The Gen7 Legacy Timer (part number `GEN7-TMR-L`) is a [swim timing console](index.md) made by
 [Colorado Time Systems](../../../vendors/colorado-time-systems.md) (CTS). It
@@ -250,6 +272,17 @@ for each.[^f1058][^legacyds][^f1034][^serialds][^blog]
 | Patents named by CTS | US 10,137,353 (connect hubs); US 11,192,016 (component detection); US 8,602,815 (deckplate) | None named in the Legacy datasheet or user guide |
 | Typical use | New installations wired for connect hubs | Replacing a System 5 or System 6 console without rewiring the deck |
 
+## Care and maintenance
+
+CTS's 2024 checklist lists the Gen7 with its other timers: the back-panel connectors are
+inspected before use, cleaned with alcohol and coated with Strikehold monthly, and the firmware
+and software are kept current. The case is cleaned at the start and end of a season.[^checklist]
+The user guide asks for the back-panel connectors to be looked at each time a harness is plugged
+in, and warns against steel wool and Lime-A-Way on them. Cable and in-deck connectors are checked
+for corrosion before use and cleaned with rubbing alcohol and silicone grease, the case takes a
+neutral detergent and no solvents, and switching the touchpads off between sessions cuts down
+on corrosion.[^f1058]
+
 ## Specifications
 
 | | |
@@ -295,9 +328,9 @@ opening the enclosure voids the warranty.[^f1058]
 
 ## References
 
-[^f1058]: [Colorado Time Systems, Gen7 Legacy Timer User Guide (F1058)](https://coloradotime.com/hubfs/CTS%20Website%20%20Assets/Manuals/Swim%20Timing%20Components/Gen7/Gen7LegacyTimerUserGuide_F1058.pdf).
+[^f1058]: [Colorado Time Systems, Gen7 Legacy Timer User Guide (F1058)](https://coloradotime.com/hubfs/CTS%20Website%20%20Assets/Manuals/Swim%20Timing%20Components/Gen7/Gen7LegacyTimerUserGuide_F1058.pdf) (Rev 202603).
 [^f1049]: [Colorado Time Systems, Gen7 Software Updates (F1049)](https://coloradotime.com/hubfs/CTS%20Website%20%20Assets/Manuals/Swim%20Timing%20Components/Gen7/Gen7_Software_Updates_F1049.pdf), v1.6.0, November 2020.
-[^checklist]: [Colorado Time Systems, Maintenance Checklist](https://www.coloradotime.com/hubfs/CTS%20Website%20%20Assets/Datasheets/Maintenance-Checklist.pdf), timers and controllers.
+[^checklist]: [Colorado Time Systems, Maintenance Checklist, September 2024](https://www.coloradotime.com/hubfs/CTS%20Website%20%20Assets/Datasheets/Maintenance-Checklist.pdf), timers and controllers.
 [^product]: [Colorado Time Systems, Gen7 Swim Timing (Legacy)](https://coloradotime.com/products/gen7-swim-timing-legacy).
 [^blog]: [Colorado Time Systems, Serial or Legacy, Which Gen7 Timer is Right for You?](https://coloradotime.com/blog/serial-or-legacy-which-gen7-timer-is-right-for-you).
 [^patentdetect]: [US Patent 11,192,016 B2, Apparatus and method for the detection of timing components in swimming pools](https://patents.google.com/patent/US11192016B2/en) (assignee Everlast Climbing Industries, dba Colorado Time Systems).

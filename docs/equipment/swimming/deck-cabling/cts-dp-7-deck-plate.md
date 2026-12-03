@@ -4,7 +4,7 @@ description: >-
   The DP-7 is the 7.5 in square flat Colorado Time Systems in-deck lane plate, with six two-jack
   positions for a lane's touchpad, buttons, start and speaker, later replaced by the Titanium
   Deckplate.
-updated: 2026-10-21
+updated: 2026-11-25
 tags:
   - Equipment
   - Timing
@@ -33,6 +33,27 @@ infobox:
     value: '[Titanium Deckplate](equipment/swimming/deck-cabling/cts-titanium-deckplate.md)'
   - label: Manual
     value: '[Cleaning Deck Plates, Cable Harnesses and Wall Plates (F897)](https://coloradotime.com/hubfs/CTS%20Website%20%20Assets/Manuals/Misc/Maintenance/CleaningDP-CH.pdf)'
+maintenance:
+  - task: Look for corrosion on the prongs and sockets, and clean or replace any connector that shows it
+    intervals: [before-use, start-of-season, end-of-season]
+    cite: [checklist]
+  - task: See that each jack holds enough dielectric grease for a little to squeeze out as a plug goes in
+    intervals: [before-use]
+    cite: [f897]
+    supplies: [dielectric-grease]
+  - task: 'Test the plate with the timer on. CTS''s test meter should read 4.5–5 V in the touchpad and button jacks'
+    intervals: [before-use, start-of-season]
+    cite: [checklist, meter]
+    supplies: [cts-test-meter]
+  - task: 'Rinse the jacks with fresh water rather than pool water, then grease them with Dow Corning #111 or a similar dielectric grease'
+    intervals: [after-use]
+    cite: [checklist, f897]
+    supplies: [dielectric-grease]
+  - task: Clean the jacks with isopropyl alcohol (90% or stronger) on a cotton pipe cleaner, then grease them again
+    intervals: [monthly, start-of-season, end-of-season]
+    cite: [checklist]
+    supplies: [isopropyl-alcohol-90, cotton-pipe-cleaners, dielectric-grease]
+    note: The 2011 cleaning sheet (F897) asks for the alcohol cleaning after every use.
 ---
 
 <!--
@@ -215,7 +236,9 @@ cleaning sheet reverses the first advice. It asks for dielectric grease in every
 each use, enough that some is pushed out when a plug goes in. After use, each jack is cleaned
 with alcohol on a cotton pipe cleaner, rinsed in fresh water and greased again. Diluted
 lime-scale remover is kept as a last resort and is never to be used routinely.[^f897] The 2014
-touchpad manual repeats the 2011 routine.[^f147]
+touchpad manual repeats the 2011 routine.[^f147] CTS's 2024 maintenance checklist keeps the fresh-water
+rinse and the grease after each use, and moves the alcohol cleaning to once a month and to both
+ends of a season.[^checklist]
 
 A plate can be checked with CTS's [`TPM-D` test meter](../accessories/cts-tpm-d-test-meter.md). With
 the timer connected and switched on, the meter goes into the plate's touchpad jack and then its
@@ -284,3 +307,4 @@ This section lists the plate and the parts used with it.
 [^f147]: Colorado Time Systems, Touchpads User Guide (F147 Rev. 201407), care and maintenance.
 [^f1023]: [Colorado Time Systems, Cleaning Wall Plates and Titanium Deck Plates (F1023 Rev. 201602)](https://coloradotime.com/hubfs/CTS%20Website%20%20Assets/Manuals/Misc/Maintenance/Cleaning_titanium_deck_plates_F1023.pdf).
 [^meter]: [Colorado Time Systems, Test Meter Instructions (F696 Rev. 0205)](https://coloradotime.com/hubfs/CTS%20Website%20%20Assets/Manuals/Misc/Maintenance/TestMeterInstr.pdf), deck plate test.
+[^checklist]: [Colorado Time Systems, Maintenance Checklist](https://www.coloradotime.com/hubfs/CTS%20Website%20%20Assets/Datasheets/Maintenance-Checklist.pdf) (September 2024).

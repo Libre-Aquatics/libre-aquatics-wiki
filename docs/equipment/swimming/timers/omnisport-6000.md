@@ -30,6 +30,8 @@ infobox:
   - label: Manual
     value: Hy-Tek interface guide
     href: 'https://hytek.active.com/user_guides_html/swmm7/dak6000.htm'
+maintenance:
+  needs: "A Daktronics operation manual for the OmniSport 6000"
 ---
 
 The OmniSport 6000 is a discontinued swim timing console made by Daktronics, Inc.,

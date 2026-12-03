@@ -27,7 +27,39 @@ infobox:
     value: CTS F849
     href: >-
       https://coloradotime.com/hubfs/CTS%20Website%20%20Assets/Manuals/Swim%20Timing%20Components/Start%20Systems/Infinity_User_Guide_F849.pdf
+maintenance:
+  - task: Test the microphone level, the start signal, the strobe and the speaker output
+    intervals: [before-use, start-of-season, end-of-season]
+    cite: [checklist]
+  - task: Look over the connector prongs and sockets, and clean or replace any connector that shows corrosion
+    intervals: [before-use, start-of-season, end-of-season]
+    cite: [checklist]
+  - task: Rinse every cable connector that touched pool water in fresh water and leave it to dry
+    intervals: [after-use]
+    cite: [checklist]
+  - task: Clean every connector with isopropyl alcohol (90% or stronger) on a cotton swab, then coat it with Strikehold spray
+    intervals: [monthly, start-of-season, end-of-season]
+    cite: [checklist]
+    supplies: [isopropyl-alcohol-90, cotton-swabs, strikehold]
+  - task: Start the day with the battery at full charge (the battery lamp shows green)
+    intervals: [before-use]
+    cite: [f849]
+  - task: Switch the power off and charge the battery for 12–24 hours
+    intervals: [after-use, start-of-season]
+    cite: [checklist, f849]
+    note: F849 says the best time is straight after each day's use, and that the charger can stay connected until the next session.
+  - task: Store the unit somewhere cool and dry, kept on charge
+    intervals: [after-use, end-of-season]
+    cite: [checklist, f849]
+  - task: Swab the female connectors with silicone grease (Dow Corning Compound 111)
+    intervals: [yearly]
+    cite: [f849]
+    supplies: [cotton-swabs, dielectric-grease]
+    note: F849 cleans a badly corroded connector with Lime-A-Way first. The 2024 checklist uses alcohol and Strikehold instead of grease.
 ---
+<!--
+Maintenance checklist (3 December 2026): the CTS checklist (September 2024) Start Systems rows and F849 Rev. 202202 Battery Charging and Maintenance (battery, cable harness, storage) were read. F849 gives the grease clean yearly where F875 gives it each season.
+-->
 
 The Infinity Start System (part number `INF-SSM`) is a portable electronic
 start system for swimming made by
@@ -125,6 +157,16 @@ model `INF-SJ25` (25 ft) or `INF-SJ50M` (50 m).[^f849] The unit sits on a
 tabletop, on the CTS `TR-3` tripod, or on a flagpole with the `START-FPM-2`
 mount.[^f849]
 
+## Care and maintenance
+
+CTS's 2024 checklist covers the Infinity with its other start systems: a test of the
+microphone, start signal, strobe and speaker before use, a fresh-water rinse of wet connectors
+afterwards, a 12–24 hour charge with the power off, and monthly cleaning of the connectors with
+alcohol and Strikehold.[^checklist] F849 asks for the battery to be full before each day's
+swimming and recharged soon after, and for the unit to be stored cool and dry and kept charging.
+After two months or more out of use the battery is recharged before the unit goes back on deck.
+Once a year the female connectors are swabbed with silicone grease.[^f849]
+
 ## Specifications
 
 | | |
@@ -179,3 +221,4 @@ mount.[^f849]
 [^wacr]: [World Aquatics, Competition Regulations (Part Two: Swimming Rules)](https://resources.fina.org/fina/document/2026/02/18/e6815ecc-06d9-4f0b-98e9-4c441cf5e6a3/2026-02-18_World-Aquatics_CR-Final.pdf), article 15.16.3 (loudspeakers at each starting block; false-start detection equipment required).
 [^f957]: [Colorado Time Systems, Train Right with Infinity Start System (F957, Rev. 201102)](https://coloradotime.com/hubfs/CTS%20Website%20%20Assets/Manuals/Training%20Tools/Training%20Systems/Train_Right_Infinity_F957.pdf).
 [^trsys]: [Colorado Time Systems, Training Package (TR-SYS)](https://coloradotime.com/products/training-package-tr-sys) (package contents, the speedlight limitation with the Infinity, and discontinued status).
+[^checklist]: [Colorado Time Systems, Maintenance Checklist](https://www.coloradotime.com/hubfs/CTS%20Website%20%20Assets/Datasheets/Maintenance-Checklist.pdf) (September 2024).

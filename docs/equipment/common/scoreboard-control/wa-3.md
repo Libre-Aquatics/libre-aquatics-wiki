@@ -30,6 +30,7 @@ infobox:
     value: Current
   - label: Manual
     value: '[2.4 GHz Wireless Adapter (WA-3) User Guide (F1045 Rev. 202007)](https://coloradotime.com/hubfs/CTS%20Website%20%20Assets/Manuals/Misc/Wireless%20Adapters/WA-3_User-Guide_F1045.pdf)'
+maintenance: none
 ---
 
 <!--
@@ -123,6 +124,7 @@ wa-2.md.
 
 Still to research: the exact month of the change; what the internal changes were beyond the
 USB connector and radio; CTS's own price.
+Maintenance checklist (3 December 2026): F1045 and the WA-3 datasheet were read; no care text. So maintenance: none.
 -->
 
 The WA-3 is a 2.4 GHz wireless scoreboard adapter made by

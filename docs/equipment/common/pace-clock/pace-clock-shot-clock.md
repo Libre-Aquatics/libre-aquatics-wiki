@@ -34,6 +34,11 @@ infobox:
     value: Current (2026); `PCW-PORTABLE` no longer listed
   - label: Manual
     value: '[F890](https://coloradotime.com/hubfs/CTS%20Website%20%20Assets/Manuals/Shot%20Clocks/BasicPaceClock.pdf), [F891](https://coloradotime.com/hubfs/CTS%20Website%20%20Assets/Manuals/Shot%20Clocks/ProPaceClock.pdf), [F904](https://coloradotime.com/hubfs/CTS%20Website%20%20Assets/Manuals/Training%20Tools/Pace%20Clocks/WirelessProPaceClock.pdf), [F910](https://coloradotime.com/hubfs/CTS%20Website%20%20Assets/Manuals/Training%20Tools/Pace%20Clocks/WirelessPortable%26StandardPaceClock.pdf)'
+maintenance:
+  - task: Leave the clock plugged in overnight so the battery recharges fully
+    when: Clocks with a battery
+    intervals: [after-use]
+    cite: [f904, f890]
 ---
 
 <!--
@@ -114,6 +119,7 @@ Not used: the older SC-I/2/4/5 (F410) and SCS (F732) shot clocks, a separate pro
 Still open: first year of sale (before 2006?); firmware 2.0 date; when the PCW-PORTABLE was
 dropped (after the 2015 catalogue, before the 07/25 sheet; the 08/12 sheets already omit it);
 digit colour options on the current wireless models; PC-FMK details; the "about 70 lb" figure.
+Maintenance checklist (3 December 2026): F904 (Rev 1106 and 202507), F891, F890 and F910 were read; each gives the same overnight charge after use and nothing else. CTS checklist has no pace-clock rows.
 -->
 
 The Colorado Time Systems (CTS) Pace Clock/Shot Clock is a line of portable LED [pace clocks](index.md) with
@@ -308,6 +314,11 @@ wall-mounting details, an electrical specification and the FCC ID; the 2006 edit
 FCC ID.[^f904][^f904a] The wired guides F890 and F891 and the wireless F910 are revisions of
 August 2020.[^f890][^f891][^f910] Only F891 notes the firmware change at 2.0 that moved the
 scoreboard modes.[^f891]
+
+## Care and maintenance
+
+The guides' only routine care is for the clocks that carry a battery. It charges whenever the
+clock is on mains power, and CTS asks for an overnight charge after each use.[^f904][^f890]
 
 ## Specifications
 

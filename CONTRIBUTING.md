@@ -104,6 +104,9 @@ also", then "References".
 2. Register it under the right section in `src/data/nav.ts`, or it will not appear
    in the navigation.
 
+3. For an equipment article, new or substantively updated, add its maintenance tasks
+   where a source states them (see [Maintenance checklists](#maintenance-checklists)).
+
 You do not need to write a search-engine description. One is derived from the
 article's opening paragraph at build time. Add an optional `description:` to the
 front matter only when that derived text reads badly, for example when the lead
@@ -151,6 +154,33 @@ infobox:
 
 Quote values that are bare numbers, or YAML will read them as numbers and drop
 formatting.
+
+### Maintenance checklists
+
+An equipment article that is written or substantively updated should support the
+[maintenance checklist tool](https://wiki.libreaquatics.org/tools/maintenance-checklists/)
+wherever a source it cites says what maintenance to do and when:
+
+```yaml
+maintenance:
+  - task: Rinse the jacks with fresh water, then grease them
+    intervals: [after-use]
+    cite: [checklist]
+    note: The 2011 sheet asks for alcohol as well.
+    supplies: [dielectric-grease]
+```
+
+- `intervals` takes `before-use`, `after-use`, `weekly`, `monthly`, `several-times-a-year`, `six-monthly`,
+  `start-of-season`, `end-of-season` and `yearly`. Use only what the source states.
+- `cite` names footnotes the article already uses. The build fails on one it does not.
+- `note` is optional and records a disagreement between sources.
+- `supplies` is optional and lists what the cited source names for the task, as ids from
+  `src/lib/maintenance/supplies.mjs`.
+- Write tasks in your own words, and never copy them from a similar product.
+- If the sources state no interval, use `maintenance: none`.
+
+Stubs, overviews, vendor pages and software pages do not need any of this. The build lists
+equipment pages that have a care section and no tasks yet.
 
 ### Images
 

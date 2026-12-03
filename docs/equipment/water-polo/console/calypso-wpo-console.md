@@ -33,6 +33,7 @@ infobox:
     value: 9–18 V DC
   - label: Manual
     value: Calypso WPO Console Instructions for Use (3403.504.02, version 2.7, January 2026)
+maintenance: none
 ---
 
 <!--
@@ -125,6 +126,8 @@ Web, read 2026-10-08:
 Not found: a Swiss Timing product page or datasheet for the console itself; an introduction date;
 any independent (non-dealer) account of it in use; what the 909/919/929 tables are; whether the
 possession input drives a possession arrow on the board.
+
+Maintenance checklist (25 November 2026): the console instructions (3403.504.02) were searched and describe cleaning without an interval.
 -->
 
 The Calypso WPO console is the keypad controller that Swiss Timing makes for water polo. From the

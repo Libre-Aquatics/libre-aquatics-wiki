@@ -28,6 +28,10 @@ infobox:
     value: 'Current'
   - label: Manual
     value: '[D-LINE / D-SAT manual (E240226)](https://alge-timing.com/downloads/userGuides/D-LINE-BE.pdf)'
+maintenance:
+  - task: Look over every connection and plug, and have an authorised electrician replace any damaged lead
+    intervals: [before-use]
+    cite: [manual]
 ---
 
 <!--
@@ -123,6 +127,7 @@ Sources:
   - ALGE-Timing, Aquatic Sports catalogue, 2026 (https://alge-timing.com/downloads/leaflets/Swimming_KE.pdf)
   - ALGE-Timing, Timy3 General, E25-03-10 (https://alge-timing.com/downloads/userGuides/Timy3-Allgemein-BE.pdf)
   - ALGE-Timing, Timy TrackTimer manual, E23-11-02 (held locally)
+Maintenance checklist (3 December 2026): the manual's safety and cleaning sections were read; the before-use check of connections and plugs is the only care step with a stated time.
 -->
 
 D-LINE is a series of numeric LED display boards made by
@@ -281,6 +286,12 @@ about 0.45 A on average; a 250 mm board up to 1.8 A, averaging 0.9 A.[^manual] T
 against starting a car whose battery is feeding a board, since the charging voltage rises above
 12.5 V and can destroy it.[^manual] Unlike the GAZ5, the D-LINE has no internal battery
 option.[^product][^gaz5]
+
+## Care and maintenance
+
+ALGE's manual asks for all connections and plugs to be checked before the board is used, with
+damaged leads replaced straight away by an authorised electrician. The case is cleaned only with a
+soft dry cloth: no detergent, no wet cloth, no hose and no immersion.[^manual]
 
 ## Specifications
 

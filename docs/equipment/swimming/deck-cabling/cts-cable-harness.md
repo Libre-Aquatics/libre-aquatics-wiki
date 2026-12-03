@@ -4,7 +4,7 @@ description: >-
   The Colorado Time Systems CH41 cable harness is the portable multi-conductor cable laid along
   the pool deck to connect each lane's touchpad and backup buttons to a CTS timing console
   through a 50-pin connector, from the System 4000 to the Gen7 Legacy.
-updated: 2026-10-19
+updated: 2026-11-25
 tags:
   - Equipment
   - Timing
@@ -27,6 +27,37 @@ infobox:
     value: Sold by CTS as of 2026
   - label: Source
     value: '[CTS shop, CH41-8](https://shop.coloradotime.com/products/8-lane-touchpad-and-pushbutton-primary-cable-harness-ch41-8)'
+maintenance:
+  - task: Look for corrosion on the prongs and sockets, and clean or replace any connector that shows it
+    intervals: [before-use, start-of-season, end-of-season]
+    cite: [checklist]
+  - task: Scrub the 50-pin connector with alcohol on a soft toothbrush
+    intervals: [before-use]
+    cite: [f897]
+    supplies: [isopropyl-alcohol, soft-toothbrush]
+  - task: Coat the connectors with Strikehold spray
+    intervals: [before-use, monthly, start-of-season, end-of-season]
+    cite: [checklist]
+    supplies: [strikehold]
+    note: The 2011 cleaning sheet (F897) calls for dielectric grease in the jacks before and after use. The 2024 checklist drops grease for harnesses.
+  - task: 'Test each pod with the harness on a running timer. CTS''s test meter should read 4.5–5 V in PRIME and in BUTTON'
+    intervals: [before-use, start-of-season]
+    cite: [checklist, ctsmeter]
+    supplies: [cts-test-meter]
+  - task: Rinse every lane socket with fresh water rather than pool water
+    intervals: [after-use]
+    cite: [checklist, f897]
+  - task: Hang the harness up to dry. It must not go into a bag or bin
+    intervals: [after-use]
+    cite: [f897]
+  - task: Clean each jack with isopropyl alcohol (90% or stronger) on a cotton pipe cleaner
+    intervals: [monthly, start-of-season, end-of-season]
+    cite: [checklist]
+    supplies: [isopropyl-alcohol-90, cotton-pipe-cleaners]
+    note: F897 asks for this after every use.
+  - task: Check the hood of the 50-pin connector and replace one that has cracked
+    intervals: [monthly, start-of-season, end-of-season]
+    cite: [checklist]
 ---
 
 <!--

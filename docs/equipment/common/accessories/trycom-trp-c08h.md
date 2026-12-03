@@ -29,6 +29,7 @@ infobox:
     value: 'No longer listed by Trycom (last listed 2022)'
   - label: Manual
     value: 'TRP-C08H User''s Manual, Rev 1.0 (December 2005) and Rev 1.7 (February 2014)'
+maintenance: none
 ---
 
 <!--
@@ -130,6 +131,7 @@ Sources:
   - MosChip, MCS7840 datasheet, mirror (https://elcodis.com/parts/6114923/mcs7840_p7.html)
   - Swiss Timing, User's Manual INT131, 3434.502.02, version 1.2, November 2007 (https://www.swisstiming.com/pdfs/3434.502.02.pdf)
   - Carmanah support article on PL-2303 adapters under Windows 10/11, September 2025
+Maintenance checklist (3 December 2026): the TRP-C08H datasheet and manuals (Rev 1.0 and 1.7) were read; storage temperature only. So maintenance: none.
 -->
 
 The TRP-C08H is a USB-to-serial converter made by [Trycom Technology](../../../vendors/trycom.md)

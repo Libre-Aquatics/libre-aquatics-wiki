@@ -25,6 +25,7 @@ infobox:
     value: 'By July 2007'
   - label: Status
     value: 'Current'
+maintenance: none
 ---
 
 <!--
@@ -110,6 +111,7 @@ Sources:
   - ALGE-Timing, Manual D-LINE / D-SAT, Version E240226 (https://alge-timing.com/downloads/userGuides/D-LINE-BE.pdf)
   - ALGE-Timing, Display board for swimming (https://web.archive.org/web/20191115011207/https://alge-timing.com/AlgeTiming_V2/en/display-boards/display-board-for-swimming.html)
   - ALGE-Timing, Display board for swimming (https://alge-timing.com/en/product/1012/display-board-for-swimming)
+Maintenance checklist (3 December 2026): the 2007 leaflet was read and has no care text; the D-LINE manual's before-use check was not applied, since ALGE never says the D-SW is a D-LINE. So maintenance: none.
 -->
 
 D-SW is a family of numeric LED scoreboards that [ALGE-Timing](../../../vendors/alge-timing.md)

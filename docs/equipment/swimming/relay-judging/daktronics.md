@@ -1,6 +1,7 @@
 ---
 title: Daktronics RTOP
 description: "Daktronics RTOP relay take-off platforms: how they sense a swimmer's departure, exchange judging and the zero point, OmniSport 2000 use, mounting, and models."
+updated: 2026-11-25
 tags:
   - Equipment
   - Timing
@@ -37,6 +38,16 @@ infobox:
     value: 'Daktronics ED-13312, section 9'
     href: >-
       https://www.daktronics.com/web-documents/customer-service-manuals/ed13312.pdf
+maintenance:
+  - task: Look all round the platform and over its electronics box for cracks or breaks
+    intervals: [six-monthly]
+    cite: [maint]
+  - task: See that every strain relief on the cable is in place, tight and whole
+    intervals: [six-monthly]
+    cite: [maint]
+  - task: Press a flat hand on the platform for two seconds and lift it quickly. The red light should go solid for about a second, then flash again
+    intervals: [six-monthly]
+    cite: [maint]
 ---
 
 The Daktronics RTOP (relay take-off platform) is a family of starting-block
@@ -157,6 +168,11 @@ platform stops working, the manual's checklist runs: replace the batteries, insp
 the cable, inspect and clean the banana jack, try another lane module or deck
 plate, and then contact Daktronics.[^manual]
 
+Daktronics' six-monthly checklist covers the platform too. The sides and the electronics box are
+inspected for cracks and the cable's strain reliefs for damage. The test is a hand pressed flat on the
+platform and lifted quickly, which should turn the flashing red light solid for about a
+second.[^maint]
+
 ## Models
 
 Daktronics catalogs six sizes to fit different starting blocks; all are 0.5 in
@@ -213,3 +229,4 @@ Daktronics catalogs six sizes to fit different starting blocks; all are 0.5 in
 [^discontinued]: [Daktronics, Aquatics RTOP discontinued-product resources](https://www.daktronics.com/en-us/products/sports/aquatics/rtop).
 [^brochure]: Daktronics, Aquatics Solutions brochure (DD1565872, Rev 07, June 2018), pp. 7 and 13 (model table, storage cart, training use, and the accuracy claim). Print document, not hosted online.
 [^ctsrjp]: [Colorado Time Systems, Relay Judging Platforms for Competition](https://coloradotime.com/products/relay-judging-platforms-for-competition) (the mechanical top-and-leading-edge sensing of the competing platform).
+[^maint]: Daktronics, Aquatics Maintenance Checklist (DD3691471, July 2017), relay take-off platform.

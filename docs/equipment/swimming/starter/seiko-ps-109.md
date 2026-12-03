@@ -33,7 +33,17 @@ infobox:
     value: Seiko R-I3001
     href: >-
       https://www.seiko-stc.co.jp/products/uploads/pdf/ps109.pdf
+maintenance:
+  - task: Check the batteries, and do not fit cells past their expiry date
+    intervals: [before-use]
+    cite: [manual]
+  - task: Take the batteries out and store them separately
+    intervals: [after-use]
+    cite: [manual]
 ---
+<!--
+Maintenance checklist (3 December 2026): PS-109 manual precautions were read.
+-->
 
 The Seiko PS-109 is a discontinued portable electronic starter made by
 [Seiko](../../../vendors/seiko.md) Time Systems Inc. of Tokyo, the third documented
@@ -128,6 +138,11 @@ between pins 1 and 3 of a Hoshiden `TCS0250-01-0301` connector, with
 `TCP0556-01-0201` as the mating cable-side part, and the signal duration is essentially
 the same as the duration of the electronic sound.[^manual] This is unchanged from the
 [PS-107](seiko-ps-107.md).
+
+## Care and maintenance
+
+Seiko asks for the batteries to be checked before each use, since weak cells can stop the starter
+working properly, and for expired cells never to be used. After each use the batteries are taken out and kept apart from the unit, because cells left inside can leak and damage it.[^manual]
 
 ## Specifications
 

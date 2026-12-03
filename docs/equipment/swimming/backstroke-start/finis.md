@@ -28,7 +28,18 @@ infobox:
     value: FINIS instructions
     href: >-
       https://www.finisswim.com/documents/Manuals/BSW-Instructions-8.5x11-FNL.pdf
+maintenance:
+  - task: Check the grip tape for peeling. If an edge is lifting, warm it with a heat gun or hair dryer and press it down
+    intervals: [before-use]
+    cite: [faq]
+    supplies: [heat-gun]
+  - task: Take the wedge out of the pool and store it somewhere cool and dry
+    intervals: [after-use]
+    cite: [faq]
 ---
+<!--
+Maintenance checklist (3 December 2026): the FINIS care FAQ was read (held copy); the tape check before the wedge goes in the water and dry storage when not in use are its timed steps.
+-->
 
 The Backstroke Start Wedge made by [FINIS](../../../vendors/finis.md) is one of several [backstroke ledges](index.md): a foot wedge that hangs from a starting block on
 two straps and gives a backstroke swimmer a non-slip foothold on the wall at the start

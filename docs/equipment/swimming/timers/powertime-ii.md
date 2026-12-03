@@ -35,6 +35,7 @@ infobox:
     value: 4 × AA cells, or 9–15 V DC external
   - label: Manual
     value: '[PowerTime II General User''s Manual (3462.501.02)](https://www.swisstiming.com/fileadmin/Resources/Instruction_Manuals/3462.501.02_PowerTime2_General.pdf)'
+maintenance: none
 ---
 
 <!--
@@ -126,6 +127,7 @@ runs from its Tuchel 4-pin socket to the PowerTime's banana start input).
 
 Still to research: launch dates of both models; whether 3361.900 also covered the first
 PowerTime; what 3462.700 is; prices.
+Maintenance checklist (3 December 2026): the PowerTime II general and Top 8 manuals and the datasheet were read; cleaning cautions and battery replacement with no interval. So maintenance: none.
 -->
 
 The PowerTime II is a battery-powered timer, small enough to hold in one hand, with a built-in

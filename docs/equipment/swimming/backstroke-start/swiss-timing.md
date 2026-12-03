@@ -1,7 +1,7 @@
 ---
 title: Omega OBL2 Pro Backstroke Ledge
 description: "Swiss Timing Omega OBL2 Pro backstroke ledge: design, mounting on OSB11 and OSB14 blocks, the five footrest heights, care, and research on its effect on starts."
-updated: 2026-10-01
+updated: 2026-11-25
 tags:
   - Equipment
   - Timing
@@ -28,6 +28,13 @@ infobox:
     value: Swiss Timing 3454.521.02
     href: >-
       https://resources.fina.org/fina/document/2021/01/12/74da06fc-1f8a-4f5d-af57-4149ae1fb513/omega_backstroke_ledge_user_manual.pdf
+maintenance:
+  - task: Rinse off the pool water with fresh water
+    intervals: [after-use]
+    cite: [manual]
+  - task: Make sure the unit is completely dry before storing it, with nothing heavy on top
+    intervals: [after-use]
+    cite: [manual]
 ---
 
 The OBL2 Pro Backstroke Ledge, made by

@@ -1,6 +1,7 @@
 ---
 title: Colorado Time Systems AquaGrip Touchpad
 description: "The CTS AquaGrip touchpad: pneumatic operation and sensitivity, gutter and flat-wall models and sizes, mounting, care, and comparison with the Standard touchpad."
+updated: 2026-11-25
 tags:
   - Equipment
   - Timing
@@ -27,6 +28,32 @@ infobox:
     value: CTS F147
     href: >-
       https://spanish.coloradotime.com/manuals/touchpad-man.pdf
+maintenance:
+  - task: Look for corrosion on the plug, and clean or replace it if there is any
+    intervals: [before-use, start-of-season, end-of-season]
+    cite: [checklist]
+  - task: Check the AquaGrip surface for peeling
+    intervals: [before-use, start-of-season, end-of-season]
+    cite: [checklist]
+  - task: 'Test the switch. On CTS''s test meter the bar stays dark until a fingertip press lights all of it'
+    intervals: [before-use, start-of-season]
+    cite: [checklist, f147]
+    supplies: [cts-test-meter]
+  - task: Rinse the connectors with fresh water rather than pool water
+    intervals: [after-use]
+    cite: [checklist]
+  - task: Wipe surplus grease off the plug and, if it is dirty, clean it with isopropyl alcohol on a soft cloth
+    intervals: [after-use]
+    cite: [f147]
+    supplies: [isopropyl-alcohol, soft-cloth]
+  - task: Clean the connectors with isopropyl alcohol (90% or stronger) on a cotton swab, then coat them with Strikehold spray
+    intervals: [monthly, start-of-season, end-of-season]
+    cite: [checklist]
+    supplies: [isopropyl-alcohol-90, cotton-swabs, strikehold]
+    note: The touchpad user guide (F147) does not mention the spray.
+  - task: Take the pads out of the pool and store them at 50–110 °F, out of the sun and foot traffic, with nothing resting on the face
+    intervals: [end-of-season]
+    cite: [f147]
 ---
 
 The AquaGrip touchpad is a swimming touch panel made by
@@ -159,6 +186,12 @@ should be stored between about 50 and 110 °F, away from traffic and hard object
 a pad that has become cold should soak in warm pool water for 15 to 30 minutes before
 use; CTS sells caddies that each hold up to ten pads for storage and transport.[^f147][^datasheet]
 
+CTS's 2024 maintenance checklist puts the touchpad work on a timetable. Before use and at each end
+of a season the plug is inspected for corrosion and the AquaGrip surface for peeling, and the
+switch is tested before use and when a season starts. A fresh-water rinse follows each use, and
+an alcohol cleaning finished with Strikehold spray is due monthly and at both ends of the season.
+The spray does not appear in the user guide.[^checklist][^f147]
+
 ## Compared with the Standard touchpad
 
 The AquaGrip and [Standard](standard.md) touchpads are the same panel with different
@@ -215,9 +248,10 @@ scheme.
 
 ## References
 
-[^f147]: [Colorado Time Systems, Standard and AquaGrip Touchpads User Guide (F147)](https://spanish.coloradotime.com/manuals/touchpad-man.pdf).
+[^f147]: [Colorado Time Systems, Standard and AquaGrip Touchpads User Guide (F147)](https://spanish.coloradotime.com/manuals/touchpad-man.pdf) (Rev. 202604).
 [^datasheet]: [Colorado Time Systems, AquaGrip Touchpads datasheet](https://coloradotime.com/products/aquagrip-touchpads).
 [^aquagrip]: [Colorado Time Systems, AquaGrip Touchpads](https://coloradotime.com/products/aquagrip-touchpads).
 [^standard]: [Colorado Time Systems, Standard Touchpads](https://coloradotime.com/products/standard-touchpads).
 [^patent799]: [US Patent 5,702,799, Slip resistant texture for wet skin contact surfaces](https://patents.google.com/patent/US5702799A/en) (inventors David Brown, Paul von der Lippe, Susan von der Lippe; assignee Colorado Time Systems, now Everlast Climbing Industries; filed 1995, granted 1997).
 [^frules]: [World Aquatics, Facilities Rules 2021–2025](https://resources.fina.org/fina/document/2022/02/08/77c3058d-b549-4543-8524-ad51a857864e/210805-Facilities-Rules_clean.pdf), FR 2.3 Automatic Officiating Equipment for Swimming (touch panels: FR 2.3.4).
+[^checklist]: [Colorado Time Systems, Maintenance Checklist](https://www.coloradotime.com/hubfs/CTS%20Website%20%20Assets/Datasheets/Maintenance-Checklist.pdf) (September 2024).

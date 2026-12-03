@@ -26,6 +26,7 @@ infobox:
     value: 'Current (MC8-S2)'
   - label: Source
     value: '[MC8-S2 product page](https://alge-timing.com/en/product/2282/mc8-s2)'
+maintenance: none
 ---
 
 <!--
@@ -85,6 +86,7 @@ Not established: length of the home run and of the links between boxes; what the
 lead at the timer end is for (start input, display output or horn are all possible); whether
 MC8-SWIM, MC8-S and MC8-S2 differ beyond the name and the box layout; dates of each name; how
 the MC8 fits the TrackTimer statement that an MC9 or TIDO is needed.
+Maintenance checklist (3 December 2026): the 2013, 2017 and 2026 catalogues and the TrackTimer manual were read; cleaning advice with no interval. So maintenance: none.
 -->
 
 The MC8 is the cable that [ALGE-Timing](../../../vendors/alge-timing.md) sells for wiring the

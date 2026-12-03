@@ -4,7 +4,7 @@ description: >-
   The QuickConnect deck plate is a discontinued Colorado Time Systems in-deck system that set a
   sealed military-style connector in the pool deck and moved each lane's jacks, including a
   speedlight socket, to a connection hub under the starting block.
-updated: 2026-10-11
+updated: 2026-11-25
 tags:
   - Equipment
   - Timing
@@ -29,6 +29,46 @@ infobox:
     value: Discontinued
   - label: Manual
     value: '[Quick Connect Deck Plate Instructions (F881)](https://coloradotime.com/hubfs/CTS%20Website%20%20Assets/Manuals/Misc/Other/QuickConnectDeckplateInstr.pdf)'
+maintenance:
+  - task: Make sure no deck connector is open. Each holds a hub cable, a blue cover plug or a terminator plug
+    intervals: [before-use, after-use, monthly, start-of-season, end-of-season]
+    cite: [checklist, f881]
+    supplies: [cts-cover-plugs, cts-terminator-plugs]
+  - task: Look for corrosion on the prongs and sockets, and clean or replace any connector that shows it
+    intervals: [before-use, start-of-season, end-of-season]
+    cite: [checklist]
+  - task: Rinse the plate and socket with fresh water before the hub cable goes in
+    intervals: [before-use]
+    cite: [f881]
+  - task: Put a terminator plug in every unused plate if only some lanes are in use
+    intervals: [before-use]
+    cite: [f881]
+    supplies: [cts-terminator-plugs]
+  - task: 'Clean the hub''s speedlight socket with alcohol on a soft toothbrush'
+    intervals: [before-use]
+    cite: [f897]
+    supplies: [isopropyl-alcohol, soft-toothbrush]
+  - task: Test the plate and hub for correct operation
+    intervals: [before-use, start-of-season]
+    cite: [checklist]
+  - task: Rinse the deck and plates with fresh water, then refit the cover plugs
+    intervals: [after-use]
+    cite: [f881]
+    supplies: [cts-cover-plugs]
+  - task: 'Flush the connectors with fresh water and lubricate them with Dow Corning #111 or a similar dielectric grease'
+    intervals: [after-use]
+    cite: [checklist]
+    supplies: [dielectric-grease]
+    note: The 2004 plate instructions (F881) name a different lubricant, a very small amount of Molykote 44 Medium, and only for heavy use.
+  - task: Lubricate the deck connectors with dielectric grease
+    intervals: [monthly, start-of-season, end-of-season]
+    cite: [checklist]
+    supplies: [dielectric-grease]
+    note: The 2004 plate instructions (F881) name a different lubricant, a very small amount of Molykote 44 Medium, and only for heavy use.
+  - task: 'Clean the hub''s banana jacks with isopropyl alcohol (90% or stronger) on a cotton pipe cleaner, then grease them'
+    intervals: [monthly, start-of-season, end-of-season]
+    cite: [checklist]
+    supplies: [isopropyl-alcohol-90, cotton-pipe-cleaners, dielectric-grease]
 ---
 
 <!--

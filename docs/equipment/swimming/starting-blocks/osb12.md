@@ -3,6 +3,7 @@ title: Swiss Timing OSB12
 description: >-
   The OSB12 is a Swiss Timing (Omega) starting platform with an adjustable inclined footrest,
   made to bolt onto an existing starting block, with or without relay break detection.
+updated: 2026-11-25
 tags:
   - Equipment
   - Timing
@@ -29,6 +30,34 @@ infobox:
     value: '2009'
   - label: Manual
     value: OSB12 Swimming Starting Block User's Manual (3454.507.02)
+maintenance:
+  - task: Check the relay break sensor. The buzzer stays silent unloaded and sounds at 13–18 kg on the dynamometer
+    when: Blocks with relay break detection
+    intervals: [before-use]
+    cite: [quantum, manual]
+    supplies: [st-buzzer, st-dynamometer]
+  - task: Clean the block, relay sensor included, with fresh water and a cloth. Detergents and abrasives are ruled out
+    intervals: [after-use]
+    cite: [quantum]
+    supplies: [clean-cloth]
+  - task: Wash the block inside and out with fresh water, without taking it apart, and dry it with a clean cloth
+    intervals: [weekly]
+    cite: [manual, maint]
+    supplies: [clean-cloth]
+  - task: Clean the platform with soft water and take off any oxidation deposits
+    intervals: [monthly]
+    cite: [manual]
+  - task: Take off the top and clean the block thoroughly, then renew the B 431 silicone
+    intervals: [several-times-a-year]
+    cite: [manual, maint]
+    supplies: [stainless-tools, st-silicone-b431]
+    note: How often depends on how dirty the stainless steel gets.
+  - task: Check the cable connections
+    intervals: [six-monthly]
+    cite: [manual]
+  - task: Check that the platform and footrest are fixed rigidly
+    intervals: [yearly]
+    cite: [manual]
 ---
 
 <!--
@@ -212,6 +241,10 @@ all the OSB blocks, summarized in the [OSB11 article](osb11.md#care-and-maintena
 To take the footrest off, the six screws on the platform are removed, the footrest is set to
 position 3, and the four side screws are undone.[^manual]
 
+The Quantum software manual asks for more. It has the blocks, relay sensor included, cleaned with
+fresh water and a cloth weekly and after every use, and their sensors calibrated before
+use.[^quantum]
+
 ## Research on starts from the platform
 
 This section summarizes independent studies that used the OSB12; the kick start technique itself
@@ -322,3 +355,4 @@ set numbers.[^datasheet][^osb11ds] The Australian dealer lists the same set numb
 [^ast]: [Australasia Sports Timing, OSB12 Starting Block top](https://www.sportstiming.com.au/shop/Aquatic+Sports/Swimming/OSB12+Starting+Block+top%3Fsku=01423.html).
 [^swimprod]: [Swim Systems Scandinavia, Omega starting blocks and platform](https://swimsystems.se/en/products/starting-blocks-and-accessories/omega-starting-blocks-and-platform/).
 [^varioplay]: [Varioplay, Starting blocks and accessories](https://varioplay.nl/en/products/starting-blocks-and-accessoires/).
+[^quantum]: Swiss Timing, Quantum Swimming Software User's Manual (3480.509.02, version 1.4, October 2019), 8.1.4.

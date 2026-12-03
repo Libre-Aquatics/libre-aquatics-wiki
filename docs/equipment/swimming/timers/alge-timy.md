@@ -32,6 +32,7 @@ infobox:
     value: 'Timy2 PXE, November 2010'
   - label: Manual
     value: '[Timy3 General (E25-03-10)](https://alge-timing.com/downloads/userGuides/Timy3-Allgemein-BE.pdf)'
+maintenance: none
 ---
 
 <!--
@@ -117,6 +118,7 @@ Web (2026-11-11):
 Named but not stubbed (accessories with no further source): NC-TIMY and NM-TIMY2 battery packs,
 PS12/PS12A chargers, GPS-TY, TIDO docking station, KS-TY1 case, RTP paper, MC2-S adapter.
 Still to research: launch date of the original Timy; price; Timy3 firmware history.
+Maintenance checklist (3 December 2026): the Timy, Timy2 and Timy3 general manuals and the swim trainer, PC-Timer and TrackTimer manuals were read; cleaning and charging with no interval. So maintenance: none.
 -->
 
 The Timy is a hand-held timer made by [ALGE-Timing](../../../vendors/alge-timing.md) of

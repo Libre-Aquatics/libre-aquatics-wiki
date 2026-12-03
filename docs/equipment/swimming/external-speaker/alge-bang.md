@@ -3,6 +3,7 @@ title: ALGE BANG speaker systems
 description: >-
   BANG is the ALGE-Timing series of portable amplified speakers that sound the start and
   false-start signals; the current BANG2 combines cable and WTN radio triggering.
+updated: 2026-11-25
 tags:
   - Equipment
   - Timing
@@ -31,6 +32,11 @@ infobox:
     value: 'Current (`BANG2`)'
   - label: Manual
     value: '[Speaker System BANG2 manual (E23-11-14)](https://alge-timing.com/downloads/userGuides/BANG2-BE.pdf)'
+maintenance:
+  - task: Charge the batteries fully, for 12 hours
+    intervals: [monthly]
+    cite: [manual]
+    note: This applies in the off-season as well. The unit should not be left on mains power all the time.
 ---
 
 <!--

@@ -20,7 +20,11 @@ infobox:
     value: 3.2–16 Ω
   - label: OEM
     value: Not disclosed
+maintenance: none
 ---
+<!--
+Maintenance checklist (3 December 2026): the StartTime V manual, the Aquatics concept and the OSB manuals were read; their timed steps belong to deck plates and blocks. So maintenance: none.
+-->
 
 Swiss Timing Ltd, of Corgémont, Switzerland, is the Swatch Group timing company
 whose equipment appears under the Omega brand at major international meets. It

@@ -1,0 +1,52 @@
+---
+// The last section of the maintenance checklist tool page: equipment articles whose
+// care routine cannot be sourced yet, each with the document it is waiting for. Built
+// from front matter (`maintenance: { needs: … }`), so it is never out of date.
+import { getCollection } from 'astro:content';
+import { docPathToRoute } from '../lib/routes';
+
+// [...slug].astro adds the same heading to the Contents box.
+const NEEDS_HEADING = { slug: 'documents-needed', text: 'Documents needed' };
+
+const rows = (await getCollection('articles'))
+  .flatMap((a) => {
+    const m = a.data.maintenance;
+    return m && typeof m === 'object' && !Array.isArray(m)
+      ? [{ title: a.data.title, route: docPathToRoute(`${a.id}.md`), needs: m.needs }]
+      : [];
+  })
+  .sort((a, b) => a.title.localeCompare(b.title));
+---
+
+{
+  rows.length > 0 && (
+    <>
+      <h2 id={NEEDS_HEADING.slug}>
+        {NEEDS_HEADING.text}
+        <a class="headerlink" href={`#${NEEDS_HEADING.slug}`} aria-label="Permanent link">¶</a>
+      </h2>
+      <p>
+        These products have articles but no checklist, because no document held for them gives a care
+        task with an interval. Each row names the document that would be needed.
+      </p>
+      <table>
+        <thead>
+          <tr>
+            <th scope="col">Product</th>
+            <th scope="col">Document needed</th>
+          </tr>
+        </thead>
+        <tbody>
+          {rows.map((r) => (
+            <tr>
+              <td>
+                <a href={r.route}>{r.title}</a>
+              </td>
+              <td>{r.needs}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </>
+  )
+}

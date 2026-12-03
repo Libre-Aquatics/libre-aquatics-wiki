@@ -26,6 +26,8 @@ infobox:
   - label: Source
     value: Seiko touch plate (AQUA type) product page
     href: 'https://www.seiko-stc.co.jp/products/detail/sts_1257.html'
+maintenance:
+  needs: "Seiko's instruction manual for the AQUA touch plate"
 ---
 
 The AQUA touch plate is a swimming touch panel made by

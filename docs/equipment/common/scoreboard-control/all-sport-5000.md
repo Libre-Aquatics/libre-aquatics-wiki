@@ -28,6 +28,7 @@ infobox:
     value: '2000'
   - label: Manual
     value: '[ED-11976](https://www.daktronics.com/web-documents/customer-service-manuals/ed11976.pdf)'
+maintenance: none
 ---
 
 <!--
@@ -172,6 +173,7 @@ Web, October 2026:
 Still to research: the ED-12126 (All Sport 3000) and ED-16809 (5500) manuals; the battery pack
 part number; the console's dimensions and weight (none in any held source); whether the 5100
 named in Appendix C (code 8000) is a separate model; the All Sport 2000 lineage.
+Maintenance checklist (3 December 2026): ED-11976 was read; only the generic safety advice to switch off or unplug when idle, which is not treated as a maintenance task. So maintenance: none.
 -->
 
 The All Sport 5000 series is a Daktronics keyboard console that operates fixed-digit

@@ -31,6 +31,7 @@ infobox:
     value: 'Current'
   - label: Manual
     value: '[Startbeep STB1 manual (E23-11-02)](https://alge-timing.com/downloads/userGuides/STB1-BE.pdf)'
+maintenance: none
 ---
 
 <!--
@@ -100,6 +101,7 @@ before 2011; whether the 1990s ALGE start devices (SA1) are related. No independ
 
 Not stubbed: ASC3 start clock, SSD1 start door, TED radio link, contact mats (non-swimming, named
 only here). Stubbed: NGL13 charger.
+Maintenance checklist (3 December 2026): manual E23-11-02 and the 2025 leaflet were read; a charge time but no interval. So maintenance: none.
 -->
 
 The STB1 Startbeep is a portable start horn made by

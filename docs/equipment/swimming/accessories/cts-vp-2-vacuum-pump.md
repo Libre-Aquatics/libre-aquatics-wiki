@@ -25,6 +25,7 @@ infobox:
     value: Current (2026)
   - label: Manual
     value: '[Using Your Needle/Vacuum Pump (F908)](https://coloradotime.com/hubfs/CTS%20Website%20%20Assets/Manuals/Swim%20Timing%20Components/Touchpads/VP-2_Trigger_Vacuum_Pump_F908.pdf)'
+maintenance: none
 ---
 
 <!--
@@ -101,6 +102,7 @@ Discrepancies, flagged in the text:
 - Introduction: F696 (February 2005) still names the VP-1; F908 Rev.0806 (August 2006) is the
   first VP-2 document found. That the VP-2 replaced the VP-1 is inferred from those dates.
 Not found: dimensions, weight, needle gauge or part number, hose length, warranty term.
+Maintenance checklist (3 December 2026): F908 and the alternate VP-2 sheet were read; no care text. So maintenance: none.
 -->
 
 The VP-2 is a hand vacuum pump with a hollow needle, sold by Colorado Time Systems (CTS) for

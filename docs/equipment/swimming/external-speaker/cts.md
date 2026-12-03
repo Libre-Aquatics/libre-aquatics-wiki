@@ -27,7 +27,16 @@ infobox:
     value: CTS F875
     href: >-
       https://coloradotime.com/hubfs/CTS%20Website%20%20Assets/Manuals/Swim%20Timing%20Components/Start%20Systems/Champ_Start_User_Guide_F875.pdf
+maintenance:
+  - task: Swab the speaker connectors with silicone grease (Dow Corning Compound 111)
+    intervals: [start-of-season, end-of-season]
+    cite: [f875]
+    supplies: [cotton-swabs, dielectric-grease]
+    note: The SS2 guide (F503) gives the same cleaning once a year. A badly corroded connector is cleaned with Lime-A-Way first.
 ---
+<!--
+Maintenance checklist (3 December 2026): F875 Rev. 202202 and F503 cable-harness care were read; the Fourjay speaker sheet has no care text. The CTS 2024 checklist tests speakers only as part of a start system, so its rows were not applied here.
+-->
 
 Colorado Time Systems (CTS) equips its deck-wired
 [start systems](../starter/index.md) with an under-block lane speaker cataloged as
@@ -78,6 +87,13 @@ impact- and UV-resistant ABS with stainless-steel fasteners, and the reflex driv
 uses a moisture-resistant diaphragm, so the unit withstands the poolside
 environment. It carries a 2-conductor cable, mounts to a 3-inch electrical box or
 recesses through holes in the horn flange, and weighs about 1.25 lb.[^fourjay306]
+
+## Care and maintenance
+
+The CTS start-system guides treat the lane speakers as part of the cable harness. Speakers and
+their connectors should not be left wet, and the female connectors are swabbed with silicone grease
+at the start and end of each season, after a Lime-A-Way clean if badly corroded.[^f875] The older
+SS2 guide gives the same cleaning once a year.[^f503]
 
 ## Specifications
 

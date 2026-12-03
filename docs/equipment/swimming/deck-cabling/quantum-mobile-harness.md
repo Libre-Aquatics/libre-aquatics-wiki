@@ -4,6 +4,7 @@ description: >-
   The Quantum Mobile Harness is Swiss Timing's on-deck lane cabling for the Quantum Aquatics
   timer: a chain of addressed lane modules, one per lane, carrying touchpad, starting-block and
   pushbutton contacts to the console over one powered data cable.
+updated: 2026-11-25
 tags:
   - Equipment
   - Timing
@@ -29,6 +30,16 @@ infobox:
     value: 0.760 kg (Primary); 0.865 kg (Primary & Secondary)
   - label: Manual
     value: '[Quantum Mobile Harness User''s Manual (3480.500.02)](https://web.archive.org/web/20230315150623/https://www.swisstiming.com/fileadmin/Resources/Instruction_Manuals/3480.500.02.pdf)'
+maintenance:
+  - task: Wipe the modules with a cloth dampened with plain water, then fill the banana sockets with silicone paste
+    intervals: [after-use]
+    cite: [harness, sw]
+    supplies: [clean-cloth, st-silicone-b431]
+  - task: Clean the modules and grease the sockets again
+    intervals: [weekly]
+    cite: [sw]
+    supplies: [st-silicone-b431]
+    note: 'The harness''s own manual asks for this only after each use.'
 ---
 
 <!--

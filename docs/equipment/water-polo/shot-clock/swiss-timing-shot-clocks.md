@@ -29,6 +29,7 @@ infobox:
     value: '[Calypso WPO console](equipment/water-polo/console/calypso-wpo-console.md); ARES'
   - label: Manual
     value: '[WPO Shot Clocks User''s Manual (3403.514.02)](https://www.swisstiming.com/fileadmin/Resources/Instruction_Manuals/3403.514.02_WPO_GT_Shotclock_User_Manual.pdf)'
+maintenance: none
 ---
 
 <!--
@@ -95,6 +96,8 @@ current 28/18 s rule (handled on the console page); the 2014 version number.
 Still to research: part number of the shot-time-only clock; dates of the game-time model
 (it is in the October 2015 datasheet, so not new in 2023); named events where these clocks were
 used; whether the power unit is the Coyote.
+
+Maintenance checklist (25 November 2026): both held manuals (3403.511 and 3403.514.02) were searched and give no interval.
 -->
 
 Swiss Timing makes free-standing LED shot clocks for water polo, sold under the Omega and

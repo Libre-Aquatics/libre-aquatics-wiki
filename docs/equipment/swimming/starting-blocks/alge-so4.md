@@ -4,6 +4,7 @@ description: >-
   The SO4 and So7 are ALGE-Timing stainless-steel starting platforms with a five-position footrest
   and an integrated relay take-off sensor; the SO4 is documented from 2013 and the So7 appears in
   ALGE's 2026 catalogue.
+updated: 2026-11-25
 tags:
   - Equipment
   - Timing
@@ -26,6 +27,15 @@ infobox:
     value: '`SO4` by September 2013; `So7` by June 2026'
   - label: Status
     value: '`So7` current; `SO4` no longer catalogued by ALGE in 2026'
+maintenance:
+  - task: Free the top plate by loosening its four labelled nuts
+    intervals: [before-use]
+    cite: [nuts, tmswim]
+    note: ALGE gives these instructions for the SO4 and SO5.
+  - task: Tighten the four labelled nuts to 17 Nm before the block returns to public use
+    intervals: [after-use]
+    cite: [nuts, tmswim]
+    note: ALGE gives these instructions for the SO4 and SO5.
 ---
 
 <!--
@@ -165,6 +175,9 @@ lane's SWT3, which can sit inside an SO4.[^tmswim] ALGE lists the SWT3, the
 
 ALGE's instructions for the SO4 call for occasional cleaning with a mild cleaner, followed by a
 rinse with fresh water, to prevent corrosion.[^nuts][^tmswim]
+
+The plate's four labelled nuts are set with each change of use, loosened before a competition and
+tightened to 17 N·m for public operation.[^nuts][^tmswim]
 
 ## Compared with the SO5
 

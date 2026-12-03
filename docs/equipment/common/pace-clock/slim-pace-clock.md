@@ -34,6 +34,7 @@ infobox:
   - label: Manual
     value: Slim Pace Clock User Guide (F972 Rev. 202509)
     href: 'https://coloradotime.com/hubfs/CTS%20Website%20%20Assets/Manuals/Training%20Tools/Pace%20Clocks/Slim_Pace_Clock_User_Guide_F972.pdf'
+maintenance: none
 ---
 
 <!--
@@ -118,6 +119,7 @@ Discrepancies:
 Still to research: the MS-to-SP mapping; price; how the System 4000/5/6 consoles reach the clock
 (presumably through a WA-2 or WA-3 wireless adapter, not stated in F972); the introduction date
 before 2014.
+Maintenance checklist (3 December 2026): F972 and the SP-1400/SP-1601 datasheet were read; no care task. So maintenance: none.
 -->
 
 The slim pace clocks are wall-mounted LED clocks made by

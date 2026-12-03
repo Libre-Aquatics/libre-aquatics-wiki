@@ -29,6 +29,20 @@ infobox:
     value: Current
   - label: Manual
     value: '[WTTC Water Polo User Instructions (F1071 Rev 202501)](https://coloradotime.com/hubfs/CTS%20Website%20%20Assets/Manuals/Multisport%20Electronic%20Scoreboards/Multisport%20Controllers/WTTC%20Water_Polo_F1071.pdf)'
+maintenance:
+  - task: Look over the back-panel connectors on the timer
+    intervals: [before-use, start-of-season, end-of-season]
+    cite: [checklist]
+  - task: Clean the back-panel connectors with isopropyl alcohol (90% or stronger) on a cotton swab, as the manual describes, then coat them with Strikehold spray
+    intervals: [monthly, start-of-season, end-of-season]
+    cite: [checklist]
+    supplies: [isopropyl-alcohol-90, cotton-swabs, strikehold]
+  - task: Install any newer firmware and software CTS has released
+    intervals: [monthly, start-of-season, end-of-season]
+    cite: [checklist]
+  - task: Clean the unit following the manual
+    intervals: [start-of-season, end-of-season]
+    cite: [checklist]
 ---
 
 <!--
@@ -118,6 +132,7 @@ basketball, baseball and American football.
 Still to research: introduction date (before October 2013); what the -2 and NB2 suffixes
 mean; the radio module; the Tabletop Quick Reference Guide; whether any sport besides water
 polo has a full manual like F1071.
+Maintenance checklist (3 December 2026): the CTS checklist (September 2024) "Timers and controllers (System 6, Gen7, WTTC)" rows were read; F1071 was searched and has power and battery-pack figures but no care steps.
 -->
 
 The WTTC-1 is a wireless tabletop [scoreboard controller](index.md) made by
@@ -337,6 +352,13 @@ statistics, exclusion slots, run-stop-reset inputs or USB link.[^f970][^f1071] C
 the split explicit: the WHC-1 can run its smallest board, and the WTTC-1 is required for the
 larger boards that add a game clock and a pitch count.[^bbds]
 
+## Care and maintenance
+
+CTS's 2024 checklist names the WTTC among its timers and controllers. The connectors are
+inspected before use, cleaned with alcohol and coated with Strikehold monthly, the firmware is
+kept current, and the unit is cleaned at the start and end of a season.[^checklist] The F1071
+instructions give no maintenance steps of their own.
+
 ## Specifications
 
 | Item | Value |
@@ -404,3 +426,4 @@ This section lists the controller's part numbers and the accessories CTS sells f
 [^dlp22]: Colorado Time Systems, Display Link Plus Help, How to Display Directly to the Board (water polo team logos).
 [^wacr]: [World Aquatics, Competition Regulations](https://resources.fina.org/fina/document/2026/02/18/e6815ecc-06d9-4f0b-98e9-4c441cf5e6a3/2026-02-18_World-Aquatics_CR-Final.pdf), Part Six, 3.8.7, 5 and 9.
 [^nfhs]: NFHS, Swimming, Diving and Water Polo Rules Book 2012-13, Water Polo Rules 6 and 12 (time-outs).
+[^checklist]: [Colorado Time Systems, Maintenance Checklist](https://www.coloradotime.com/hubfs/CTS%20Website%20%20Assets/Datasheets/Maintenance-Checklist.pdf) (September 2024).

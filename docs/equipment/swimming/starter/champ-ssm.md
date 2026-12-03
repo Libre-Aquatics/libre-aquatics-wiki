@@ -32,7 +32,35 @@ infobox:
       System](equipment/swimming/starter/championship-start-system.md) (`SS`)
   - label: Manual
     value: F875 Rev. 0604 (©2004)
+maintenance:
+  - task: Test the microphone level, the start signal, the strobe and the speaker output
+    intervals: [before-use, start-of-season, end-of-season]
+    cite: [checklist]
+  - task: Look over the connector prongs and sockets, and clean or replace any connector that shows corrosion
+    intervals: [before-use, start-of-season, end-of-season]
+    cite: [checklist]
+  - task: Rinse every cable connector that touched pool water in fresh water and leave it to dry
+    intervals: [after-use]
+    cite: [checklist]
+  - task: Switch the power off and charge the batteries for 12–24 hours, indoors and away from the deck
+    intervals: [after-use, start-of-season]
+    cite: [checklist, f875]
+  - task: Clean every connector with isopropyl alcohol (90% or stronger) on a cotton swab, then coat it with Strikehold spray
+    intervals: [monthly, start-of-season, end-of-season]
+    cite: [checklist]
+    supplies: [isopropyl-alcohol-90, cotton-swabs, strikehold]
+  - task: Charge the batteries overnight before the unit is put away, with the power switch off, and store it somewhere dry
+    intervals: [after-use, end-of-season]
+    cite: [checklist, f875]
+  - task: Swab the female connectors with silicone grease (Dow Corning Compound 111)
+    intervals: [start-of-season, end-of-season]
+    cite: [f875]
+    supplies: [cotton-swabs, dielectric-grease]
+    note: F875 cleans a badly corroded connector with Lime-A-Way first. The 2024 checklist uses alcohol and Strikehold instead of grease.
 ---
+<!--
+Maintenance checklist (3 December 2026): the CTS checklist (September 2024) Start Systems rows, which name "Infinity and Champ", and F875 Rev. 202202 and 0604 care sections were read.
+-->
 
 CHAMP-SSM is the part-number label carried by an earlier, pre-2005 generation of
 [Colorado Time Systems](../../../vendors/colorado-time-systems.md)'
@@ -187,6 +215,15 @@ normally-open timer output are otherwise the same across both generations; see
 the [Championship Start System](championship-start-system.md) article for the
 current generation.
 
+## Care and maintenance
+
+CTS's 2024 checklist names the Champ in its start-system section, alongside the Infinity: the
+microphone, start signal, strobe and speaker are tested before use, wet connectors are rinsed in
+fresh water afterwards, the batteries get 12–24 hours on charge with the power off, and the
+connectors are cleaned with alcohol and Strikehold monthly.[^checklist] The F875 guide adds a dry,
+switched-off store after an overnight charge, and silicone grease on the female connectors at the
+start and end of each season.[^f875]
+
 ## Specifications
 
 | | |
@@ -230,3 +267,4 @@ current generation.
 [^psu]: [Colorado Time Systems shop, Start System Power Supply (R-920-059)](https://shop.coloradotime.com/products/start-system-power-supply-920-029), compatibility list covering `SS`/`SSF`/`WSS`/`WSSF`, `INF-SSM`/`INF-SSMF`, and legacy `SS-01`/`SS-02`.
 [^manuals]: [Colorado Time Systems, Manuals library](https://coloradotime.com/support/manuals) (lists "Championship Start System Legacy Tripod Mounting Instructions," document TR-2).
 [^f875]: [Colorado Time Systems, Championship Start Instruction Guide (F875 Rev. 202202)](https://coloradotime.com/hubfs/CTS%20Website%20%20Assets/Manuals/Swim%20Timing%20Components/Start%20Systems/Champ_Start_User_Guide_F875.pdf).
+[^checklist]: [Colorado Time Systems, Maintenance Checklist](https://www.coloradotime.com/hubfs/CTS%20Website%20%20Assets/Datasheets/Maintenance-Checklist.pdf) (September 2024).

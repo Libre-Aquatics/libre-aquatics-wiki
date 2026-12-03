@@ -1,7 +1,7 @@
 ---
 title: Colorado Time Systems Pushbutton
 description: "The Colorado Time Systems PB-6 pushbutton, the hand-held backup timing button for CTS swim timing: its role in the system, connection, care, and part numbers."
-updated: 2026-10-01
+updated: 2026-11-25
 tags:
   - Equipment
   - Timing
@@ -25,6 +25,11 @@ infobox:
   - label: Source
     value: CTS PB-6
     href: 'https://coloradotime.com/products/pushbutton-for-backup-timing-pb-6'
+maintenance:
+  - task: Wipe surplus grease off the banana plug and inspect it. If it needs cleaning, use isopropyl alcohol on a soft cloth
+    intervals: [after-use]
+    cite: [f897]
+    supplies: [isopropyl-alcohol, soft-cloth]
 ---
 
 The Colorado Time Systems pushbutton is the hand-held backup timing button used with
@@ -84,6 +89,9 @@ touchpads (CTS `R-025-045`).[^f147] The CTS touchpad test meter (`TPM-D`) checks
 pushbutton along with the pad, cable harness, and deck plates, so a suspect button can
 be verified before a session rather than during a race.[^f147]
 
+CTS's 2011 cleaning sheet includes backup button plugs. After each use, surplus grease is wiped from
+the plug, which is then inspected and cleaned with isopropyl alcohol if necessary.[^f897]
+
 ## Specifications
 
 | | |
@@ -128,3 +136,4 @@ be verified before a session rather than during a race.[^f147]
 [^f147]: [Colorado Time Systems, Standard and AquaGrip Touchpads User Guide (F147)](https://spanish.coloradotime.com/manuals/touchpad-man.pdf) (the touchpad test meter also tests pushbuttons; banana-plug care and the `R-025-045` replacement plug).
 [^usaswim]: [USA Swimming, Quick Guide to the Timing Adjustment Rule (102.24)](https://www.usaswimming.org/docs/default-source/officialsdocuments/officials-training-resources/timing-adjustment-resources/timing-adjustment-rule-change.pdf) (pad time is the official time when the automatic equipment works; primary/secondary/tertiary layers; two of three buttons agreeing; the 0.29 second threshold against the pad time).
 [^dolphin]: [Colorado Time Systems, Dolphin Wireless Stopwatch Swim Timing](https://coloradotime.com/products/dolphin-wireless-stopwatch-swim-timing) (the wireless alternative to wired backup buttons).
+[^f897]: [Colorado Time Systems, Cleaning Deck Plates, Cable Harnesses and Wall Plates (F897 Rev. 201111)](https://coloradotime.com/hubfs/CTS%20Website%20%20Assets/Manuals/Misc/Maintenance/CleaningDP-CH.pdf).

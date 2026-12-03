@@ -27,6 +27,7 @@
 
 import { readFileSync, readdirSync, existsSync, statSync } from 'node:fs';
 import { join, extname } from 'node:path';
+import { blankFrontMatter } from '../src/lib/maintenance/source.mjs';
 
 const args = process.argv.slice(2);
 const includeComments = args.includes('--include-comments');
@@ -37,10 +38,11 @@ const targets = rest.slice(1).length ? rest.slice(1) : ['docs'];
 
 const SOURCE_DIR = 'sources';
 
-function normalize(text, stripComments) {
+function normalize(text, stripComments, isArticle) {
   let t = text.toLowerCase();
   if (stripComments) t = t.replace(/<!--[\s\S]*?-->/g, ' ');
-  t = t.replace(/^---[\s\S]*?^---/m, ' ');      // front matter
+  // Front matter, except an article's maintenance tasks, which are prose.
+  t = isArticle ? blankFrontMatter(t) : t.replace(/^---[\s\S]*?^---/m, ' ');
   t = t.replace(/\[\^[a-z0-9-]+\]/g, ' ');      // footnote markers
   t = t.replace(/\[([^\]]*)\]\([^)]*\)/g, '$1'); // links -> link text
   t = t.replace(/https?:\/\/\S+/g, ' ');
@@ -106,7 +108,7 @@ if (pages.length === 0) {
 const index = new Map();
 const words = new Map();
 for (const p of pages) {
-  const w = normalize(readFileSync(p, 'utf8'), !includeComments).split(' ').filter(Boolean);
+  const w = normalize(readFileSync(p, 'utf8'), !includeComments, true).split(' ').filter(Boolean);
   words.set(p, w);
   for (let i = 0; i + N <= w.length; i++) {
     const g = w.slice(i, i + N).join(' ');
@@ -120,7 +122,7 @@ for (const p of pages) {
 const runs = new Map(); // page -> Map(startIndex -> {len, srcFile})
 let corpusWords = 0;
 for (const sf of sourceFiles) {
-  const sw = normalize(readFileSync(sf, 'utf8'), false).split(' ').filter(Boolean);
+  const sw = normalize(readFileSync(sf, 'utf8'), false, false).split(' ').filter(Boolean);
   // A PDF with no text layer extracts to nothing and then silently contributes
   // nothing, which reads the same as "no copying found".
   if (sw.length < 50) {

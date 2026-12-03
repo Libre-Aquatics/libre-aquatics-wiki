@@ -31,6 +31,7 @@ infobox:
     value: Current
   - label: Manual
     value: Dolphin Scoreboard Adapter instructions (F928 Rev. 201505)
+maintenance: none
 ---
 
 <!--
@@ -107,6 +108,7 @@ Discrepancies:
 
 Still to research: the radio module or FCC ID; what changed at hardware v3; the date of first
 sale.
+Maintenance checklist (3 December 2026): F928 and the datasheet were read; no care text. So maintenance: none.
 -->
 
 The Dolphin Scoreboard Adapter is a small radio receiver made by

@@ -20,6 +20,8 @@ infobox:
     value: Not disclosed
   - label: Status
     value: Not in the current IST catalog
+maintenance:
+  needs: "International Sports Timing's instruction sheet for its under-block lane speakers"
 ---
 
 [International Sports Timing](../../../vendors/international-sports-timing.md) (IST), a division of Industrial Service Technology,

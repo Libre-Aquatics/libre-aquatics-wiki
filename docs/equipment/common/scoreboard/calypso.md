@@ -29,6 +29,7 @@ infobox:
     value: Mains, up to 90 VA per line
   - label: Manual
     value: Calypso 8-digit LED Scoreboard User's Manual (3403.500, version 2.2, August 2016)
+maintenance: none
 ---
 
 <!--
@@ -112,6 +113,7 @@ or video wall, sold as World Aquatics Approved (dealer claim).
 Not found: introduction date; prices; which major events used Calypso boards; a public UNT4
 or Calypso protocol specification (the ARES manual said its scoreboard protocol was a free
 download from swisstiming.com).
+Maintenance checklist (3 December 2026): manuals 3403.500 and 3403.507 were read; storage temperature only. So maintenance: none.
 -->
 
 Calypso is a range of modular LED scoreboards made by [Swiss Timing](../../../vendors/swiss-timing.md)

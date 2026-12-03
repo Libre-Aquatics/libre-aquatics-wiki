@@ -27,6 +27,7 @@ infobox:
     value: 'USB bus power, or 10–30 V DC external (adapter `3418.910`)'
   - label: Manual
     value: '[INT131 User''s Manual (3434.502.02, version 1.2, November 2007)](https://www.swisstiming.com/pdfs/3434.502.02.pdf)'
+maintenance: none
 ---
 
 <!--
@@ -104,6 +105,7 @@ Sources:
   - Swiss Timing, SY Scoring Manager 3480.512.02 v1.9 (2017); SWA Scoring Manager v2.2 (2022); DIV Scoring Manager 3480.513.02 v1.9 (2022), held
   - Swiss Timing, Instruction manuals list (https://www.swisstiming.com/download/instruction-manuals/)
   - AVK Group, Remote wind gauge sirocco 3436.910 (https://www.avkgroup.at/catalog/3436.910/)
+Maintenance checklist (3 December 2026): the INT131 manual (3434.502.02) was read; it gives driver removal and storage temperature only. So maintenance: none.
 -->
 
 The INT131 is a USB serial converter sold by Swiss Timing under part number `3434.790`. One USB

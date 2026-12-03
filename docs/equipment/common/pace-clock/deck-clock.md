@@ -35,6 +35,13 @@ infobox:
   - label: Manual
     value: Deck Clock User Guide (F985 Rev. 202007)
     href: 'https://coloradotime.com/hubfs/CTS%20Website%20%20Assets/Manuals/Multisport%20Electronic%20Scoreboards/LED%20Scoreboards/Deck_Clock_User_Guide_F985.pdf'
+maintenance:
+  - task: Switch the clock off and charge it from mains power, indoors, for at least 8 hours straight after use
+    intervals: [after-use]
+    cite: [f985]
+  - task: Keep the clock plugged into mains power while it is stored
+    intervals: [end-of-season]
+    cite: [f985]
 ---
 
 <!--
@@ -210,6 +217,7 @@ Still to research: which MS- number is which colour; battery run and charge time
 options (the WTTC-1 guide); the launch year within 2011 to May 2015; and whether the deck clock should move to the water polo section once that section has
 pages. It is filed here because the segment timer drives it as a pace clock and the
 scoreboards overview had already excluded it.
+Maintenance checklist (3 December 2026): F985 Rev. 202007 battery set-up, charging and replacement were read; CTS checklist has no pace-clock rows.
 -->
 
 The deck clock is a portable LED clock made by [Colorado Time Systems](../../../vendors/colorado-time-systems.md)
@@ -390,6 +398,14 @@ scoreboard.[^ctsdc][^ctswp][^ctspkg] None of them shows a price. The company's o
 listed a factory-refurbished single clock as `DC-1500.S` at US$1,760, reduced from US$2,350,
 with a one-year limited warranty.[^ctsshop] Two dealers checked in September 2026 sold new
 clocks only in pairs, KAP7 at US$4,900 a pair and Recreonics at US$5,140.99.[^kap7][^recreonics]
+
+## Care and maintenance
+
+F985's care is about the two gel cells, which are damaged by running low. The clock is
+charged indoors for at least eight hours as soon as it has been used, switched off when idle, and
+left on mains power in storage. When the cells stop holding a charge, both are replaced together
+with the same Powersonic type.[^f985] [Power and batteries](#power-and-batteries) has the charging
+details.
 
 ## Specifications
 

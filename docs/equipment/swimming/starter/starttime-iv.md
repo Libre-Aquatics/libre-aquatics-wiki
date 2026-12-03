@@ -33,6 +33,7 @@ infobox:
     value: StartTime V (2015)
   - label: Manual
     value: Swiss Timing 3481.0511-01
+maintenance: none
 ---
 
 The StartTime IV is an electronic starting device made by Swiss Timing Ltd of Corgémont,
@@ -119,7 +120,9 @@ that all swimmers hear the start at the same instant.[^datasheet]
 
 <!-- TODO: needs source: this page has no Operation section, unlike StartTime III and
      StartTime V. Needs the starting sequence as the unit performs it (the commands,
-     the recall, and the e-gun trigger) from Swiss Timing manual 3481.0511-01. -->
+     the recall, and the e-gun trigger) from Swiss Timing manual 3481.0511-01. 
+Maintenance checklist (3 December 2026): manual 3481.501.02 (section 7 covers fuses only), the French manual and the datasheet were read; Quantum manual 8.1.7 was not applied. So maintenance: none.
+-->
 
 ## Connections
 

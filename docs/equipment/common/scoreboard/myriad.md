@@ -31,6 +31,29 @@ infobox:
     value: Out of production; last marketed 2004-2005
   - label: Manual
     value: Myriad/Mercury16 Display Manual (F853 Rev. 0100)
+maintenance:
+  - task: Play one of the animations kept in the DisplayLink Plus library to check the video picture
+    intervals: [before-use, start-of-season, end-of-season]
+    cite: [checklist]
+  - task: Load a swimming template and run a simulated event on the timer to check the data path
+    intervals: [before-use, start-of-season, end-of-season]
+    cite: [checklist]
+  - task: Install any newer release of the DisplayLink software
+    intervals: [monthly, start-of-season, end-of-season]
+    cite: [checklist]
+  - task: Check the data-cable connectors and wiring for corrosion, broken wires or fraying
+    intervals: [start-of-season, end-of-season]
+    cite: [checklist]
+  - task: Inspect the fibre data connectors for damage and replace any that are damaged
+    intervals: [start-of-season, end-of-season]
+    cite: [checklist]
+  - task: Carry out the cleaning and checks the display manual sets out, such as air filters, voltages and communication
+    intervals: [start-of-season, end-of-season]
+    cite: [checklist]
+  - task: Have IT staff clean the inside of the PC
+    when: Where DisplayLink runs on a desktop PC
+    intervals: [end-of-season]
+    cite: [checklist]
 ---
 
 <!--
@@ -135,6 +158,7 @@ answers what the 16 in the name means. CTS said the indoor Mercury 16 pixel is f
 of a single color, red or green, giving 16 shades, and the Outdoor Sun Series pixel is five
 red diodes, also 16 shades. Against Myriad's nine-diode two-color pixel and 256 shades,
 the number in each name is its shade count.
+Maintenance checklist (3 December 2026): the CTS checklist (September 2024) LED Matrix rows were applied, being the checklist section written for matrix boards; F853 was searched and has fault-finding but no intervals.
 -->
 
 The Myriad is a discontinued [Colorado Time Systems](../../../vendors/colorado-time-systems.md)
@@ -254,6 +278,15 @@ The environmental ratings follow the same split. F853 rates Myriad and Mercury16
 0–50 °C and reserves its wider −10 to 70 °C range for the Sun Series, which is the only
 place in the manual the models are treated separately.[^f853]
 
+## Care and maintenance
+
+CTS's 2024 maintenance checklist has a section for LED matrix displays. Before use the video is
+checked with a stored DisplayLink Plus animation and the data path with a swimming template and a
+simulated event. The DisplayLink software is updated monthly; at the start and end of a season the
+data and fibre connectors are inspected and the display is cleaned and checked as its manual
+describes; and a DisplayLink desktop PC is cleaned inside at the end of the season.[^checklist]
+The F853 display manual is a troubleshooting guide and sets no schedule.[^f853]
+
 ## Specifications
 
 Figures marked as CTS's are from the company's own product page and advertising rather than
@@ -302,3 +335,4 @@ from a technical document.
 [^webanim]: [Colorado Time Systems, Aquatics Animations for Myriad Displays](https://web.archive.org/web/20021227132248/http://www.coloradotime.com/aquaticproducts/myriad/animations.asp) (archived December 2002).
 [^webmerc]: [Colorado Time Systems, Full Matrix Boards: Mercury 16 and Outdoor SunSeries Mercury 16](https://web.archive.org/web/20030219123738/http://www.coloradotime.com/aquaticproducts/mercury16/) (archived product page).
 [^tshoot]: [Colorado Time Systems, Mercury & Myriad Troubleshooting Guide](https://coloradotime.com/support/mercury-myriad-troubleshooting-guide).
+[^checklist]: [Colorado Time Systems, Maintenance Checklist](https://www.coloradotime.com/hubfs/CTS%20Website%20%20Assets/Datasheets/Maintenance-Checklist.pdf) (September 2024).

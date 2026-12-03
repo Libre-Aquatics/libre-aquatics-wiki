@@ -34,6 +34,8 @@ infobox:
     value: Seiko PS-1300 discontinued listing
     href: >-
       https://www.seiko-stc.co.jp/support/discontinued_product/detail/sts_1312.html
+maintenance:
+  needs: "Seiko's instruction manual for the PS-1300, which is not in Seiko's manual index"
 ---
 
 The PS-1300 is a discontinued electronic starting device for competitive swimming made

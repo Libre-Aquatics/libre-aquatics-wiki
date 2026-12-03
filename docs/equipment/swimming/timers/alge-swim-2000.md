@@ -31,6 +31,10 @@ infobox:
     value: 'Discontinued; Hy-Tek and Splash interfaces remain'
   - label: Manual
     value: 'SWIM2000 Manual, version E-020222 (2002)'
+maintenance:
+  - task: Send the SWC timing device to ALGE for calibration
+    intervals: [three-to-five-yearly]
+    cite: [manual]
 ---
 
 <!--
@@ -110,6 +114,7 @@ are unrelated (years, a retailer).
 
 Stubs created in this pass: alge-swt.md, alge-so2.md, alge-swr2.md, alge-gaz4.md, alge-p5.md,
 software/meet-management/alge-swim-manager.md, vendors/split-second-timing.md.
+Maintenance checklist (3 December 2026): SWIM2000 manual E-020222 (English and German) was read; its Maintenance chapter is marked as in progress. The three-to-five-yearly interval was added for the SWC calibration.
 -->
 
 The SWIM 2000 is a swimming timing system made by [ALGE-Timing](../../../vendors/alge-timing.md)
@@ -277,6 +282,12 @@ Splash Meet Manager's release notes record a fix to false-start handling with th
 September 2007, and a new SWIM 2000 interface that was tested in January 2008 and made the default
 the next month.[^ssrel] Splash's 2011 FAQ lists the SWIM 2000 as a one-way serial interface, and
 its 2018 brochure still names it.[^faq][^splashbro]
+
+## Care and maintenance
+
+ALGE recommends sending the SWC, the timing device behind the SWIM 2000 software, back for
+calibration every three to five years, to keep its temperature-compensated oscillator accurate. The
+manual's maintenance chapter was never finished in the 2002 edition.[^manual]
 
 ## Specifications
 

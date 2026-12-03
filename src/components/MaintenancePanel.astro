@@ -1,0 +1,55 @@
+---
+// Behavior of the checklist bar that src/plugins/rehype-maintenance.mjs puts in an
+// article's Care and maintenance section. Adds the product to the reader's equipment
+// list, which is kept in this browser only, and saves this product's checklists. The
+// PDF code is imported on the first download.
+---
+
+<script>
+  import { CHANGE_EVENT, loadList, saveList, withItem } from '../lib/maintenance/storage.mjs';
+
+  for (const bar of document.querySelectorAll<HTMLElement>('[data-maintenance-panel]')) {
+    const id = bar.dataset.maintenancePanel!;
+    const toggle = bar.querySelector<HTMLButtonElement>('[data-toggle]')!;
+    const error = bar.querySelector<HTMLElement>('[data-error]')!;
+    const choice = bar.querySelector<HTMLSelectElement>('[data-choice]')!;
+    const save = bar.querySelector<HTMLButtonElement>('[data-download]')!;
+    let busy = false;
+
+    const refresh = () => {
+      toggle.setAttribute('aria-checked', String(loadList().items.includes(id)));
+    };
+
+    toggle.addEventListener('click', () => {
+      const list = loadList();
+      const stored = saveList(withItem(list, id, !list.items.includes(id)));
+      error.textContent = stored ? '' : 'This browser is blocking storage, so the list cannot be kept.';
+    });
+
+    save.addEventListener('click', async () => {
+      if (busy) return;
+      busy = true;
+      save.setAttribute('aria-busy', 'true');
+      error.textContent = '';
+      try {
+        const { download, loadProducts } = await import('../lib/maintenance/client');
+        const product = (await loadProducts()).find((p) => p.id === id);
+        if (!product) throw new Error('This page has no checklist data.');
+        const { facility, paper } = loadList();
+        const { value } = choice;
+        const what = value === 'sources' || value === 'supplies' ? value : [value];
+        await download([product], what, { facility, paper }, 'pdf');
+      } catch (e) {
+        error.textContent = (e as Error).message;
+      } finally {
+        busy = false;
+        save.removeAttribute('aria-busy');
+      }
+    });
+
+    window.addEventListener(CHANGE_EVENT, refresh);
+    window.addEventListener('storage', refresh);
+    refresh();
+    bar.hidden = false;
+  }
+</script>

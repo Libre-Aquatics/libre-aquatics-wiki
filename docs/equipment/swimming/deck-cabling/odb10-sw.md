@@ -3,6 +3,7 @@ title: Swiss Timing ODB10-SW
 description: >-
   The ODB10-SW is a wall-mounted Swiss Timing distribution box that gathers in-deck lane
   wiring in the timing room and feeds it to a Quantum Aquatics timer.
+updated: 2026-11-25
 tags:
   - Equipment
   - Timing
@@ -29,6 +30,18 @@ infobox:
     value: By December 2011
   - label: Manual
     value: '[ODB10-SW User''s Manual (3494.501.02)](https://www.swisstiming.com/fileadmin/Resources/Instruction_Manuals/3494.501.02_AQU_ODB10_User_Manual.pdf)'
+maintenance:
+  - task: Switch off and disconnect the Quantum
+    intervals: [after-use]
+    cite: [manual]
+  - task: Unplug the pads, buttons and platforms and grease their banana plugs
+    intervals: [after-use]
+    cite: [manual]
+    supplies: [st-silicone-b431]
+  - task: Fill the deck plate terminals completely with silicone paste
+    intervals: [after-use]
+    cite: [manual]
+    supplies: [st-silicone-b431]
 ---
 
 <!--

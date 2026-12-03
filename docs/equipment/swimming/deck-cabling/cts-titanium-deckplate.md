@@ -4,7 +4,7 @@ description: >-
   The Titanium Deckplate is the Colorado Time Systems in-deck lane plate with titanium jacks
   set on a domed, water-shedding top, made in a passive version for parallel-wired CTS timers
   and an intelligent version for the Gen7 Serial system.
-updated: 2026-10-11
+updated: 2026-11-25
 tags:
   - Equipment
   - Timing
@@ -35,6 +35,15 @@ infobox:
     value: By March 2014 (patent filed September 2011)
   - label: Manual
     value: '[Cleaning Wall Plates and Titanium Deck Plates (F1023)](https://coloradotime.com/hubfs/CTS%20Website%20%20Assets/Manuals/Misc/Maintenance/Cleaning_titanium_deck_plates_F1023.pdf)'
+maintenance:
+  - task: Clear any debris from the sockets, using no abrasives or chemicals
+    intervals: [before-use, start-of-season]
+    cite: [checklist, f1023]
+  - task: Coat the connectors with Strikehold spray
+    intervals: [monthly, start-of-season, end-of-season]
+    cite: [checklist]
+    supplies: [strikehold]
+    note: 'The plate''s own cleaning sheet (F1023) does not mention the spray and rules out chemicals when clearing debris.'
 ---
 
 <!--

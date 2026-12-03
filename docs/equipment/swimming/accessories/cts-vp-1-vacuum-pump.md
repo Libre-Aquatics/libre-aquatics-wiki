@@ -25,6 +25,7 @@ infobox:
     value: Not in the 2008 catalogue
   - label: Manual
     value: '[Using Your Needle/Vacuum Pump (F207)](https://coloradotime.com/hubfs/CTS%20Website%20%20Assets/Manuals/Swim%20Timing%20Components/Touchpads/VacuumPump_VP-1.pdf)'
+maintenance: none
 ---
 
 <!--
@@ -87,6 +88,7 @@ Inferred, not stated by any source:
   discontinuation notice. The sheet itself is still hosted.
 Not found: introduction date before 2002, pump maker and model, barrel material (looks metal
 in the photo, not stated), dimensions, needle gauge or part number, hose length, price.
+Maintenance checklist (3 December 2026): the VP-1 instructions were read; oiling is advised with no interval. So maintenance: none.
 -->
 
 The VP-1 is a hand vacuum pump with a hollow needle, sold by

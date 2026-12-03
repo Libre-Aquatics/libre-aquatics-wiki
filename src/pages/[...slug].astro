@@ -8,6 +8,7 @@ import { findPhotos, photoObjects, summarize } from '../lib/seo';
 import { aboutEntity, subjectMentions } from '../lib/entity';
 import { relatedArticles } from '../lib/related';
 import { resolveNoindex } from '../lib/stub.mjs';
+import MaintenanceNeeds from '../components/MaintenanceNeeds.astro';
 
 export async function getStaticPaths() {
   const articles = await getCollection('articles');
@@ -25,6 +26,11 @@ const { title, seoTitle, description, tags, infoboxTitle, infobox } = article.da
 // applies the same rule to the sitemap.
 const noindex = resolveNoindex(article.data.noindex, article.body);
 const modified = contentModifiedISO(article.data.updated, article.filePath);
+// The checklist tool page ends with the list of documents still needed.
+const isTool = article.id === 'tools/maintenance-checklists';
+const pageHeadings = isTool
+  ? [...headings, { depth: 2, slug: 'documents-needed', text: 'Documents needed' }]
+  : headings;
 ---
 
 <ArticleLayout
@@ -35,7 +41,7 @@ const modified = contentModifiedISO(article.data.updated, article.filePath);
   tags={tags}
   infoboxTitle={infoboxTitle}
   infobox={infobox}
-  headings={headings}
+  headings={pageHeadings}
   entryId={article.id}
   filePath={article.filePath}
   lastUpdated={formatDate(modified)}
@@ -49,4 +55,5 @@ const modified = contentModifiedISO(article.data.updated, article.filePath);
   noindex={noindex}
 >
   <Content />
+  {isTool && <MaintenanceNeeds />}
 </ArticleLayout>

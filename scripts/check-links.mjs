@@ -14,6 +14,8 @@ import fs from 'node:fs';
 import path from 'node:path';
 import process from 'node:process';
 import matter from 'gray-matter';
+import { isStub } from '../src/lib/stub.mjs';
+import { maintenanceProblems } from '../src/lib/maintenance/source.mjs';
 
 const rootDir = path.resolve('docs');
 
@@ -33,6 +35,9 @@ function mdFiles(dir) {
 }
 
 const broken = [];
+const badMaintenance = [];
+const withoutMaintenance = [];
+const needsDocument = [];
 let checked = 0;
 
 for (const file of mdFiles(rootDir)) {
@@ -59,6 +64,29 @@ for (const file of mdFiles(rootDir)) {
     }
   }
 
+  // Maintenance tasks (STYLE.md, "Maintenance tasks"): intervals must exist and
+  // every cited footnote must be one the article defines and uses. A product
+  // page with a care section and no maintenance key is listed, not failed.
+  const page = path.relative(rootDir, file).split(path.sep).join('/');
+  for (const problem of maintenanceProblems(parsed.data.maintenance, parsed.content)) {
+    badMaintenance.push(`docs/${page}: ${problem}`);
+  }
+  // The checklist bar is placed in that section by src/plugins/rehype-maintenance.mjs.
+  const hasCareSection = /^## Care and maintenance\s*$/m.test(parsed.content);
+  if (typeof parsed.data.maintenance?.needs === 'string') needsDocument.push(page);
+  if (Array.isArray(parsed.data.maintenance) && !hasCareSection) {
+    badMaintenance.push(`docs/${page}: maintenance tasks but no "## Care and maintenance" section`);
+  }
+  if (
+    parsed.data.maintenance === undefined &&
+    page.startsWith('equipment/') &&
+    !page.endsWith('/index.md') &&
+    !isStub(parsed.content) &&
+    hasCareSection
+  ) {
+    withoutMaintenance.push(page);
+  }
+
   // Body links resolve relative to the file, as in the articles themselves.
   // Drop fenced code blocks and inline code so example links are not checked.
   const text = parsed.content.replace(/```[\s\S]*?```/g, '').replace(/`[^`\n]*`/g, '');
@@ -82,10 +110,10 @@ for (const file of mdFiles(rootDir)) {
 
 // Data files that name articles by docs-root-relative source path, both as
 // quoted strings and inside `[text](path.md)` links: the Main Page's curated
-// picks and "Did you know" hooks (src/data/home.ts) and the tag-page intros
-// (src/data/categories.mjs). The pages built from them hold no article routes
+// picks and "Did you know" hooks (src/data/home.ts), the tag-page intros
+// (src/data/categories.mjs) and the maintenance supplies. The pages built from them hold no article routes
 // of their own, so this is what keeps them free of dead links.
-for (const dataFile of ['src/data/home.ts', 'src/data/categories.mjs']) {
+for (const dataFile of ['src/data/home.ts', 'src/data/categories.mjs', 'src/lib/maintenance/supplies.mjs']) {
   const data = path.resolve(dataFile);
   const text = fs.readFileSync(data, 'utf8').replace(/^\s*(\/\/|\*|\/\*).*$/gm, '');
   const targets = new Set();
@@ -104,4 +132,17 @@ if (broken.length > 0) {
   for (const b of broken) console.error(`  ${b}`);
   process.exit(1);
 }
+if (badMaintenance.length > 0) {
+  console.error(`Maintenance task problems (${badMaintenance.length}):`);
+  for (const b of badMaintenance) console.error(`  ${b}`);
+  process.exit(1);
+}
 console.log(`Link check passed: ${checked} internal .md links resolve.`);
+if (withoutMaintenance.length > 0) {
+  console.log(`Care sections with no maintenance tasks yet (${withoutMaintenance.length}, not an error):`);
+  for (const p of withoutMaintenance) console.log(`  ${p}`);
+}
+if (needsDocument.length > 0) {
+  console.log(`Waiting on a document for maintenance tasks (${needsDocument.length}, listed on the tool page):`);
+  for (const p of needsDocument) console.log(`  ${p}`);
+}

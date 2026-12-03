@@ -37,6 +37,7 @@ infobox:
     value: '[Quantum Aquatics](equipment/swimming/timers/quantum.md)'
   - label: Manual
     value: Concept ARES 21 Swimming User's Manual (3330.560.02, version 3.30, April 2008)
+maintenance: none
 ---
 
 <!--
@@ -124,6 +125,7 @@ tied to ARES by any source.
 
 Still to research: the patents; Olympic use; the ARES judging console (MTL/MTS/MTO); when Swiss
 Timing stopped selling ARES; the SCB and GP protocol documents once offered for download.
+Maintenance checklist (3 December 2026): both ARES 21 swimming manuals, both datasheets and the quick start were read; no care section. So maintenance: none.
 -->
 
 ARES 21 is a swim timing system made by Omega Electronics and, from 2005, by

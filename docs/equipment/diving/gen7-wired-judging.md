@@ -28,6 +28,7 @@ infobox:
     value: '2016'
   - label: Manual
     value: '[Diving Installation and User Guide (F1022 Rev 202510)](https://www.coloradotime.com/hubfs/CTS%20Website%20%20Assets/Manuals/Diving%20and%20Synchro/Gen7%20Diving/Gen7Diving_F1022.pdf)'
+maintenance: none
 ---
 
 <!--
@@ -102,6 +103,7 @@ Still to research: prices; JT-01 and CB-01 dimensions and weight (none published
 CB-01 port count stated rather than inferred; Gen7 Artistic Swimming software; whether the
 Gen7 Legacy or Serial timer ever ran Gen7 Diving; the licence that enables the RS-232 legacy
 output.
+Maintenance checklist (3 December 2026): F1022 was read; no care text. So maintenance: none.
 -->
 
 Colorado Time Systems (CTS) Gen7 wired judging is a cabled system for collecting diving and

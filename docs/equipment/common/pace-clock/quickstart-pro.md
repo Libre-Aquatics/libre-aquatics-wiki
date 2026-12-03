@@ -29,6 +29,10 @@ infobox:
     value: Discontinued; absent from the 2011 catalogue
   - label: Manual
     value: QuickStart Pro User Guide (F896 Rev. 0406)
+maintenance:
+  - task: Charge the battery overnight on mains power
+    intervals: [after-use]
+    cite: [f896]
 ---
 
 <!--
@@ -100,6 +104,7 @@ Periodicals: the earlier stub search hits for 2008-2009 Swimming World were OCR 
 found.
 Still to research: price; dimensions and weight from a CTS source that describes the Pro rather
 than its predecessor; introduction date before 2006; the exact year it left the catalogue.
+Maintenance checklist (3 December 2026): F896 power section was read; the overnight charge after use is its only care step.
 -->
 
 The QuickStart Pro is a portable LED training display made by
@@ -241,6 +246,11 @@ The Pro kept the QuickStart's purpose and its side-panel inputs. Most of the res
 different: fifteen modes chosen with a switch instead of a handful chosen by what was plugged in, a
 second touchpad input, a rechargeable battery in place of D cells, and colour-coded
 results.[^f896][^f816] The [QuickStart](quickstart.md) article has a side-by-side table.
+
+## Care and maintenance
+
+The QuickStart Pro's guide gives one routine: an overnight charge on mains power after each use.
+It charges any time it is on mains power, and a full charge lasts at least six hours.[^f896]
 
 ## Specifications
 

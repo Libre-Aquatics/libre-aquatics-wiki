@@ -3,6 +3,7 @@ title: ALGE SO5 starting platform
 description: >-
   The SO5 is an ALGE-Timing polyethylene starting platform, sold since about 2013, with a
   six-position footrest and an integrated sensor for reaction, relay take-off and block-off times.
+updated: 2026-11-25
 tags:
   - Equipment
   - Timing
@@ -25,6 +26,14 @@ infobox:
     value: 'By September 2013'
   - label: Status
     value: 'Current'
+maintenance:
+  - task: Free the top plate by loosening its four labelled nuts
+    intervals: [before-use]
+    cite: [nuts, manual]
+  - task: Tighten the four labelled nuts to 17 Nm before the block returns to public use
+    intervals: [after-use]
+    cite: [nuts, manual, product]
+    supplies: [alge-torque-wrench]
 ---
 
 <!--
@@ -191,6 +200,9 @@ lane.[^cat2026]
 ALGE recommends occasional cleaning of the block with a mild cleaner, followed by a rinse with fresh
 water, to avoid corrosion.[^manual][^nuts] The sensor's trigger point should be checked
 with the plate's nuts loosened.[^manual]
+
+The plate's four labelled nuts are set with each change of use, loosened before a competition and
+tightened to 17 N·m for public operation.[^nuts][^manual]
 
 ## Compared with the SO4 and So7
 

@@ -32,7 +32,14 @@ infobox:
     value: StartTime III (c. 2009)
   - label: Manual
     value: Swiss Timing 3399.502.02
+maintenance:
+  - task: Keep the charger connected throughout storage so the lead-acid battery stays full
+    intervals: [end-of-season]
+    cite: [manual]
 ---
+<!--
+Maintenance checklist (3 December 2026): the manual's caution notes were read; it has no maintenance chapter.
+-->
 
 The StartTime II is an electronic starting device made by Swiss Timing Ltd of Corgémont,
 Switzerland, and carrying the Omega Electronics brand on its front panel. It generates
@@ -203,6 +210,12 @@ than the 376 by 215 mm of the III and IV; it carries a 12 volt, 6.5 Ah battery a
 cable, against the 118 by 25 by 80 mm unit on a 7 m cable used from the StartTime III on.
 Like the III, its start comes from a microphone unit or the device's own button, and it
 predates the electronic e-gun that the StartTime IV introduced.[^manual][^stiii][^stiv]
+
+## Care and maintenance
+
+Swiss Timing warns that a lead-acid battery left discharged and unused can be damaged, and asks
+for the charger to stay connected while the unit is stored, so that it is always full and ready.
+Only the supplied charger, or one Swiss Timing has approved, may be used.[^manual]
 
 ## Specifications
 

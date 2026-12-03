@@ -25,6 +25,7 @@ infobox:
     value: 2011–2012
   - label: Manual
     value: '[Gen VI Radio Installation Manual (DD2362277 Rev 07)](https://www.daktronics.com/web-documents/customer-service-manuals/dd2362277.pdf)'
+maintenance: none
 ---
 
 <!--
@@ -114,6 +115,7 @@ Web (October 2026):
 Still to research: the Gen VI part numbers for the transmitter and receiver themselves (none
 in any held document); the Gen V manual ED-13831; the Gen IV generation and its date; what the
 FUNC dial does at settings other than 1; the length of 0A-1196-0243.
+Maintenance checklist (3 December 2026): DD2362277 was read; only the warranty mentions preventive maintenance, with no task. So maintenance: none.
 -->
 
 Gen VI is the sixth generation of the Daktronics radio link that carries scoreboard data from a

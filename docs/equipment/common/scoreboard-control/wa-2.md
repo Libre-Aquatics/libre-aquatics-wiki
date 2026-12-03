@@ -32,6 +32,7 @@ infobox:
     value: Superseded; still sold by dealers in 2026
   - label: Manual
     value: '[2.4 GHz Wireless Adapter (WA-2) User Guide (F987 Rev. 201605)](https://web.archive.org/web/20230401201250/https://coloradotime.com/hubfs/CTS%20Website%20%20Assets/Manuals/Misc/Wireless%20Adapters/WA-2_F987.pdf)'
+maintenance: none
 ---
 
 <!--
@@ -104,6 +105,7 @@ Discrepancies flagged in the body: range 1,000 ft vs 100 m; datasheet "Power: AC
 Still open: the exact month the WA-3 replaced the WA-2 (between September 2018 and April
 2019 on the evidence of the product page and the WA-3 datasheet); CTS's own price for the
 WA-2; whether the "two wireless adapters" of the 2013 synchro package were WA-1 or WA-2.
+Maintenance checklist (3 December 2026): F987 (Rev 201411 and 201605) and F1026 were read; no care text. So maintenance: none.
 -->
 
 The WA-2 is a 2.4 GHz wireless scoreboard adapter made by

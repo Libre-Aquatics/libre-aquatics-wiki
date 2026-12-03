@@ -32,6 +32,10 @@ infobox:
     value: 2.4 GHz listed in 2026; 900 MHz sold refurbished only
   - label: Manual
     value: '[Wireless Judging 2.4 GHz Frequency User Guide (F961 Rev. 202007)](https://coloradotime.com/hubfs/CTS%20Website%20%20Assets/Manuals/Diving%20and%20Synchro/Judging%20Terminals/wireless_judging_2ghz.pdf)'
+maintenance:
+  - task: Switch the judging terminals off and store them and the interface box somewhere dry and safe
+    intervals: [after-use]
+    cite: [f941, f961]
 ---
 
 <!--
@@ -122,6 +126,7 @@ Not established: introduction dates for each generation; whether the 900 MHz kit
 2.4 GHz kit came first (both guides date from mid-2011, the 2.4 GHz declaration a month before
 the 900 MHz guide); what -001.S means; WJT-001 dimensions and weight; new prices; when the
 900 MHz kit was withdrawn.
+Maintenance checklist (3 December 2026): F941 and F961 "Care when not in use" and Updates were read; the battery recharge between events is described as common practice, not an instruction, so it is not a task.
 -->
 
 Colorado Time Systems (CTS) wireless judging is a system of handheld judges' terminals and a
@@ -319,6 +324,13 @@ synchronized nationals and a FINA Grand Prix in Puerto Rico.[^ss2015] It release
 wireless terminals remained on sale: CTS revised the 2.4 GHz guide in 2020 and still lists the
 `WJT-003` and the WIO in 2026, while the 900 MHz `WJT-001` and `WIO-001` are offered only as
 refurbished units for extending an existing 900 MHz system.[^f961b][^ctswjt][^ctswio][^shopwjt][^shopwio]
+
+## Care and maintenance
+
+Both wireless judging guides give the same short care routine for when the system is idle: the
+terminals are switched off, and the terminals and interface box are kept somewhere dry and safe.
+CTS notes that many facilities run the terminals on rechargeable AA cells and charge them between
+events, and asks for the cells to be at 75% or more before a firmware update.[^f941][^f961]
 
 ## Specifications
 

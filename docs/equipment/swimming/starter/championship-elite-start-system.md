@@ -29,7 +29,34 @@ infobox:
     value: CTS F1064
     href: >-
       https://coloradotime.com/hubfs/CTS%20Website%20%20Assets/Manuals/Swim%20Timing%20Components/Start%20Systems/Elite/Championship%20Elite%20Starter_F1064.pdf
+maintenance:
+  - task: Test the microphone level, the start signal, the strobe and the speaker output
+    intervals: [before-use, start-of-season, end-of-season]
+    cite: [checklist]
+  - task: Look over the connector prongs and sockets, and clean or replace any connector that shows corrosion
+    intervals: [before-use, start-of-season, end-of-season]
+    cite: [checklist]
+  - task: Rinse every cable connector that touched pool water in fresh water and leave it to dry
+    intervals: [after-use]
+    cite: [checklist]
+  - task: Clean every connector with isopropyl alcohol (90% or stronger) on a cotton swab, then coat it with Strikehold spray
+    intervals: [monthly, start-of-season, end-of-season]
+    cite: [checklist]
+    supplies: [isopropyl-alcohol-90, cotton-swabs, strikehold]
+  - task: Start the day with the batteries at full charge
+    intervals: [before-use]
+    cite: [f1064]
+  - task: Charge the batteries for 4–6 hours
+    intervals: [after-use, start-of-season]
+    cite: [checklist, f1064]
+    note: F1064 asks for a recharge after each use and recommends leaving the unit plugged in whenever it is idle.
+  - task: Keep the unit in a cool, dry room, plugged into its charger
+    intervals: [after-use, end-of-season]
+    cite: [checklist, f1064]
 ---
+<!--
+Maintenance checklist (3 December 2026): the CTS checklist (September 2024) Start Systems rows ("Pro and Elite" charge 4–6 h) and F1064 Rev 202606 Maintenance, Batteries and Storage were read.
+-->
 
 The Championship Elite Start System (part number `SSE`) is the current
 deck-wired electronic start system for swimming made by
@@ -165,6 +192,16 @@ a legacy wall plate through a `CMP-WPxx` cable, and a Gen7 starter cable
 unit mounts on a tabletop, the `TR-3` tripod, or a flagpole
 (`START-FPM-2`).[^f1064]
 
+## Care and maintenance
+
+CTS's 2024 checklist covers the Elite with its other start systems: before use the microphone,
+start signal, strobe and speaker are tested and the connectors checked for corrosion; wet
+connectors are rinsed in fresh water afterwards; and the connectors are cleaned with alcohol and
+coated with Strikehold each month. Its charge for the Elite is 4–6 hours.[^checklist]
+F1064 says the unit needs no routine maintenance beyond care of the batteries. They should be full
+before each day's use, recharged after it, and never run flat; the intelligent charger lets the
+unit stay plugged in, indoors in a cool, dry room, whenever it is not in use.[^f1064]
+
 ## Specifications
 
 | | |
@@ -228,3 +265,4 @@ unit mounts on a tabletop, the `TR-3` tripod, or a flagpole
 [^warules]: [World Aquatics, Swimming Technical Rules](https://resources.fina.org/fina/document/2023/01/04/65961a45-bde5-4217-b666-ca1f5dc2d1f0/1_Swimming-Technical-Rules.04.01.2023.pdf).
 [^wacr]: [World Aquatics, Competition Regulations (Part Two: Swimming Rules)](https://resources.fina.org/fina/document/2026/02/18/e6815ecc-06d9-4f0b-98e9-4c441cf5e6a3/2026-02-18_World-Aquatics_CR-Final.pdf), article 15.16.3 (loudspeakers at each starting block; false-start detection equipment required).
 [^seiko]: [Google Patents, EP0557888B1, Timing system for swimming race](https://patents.google.com/patent/EP0557888B1/en) (Seiko Instruments; start-signal detection with a visual display for deaf swimmers; priority 1992).
+[^checklist]: [Colorado Time Systems, Maintenance Checklist](https://www.coloradotime.com/hubfs/CTS%20Website%20%20Assets/Datasheets/Maintenance-Checklist.pdf) (September 2024).

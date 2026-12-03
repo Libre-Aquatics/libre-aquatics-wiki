@@ -20,6 +20,7 @@
 // aligned with the original file, which is what makes a real line number possible.
 
 import { readFileSync, existsSync } from 'node:fs';
+import { blankFrontMatter } from '../src/lib/maintenance/source.mjs';
 
 const arg = process.argv[2];
 if (!arg) {
@@ -69,7 +70,7 @@ const blanked = (s) => s.replace(/[^\n]/g, ' ');
 function tokenize(text, stripComments) {
   let t = text.toLowerCase();
   if (stripComments) t = t.replace(/<!--[\s\S]*?-->/g, blanked);
-  t = t.replace(/^---[\s\S]*?^---/m, blanked);
+  t = blankFrontMatter(t);
   t = t.replace(/\[\^[a-z0-9-]+\]/g, blanked);
   // links -> link text, blanking the brackets and the target
   t = t.replace(/\[([^\]]*)\]\([^)]*\)/g, (m, txt) => ' ' + txt + blanked(m.slice(1 + txt.length)));
@@ -164,6 +165,8 @@ function classify(e, pageData) {
   let bin = 'REVIEW';
   if (!loc) {
     bin = 'REVIEW'; // could not place it; a human should look
+  } else if (/^\s*(-\s+)?(task|note):/.test(lineText) && loc.start < frontMatterEnd(raw)) {
+    bin = 'REVIEW'; // a maintenance task: YAML quotes must not pass as a quotation
   } else if (/^\s*#{1,6}\s/.test(lineText)) {
     bin = 'HEADING';
   } else if (/^\s*\[\^[a-z0-9-]+\]:/i.test(lineText)) {
@@ -178,6 +181,10 @@ function classify(e, pageData) {
     bin = 'IDENTIFIER';
   }
   return { ...e, line, bin, lineText: lineText.trim() };
+}
+
+function frontMatterEnd(raw) {
+  return raw.match(/^---[\s\S]*?^---/m)?.[0].length ?? 0;
 }
 
 function inCodeSpan(raw, loc) {

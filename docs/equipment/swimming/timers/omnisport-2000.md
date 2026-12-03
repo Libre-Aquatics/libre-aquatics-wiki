@@ -35,6 +35,23 @@ infobox:
     value: Daktronics ED-13312
     href: >-
       https://www.daktronics.com/web-documents/customer-service-manuals/ed13312.pdf
+maintenance:
+  - task: Switch off the console and everything connected to it, including the start system, computers, scoreboard and printer
+    intervals: [after-use]
+    cite: [manual]
+  - task: Look the console over for damage and corrosion, including its indicators, switches, knobs and connections
+    intervals: [six-monthly]
+    cite: [maint]
+  - task: Press every key to confirm the keypad works, and check that the printer has thermal paper and prints
+    intervals: [six-monthly]
+    cite: [maint]
+  - task: Power the console up and update the firmware if a newer version is out
+    intervals: [six-monthly]
+    cite: [maint]
+    note: Field updates need firmware newer than 8.3.27.
+  - task: Run a mock race to confirm every input and output, including scoreboard and results data
+    intervals: [six-monthly]
+    cite: [maint]
 ---
 
 <!--
@@ -43,6 +60,7 @@ DD4199116 (an SW-2000 time-of-day article) has a section headed "OmniSport EOL p
 2023": Daktronics has decided to sunset the OmniSport timing system, no new orders are planned,
 and existing systems have up to a 7-year service plan. pc-2001.md cites the same decision from
 KB DD2796781. This page does not yet carry a status line; add one when the page is next revised.
+Maintenance checklist (3 December 2026): ED-13312 Basic Timing System Maintenance and DD3691471 (six-monthly) OmniSport 2000 rows were read.
 -->
 
 The OmniSport 2000 is a multi-sport timing console made by Daktronics, Inc., of
@@ -216,6 +234,14 @@ brochure Daktronics describes itself as the first in the industry to use Etherne
 connectivity in aquatics timing; that is the company's claim.[^brochure] A dealer
 lists the 2000e console kit as part `0A-1240-0096`.[^dealer]
 
+## Care and maintenance
+
+The operation manual's after-meet routine starts by turning off the console and all the
+equipment around it; the rest of that routine concerns the touchpads and cabling.[^manual]
+Daktronics' aquatics checklist, meant to be worked through every six months, covers the console
+itself: an inspection for damage and corrosion, a check of the keypad and printer, a firmware
+update, and a mock race to prove the inputs and outputs.[^maint]
+
 ## Specifications
 
 | | |
@@ -281,3 +307,4 @@ programs.[^manual]
 [^rodeo]: [Daktronics, OmniSport 2000 Rodeo Operations Manual (ED-14843, Rev 3, 22 January 2015)](https://www.daktronics.com/web-documents/customer-service-manuals/ed-14843.pdf).
 [^dealer]: [Olympian LED, Daktronics OmniSport 2000e Ethernet Timing Console Kit (0A-1240-0096)](https://olympianled.com/product/daktronics-omnisport-2000e-ethernet-timing-console-kit-0a-1240-0096/) (dealer listing, US$2,695).
 [^brochure]: Daktronics, Aquatics Solutions brochure (DD1565872, Rev 07, June 2018), pp. 8-9 (OmniSport 2000e dimensions, weight, and the Ethernet-connectivity claim). Print document, not hosted online.
+[^maint]: Daktronics, Aquatics Maintenance Checklist (DD3691471, July 2017), OmniSport 2000.

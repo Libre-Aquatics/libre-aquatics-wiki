@@ -33,5 +33,10 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
+      # Compiles every maintenance checklist, so a Typst update that breaks the
+      # template fails here rather than in a reader's browser.
+      - name: Test maintenance checklists
+        run: node --test scripts/test-maintenance.mjs
+
       - name: Build site
         run: npm run build

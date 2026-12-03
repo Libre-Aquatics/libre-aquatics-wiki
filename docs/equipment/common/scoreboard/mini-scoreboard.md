@@ -30,6 +30,25 @@ infobox:
   - label: Manual
     value: Mini Scoreboard User Guide (F927 Rev. 201202)
     href: https://coloradotime.com/support/manuals
+maintenance:
+  - task: Put the timer into its test mode and confirm that every digit on the board lights
+    intervals: [before-use, start-of-season, end-of-season]
+    cite: [checklist]
+  - task: Switch the power off and charge the batteries for 12–24 hours
+    intervals: [after-use, start-of-season, end-of-season]
+    cite: [checklist, f927]
+    note: F927 asks for an overnight charge after use, or for the board to stay plugged in.
+  - task: Charge the board overnight, or for at least 8 hours
+    when: Boards not kept plugged in
+    intervals: [three-monthly]
+    cite: [f927]
+  - task: Check the data-cable connectors and wiring for corrosion, broken wires or fraying
+    intervals: [start-of-season, end-of-season]
+    cite: [checklist]
+  - task: Clean the connectors with isopropyl alcohol (90% or stronger) on a cotton swab, then coat them with Strikehold spray
+    intervals: [monthly, start-of-season, end-of-season]
+    cite: [checklist]
+    supplies: [isopropyl-alcohol-90, cotton-swabs, strikehold]
 ---
 
 <!-- Research notes (do not publish):
@@ -77,6 +96,7 @@ infobox:
   the firmware versions the self test reports; whether Gen7 consoles drive it, since F927
   predates Gen7 and names only System 6, 5 and 4000; and the sign panel and artwork
   options, which the datasheets mention without describing.
+Maintenance checklist (3 December 2026): the CTS checklist (September 2024) Scoreboard rows (including "units with batteries") and F927 Maintenance (storage, batteries) were read; F927's three-month recharge got the three-monthly interval.
 -->
 
 The mini LED scoreboard is a compact numeric scoreboard from
@@ -213,6 +233,15 @@ then give it another overnight charge, or at least eight hours, every three mont
 batteries should never be run flat, and the power switch should be turned off after
 use.[^f927]
 
+## Care and maintenance
+
+CTS's 2024 checklist covers the Mini Scoreboard with its other boards: every digit is checked
+with the timer's test mode before use, the batteries are charged for 12–24 hours with the power
+off, the data-cable connectors and wiring are inspected each season, and the connectors are
+cleaned with alcohol and coated with Strikehold monthly.[^checklist] F927 keeps the batteries
+topped up by leaving the board plugged in, or by charging it overnight after use and again every
+three months, and asks for a portable board to be stored somewhere safe and dry.[^f927]
+
 ## Specifications
 
 | | |
@@ -271,3 +300,4 @@ See everything tagged [Scoring](../../../categories.md).
 [^product]: [Colorado Time Systems, Portable Mini Scoreboard for Swimming (P01-1-0001)](https://coloradotime.com/products/portable-mini-scoreboard-for-swimming-p01-1-0001).
 [^manuals]: [Colorado Time Systems, Manuals](https://coloradotime.com/support/manuals) (Mini Scoreboard User Guide F927).
 [^poolweb]: [Poolweb, Two-Line Mini LED Scoreboard, Event/Heat and Lane/Place/Time (1151-P01-1-0001)](https://www.poolweb.com/products/two-line-mini-led-scoreboard-displays-event-heat-and-lane-place-time) (dealer listing: price, 49 lb shipping weight, sign panel `SP-01-0001` ordered separately).
+[^checklist]: [Colorado Time Systems, Maintenance Checklist](https://www.coloradotime.com/hubfs/CTS%20Website%20%20Assets/Datasheets/Maintenance-Checklist.pdf) (September 2024).

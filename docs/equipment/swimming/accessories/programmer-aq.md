@@ -30,6 +30,7 @@ infobox:
     value: '2012'
   - label: Manual
     value: '[Programmer AQ User''s Manual (3480.501.02)](https://www.swisstiming.com/fileadmin/Resources/Instruction_Manuals/3480.501.02_AQU_Programmer_User_Manual.pdf)'
+maintenance: none
 ---
 
 <!--
@@ -97,6 +98,8 @@ set lane numbers; unrelated. No Swiss Timing patent on RFID lane addressing foun
 Still to research: whether 3494.901 is the same device; manual 3494.502.02; price; whether the
 programmer handles ARES-era harnesses (nothing suggests it does); the firmware history behind
 the "Version 1.0" boot screen.
+
+Maintenance checklist (25 November 2026): the user's manual (3480.501.02) was searched and gives storage conditions but no interval.
 -->
 
 The Programmer AQ is a hand-held radio-frequency identification (RFID) tool made by Swiss

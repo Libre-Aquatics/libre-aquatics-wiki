@@ -24,6 +24,8 @@ infobox:
     value: 'By 1964 (improved model)'
   - label: Status
     value: 'Last advertised August 1971'
+maintenance:
+  needs: "An instruction or care sheet for the Counsilman pace clock"
 ---
 
 <!--

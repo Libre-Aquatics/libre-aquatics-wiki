@@ -27,6 +27,7 @@ infobox:
     value: 'Superseded; ALGE now calls it an old start microphone'
   - label: Manual
     value: '[Start Gun, Start Microphone, Speech Amplifier, Headset (E101007)](https://alge-timing.com/downloads/userGuides/SM8-SV4-HS2-BE.pdf)'
+maintenance: none
 ---
 
 <!--
@@ -91,6 +92,7 @@ end of sale. No independent review found.
 
 Not stubbed: STP start pistol, KT300 reel, ODB1, HS2 headsets (older ALGE headsets; named only in
 these notes), SV3 (named in the SV4 stub). Stubbed: SV4 speech amplifier, SM9, SM6.
+Maintenance checklist (3 December 2026): manual E101007 was read; the end-of-event disconnection protects the SV4's battery, so it belongs to the SV4. So maintenance: none.
 -->
 
 The SM8 is a start microphone made by [ALGE-Timing](../../../vendors/alge-timing.md) of Lustenau,

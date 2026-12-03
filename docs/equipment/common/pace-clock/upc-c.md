@@ -31,6 +31,7 @@ infobox:
     value: '[Ultimate Pace Clock](equipment/common/pace-clock/ultimate-pace-clock.md) console'
   - label: Manual
     value: Pace Clock Controller User Guide (F901 Rev. 1007)
+maintenance: none
 ---
 
 <!--
@@ -109,6 +110,7 @@ documented anywhere, since F901 defers entirely to Hy-Tek's own guide. What the 
 scoreboard is, named in F819 beside the 4009 and uncovered here. Whether a UPC-C can drive
 the current 2.4 GHz wireless clocks, which F901 predates. Whether Workout Manager is still
 sold and still able to target it.
+Maintenance checklist (3 December 2026): the F901 guides and the controller program sheet were read; no care task. So maintenance: none.
 -->
 
 The pace clock controller, `UPC-C`, is a [Colorado Time Systems](../../../vendors/colorado-time-systems.md)

@@ -1,5 +1,7 @@
 import { defineCollection, z } from 'astro:content';
 import { glob } from 'astro/loaders';
+import { INTERVAL_IDS } from './lib/maintenance/intervals.mjs';
+import { SUPPLY_IDS } from './lib/maintenance/supplies.mjs';
 
 // All wiki articles live in docs/ as Markdown. The root index.md (Main Page)
 // and categories.md (tag index) are rendered by dedicated pages in src/pages/,
@@ -50,6 +52,28 @@ const articles = defineCollection({
         }),
       )
       .default([]),
+    // Maintenance tasks for the checklist tool (src/lib/maintenance/). `cite`
+    // names footnotes in the same article; `when` is a condition printed under
+    // the task (which units, or in what situation it applies). 'none' records
+    // that the page's sources were checked and state no task with an interval;
+    // `needs` names the document a page is waiting for, listed on the tool page.
+    // The citations are verified by scripts/check-links.mjs.
+    maintenance: z
+      .union([
+        z.literal('none'),
+        z.object({ needs: z.string() }),
+        z.array(
+          z.object({
+            task: z.string(),
+            intervals: z.array(z.enum(INTERVAL_IDS as [string, ...string[]])).nonempty(),
+            cite: z.array(z.string()).nonempty(),
+            note: z.string().optional(),
+            when: z.string().optional(),
+            supplies: z.array(z.enum(SUPPLY_IDS as [string, ...string[]])).optional(),
+          }),
+        ),
+      ])
+      .optional(),
   }),
 });
 

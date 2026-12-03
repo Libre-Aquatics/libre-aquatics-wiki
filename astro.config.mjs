@@ -1,3 +1,4 @@
+import { createHash } from 'node:crypto';
 import { existsSync, readFileSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
 import matter from 'gray-matter';
@@ -9,6 +10,7 @@ import { rehypeHeadingIds, unified } from '@astrojs/markdown-remark';
 import rehypeAutolinkHeadings from 'rehype-autolink-headings';
 import rehypeExternalLinks from 'rehype-external-links';
 import remarkWikiLinks from './src/plugins/remark-wiki-links.mjs';
+import rehypeMaintenance from './src/plugins/rehype-maintenance.mjs';
 import { resolveNoindex } from './src/lib/stub.mjs';
 import { tagSlug } from './src/lib/tags.mjs';
 import { CATEGORY_PAGES, categoryPage } from './src/data/categories.mjs';
@@ -84,6 +86,24 @@ function isNoindex(url) {
   }
 }
 
+// Astro keeps rendered Markdown between runs and clears it only when its config
+// changes, so an edit to the plugin that writes the checklist bar would leave old
+// bars on every unchanged page. Passing this hash as an option is that config change,
+// and watching the files makes a running dev server restart to pick it up.
+const MAINTENANCE_FILES = ['src/plugins/rehype-maintenance.mjs', 'src/lib/maintenance/intervals.mjs'];
+const MAINTENANCE_VERSION = createHash('sha256')
+  .update(MAINTENANCE_FILES.map((file) => readFileSync(file, 'utf8')).join())
+  .digest('hex')
+  .slice(0, 12);
+const watchMaintenance = {
+  name: 'watch-maintenance',
+  hooks: {
+    'astro:config:setup': ({ config, addWatchFile }) => {
+      for (const file of MAINTENANCE_FILES) addWatchFile(new URL(file, config.root));
+    },
+  },
+};
+
 // Served from GitHub Pages at the custom domain in public/CNAME, so the site
 // sits at the root of its own host and base is '/'. Changing either of these
 // changes every published URL; keep them in step with the CNAME file.
@@ -91,6 +111,9 @@ export default defineConfig({
   site: 'https://wiki.libreaquatics.org',
   base: '/',
   trailingSlash: 'always',
+  // The maintenance checklist worker (src/lib/maintenance/worker.ts) is an ES
+  // module with dynamic imports, which the default 'iife' format cannot hold.
+  vite: { worker: { format: 'es' } },
   // Astro 7 defaults to 'jsx', which applies React's whitespace rules to .astro
   // templates: a line break between text and an element is deleted rather than
   // collapsed to a space, so prose wrapped across lines around a link rendered
@@ -101,6 +124,7 @@ export default defineConfig({
   redirects: REDIRECTS,
   integrations: [
     react(),
+    watchMaintenance,
     pagefind(),
     // The search page is an empty Pagefind shell and the Open Graph routes are
     // images, so neither belongs in the sitemap. Astro drops 404/500 itself.
@@ -126,6 +150,7 @@ export default defineConfig({
         [remarkWikiLinks, { docsDir: './docs', base: '/' }],
       ],
       rehypePlugins: [
+        [rehypeMaintenance, { docsDir: './docs', base: '/', version: MAINTENANCE_VERSION }],
         rehypeHeadingIds,
         [
           rehypeAutolinkHeadings,

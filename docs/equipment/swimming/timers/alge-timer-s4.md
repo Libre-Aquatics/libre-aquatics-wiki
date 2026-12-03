@@ -31,6 +31,11 @@ infobox:
     value: 'Not in ALGE catalogues as of 2026; FIS homologation valid to 2028'
   - label: Manual
     value: '[Timer S4 manual (E-06-04-18)](https://alge-timing.com/downloads/userGuides/s4-be.pdf)'
+maintenance:
+  - task: Check each NiCd cell with a voltmeter and replace any that reads below 1.2 V
+    intervals: [six-monthly]
+    cite: [manual]
+    supplies: [voltmeter]
 ---
 
 <!--
@@ -169,6 +174,7 @@ Sources:
   - TimingGuys, ALGE timing software vs S4 (https://timingguys.com/topic/alge-timing-software-vs-s4)
   - Splash Software release notes, How to Start (May 2010), FAQ (October 2011) and brochure (April 2018), as cited on splash-meet-manager.md
   - ALGE-Timing, The Specialist for Swimming, catalogue V1.113, 2013, and Aquatic Sports catalogue, June 2026 (no S4 in either)
+Maintenance checklist (3 December 2026): manual E-06-04-18 battery pages were read; "before an important meet" is kept in prose as it is not a regular interval.
 -->
 
 The Timer S4 is a battery-powered, multi-sport timer made by
@@ -300,6 +306,12 @@ Splash Meet Manager reads the S4 through a one-way serial interface, listed as "
 Splash's release notes record a correction to the S4 interface in March 2008 and a fix in October
 2008 for timing printouts in English.[^ssrel] Outside swimming, Split Second Sports Timing's ski
 software reads the S4 in its 18-channel program at 4800 baud.[^splitsecond]
+
+## Care and maintenance
+
+ALGE asks for NiCd cells to be measured one at a time every six months, replacing any that has
+fallen below 1.2 V, and gives them a service life of four to five years. Alkaline cells are
+simply replaced before an important meet.[^manual]
 
 ## Specifications
 

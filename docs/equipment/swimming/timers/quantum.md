@@ -29,6 +29,14 @@ infobox:
     value: Current
   - label: Manual
     value: Quantum-Swimming User's Manual (3480.509.02, version 1.4, October 2019)
+maintenance:
+  - task: Clean the console and dry it before it is stored
+    intervals: [after-use]
+    cite: [concept]
+  - task: Send the console to Swiss Timing or a reseller for recalibration
+    intervals: [four-yearly]
+    cite: [concept, sw]
+    note: The calibration certificate runs for four years. The software manual adds that recalibration is needed if the swimming federation requires it.
 ---
 
 <!--
@@ -130,6 +138,7 @@ Not found: a press announcement or launch date (the 2012 manual dates are the bo
 patent; prices; which Olympic Games used Quantum for swimming (Swiss Timing's datasheet
 claims Olympic and world championship use without naming events). A Swimming World item on
 Swiss Timing and NCAA Division I could not be fetched.
+Maintenance checklist (3 December 2026): 3480.508.02 safety notes and 3480.509.02 section 8.1 (8.1.1 calibration, 8.1.7 batteries, 8.1.8 electronic equipment) were read; the four-yearly interval was added for the recalibration.
 -->
 
 Quantum Aquatics is a swim timing console made by [Swiss Timing](../../../vendors/swiss-timing.md)
@@ -294,6 +303,13 @@ protocol versions.[^relnotes]
 
 Daktronics states that its RTOP relay take-off platforms do not work with a Quantum
 console.[^dakkb]
+
+## Care and maintenance
+
+Swiss Timing asks for the Quantum to be cleaned and dried after every competition, and to be
+recalibrated by Swiss Timing or a reseller when its four-year calibration certificate
+expires.[^concept] The software manual treats recalibration as needed where the federation asks
+for it, and asks for electronic equipment to be cleaned with a damp cloth and kept dry.[^sw]
 
 ## Specifications
 

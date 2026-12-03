@@ -27,7 +27,22 @@ infobox:
   - label: Manual
     value: CTS F503
     href: 'https://spanish.coloradotime.com/manuals/StartSystem2-man.pdf'
+maintenance:
+  - task: Switch the power off and leave the unit plugged in to charge
+    intervals: [after-use]
+    cite: [f503]
+  - task: Store the unit somewhere cool and dry, with the battery charged overnight first
+    intervals: [after-use]
+    cite: [f503]
+  - task: Swab the female connectors with silicone grease (Dow Corning Compound 111)
+    intervals: [yearly]
+    cite: [f503]
+    supplies: [cotton-swabs, dielectric-grease]
+    note: A badly corroded connector is cleaned with Lime-A-Way before it is greased.
 ---
+<!--
+Maintenance checklist (3 December 2026): F503 chapter 4 (battery, cable harness, storage) was read. The CTS 2024 checklist start-system rows were not applied, as the SS2 is discontinued and the checklist charge figures name only the current models.
+-->
 
 The SS2 Electronic Start System is a discontinued loudspeaker start system for
 swimming made by
@@ -204,6 +219,16 @@ button-start connector can fire the start instead.[^f503]
 The manual specifies placing the module at least 10 feet (3 m) from the pool
 edge, and choosing a spot where the strobe stays in view of the officials and
 the crowd.[^f503]
+
+## Care and maintenance
+
+F503 says the SS2 needs no routine maintenance beyond a few habits. The battery lasts longest
+when it is never run flat, so the unit is switched off and left on charge after every use, and a
+start tone that goes quieter or longer is the sign that it needs charging. Speakers, harness
+terminals and start-cable connectors should not be left wet. Once a year the female connectors are
+swabbed with silicone grease, after a Lime-A-Way clean if they are badly corroded, and the unit is
+stored cool and dry after a night on charge.[^f503] The SS2 predates CTS's 2024 maintenance
+checklist, which names only current start systems.
 
 ## Specifications
 

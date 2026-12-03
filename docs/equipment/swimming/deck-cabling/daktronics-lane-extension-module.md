@@ -3,6 +3,7 @@ title: Daktronics lane extension module
 description: >-
   The Daktronics lane extension module is the lead that joins an OmniSport 2000 console to the
   nearest lane module in an on-deck swimming harness, made in lengths from 25 to 200 ft.
+updated: 2026-11-25
 tags:
   - Equipment
   - Timing
@@ -28,6 +29,11 @@ infobox:
     value: OmniSport line being retired since 2023; service for up to 7 years
   - label: Manual
     value: '[OmniSport 2000 Timing Console Operation Manual (ED-13312)](https://www.daktronics.com/web-documents/customer-service-manuals/ed13312.pdf)'
+maintenance:
+  - task: Coat the banana connectors with silicone lubricant, leaving bare the plugs that go into the console
+    intervals: [before-use, after-use]
+    cite: [manual, ed13584]
+    supplies: [daktronics-silicone]
 ---
 
 <!--
@@ -172,6 +178,9 @@ This section covers the extension's upkeep.
 Daktronics' quick reference names deck extensions among the on-deck cables whose banana
 connectors are coated with silicone lubricant. Plugs that go straight into the console are left
 uncoated.[^ed13584]
+
+The console manual gives the timing. The lubricant goes on at every setup and again at every
+teardown.[^manual]
 
 ## Status
 

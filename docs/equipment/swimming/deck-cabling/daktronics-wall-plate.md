@@ -3,6 +3,7 @@ title: Daktronics wall plate
 description: >-
   The Daktronics wall plate is where an OmniSport 2000 console connects to a pool's in-deck
   wiring, made in single-ended and double-ended versions with the lane interface behind it.
+updated: 2026-11-25
 tags:
   - Equipment
   - Timing
@@ -24,6 +25,10 @@ infobox:
     href: equipment/swimming/timers/omnisport-2000.md
   - label: Manual
     value: '[OmniSport 2000 Timing Console Operation Manual (ED-13312)](https://www.daktronics.com/web-documents/customer-service-manuals/ed13312.pdf)'
+maintenance:
+  - task: Connect the console at the plate and run its test mode, then try a pushbutton in each deck plate jack. TP, B1, B2 or B3 should show
+    intervals: [six-monthly]
+    cite: [maint]
 ---
 
 <!--

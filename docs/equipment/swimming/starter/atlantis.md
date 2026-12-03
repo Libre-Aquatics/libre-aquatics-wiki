@@ -26,6 +26,8 @@ infobox:
     value: 'May 8, 2019'
   - label: Sold through
     value: Superior Swim Timing; SwimNerd
+maintenance:
+  needs: "Superior Swim Timing's user manual for the Atlantis starter"
 ---
 
 The Atlantis Swimming Starter System is a portable start system for swimming

@@ -26,6 +26,9 @@ updates:
         patterns: ["react", "react-dom", "@types/react", "@types/react-dom"]
       remark-rehype:
         patterns: ["rehype-*", "remark-*", "unist-*"]
+      # The compiler is a peer dependency of typst.ts at the same version.
+      typst:
+        patterns: ["@myriaddreamin/*"]
       astro-security:
         applies-to: security-updates
         patterns: ["astro", "@astrojs/*", "astro-*", "pagefind"]

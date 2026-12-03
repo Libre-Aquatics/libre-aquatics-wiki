@@ -28,6 +28,7 @@ infobox:
     value: Current
   - label: Manual
     value: Wireless Handheld Segment Timer Controller User Guide (F1050 Rev. 202103)
+maintenance: none
 ---
 
 <!--
@@ -121,6 +122,7 @@ as 1,000 ft for the tabletop and handheld controllers but which F1050 does not s
 whether the WTTC-1 reaches module addresses above 6; what the rep-order move function is for
 in practice; and the multisport portable scoreboard, which is named as a target display here
 and has no manual or model number in the collection.
+Maintenance checklist (3 December 2026): F1050 was read; it gives AA battery life only. So maintenance: none.
 -->
 
 The handheld segment timer, `WHC-2`, is a

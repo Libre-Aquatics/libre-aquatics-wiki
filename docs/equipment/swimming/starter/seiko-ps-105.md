@@ -31,7 +31,18 @@ infobox:
     value: Seiko R-I3002
     href: >-
       https://www.seiko-stc.co.jp/products/uploads/ps105.pdf
+maintenance:
+  - task: Check the batteries
+    intervals: [before-use]
+    cite: [manual]
+  - task: Take the dry cells out
+    when: Before putting the starter away for two weeks or more
+    intervals: [end-of-season]
+    cite: [manual]
 ---
+<!--
+Maintenance checklist (3 December 2026): PS-105 manual R-I3002 precautions were read.
+-->
 
 The Seiko PS-105 is a discontinued portable electronic starter made by
 [Seiko](../../../vendors/seiko.md) Time Systems Inc. of Tokyo, the earliest documented
@@ -114,6 +125,12 @@ The [PS-107](seiko-ps-107.md) and [PS-109](seiko-ps-109.md) replaced this mechan
 contact with a semiconductor relay output synchronised to the electronic sound, while
 keeping the same Hoshiden connector part numbers. The later PS-110 changed the
 connector as well, to a Marushin `MJ-192`.[^ps110man]
+
+## Care and maintenance
+
+Seiko asks for the batteries to be checked before each use, since weak cells can stop the starter
+working properly. If it will be unused for about two weeks or more, the dry cells are taken out so
+that leaks cannot corrode it.[^manual]
 
 ## Specifications
 

@@ -25,6 +25,7 @@ infobox:
     value: '2017'
   - label: Manual
     value: '[Remote Control System RC-200 All Sport Operation Manual (DD3572889)](https://www.daktronics.com/web-documents/customer-service-manuals/dd3572889.pdf)'
+maintenance: none
 ---
 
 <!--
@@ -127,6 +128,7 @@ Web, October 2026 (Daktronics KB):
 - No FCC ID found for model DAKT-0406-00 in a search.
 Still to research: enclosure dimensions and weight; the base station firmware history; the
 meaning of functions other than 1, 2 and F on the RC-200; which outdoor part number is current.
+Maintenance checklist (3 December 2026): DD3572889 was read; the Daktronics checklist names the RC-100 and a 900 MHz antenna, not the 2.4 GHz RC-200. So maintenance: none.
 -->
 
 The RC-200 base station is the [Daktronics](../../vendors/daktronics.md) radio receiver that

@@ -30,6 +30,7 @@ infobox:
     value: Current
   - label: Manual
     value: '[Wireless Handheld All Scoreboards Controller User Guide (F970 Rev. 202103)](https://coloradotime.com/hubfs/CTS%20Website%20%20Assets/Manuals/Multisport%20Electronic%20Scoreboards/Multisport%20Controllers/WHC_All_Scoreboards_User_Guide_F970.pdf)'
+maintenance: none
 ---
 
 <!--
@@ -101,6 +102,7 @@ WHC-1.S $395.00, down from $525.00, sold out (CTS shop, September 2026).
 
 Still to research: whether the generic and baseball versions are separate part numbers;
 the firmware versions; whether the handheld can address more than six modules.
+Maintenance checklist (3 December 2026): F970 and the controllers datasheet were read; AA battery life only. So maintenance: none.
 -->
 
 The WHC-1 is a wireless handheld [scoreboard controller](index.md) made by

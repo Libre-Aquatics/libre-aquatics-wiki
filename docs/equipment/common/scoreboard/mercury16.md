@@ -30,6 +30,29 @@ infobox:
     value: Out of production; last marketed 2004
   - label: Manual
     value: Myriad/Mercury16 Display Manual (F853 Rev. 0100)
+maintenance:
+  - task: Play one of the animations kept in the DisplayLink Plus library to check the video picture
+    intervals: [before-use, start-of-season, end-of-season]
+    cite: [checklist]
+  - task: Load a swimming template and run a simulated event on the timer to check the data path
+    intervals: [before-use, start-of-season, end-of-season]
+    cite: [checklist]
+  - task: Install any newer release of the DisplayLink software
+    intervals: [monthly, start-of-season, end-of-season]
+    cite: [checklist]
+  - task: Check the data-cable connectors and wiring for corrosion, broken wires or fraying
+    intervals: [start-of-season, end-of-season]
+    cite: [checklist]
+  - task: Inspect the fibre data connectors for damage and replace any that are damaged
+    intervals: [start-of-season, end-of-season]
+    cite: [checklist]
+  - task: Carry out the cleaning and checks the display manual sets out, such as air filters, voltages and communication
+    intervals: [start-of-season, end-of-season]
+    cite: [checklist]
+  - task: Have IT staff clean the inside of the PC
+    when: Where DisplayLink runs on a desktop PC
+    intervals: [end-of-season]
+    cite: [checklist]
 ---
 
 <!--
@@ -114,6 +137,7 @@ Dead ends: no part numbers for any Mercury16 board or module; no price; no indep
 coverage of a Mercury16 installation found. The CTS troubleshooting page for Mercury and
 Myriad is live (cited on myriad.md).
 Still open: when the last board was sold; whether a green board was ever installed at a pool.
+Maintenance checklist (3 December 2026): the CTS checklist (September 2024) LED Matrix rows were applied, being the checklist section written for matrix boards; F853 was searched and has fault-finding but no intervals.
 -->
 
 The Mercury16 is a discontinued LED matrix display made by
@@ -240,6 +264,15 @@ for 16 shades, or five red diodes outdoors. The Myriad mixes four red and five g
 what CTS called 256 shades.[^webmerc][^webmyriad] The Mercury16 came first, by about nine months,
 and was the only one of the two sold in an outdoor version.[^sw9604][^sw9701][^webmerc]
 
+## Care and maintenance
+
+CTS's 2024 maintenance checklist has a section for LED matrix displays. Before use the video is
+checked with a stored DisplayLink Plus animation and the data path with a swimming template and a
+simulated event. The DisplayLink software is updated monthly; at the start and end of a season the
+data and fibre connectors are inspected and the display is cleaned and checked as its manual
+describes; and a DisplayLink desktop PC is cleaned inside at the end of the season.[^checklist]
+The F853 display manual is a troubleshooting guide and sets no schedule.[^f853]
+
 ## Specifications
 
 Figures marked as CTS's are from the company's product pages and advertising rather than from a
@@ -291,3 +324,4 @@ vinyl-clad trim, and the optional [HWPM 110 and HWPM 220](hwpm.md).[^f853]
 [^sw9703]: Colorado Time Systems advertisement, *Swimming World*, March 1997 (Myriad and Mercury displays offered together).
 [^st9901]: Colorado Time Systems advertisement, *Swimming Technique*, January–March 1999 (Mercury 16 LED display).
 [^sw9903]: Colorado Time Systems advertisement, *Swimming World*, March 1999 (multi-color Mercury 16 and Myriad).
+[^checklist]: [Colorado Time Systems, Maintenance Checklist](https://www.coloradotime.com/hubfs/CTS%20Website%20%20Assets/Datasheets/Maintenance-Checklist.pdf) (September 2024).

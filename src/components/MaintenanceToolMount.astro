@@ -1,0 +1,20 @@
+---
+// Mounts the maintenance checklist tool wherever an article places
+//   <div class="maint" data-maintenance-tool></div>
+// The React bundle is imported only when such an element exists. Without JS, the
+// element's own fallback text stays in place.
+---
+
+<script>
+  const el = document.querySelector<HTMLElement>('[data-maintenance-tool]');
+  if (el) {
+    Promise.all([
+      import('react'),
+      import('react-dom/client'),
+      import('./MaintenanceTool.tsx'),
+    ]).then(([React, { createRoot }, { default: MaintenanceTool }]) => {
+      el.replaceChildren();
+      createRoot(el).render(React.createElement(MaintenanceTool));
+    });
+  }
+</script>

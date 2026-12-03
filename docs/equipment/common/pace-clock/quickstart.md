@@ -32,6 +32,11 @@ infobox:
     value: '[QuickStart Pro](equipment/common/pace-clock/quickstart-pro.md)'
   - label: Manual
     value: QuickStart User Guide (F816 Rev. 0104)
+maintenance:
+  - task: Take the D cells out before a long period of storage
+    when: Displays that run on D cells
+    intervals: [end-of-season]
+    cite: [f816]
 ---
 
 <!--
@@ -116,6 +121,7 @@ Successor: the QuickStart Pro (F896, 2006). The CTS "Making Time Count" catalogu
 the Pro.
 Still to research: part number and price; when the original was dropped (between 2004 and the
 2006 Pro); the QSTART version history.
+Maintenance checklist (3 December 2026): F816 Storage and Maintenance was read; the cell removal before long storage is the only step tied to a time.
 -->
 
 QuickStart is a portable LED display made by
@@ -257,6 +263,14 @@ of the rest.[^f896]
 | Power | 110 V adapter or eight D cells[^f816] | 15 V DC supply; internal battery, at least 6 hours[^f896] |
 | Results | Time on the display; PC log over RS-232[^f816] | Colour-coded green, yellow or red by result[^f896] |
 | Capture | Last RJP release before reset[^f816] | Fixed two- or three-second capture windows[^f896] |
+
+## Care and maintenance
+
+F816 says the display needs very little maintenance. The display and its push button and cables are kept
+somewhere cool and dry so the chlorine in the pool air does not reach them, and a display run from
+its eight D cells rather than the AC adapter has the cells removed before a long spell in storage.
+Plugs that have corroded in damp air are cleaned using Lime-A-Way on a toothbrush when contact
+problems appear.[^f816]
 
 ## Specifications
 

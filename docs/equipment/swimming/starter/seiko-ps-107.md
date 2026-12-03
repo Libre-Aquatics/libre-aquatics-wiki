@@ -33,7 +33,17 @@ infobox:
     value: Seiko R-I3003
     href: >-
       https://www.seiko-stc.co.jp/products/uploads/pdf/ps107.pdf
+maintenance:
+  - task: Check the batteries, and do not fit cells past their expiry date
+    intervals: [before-use]
+    cite: [manual]
+  - task: Take the batteries out and store them separately
+    intervals: [after-use]
+    cite: [manual]
 ---
+<!--
+Maintenance checklist (3 December 2026): PS-107 manual precautions were read.
+-->
 
 The Seiko PS-107 is a discontinued portable electronic starter made by
 [Seiko](../../../vendors/seiko.md) Time Systems Inc. of Tokyo, the second documented
@@ -121,6 +131,11 @@ duration is essentially the same as the duration of the electronic sound.[^manua
 This replaced the make contact of the [PS-105](seiko-ps-105.md), which stayed closed
 for as long as the trigger was held. The connector part numbers are unchanged between
 the two.
+
+## Care and maintenance
+
+Seiko asks for the batteries to be checked before each use, since weak cells can stop the starter
+working properly, and for expired cells never to be used. After each use the batteries are taken out and kept apart from the unit, because cells left inside can leak and damage it.[^manual]
 
 ## Specifications
 

@@ -30,6 +30,7 @@ infobox:
     value: By 2008 (original); Piccolo White by 2012
   - label: Manual
     value: '[Piccolo User''s Manual (3402.502.02)](https://www.swisstiming.com/fileadmin/Resources/Instruction_Manuals/3402.502.02_Piccolo_User_Manual.pdf)'
+maintenance: none
 ---
 
 <!--
@@ -91,6 +92,7 @@ Web (2026-10-14):
   - No installation naming a Piccolo was found.
 Still to research: the earlier Piccolo's display and datasheet; the 3402.921 variant; the
 console 3403.771; the Bluetooth version's part number and receiver.
+Maintenance checklist (3 December 2026): manual 3402.502.02 was read; only generic safety notes (carry case in transport, keep out of rain and sun). So maintenance: none.
 -->
 
 The Piccolo is a compact LED scoreboard made by [Swiss Timing](../../../vendors/swiss-timing.md)

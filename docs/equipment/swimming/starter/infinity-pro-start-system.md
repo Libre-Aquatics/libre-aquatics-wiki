@@ -29,6 +29,30 @@ infobox:
     value: CTS F1063
     href: >-
       https://coloradotime.com/hubfs/CTS%20Website%20%20Assets/Manuals/Swim%20Timing%20Components/Start%20Systems/Infinity%20Pro/INF-PRO%20Starter_F1063.pdf
+maintenance:
+  - task: Test the microphone level, the start signal, the strobe and the speaker output
+    intervals: [before-use, start-of-season, end-of-season]
+    cite: [checklist]
+  - task: Look over the connector prongs and sockets, and clean or replace any connector that shows corrosion
+    intervals: [before-use, start-of-season, end-of-season]
+    cite: [checklist]
+  - task: Rinse every cable connector that touched pool water in fresh water and leave it to dry
+    intervals: [after-use]
+    cite: [checklist]
+  - task: Clean every connector with isopropyl alcohol (90% or stronger) on a cotton swab, then coat it with Strikehold spray
+    intervals: [monthly, start-of-season, end-of-season]
+    cite: [checklist]
+    supplies: [isopropyl-alcohol-90, cotton-swabs, strikehold]
+  - task: Start the day with the battery at full charge
+    intervals: [before-use]
+    cite: [f1063]
+  - task: Charge the battery for 4–6 hours
+    intervals: [after-use, start-of-season]
+    cite: [checklist, f1063]
+    note: F1063 asks for a recharge after each use and recommends leaving the unit plugged in whenever it is idle.
+  - task: Keep the unit in a cool, dry room, plugged into its charger
+    intervals: [after-use, end-of-season]
+    cite: [checklist, f1063]
 ---
 
 The Infinity Pro Start System (part number `INF-PRO`) is a portable electronic
@@ -126,6 +150,17 @@ because any other type of speaker can cause the start system to fail.[^datasheet
 Integrated attachment points let the unit mount on a tabletop, on the `TR-3`
 tripod, or on a flagpole with the `START-FPM-2` mount.[^datasheet]
 
+## Care and maintenance
+
+CTS's 2024 checklist covers the Infinity Pro with its other start systems: before use the
+microphone, start signal, strobe and speaker are tested and the connectors checked for corrosion;
+wet connectors are rinsed in fresh water afterwards; and the connectors are cleaned with alcohol
+and coated with Strikehold each month. Its charge for the Pro is 4–6 hours.[^checklist] F1063
+says the starter needs no routine maintenance beyond care of the battery, which should be full
+before each day's swimming and recharged after use. The unit can stay plugged in, stored cool and
+dry, whenever it is idle; CTS also sells a spare battery so a charged one is always on
+hand.[^f1063]
+
 ## Specifications
 
 | | |
@@ -145,7 +180,9 @@ tripod, or on a flagpole with the `START-FPM-2` mount.[^datasheet]
 
 <!-- TODO: needs source: operating temperature and humidity range (recorded for the
      other CTS systems but not for this one), and the actual external-speaker part
-     numbers behind the `R-INF-SPxxx` wildcard. Both should be in CTS F1063. -->
+     numbers behind the `R-INF-SPxxx` wildcard. Both should be in CTS F1063. 
+Maintenance checklist (3 December 2026): the CTS checklist (September 2024) Start Systems rows ("Pro and Elite" charge 4–6 h) and F1063 Rev 202508 Battery Charging, Maintenance and Storage were read.
+-->
 
 ## Part numbers and accessories
 
@@ -181,3 +218,5 @@ tripod, or on a flagpole with the `START-FPM-2` mount.[^datasheet]
 [^product]: [Colorado Time Systems, Infinity Pro Start System (INF-PRO) product page](https://coloradotime.com/products/infinity-pro-start-system-inf-pro).
 [^psu]: [Colorado Time Systems shop, Start System Power Supply (R-920-059)](https://shop.coloradotime.com/products/start-system-power-supply-920-029), the `-F` suffix denotes the 230 V variant across the Championship and Infinity lines.
 [^wacr]: [World Aquatics, Competition Regulations (Part Two: Swimming Rules)](https://resources.fina.org/fina/document/2026/02/18/e6815ecc-06d9-4f0b-98e9-4c441cf5e6a3/2026-02-18_World-Aquatics_CR-Final.pdf), article 15.16.3 (loudspeakers at each starting block; false-start detection equipment required).
+[^f1063]: [Colorado Time Systems, Infinity Pro Start System User Instructions (F1063 Rev 202508)](https://coloradotime.com/hubfs/CTS%20Website%20%20Assets/Manuals/Swim%20Timing%20Components/Start%20Systems/Infinity%20Pro/INF-PRO%20Starter_F1063.pdf).
+[^checklist]: [Colorado Time Systems, Maintenance Checklist](https://www.coloradotime.com/hubfs/CTS%20Website%20%20Assets/Datasheets/Maintenance-Checklist.pdf) (September 2024).

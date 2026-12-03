@@ -23,6 +23,7 @@ infobox:
     value: OmniSport line being retired since 2023; service for up to 7 years
   - label: Manual
     value: '[OmniSport 2000 Timing Console Operation Manual (ED-13312)](https://www.daktronics.com/web-documents/customer-service-manuals/ed13312.pdf)'
+maintenance: none
 ---
 
 <!--
@@ -112,6 +113,7 @@ Further research, 2026-10-21:
   OmniSport 6000 manual, photographs, university bid or asset documents naming the unit.
 Not found anywhere: a part number, photo, lane count per interface, whether one unit serves
 both ends of a double-ended pool, whether it is powered from the console's +VUNREG line.
+Maintenance checklist (3 December 2026): ED-13312, the T-7000 manual and DD3691471 were read; the checklist names lane modules and deck plates, not the interface. So maintenance: none.
 -->
 
 The Daktronics lane interface, or lane module interface (LMI), is the unit at the wall end of an

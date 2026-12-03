@@ -21,6 +21,7 @@ infobox:
     value: By 1998
   - label: Manual
     value: '[Test Meter Instructions (F696)](https://coloradotime.com/hubfs/CTS%20Website%20%20Assets/Manuals/Misc/Maintenance/TestMeterInstr.pdf)'
+maintenance: none
 ---
 
 <!--
@@ -92,6 +93,7 @@ Web, October 2026:
 - Pool360 (distributor) listing CYC-35-8616, manufacturer part TPMD, about 1 lb: from a search
   summary only; the page returned 403. Not cited.
 Not found: battery type, dimensions, the meaning of "-D", any earlier TPM.
+Maintenance checklist (3 December 2026): the test meter instructions and F147 were read; no care task for the meter itself. So maintenance: none.
 -->
 
 The TPM-D is a handheld test meter made by Colorado Time Systems (CTS) for finding faults in a

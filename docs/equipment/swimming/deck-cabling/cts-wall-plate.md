@@ -4,7 +4,7 @@ description: >-
   The Colorado Time Systems wall plate is the panel on a pool wall where in-deck timing wiring
   ends and the timing console, start system and scoreboard plug in, made in a black early
   version, the aluminium Universal Wall Plate, and a Gen7 Serial plate with status lights.
-updated: 2026-10-20
+updated: 2026-11-25
 tags:
   - Equipment
   - Timing
@@ -35,6 +35,22 @@ infobox:
     value: 1 year (2014 terms)
   - label: Manual
     value: '[Universal Wall Plates (Rev 03/14)](https://coloradotime.com/hubfs/PDFs/data%20sheets/Aluminum_Wallplates.pdf)'
+maintenance:
+  - task: Look for corrosion on the prongs and sockets, and clean or replace any connector that shows it
+    intervals: [before-use, monthly, start-of-season, end-of-season]
+    cite: [checklist]
+  - task: Test the wall plate for correct operation
+    intervals: [before-use, monthly, start-of-season]
+    cite: [checklist]
+  - task: Scrub the sockets with isopropyl alcohol on a soft toothbrush, then put dielectric grease on every connector but the fiber-optic SCBD DATA one
+    intervals: [after-use]
+    cite: [f897, f1023]
+    supplies: [isopropyl-alcohol, soft-toothbrush, dielectric-grease]
+    note: The 2024 checklist makes this cleaning monthly and protects the connectors with Strikehold spray in place of grease.
+  - task: Clean the connectors with isopropyl alcohol (90% or stronger) on a soft nylon brush or cotton swab, then spray all but the fiber connection with Strikehold
+    intervals: [monthly, start-of-season, end-of-season]
+    cite: [checklist]
+    supplies: [isopropyl-alcohol-90, soft-toothbrush, strikehold]
 ---
 
 <!--
@@ -403,8 +419,10 @@ Every connector except the fiber-optic scoreboard data connection then gets a co
 grease. Lime-scale remover, which CTS allows on badly scaled banana plugs, must never be used on
 a wall plate or on its 50-pin connectors.[^f897][^f1023] CTS's short video on the job adds pipe
 cleaners for the individual contact points, working through the 50-pin connector, the start and
-speaker jacks and the judging-terminal jacks.[^cleanvideo] Its 2024 maintenance checklist also
-calls for the plate to be tested when each season begins.[^checklist]
+speaker jacks and the judging-terminal jacks.[^cleanvideo] Its 2024 maintenance checklist has
+the plate tested before each use, monthly and when each season begins. It makes the alcohol
+cleaning a monthly and seasonal job, and replaces the grease with Strikehold spray, kept off the
+fiber connection.[^checklist]
 
 The plate is also where most in-deck faults turn up. CTS's System 5 and System 6 manuals point
 to the plate's connectors as the usual source of trouble in an in-deck system, and the Elite

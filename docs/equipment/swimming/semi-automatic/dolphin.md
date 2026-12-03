@@ -36,6 +36,17 @@ infobox:
     value: Dolphin User Guide (F912)
     href: >-
       https://coloradotime.com/hubfs/CTS%20Website%20%20Assets/Manuals/Swim%20Timing%20Components/Dolphin/Dolphinextendedinstructions-F912.pdf
+maintenance:
+  - task: Open the Signals screen and confirm the signal strength and battery level of the starter and every watch
+    intervals: [before-use]
+    cite: [f912]
+  - task: Replace any battery that is below 50%
+    intervals: [before-use]
+    cite: [f912]
+    supplies: [9v-batteries]
+  - task: Keep the system off the pool deck between sessions, to limit corrosion
+    intervals: [after-use]
+    cite: [f911]
 ---
 
 <!-- Research notes (do not publish):
@@ -169,6 +180,7 @@ infobox:
   Related pages: ../starter/dolphin-starter-unit.md holds the starter detail, the
   K-DSS kits, and the patents' synchronization mechanism. index.md holds the
   semi-automatic background and the rulebook hierarchies.
+Maintenance checklist (3 December 2026): F912 Confirm Set Up and Signals screen, and F911 (Rev 201905 and 0707) battery note, were read.
 -->
 
 The Dolphin Wireless Stopwatch Timing System is a swimming timing system made by
@@ -414,6 +426,12 @@ approvals from three bodies: Swimming NSW, Swimming Australia, and USA
 Swimming.[^cat11][^cat15] Governing-body rulebooks set requirements for classes of
 equipment rather than naming approved products, so a claim of that kind cannot be
 checked against the rules themselves.
+
+## Care and maintenance
+
+Before a meet the Signals screen is used to check the signal and battery of the starter and each
+watch, and CTS recommends replacing any 9 V battery below 50% before the meet starts.[^f912]
+Between sessions the system is kept off the pool deck to limit corrosion.[^f911]
 
 ## Specifications
 

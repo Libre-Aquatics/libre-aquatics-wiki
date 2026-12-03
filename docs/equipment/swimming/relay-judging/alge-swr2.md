@@ -25,6 +25,7 @@ infobox:
     value: '[SWR7](equipment/swimming/relay-judging/alge-swr7.md) (inferred)'
   - label: Status
     value: 'Discontinued'
+maintenance: none
 ---
 
 <!--
@@ -80,6 +81,7 @@ Discrepancy: the 2002 guideline speaks of several mounting options, the 2013 cat
 lashing straps with no screws; the plate in the 2002 photo has four holes.
 Not established: weight; sensing mechanism; cable and plug; introduction and withdrawal dates;
 whether the SWR 2 works with the SWT3.
+Maintenance checklist (3 December 2026): the SWIM2000 manual (maintenance chapter unfinished), the architectural guideline, the 2002 brochure and the 2013 catalogue were read. So maintenance: none.
 -->
 
 The SWR 2 is a relay take-off pad made by [ALGE-Timing](../../../vendors/alge-timing.md) for

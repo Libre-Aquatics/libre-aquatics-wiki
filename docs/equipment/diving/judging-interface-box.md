@@ -26,6 +26,7 @@ infobox:
     value: '[Wireless interface box](equipment/diving/wireless-judging.md) (`WIO`)'
   - label: Manual
     value: Covered in the console sport guides F511, F874 and F871
+maintenance: none
 ---
 
 <!--
@@ -91,6 +92,7 @@ Not found: part number, number of jacks (ten inferred from the ten-terminal limi
 seven), enclosure, dimensions, photo, price, whether the box itself has electronics or only
 wiring, and whether the 12 V on the System 5 port is what powers the terminals (CTS says only
 that they run from the console's external supply).
+Maintenance checklist (3 December 2026): F511, F874, F871 and F1022 were read; F511 and F874 refer care to the timer's own guide. So maintenance: none.
 -->
 
 The judging interface box is the Colorado Time Systems (CTS) box that connects wired

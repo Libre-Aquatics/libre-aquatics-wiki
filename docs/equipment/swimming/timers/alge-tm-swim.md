@@ -37,6 +37,11 @@ infobox:
     value: Current
   - label: Manual
     value: '[Swimming Timing System Manual (Version E24-08-29)](https://alge-timing.com/downloads/userGuides/Swimming-BE.pdf)'
+maintenance:
+  - task: 'Recharge the TM-SWIM''s internal batteries'
+    when: While the system is out of use
+    intervals: [three-monthly]
+    cite: [manual]
 ---
 
 <!--
@@ -110,6 +115,7 @@ programs; SV4 speech amplifiers. PCD Multisport and JS PROdisplays now have page
 All are in the source tracker's products column.
 
 Still to research: introduction date, price, which US pools run it, and the Nevco arrangement.
+Maintenance checklist (3 December 2026): Swimming Timing System manual E24-08-29 section 5.1.2 was read; the other parts' care intervals in that manual belong to their own pages.
 -->
 
 The TM-SWIM is the swim [timing console](index.md) made by
@@ -287,6 +293,11 @@ Hy-Tek's `generic.sch` schedule and, since April 2025, `.rec` record files.[^swi
 
 Other network settings cover IDCam video backup and the D-RTNM boards.[^manual] Since 2018 SwimTime
 has synchronized [IDCam](../../common/photo-finish/alge-idcam.md) units and OPTIc3 cameras.[^swimlog]
+
+## Care and maintenance
+
+ALGE asks for the TM-SWIM's internal batteries to be recharged every three months while the system
+is idle, and for the unit to be wiped with a dry cloth from time to time.[^manual]
 
 ## Specifications
 

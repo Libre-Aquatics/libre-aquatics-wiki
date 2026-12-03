@@ -30,7 +30,14 @@ infobox:
     value: StartTime IV (c. 2010)
   - label: Manual
     value: Swiss Timing 3399.504.02
+maintenance:
+  - task: Keep the charger connected throughout storage so the lead-acid battery stays full
+    intervals: [end-of-season]
+    cite: [manual]
 ---
+<!--
+Maintenance checklist (3 December 2026): the manual's caution notes were read; it has no maintenance chapter.
+-->
 
 The StartTime III is an electronic starting device made by Swiss Timing Ltd of
 Corgémont, Switzerland. It generates the start signal for a race: a sound through its
@@ -121,6 +128,12 @@ gun to replace the powder pistol and its transducer, and first used it at the 20
 Vancouver Winter Olympic Games with the then-new StartTime IV.[^egun][^core77] The
 main-unit dimensions also differ slightly: the StartTime III measures 376 by 215 by 195
 mm and the StartTime IV 376 by 215 by 205 mm.[^manual][^stiv]
+
+## Care and maintenance
+
+Swiss Timing warns that a lead-acid battery left discharged and unused can be damaged, and asks
+for the charger to stay connected while the unit is stored, so that it is always full and ready.
+Only the supplied charger, or one Swiss Timing has approved, may be used.[^manual]
 
 ## Specifications
 

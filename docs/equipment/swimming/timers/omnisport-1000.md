@@ -26,6 +26,8 @@ infobox:
   - label: Manual
     value: Hy-Tek interface guide
     href: 'https://hytek.active.com/user_guides_html/swmm8/dak1000.htm'
+maintenance:
+  needs: "A Daktronics operation manual for the OmniSport 1000"
 ---
 
 The OmniSport 1000 is a discontinued swim timing console made by Daktronics, Inc.,

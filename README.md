@@ -46,6 +46,7 @@ build resolves them to site URLs and fails if a target is missing.
    # My Article
    ```
 3. Register it under the right section in `src/data/nav.ts`.
+4. For an equipment page, add `maintenance:` tasks where a source states them.
 
 The `tags:` you list become **categories** (browsable at `/categories/`).
 
@@ -69,6 +70,17 @@ infobox:
 A row's `href` may be a docs-relative source path or an external URL. A value
 may also mix text with `` `code` `` spans and `[links](target.md)`; the infobox
 renders that inline subset.
+
+### Maintenance checklists (equipment pages)
+New and updated equipment pages support the maintenance checklist tool where a cited
+source states a task and its interval. `CONTRIBUTING.md` has the rules.
+
+```yaml
+maintenance:
+  - task: Rinse the jacks with fresh water rather than pool water
+    intervals: [after-use]
+    cite: [checklist]
+```
 
 ---
 
@@ -113,6 +125,7 @@ Contact: info@libreaquatics.org.
 | `src/data/nav.ts` | The site navigation tree |
 | `src/layouts/`, `src/components/` | Page chrome: topbar, nav, infobox, contents box, footer |
 | `src/styles/wiki.css` | The modern-Wikipedia look (serif headings, infoboxes, hatnotes) |
+| `src/lib/maintenance/` | Maintenance checklists: task data, PDF (Typst) and LaTeX output |
 | `src/plugins/remark-wiki-links.mjs` | Resolves `.md` links to site URLs |
 | `scripts/check-links.mjs` | Strict link check; fails the build on broken links |
 | `astro.config.mjs` | Site config: base URL, integrations, Markdown pipeline |

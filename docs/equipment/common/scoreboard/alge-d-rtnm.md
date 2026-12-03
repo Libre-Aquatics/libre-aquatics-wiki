@@ -28,6 +28,10 @@ infobox:
     value: 'Current'
   - label: Manual
     value: '[D-RTNM manual (E23-10-31)](https://alge-timing.com/downloads/userGuides/D-RTNMxx_BE.pdf)'
+maintenance:
+  - task: Look over every connection and plug, and have an authorised electrician replace any damaged lead
+    intervals: [before-use]
+    cite: [manual]
 ---
 
 <!--
@@ -132,6 +136,7 @@ Sources:
   - ALGE-Timing, The Specialist for Swimming, catalogue V1.113, 2013 (https://www.freker.se/dokument/ALGE%20Swimming-KE-1.PDF)
   - ALGE-Timing, History file for SwimTime (alge-timing.com/alge/download/software/Change_SwimTime.txt)
   - ALGE-Timing, Swimming Timing System manual, Version E24-08-29 (https://alge-timing.com/downloads/userGuides/Swimming-BE.pdf)
+Maintenance checklist (3 December 2026): the manual's safety and cleaning sections were read; the before-use check of connections and plugs is the only care step with a stated time.
 -->
 
 The D-RTNM is a single-colour LED matrix display board made by
@@ -248,6 +253,12 @@ not name the D-RTNM.[^cat2026]
 The board has built-in switching power supplies. The 2006 manual and the leaflets describe them as
 100–240 V AC; the 2023 manual says each supply has a 110/230 V switch inside the case that must be
 set for the country, giving ranges of 90–130 V and 180–260 V.[^manual06][^leaflet09][^manual]
+
+## Care and maintenance
+
+ALGE's manual asks for all connections and plugs to be checked before the board is used, with
+damaged leads replaced straight away by an authorised electrician. The case is cleaned only with a
+soft dry cloth: no detergent, no wet cloth, no hose and no immersion.[^manual]
 
 ## Specifications
 

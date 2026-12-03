@@ -4,7 +4,7 @@ description: >-
   The Daktronics lane module is the on-deck connection box for one lane of an OmniSport 2000
   swimming system, taking a touchpad and three backup buttons; identical modules daisy-chain
   along the deck, and the console reads each lane from its module's place in the chain.
-updated: 2026-10-16
+updated: 2026-11-25
 tags:
   - Equipment
   - Timing
@@ -32,6 +32,18 @@ infobox:
     value: Not repairable; sold new only
   - label: Manual
     value: '[OmniSport 2000 Timing Console Operation Manual (ED-13312)](https://www.daktronics.com/web-documents/customer-service-manuals/ed13312.pdf)'
+maintenance:
+  - task: Coat the jacks and plugs with silicone lubricant
+    intervals: [before-use, after-use]
+    cite: [manual]
+    supplies: [daktronics-silicone]
+  - task: Brush out the jacks and fill them with fresh silicone lubricant
+    intervals: [after-use]
+    cite: [kbclean]
+    supplies: [daktronics-brush, daktronics-silicone]
+  - task: Inspect the module, its connector and its cable for damage and corrosion
+    intervals: [six-monthly]
+    cite: [maint]
 ---
 
 <!--
@@ -204,6 +216,9 @@ inspection of each module, its connector and its cable for damage and corrosion,
 brushes as `TH-1024` and `TH-1025` and the silicone grease as `LU-1002`.[^maint] A banana plug
 that fits loosely can be tightened by bowing its spring leaves outward slightly.[^t7000man]
 
+Daktronics' support page asks for more. After every event the jacks are brushed out and filled with
+fresh silicone lubricant.[^kbclean]
+
 ## Specifications
 
 | | |
@@ -251,3 +266,4 @@ This section lists the parts used with the module.
 [^brochure]: Daktronics, Aquatics Solutions brochure (DD1565872, Rev 07, June 2018), deck harness systems. Print document, not hosted online.
 [^maint]: Daktronics, Aquatics Maintenance Checklist (DD3691471, July 2017), on-deck equipment.
 [^mnswim]: [Minnesota Swimming, Timing Systems 101](https://www.gomotionapp.com/czmnlsc/UserFiles/File/Officials/Clinics/eq101-nov2024_044097.pdf) (officials' clinic slides, November 2024).
+[^kbclean]: [Daktronics, How do I maintain or clean a pool's OmniSport 2000 and timing system? (KB DD2425415)](https://www.daktronics.com/en-us/support/kb/DD2425415).

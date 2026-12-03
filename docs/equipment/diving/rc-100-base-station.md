@@ -29,6 +29,19 @@ infobox:
     value: '[RC-200 base station](equipment/diving/rc-200-base-station.md)'
   - label: Manual
     value: '[Remote Control System RC-100 All Sport Operation Manual (ED-15133)](https://www.daktronics.com/web-documents/customer-service-manuals/ed-15133.pdf)'
+maintenance:
+  - task: Check that the base station firmware is version 3.0 or later
+    intervals: [six-monthly]
+    cite: [maint]
+  - task: Check the function setting, 6 on firmware 3.0 and later or 1 on earlier versions
+    intervals: [six-monthly]
+    cite: [maint]
+  - task: Check that the base station has the right 900 MHz antenna
+    intervals: [six-monthly]
+    cite: [maint]
+  - task: Check that the judge consoles are communicating with the OmniSport 2000
+    intervals: [six-monthly]
+    cite: [maint]
 ---
 
 <!--
@@ -124,6 +137,7 @@ base station on an AC4490-200M radio module with part numbers 0A-1110-0135 and 0
 2026-10-22 search found nothing for those numbers.
 Still to research: the internal receiver's current part number; the tabletop unit's size;
 what firmware 3.0 changed.
+Maintenance checklist (3 December 2026): DD3691471 (six-monthly) Diving Judge Controls rows were read; the RC-100 manual says only to recharge the handhelds when idle.
 -->
 
 The RC-100 base station is the radio receiver in a [Daktronics](../../vendors/daktronics.md)
@@ -291,6 +305,13 @@ works with a first-generation base station only in function 2. A first-generatio
 a second-generation base station set to function 2 as well, and function 5 is for second-generation
 equipment at both ends.[^kbgen] Daktronics' documents also set firmware minimums for particular
 uses: 3.0 for judging and 3.7 for sharing a scoreboard with a Gen VI receiver.[^maint][^genvi]
+
+## Care and maintenance
+
+Daktronics' aquatics checklist, meant to be worked through every six months, covers the base
+station under diving judge controls: its firmware should be 3.0 or later, its function set to suit
+that firmware, the right 900 MHz antenna fitted, and the consoles' link to the OmniSport 2000
+confirmed.[^maint]
 
 ## Specifications
 

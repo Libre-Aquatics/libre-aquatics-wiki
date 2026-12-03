@@ -29,6 +29,7 @@ infobox:
     value: 'Current'
   - label: Manual
     value: '[Start Unit SU3 manual (E-23-11-02)](https://alge-timing.com/downloads/userGuides/SU3_BE.pdf)'
+maintenance: none
 ---
 
 <!--
@@ -109,6 +110,7 @@ review or user report found; Nevco page not checked for the SU3 specifically.
 
 Not stubbed: Start Judge SJ2 and TimeManager TM (athletics and multi-sport devices, referred to
 generically in the body); WTN-DB and BANG-HS (not named in the body); P5-8 (named only in these notes).
+Maintenance checklist (3 December 2026): manual E23-11-02 and the swimming system manual 5.7.2 were read; cleaning "from time to time" only. So maintenance: none.
 -->
 
 The SU3 is the start unit made by [ALGE-Timing](../../../vendors/alge-timing.md) of Lustenau,

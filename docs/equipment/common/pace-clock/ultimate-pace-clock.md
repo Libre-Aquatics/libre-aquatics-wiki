@@ -4,7 +4,7 @@ description: >-
   The Ultimate Pace Clock is a Colorado Time Systems pace clock system of the mid-1990s,
   a keypad workout console sold with or without a portable 9-inch display that doubled
   as a start and relay reaction trainer.
-updated: 2026-10-07
+updated: 2026-11-25
 tags:
   - Equipment
   - Timing
@@ -33,6 +33,11 @@ infobox:
     value: Displays no longer listed by 2008; console still sold
   - label: Manual
     value: Ultimate Pace Clock User Guide (F819 Rev. 0903)
+maintenance:
+  - task: Switch the portable display off and charge its battery overnight
+    intervals: [after-use]
+    cite: [f819]
+    note: A display should not stay on charge for more than eight days in a row.
 ---
 
 <!--

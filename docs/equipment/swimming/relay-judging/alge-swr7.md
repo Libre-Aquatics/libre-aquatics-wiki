@@ -3,6 +3,7 @@ title: ALGE SWR7 relay take-off sensor
 description: >-
   The SWR7 and SWR7M are ALGE-Timing stainless-steel sensor plates, sold since about 2017, that add
   relay take-off, reaction and block-off timing to other makers' starting platforms.
+updated: 2026-11-25
 tags:
   - Equipment
   - Timing
@@ -25,6 +26,12 @@ infobox:
     value: 'By April 2017'
   - label: Status
     value: 'Current'
+maintenance:
+  - task: Clean the pad by hand with tap water and dry it with a cotton cloth
+    intervals: [weekly]
+    cite: [tmswim]
+    supplies: [clean-cloth]
+    note: The manual gives a week as the starting point, adjusted so that salts never dry on the surface.
 ---
 
 <!--
@@ -181,6 +188,9 @@ and the [SPA2](../external-speaker/alge-spa2-spp2.md) lane speaker as accessorie
 The TM-SWIM manual refers the SWR7's care to its touchpad section: protect the contacts with a
 little silicone grease, clean the steel regularly with tap water, keep iron and concrete residue
 off it, and avoid dosing chemicals near it.[^tmswim]
+
+The touchpad section it points to suggests cleaning by hand every week at first, then as often as it
+takes to keep residue from drying on the surface.[^tmswim]
 
 ## Specifications
 

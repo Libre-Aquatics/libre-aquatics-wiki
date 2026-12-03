@@ -26,6 +26,8 @@ infobox:
     value: '1974'
   - label: Status
     value: 'Discontinued; last advertised 1982'
+maintenance:
+  needs: "Kyroscope's instruction sheet for the pace clock"
 ---
 
 <!--

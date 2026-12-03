@@ -2,7 +2,7 @@
 title: International Sports Timing SWIMSTART Electronic Start
 seoTitle: IST SWIMSTART Electronic Start
 description: "The IST SWIMSTART Electronic Start, a portable swim start system with PA, start tone, strobe and recall tone: setup, remote start, connections, care, and specs."
-updated: 2026-11-03
+updated: 2026-11-25
 tags:
   - Equipment
   - Timing
@@ -25,6 +25,22 @@ infobox:
     value: IST SWIMSTART manual
     href: >-
       https://www.recsupply.com/RSC/Documents/International%20Sports%20Timing%20(IST)/IST-Swimstart-Manual.pdf
+maintenance:
+  - task: Charge the unit overnight
+    intervals: [after-use]
+    cite: [manual]
+  - task: Charge the battery fully and disconnect it from the transformer
+    intervals: [end-of-season]
+    cite: [manual]
+    note: Another section of the manual suggests leaving it on charge from a GFI outlet instead.
+  - task: 'Clean water spots off the case, using a soft cloth and glass cleaner'
+    intervals: [end-of-season]
+    cite: [manual]
+    supplies: [glass-cleaner, soft-cloth]
+  - task: Charge the battery again
+    when: After the unit has been stored for a month or more
+    intervals: [start-of-season]
+    cite: [manual]
 ---
 
 The SWIMSTART Electronic Start is a portable start system for swimming made by
@@ -142,6 +158,8 @@ should be charged again before the unit is used.[^manual] The manual is not cons
 point: an earlier section suggests keeping the unit plugged into a GFI outlet so that it is
 fully charged when next needed, and the brochure also allows storage on the charger. The
 off-season section is the more specific of the two.[^manual][^brochure]
+
+In regular use the manual has the unit charged overnight after every use.[^manual]
 
 ## Specifications
 

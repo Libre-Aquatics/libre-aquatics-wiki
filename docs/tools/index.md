@@ -1,30 +1,34 @@
 ---
 title: Tools
-seoTitle: Free tools for aquatics competition files
+seoTitle: Free aquatics tools in the browser
 description: >-
-  Free tools that run in the browser for opening and checking the files that
-  competition software exchanges, starting with an SDIF and CL2 reader.
+  Free tools that run in the browser: an SDIF and CL2 file reader, and printable
+  maintenance checklists for timing equipment.
 tags:
   - Software
+  - Equipment
   - Meet management
 ---
 
-Free tools for working with the files that competition software produces, built by this
-wiki and run entirely in the reader's own browser. A file opened in one of them is not
-uploaded, sent anywhere or kept.
+Free tools for competition files and equipment, built by this wiki and run entirely in the
+reader's own browser. A file opened in one of them is not uploaded, sent anywhere or kept. The
+maintenance checklist tool keeps an equipment list in the browser until the reader clears it, and
+does not send it anywhere.
 
 ## What lives here
 
 The other sections of the wiki describe equipment, software and the formats that carry
 data between them. This section holds working tools built on that research: each one
-applies what a format article documents, such as record layouts, code tables and the
-quirks of the programs that write the files, to a file the reader supplies.
+applies what the articles document, such as a file format's record layouts or a product's
+care routine, to a file or a list the reader supplies.
 
-Each tool has its own page explaining what it reads, what it checks and where its limits
-are, with a link back to the article on the format it handles.
+Each tool has its own page explaining what it does and where its limits are, with links back
+to the articles it draws on.
 
 ## Articles
 
+- [Maintenance checklists](maintenance-checklists.md): printable checklists for a facility's own
+  equipment, one for each interval the manufacturers' documents state
 - [SDIF file reader](sdif-reader.md): opens an [SDIF](../software/file-formats/sdif.md) `.sd3` or Hy-Tek
   [CL2](../software/file-formats/cl2.md) results file, or the `.zip` that Meet Manager exports, and shows
   the meet results, every record field by field, a check against the version 3
@@ -32,5 +36,6 @@ are, with a link back to the article on the format it handles.
 
 ## See also
 
+- [Equipment](../equipment/index.md): the products the checklists cover
 - [Software](../software/index.md): the programs and file formats the tools work with
 - [Meet management](../software/meet-management/index.md): how results files are produced and used

@@ -31,6 +31,8 @@ infobox:
     value: '[OSM6](equipment/swimming/timers/osm6.md)'
   - label: Status
     value: Discontinued
+maintenance:
+  needs: "Omega's user or service manual for the OSM-5"
 ---
 
 <!--

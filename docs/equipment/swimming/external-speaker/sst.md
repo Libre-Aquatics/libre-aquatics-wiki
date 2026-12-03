@@ -20,6 +20,8 @@ infobox:
     value: Not disclosed
   - label: Sold through
     value: Superior Swim Timing; SwimNerd
+maintenance:
+  needs: "Superior Swim Timing's instruction sheet for its lane speakers and speaker harness"
 ---
 
 [Superior Swim Timing](../../../vendors/superior-swim-timing.md) (SST) sells a lane speaker and matching multi-lane speaker

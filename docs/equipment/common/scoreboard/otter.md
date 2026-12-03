@@ -31,6 +31,17 @@ infobox:
   - label: Manual
     value: Swimming and track (F1004 Rev. 202605); diving (F995 Rev. 202605)
     href: https://coloradotime.com/support/manuals
+maintenance:
+  - task: Put the timer into its test mode and confirm that every digit on the board lights
+    intervals: [before-use, start-of-season, end-of-season]
+    cite: [checklist]
+  - task: Check the data-cable connectors and wiring for corrosion, broken wires or fraying
+    intervals: [start-of-season, end-of-season]
+    cite: [checklist]
+  - task: Clean the connectors with isopropyl alcohol (90% or stronger) on a cotton swab, then coat them with Strikehold spray
+    intervals: [monthly, start-of-season, end-of-season]
+    cite: [checklist]
+    supplies: [isopropyl-alcohol-90, cotton-swabs, strikehold]
 ---
 
 <!-- Research notes (do not publish):
@@ -83,6 +94,7 @@ infobox:
   installation drawings are downloadable; what PA-0017 and PA-0018 are; the ambient light
   sensor count per board size, given only as a mapping of sensors to lanes; and whether the
   boards work with Gen7 Enhanced RS-485 data.
+Maintenance checklist (3 December 2026): the CTS checklist (September 2024) Scoreboard rows were applied (all but the battery row); F1004 and F995 were searched and give cable-support spacing but no care steps.
 -->
 
 Otter is a line of LED numeric scoreboards from
@@ -216,6 +228,14 @@ attached; a board shows `Lead` or `FOLL` for a few seconds as it is set. The tim
 from a controller rather than a console: a [tabletop WTTC-1](../scoreboard-control/wttc-1.md) or a
 [handheld WHC-1](../scoreboard-control/whc-1.md) overrides the leader and every follower.[^f1004]
 
+## Care and maintenance
+
+The F1004 and F995 guides give no maintenance steps. CTS's 2024 checklist applies to its
+scoreboards in general: every digit is checked with the timer's test mode before use, the
+data-cable connectors and wiring are inspected at the start and end of a season, and the
+connectors are cleaned with alcohol and coated with Strikehold monthly.[^checklist] Its
+battery-charging row does not apply, as the only battery in an Otter is the clock's coin cell.
+
 ## Specifications
 
 | | |
@@ -264,3 +284,4 @@ See everything tagged [Scoring](../../../categories.md).
 [^blog]: [Colorado Time Systems, Benefits of the Otter Electronic Scoreboards for Swimming](https://coloradotime.com/blog/benefits-of-the-otter-electronic-scoreboards-for-swimming) (CTS marketing copy: lane options, enclosure, mounting).
 [^diving]: [Colorado Time Systems, Otter Diving Scoreboards](https://www.coloradotime.com/otter-diving-scoreboards/) (judge counts, what the boards display, sizes, weights and model numbers).
 [^manuals]: [Colorado Time Systems, Manuals](https://coloradotime.com/support/manuals) (Otter Diving Scoreboard User Guide F995; Otter Scoreboard for Swimming & Track User Guide F1004; no Otter water polo entry).
+[^checklist]: [Colorado Time Systems, Maintenance Checklist](https://www.coloradotime.com/hubfs/CTS%20Website%20%20Assets/Datasheets/Maintenance-Checklist.pdf) (September 2024).

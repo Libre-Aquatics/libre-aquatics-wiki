@@ -28,7 +28,34 @@ infobox:
     value: CTS F890
     href: >-
       https://coloradotime.com/hubfs/CTS%20Website%20%20Assets/Manuals/Swim%20Timing%20Components/System6/System_6_Swimming_Manual_F890.pdf
+maintenance:
+  - task: Look over the back-panel connectors on the timer
+    intervals: [before-use, start-of-season, end-of-season]
+    cite: [checklist]
+  - task: Clean the back-panel connectors with isopropyl alcohol (90% or stronger) on a cotton swab, as the manual describes, then coat them with Strikehold spray
+    intervals: [monthly, start-of-season, end-of-season]
+    cite: [checklist]
+    supplies: [isopropyl-alcohol-90, cotton-swabs, strikehold]
+  - task: Install any newer firmware and software CTS has released
+    intervals: [monthly, start-of-season, end-of-season]
+    cite: [checklist]
+  - task: Clean the unit, and its keyboard inserts where it has them, following the manual
+    intervals: [start-of-season, end-of-season]
+    cite: [checklist]
+  - task: Check every cable and in-deck connector for corrosion. Clean a corroded jack with rubbing alcohol, rinse and dry it, then grease it
+    intervals: [before-use]
+    cite: [f870]
+    supplies: [isopropyl-alcohol, cotton-swabs, dielectric-grease]
+  - task: Run the timer on its battery from the Sport Loader menu until it shuts down, to discharge the battery completely
+    intervals: [yearly]
+    cite: [f873]
+  - task: Send the timer to CTS for calibration, testing of the timing oscillator and replacement of the memory battery
+    intervals: [five-to-seven-yearly]
+    cite: [f870]
 ---
+<!--
+Maintenance checklist (3 December 2026): the CTS checklist (September 2024) "Timers and controllers (System 6, Gen7, WTTC)" rows, F870 Rev. 20241107 appendix A (held copy; the page's F890 link is the same Swimming 6 guide under CTS's file name) and F873 System 6 Basics (yearly full discharge) were read.
+-->
 
 The System 6 (part number `SYS6`) is a timing and scoring console made by
 [Colorado Time Systems](../../../vendors/colorado-time-systems.md) (CTS), one of several
@@ -169,6 +196,16 @@ once.[^datasheet][^gen7serialds] The System 6 is discontinued as a new
 product, but CTS continues to sell refurbished units (part `SYS6.S`), and the console is
 still stocked by independent aquatic-equipment dealers.[^product][^dealer]
 
+## Care and maintenance
+
+CTS's 2024 checklist lists the System 6 with its other timers: the back-panel connectors are
+inspected before use, cleaned with alcohol and coated with Strikehold monthly, and the firmware
+and software are kept current. The unit and its keyboard inserts are cleaned at the start and end
+of a season.[^checklist] The software guide also asks for every cable and in-deck connector to be
+checked for corrosion before use, and for a factory visit every five to seven years to test the
+crystal oscillator and replace the memory battery.[^f870] The backup lithium-ion battery should be
+run completely flat once a year.[^f873]
+
 ## Specifications
 
 | | |
@@ -203,3 +240,5 @@ still stocked by independent aquatic-equipment dealers.[^product][^dealer]
 [^dealer]: Dealer listings: [Colorado Time Systems, System 6 Timing Console (Refurbished, SYS6.S)](https://shop.coloradotime.com/products/system-6-timing-console-refurbished-sys6-s); [Poolweb, System 6 Sports Timing System](https://www.poolweb.com/products/system-6-sports-timing-system).
 [^warules]: [World Aquatics, Swimming Technical Rules](https://resources.fina.org/fina/document/2023/01/04/65961a45-bde5-4217-b666-ca1f5dc2d1f0/1_Swimming-Technical-Rules.04.01.2023.pdf), competition times are recorded to a hundredth of a second, timed by automatic officiating equipment.
 [^gen7serialds]: [Colorado Time Systems, Gen7 Serial Swimming datasheet](https://web.archive.org/web/20260409172128/https://coloradotime.com/hubfs/CTS%20Website%20%20Assets/Datasheets/Gen7_Serial_Swimming.pdf), archived (up to four courses with one timer).
+[^checklist]: [Colorado Time Systems, Maintenance Checklist](https://www.coloradotime.com/hubfs/CTS%20Website%20%20Assets/Datasheets/Maintenance-Checklist.pdf) (September 2024).
+[^f870]: Colorado Time Systems, Swimming 6 for the System 6 Sports Timer software user guide (F870 Rev. 20241107), appendix A.

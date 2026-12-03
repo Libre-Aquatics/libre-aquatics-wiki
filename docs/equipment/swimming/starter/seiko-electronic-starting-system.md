@@ -31,7 +31,18 @@ infobox:
     value: Seiko I-7813-3
     href: >-
       https://www.seiko-stc.co.jp/products/uploads/pdf/st_ps-110j.pdf
+maintenance:
+  - task: Fit new AA alkaline cells in the pistol and the speaker box, never mixing old cells with new
+    intervals: [before-use]
+    cite: [manual]
+    supplies: [aa-batteries]
+  - task: Take the cells out and store the system away from water and dust
+    intervals: [end-of-season]
+    cite: [manual]
 ---
+<!--
+Maintenance checklist (3 December 2026): PS-110J manual I-7813-3 battery change (4-1), precautions and storage were read.
+-->
 
 The Seiko Electronic Starting System is a portable electronic starter made by
 [Seiko](../../../vendors/seiko.md) Time Creation Inc. of Tokyo and sold as model
@@ -193,6 +204,12 @@ as 0.3 m, while the B2B listing on IPROS gives 5 m for the same part number; Sei
 own PS-110J page gives no length, and the earlier `PS-110` was supplied with a 5 m
 `PS-81`. The manual is the more specific source for the current
 system.[^manual][^ipros][^ps110j][^ps110man]
+
+## Care and maintenance
+
+Seiko asks for fresh cells in the pistol and speaker box at the start of every day's use, and
+for the cells to be removed before the system is put away somewhere free of water and
+dust.[^manual]
 
 ## Specifications
 

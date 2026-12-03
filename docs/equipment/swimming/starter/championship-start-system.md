@@ -29,7 +29,36 @@ infobox:
     value: CTS F875
     href: >-
       https://coloradotime.com/hubfs/CTS%20Website%20%20Assets/Manuals/Swim%20Timing%20Components/Start%20Systems/Champ_Start_User_Guide_F875.pdf
+maintenance:
+  - task: Test the microphone level, the start signal, the strobe and the speaker output
+    intervals: [before-use, start-of-season, end-of-season]
+    cite: [checklist]
+  - task: Look over the connector prongs and sockets, and clean or replace any connector that shows corrosion
+    intervals: [before-use, start-of-season, end-of-season]
+    cite: [checklist]
+  - task: Rinse every cable connector that touched pool water in fresh water and leave it to dry
+    intervals: [after-use]
+    cite: [checklist]
+  - task: Clean every connector with isopropyl alcohol (90% or stronger) on a cotton swab, then coat it with Strikehold spray
+    intervals: [monthly, start-of-season, end-of-season]
+    cite: [checklist]
+    supplies: [isopropyl-alcohol-90, cotton-swabs, strikehold]
+  - task: Switch the power off and charge the batteries for 12–24 hours
+    intervals: [after-use, start-of-season]
+    cite: [checklist, f875]
+    note: F875 asks for the charge straight after every use.
+  - task: Charge the batteries overnight before the unit is put away, with the power switch off, and store it somewhere dry
+    intervals: [end-of-season]
+    cite: [checklist, f875]
+  - task: Swab the female connectors with silicone grease (Dow Corning Compound 111)
+    intervals: [start-of-season, end-of-season]
+    cite: [f875]
+    supplies: [cotton-swabs, dielectric-grease]
+    note: F875 cleans a badly corroded connector with Lime-A-Way first. The 2024 checklist uses alcohol and Strikehold instead of grease.
 ---
+<!--
+Maintenance checklist (3 December 2026): the CTS checklist (September 2024) Start Systems rows, and F875 Rev. 202202 battery, connector and storage advice, were read; Championship charges for 12–24 h on the checklist.
+-->
 
 The Championship Start System (part number `SS`) is a deck-wired electronic start
 system for swimming made by
@@ -148,6 +177,16 @@ connector and a facility's deck plates and cable harnesses. The unit mounts on a
 tabletop, a wall (with the wall-mount kit), the `TR-3` tripod, or a flagpole
 (`START-FPM-2`); CTS specifies not to use a standard camera tripod.[^f875]
 
+## Care and maintenance
+
+CTS's 2024 checklist groups the Championship with its other start systems: a test of the
+microphone, start signal, strobe and speaker before use, a fresh-water rinse of wet connectors
+afterwards, and monthly cleaning of the connectors with alcohol and Strikehold.[^checklist]
+The F875 guide adds its own steps. The batteries are recharged for 12–24 hours as soon as the
+unit has been used, with the power switch off, and again overnight before storage. At the start
+and end of each season the female connectors are swabbed with silicone grease, after a
+Lime-A-Way clean if they are badly corroded.[^f875]
+
 ## Specifications
 
 | | |
@@ -208,3 +247,4 @@ tabletop, a wall (with the wall-mount kit), the `TR-3` tripod, or a flagpole
 [^wacr]: [World Aquatics, Competition Regulations (Part Two: Swimming Rules)](https://resources.fina.org/fina/document/2026/02/18/e6815ecc-06d9-4f0b-98e9-4c441cf5e6a3/2026-02-18_World-Aquatics_CR-Final.pdf), article 15.16.3 (loudspeakers at each starting block; false-start detection equipment required).
 [^f958]: [Colorado Time Systems, Train Right with Championship Start System (F958, Rev. 201102)](https://coloradotime.com/hubfs/CTS%20Website%20%20Assets/Manuals/Training%20Tools/Training%20Systems/Train_Right_Championship_F958.pdf).
 [^trsys]: [Colorado Time Systems, Training Package (TR-SYS)](https://coloradotime.com/products/training-package-tr-sys) (package contents and discontinued status).
+[^checklist]: [Colorado Time Systems, Maintenance Checklist](https://www.coloradotime.com/hubfs/CTS%20Website%20%20Assets/Datasheets/Maintenance-Checklist.pdf) (September 2024).

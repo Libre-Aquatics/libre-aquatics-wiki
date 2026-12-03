@@ -33,6 +33,7 @@ infobox:
     value: Discontinued; replaced by wireless judging by 2011
   - label: Manual
     value: Covered in the System 5 and System 6 diving and synchronized swimming guides (F511, F871, F874)
+maintenance: none
 ---
 
 <!--
@@ -113,6 +114,7 @@ Nevco (1971-72) and Cox (1973), different companies.
 
 Not found: part numbers for the terminal, the box or the cables; price; cable lengths; when the
 terminals were introduced (System 5 era at the latest, 1998 guide); the weight.
+Maintenance checklist (3 December 2026): F511, F874, F871, F1022 and both judging-terminal datasheets were read; the only timed step (update the Diving program each season) is software. So maintenance: none.
 -->
 
 Colorado Time Systems (CTS) judging terminals are wired keypads that diving and synchronized

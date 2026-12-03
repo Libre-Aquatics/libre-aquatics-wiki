@@ -2,6 +2,7 @@
 title: Colorado Time Systems Backstroke Start Device
 seoTitle: CTS Backstroke Start Device
 description: "Colorado Time Systems Backstroke Start Device (143081-C): self-retracting wedge design, mounting, operation, effect on timing, patents, care, and specs."
+updated: 2026-11-25
 tags:
   - Equipment
   - Timing
@@ -24,6 +25,17 @@ infobox:
     value: CTS F1024
     href: >-
       https://coloradotime.com/hubfs/CTS%20Website%20%20Assets/Manuals/Training%20Tools/Tools/Backstroke_Start_Device_Manual_F1024.pdf
+maintenance:
+  - task: Take the unit off, extend the wedge fully and lock it
+    intervals: [end-of-season]
+    cite: [f1024]
+  - task: Rinse the whole unit in fresh water, let it dry while extended, then ease the wedge back in
+    intervals: [end-of-season]
+    cite: [f1024]
+  - task: Store the unit somewhere clean and dry
+    intervals: [end-of-season]
+    cite: [f1024]
+    note: The guide also asks for cleaning, inspection and passivation from time to time, without saying how often.
 ---
 
 The Backstroke Start Device made by
@@ -146,7 +158,7 @@ being stored in a clean, dry place.[^f1024]
 
 ## References
 
-[^f1024]: [Colorado Time Systems, Backstroke Start Device User Guide (F1024)](https://coloradotime.com/hubfs/CTS%20Website%20%20Assets/Manuals/Training%20Tools/Tools/Backstroke_Start_Device_Manual_F1024.pdf).
+[^f1024]: [Colorado Time Systems, Backstroke Start Device User Guide (F1024)](https://coloradotime.com/hubfs/CTS%20Website%20%20Assets/Manuals/Training%20Tools/Tools/Backstroke_Start_Device_Manual_F1024.pdf) (Rev 201604).
 [^product]: [Colorado Time Systems, Backstroke Start Device for Competition](https://coloradotime.com/products/backstroke-start-device-for-competition) (product page and datasheet; wedge dimensions, brackets, and compliance claim).
 [^patent]: [US Patent 10,245,524 B2, Start assist device for swimmers with positioning and removal mechanism](https://patents.google.com/patent/US10245524B2/en) (inventors Christian Stockinger and Eric Solanyk; assignee Everlast Climbing Industries; filed 31 July 2013, granted 2 April 2019).
 [^swpatent]: [Swimming World, Colorado Time Systems Awarded Patent For Backstroke Start Device](https://www.swimmingworldmagazine.com/news/colorado-time-systems-awarded-patent-for-backstroke-start-device/) (Australian patent 2013382748 granted 9 November 2016).

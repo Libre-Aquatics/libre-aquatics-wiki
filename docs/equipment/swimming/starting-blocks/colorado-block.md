@@ -27,6 +27,7 @@ infobox:
     value: Listed by a dealer as of 2026
   - label: Source
     value: '[Paragon deck equipment catalogue (PCA-103)](https://flowandfiltrationsolutions.pentair.com/content/dam/extranet/nam/pentair-pool/commercial/deck-equipment/paragon/paragon-deck-catalog-english.pdf)'
+maintenance: none
 ---
 
 <!--
@@ -92,6 +93,7 @@ Gen7: the user confirmed on 2026-10-19 that no Gen7 Serial version of the block 
 document states this, so it stays out of the body; every CTS source describes the block with the
 QuickConnect hub only.
 Still to research: end of CTS promotion; the Paragon spec sheets SP 10.70-10.72.
+Maintenance checklist (3 December 2026): the Paragon PCA-103 catalogue, F507 and F968 were read; the six-month wax note is Paragon's general stainless-steel advice and F968 covers the platform, so neither was applied. So maintenance: none.
 -->
 
 The Colorado Block is a starting block made jointly by [Paragon Aquatics](../../../vendors/paragon-aquatics.md)

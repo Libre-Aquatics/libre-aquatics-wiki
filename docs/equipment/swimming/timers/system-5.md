@@ -32,7 +32,23 @@ infobox:
     value: CTS F506
     href: >-
       https://coloradotime.com/hubfs/CTS%20Website%20%20Assets/Manuals/Swim%20Timing%20Components/System5/System5swim-man.pdf
+maintenance:
+  - task: Inspect the I/O panel connectors each time a harness is plugged in, and clean them with alcohol on a cotton swab if needed
+    intervals: [before-use]
+    cite: [f506]
+    supplies: [isopropyl-alcohol, cotton-swabs]
+  - task: Check every cable and in-deck connector for corrosion. Clean a corroded jack with Lime-A-Way, rinse and dry it, then grease it
+    intervals: [before-use]
+    cite: [f506]
+    supplies: [lime-a-way, cotton-swabs, dielectric-grease]
+  - task: Send the timer to CTS for calibration, testing of the timing oscillator and replacement of the memory battery
+    intervals: [five-to-seven-yearly]
+    cite: [f506]
+    note: The same appendix also asks for the oscillator to be tested every five years, when its accuracy guarantee runs out.
 ---
+<!--
+Maintenance checklist (3 December 2026): F506 Rev. 0698 appendix A (LCD, case, inserts, cables, factory maintenance) was read. Factory return is "every 5 to 7 years" with the oscillator test "every five years" in the same list; the five-to-seven-yearly interval was added for it. No CTS checklist rows applied.
+-->
 
 The System 5 is a swimming timing and scoring console made by
 [Colorado Time Systems](../../../vendors/colorado-time-systems.md) (CTS),
@@ -203,6 +219,16 @@ console as a backup.[^f890] Both consoles were in turn replaced by the
 to a computer over Ethernet.[^gen7launch] The System 5 is discontinued; CTS continues
 to host its manuals, and meet-management vendors continue to list it as a supported
 console.[^f506][^swimtopia][^hytek]
+
+## Care and maintenance
+
+The F506 guide's appendix asks for the I/O panel connectors to be inspected whenever a harness
+is plugged in, and the cable and in-deck connectors to be checked for corrosion before use. A
+corroded jack is soaked with Lime-A-Way, swabbed out, rinsed, dried and greased. The LCD window is
+cleaned with a plastic cleaner and never wiped dry; the case and keyboard inserts take a neutral
+detergent, never solvents. Every five to seven years the timer goes back to the factory, where
+the crystal oscillator is tested and the battery that keeps the memory is replaced.[^f506] The
+System 5 predates CTS's 2024 maintenance checklist, which names the System 6, Gen7 and WTTC.
 
 ## Specifications
 

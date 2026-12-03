@@ -37,6 +37,8 @@ infobox:
     value: Seiko PS-1400 product page
     href: >-
       https://www.seiko-stc.co.jp/products/detail/sts_2278.html
+maintenance:
+  needs: "Seiko's instruction manual for the PS-1400, which is not in Seiko's manual index"
 ---
 
 The PS-1400 is an electronic starting device for competitive swimming made by

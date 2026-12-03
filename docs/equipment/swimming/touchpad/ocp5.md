@@ -4,7 +4,7 @@ description: >-
   The OCP5 is the Omega touchpad made by Swiss Timing, a stainless steel frame carrying
   hooked PVC slats over tape-switch contact strips, sold under that name since at least 1976
   and now built in four sizes.
-updated: 2026-10-07
+updated: 2026-11-25
 tags:
   - Equipment
   - Timing
@@ -29,6 +29,21 @@ infobox:
     value: Named by 1976
   - label: Manual
     value: Touchpad OCP5 User's Manual (2924.510.02, version 3.1, February 2015)
+maintenance:
+  - task: Inspect the pad for damage. Broken slats can have sharp edges
+    intervals: [before-use]
+    cite: [sw]
+  - task: Test the pad with the buzzer. It stays silent unloaded and sounds at 1.5–3.5 kp on the dynamometer, at and below the water line
+    intervals: [before-use]
+    cite: [sw, manual]
+    supplies: [st-buzzer, st-dynamometer]
+  - task: Take the pad out, rinse it with clean water, stand it up to drain and wipe it with a cloth
+    intervals: [after-use]
+    cite: [manual, sw]
+    supplies: [clean-cloth]
+  - task: Store the pad upright with its cable on top. It must not lie flat or in a stack
+    intervals: [after-use]
+    cite: [manual, sw]
 ---
 
 <!--
@@ -270,6 +285,9 @@ come apart.[^manual]
 Repairs are done on site. A contact strip that reads above 50 Ω when closed has oxidised
 electrodes; one that reads around 100 kΩ when open has probably let water in. Either way the
 strip is replaced. Single slats can also be swapped.[^manual]
+
+The Quantum software manual lists these as work for before and after events, and has each pad
+tested and inspected for damage before it is used, because broken slats can be sharp.[^sw]
 
 ## Specifications
 

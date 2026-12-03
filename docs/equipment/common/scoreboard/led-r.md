@@ -28,6 +28,17 @@ infobox:
   - label: Manual
     value: Installation guide (F1079 Rev. 202604); configuration guide (F1078 Rev. 202507)
     href: https://coloradotime.com/support/manuals
+maintenance:
+  - task: Put the timer into its test mode and confirm that every digit on the board lights
+    intervals: [before-use, start-of-season, end-of-season]
+    cite: [checklist]
+  - task: Check the data-cable connectors and wiring for corrosion, broken wires or fraying
+    intervals: [start-of-season, end-of-season]
+    cite: [checklist]
+  - task: Clean the connectors with isopropyl alcohol (90% or stronger) on a cotton swab, then coat them with Strikehold spray
+    intervals: [monthly, start-of-season, end-of-season]
+    cite: [checklist]
+    supplies: [isopropyl-alcohol-90, cotton-swabs, strikehold]
 ---
 
 <!-- Research notes (do not publish):
@@ -77,6 +88,7 @@ infobox:
   the LED line replaced the 4009; what LED-REX costs or involves; the 6-digit boards; and
   the module code charts, which live in figures inside F1078 and on CTS's website rather
   than in any text this wiki holds.
+Maintenance checklist (3 December 2026): the CTS checklist (September 2024) Scoreboard rows were applied (all but the battery row); F1079 says no routine maintenance, F1078 and F218 have none.
 -->
 
 LED-R is the single-line LED numeric scoreboard module made by
@@ -217,6 +229,15 @@ can be said is that the current guide no longer covers it.
 Two smaller changes came with the same revision. The US supply figure moved from 115 VAC
 ±10% to 120 VAC, and a German specifications page was added.[^f218][^f1079]
 
+## Care and maintenance
+
+CTS's 2024 maintenance checklist has a section for scoreboards that differs from F1079's
+statement that the boards need no routine maintenance. It asks for every digit to be checked with
+the timer's test mode before use, the data-cable connectors and wiring inspected at the start and
+end of a season, and the connectors cleaned with alcohol and coated with Strikehold
+monthly.[^checklist] Its battery-charging row applies only to boards with batteries, which these
+are not.
+
 ## Specifications
 
 | | |
@@ -269,3 +290,4 @@ See everything tagged [Scoring](../../../categories.md).
 [^cat]: Colorado Display Systems, Scoreboard Catalog, track scoreboards section (LED-R dimensions, weight and digit colours).
 [^cat11]: Colorado Time Systems, Complete Timing, Scoring, Training and Display Solutions catalogue (2011), LED-REX and 6-digit scoreboards.
 [^manuals]: [Colorado Time Systems, Manuals](https://coloradotime.com/support/manuals) (LED-R configuration guide F1078 and installation guide F1079).
+[^checklist]: [Colorado Time Systems, Maintenance Checklist](https://www.coloradotime.com/hubfs/CTS%20Website%20%20Assets/Datasheets/Maintenance-Checklist.pdf) (September 2024).

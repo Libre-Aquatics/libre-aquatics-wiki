@@ -28,7 +28,30 @@ infobox:
     value: CTS F1034
     href: >-
       https://coloradotime.com/hubfs/CTS%20Website%20%20Assets/Manuals/Swim%20Timing%20Components/Gen7/Gen7SerialTimerUserGuide_F1034.pdf
+maintenance:
+  - task: Look over the back-panel connectors on the timer. Clean them with alcohol on a cotton swab, never with Lime-A-Way
+    intervals: [before-use, start-of-season, end-of-season]
+    cite: [checklist, f1034]
+    supplies: [isopropyl-alcohol, cotton-swabs]
+    note: The guide asks for the inspection every time a harness is plugged in.
+  - task: Clean the back-panel connectors with isopropyl alcohol (90% or stronger) on a cotton swab, as the manual describes, then coat them with Strikehold spray
+    intervals: [monthly, start-of-season, end-of-season]
+    cite: [checklist]
+    supplies: [isopropyl-alcohol-90, cotton-swabs, strikehold]
+  - task: Install any newer firmware and software CTS has released
+    intervals: [monthly, start-of-season, end-of-season]
+    cite: [checklist]
+  - task: Clean the unit, and its keyboard inserts where it has them, following the manual
+    intervals: [start-of-season, end-of-season]
+    cite: [checklist]
+  - task: Check every cable and in-deck connector for corrosion. Clean a corroded jack with rubbing alcohol, rinse and dry it, then grease it
+    intervals: [before-use]
+    cite: [f1034]
+    supplies: [isopropyl-alcohol, cotton-swabs, dielectric-grease]
 ---
+<!--
+Maintenance checklist (3 December 2026): the CTS checklist (September 2024) "Timers and controllers (System 6, Gen7, WTTC)" rows and the user guide's Routine Maintenance appendix (connector, case and cable care, plus touchpad plugs) were read.
+-->
 
 <figure class="wiki-figure">
   <a href="/assets/gen7-serial-timer.webp">
@@ -281,6 +304,17 @@ Both
 Gen7 consoles remain current products, sold by CTS and stocked by independent
 aquatic-equipment dealers.[^dealer]
 
+## Care and maintenance
+
+CTS's 2024 checklist lists the Gen7 with its other timers: the back-panel connectors are
+inspected before use, cleaned with alcohol and coated with Strikehold monthly, and the firmware
+and software are kept current. The case is cleaned at the start and end of a season.[^checklist]
+The user guide asks for the back-panel connectors to be looked at each time a harness is plugged
+in, and warns against steel wool and Lime-A-Way on them. Cable and in-deck connectors are checked
+for corrosion before use and cleaned with rubbing alcohol and silicone grease, the case takes a
+neutral detergent and no solvents, and switching the touchpads off between sessions cuts down
+on corrosion.[^f1034]
+
 ## Specifications
 
 | | |
@@ -335,9 +369,9 @@ enclosure voids the warranty.[^f1034]
 
 ## References
 
-[^f1034]: [Colorado Time Systems, Gen7 Serial Timer User Guide (F1034)](https://coloradotime.com/hubfs/CTS%20Website%20%20Assets/Manuals/Swim%20Timing%20Components/Gen7/Gen7SerialTimerUserGuide_F1034.pdf).
+[^f1034]: [Colorado Time Systems, Gen7 Serial Timer User Guide (F1034)](https://coloradotime.com/hubfs/CTS%20Website%20%20Assets/Manuals/Swim%20Timing%20Components/Gen7/Gen7SerialTimerUserGuide_F1034.pdf) (Rev 202603).
 [^f1049]: [Colorado Time Systems, Gen7 Software Updates (F1049)](https://coloradotime.com/hubfs/CTS%20Website%20%20Assets/Manuals/Swim%20Timing%20Components/Gen7/Gen7_Software_Updates_F1049.pdf), v1.6.0, November 2020.
-[^checklist]: [Colorado Time Systems, Maintenance Checklist](https://www.coloradotime.com/hubfs/CTS%20Website%20%20Assets/Datasheets/Maintenance-Checklist.pdf), timers and controllers.
+[^checklist]: [Colorado Time Systems, Maintenance Checklist, September 2024](https://www.coloradotime.com/hubfs/CTS%20Website%20%20Assets/Datasheets/Maintenance-Checklist.pdf), timers and controllers.
 [^datasheet]: [Colorado Time Systems, Gen7 Serial Swimming datasheet](https://web.archive.org/web/20260409172128/https://coloradotime.com/hubfs/CTS%20Website%20%20Assets/Datasheets/Gen7_Serial_Swimming.pdf), archived; CTS has withdrawn the original.
 [^product]: [Colorado Time Systems, Gen7 Swim Timing (Serial)](https://coloradotime.com/products/gen7-swim-timing-serial).
 [^blog]: [Colorado Time Systems, Serial or Legacy, Which Gen7 Timer is Right for You?](https://coloradotime.com/blog/serial-or-legacy-which-gen7-timer-is-right-for-you).

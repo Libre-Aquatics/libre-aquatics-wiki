@@ -3,6 +3,7 @@ title: Swiss Timing OSB11
 description: >-
   The OSB11 is a Swiss Timing (Omega) swimming starting block with an adjustable inclined
   footrest, approved by FINA in 2008 and built in standard and relay break detection versions.
+updated: 2026-11-25
 tags:
   - Equipment
   - Timing
@@ -29,6 +30,31 @@ infobox:
     value: 2008 (FINA approval)
   - label: Manual
     value: OSB11 Swimming Starting Block User's Manual (3454.504.02)
+maintenance:
+  - task: Check the relay break sensor. The buzzer stays silent unloaded and sounds at 13–18 kg on the dynamometer
+    when: Blocks with relay break detection
+    intervals: [before-use]
+    cite: [quantum, manual]
+    supplies: [st-buzzer, st-dynamometer]
+  - task: Clean the block, relay sensor included, with fresh water and a cloth. Detergents and abrasives are ruled out
+    intervals: [after-use]
+    cite: [quantum]
+    supplies: [clean-cloth]
+  - task: Wash the block inside and out with fresh water, without taking it apart, and dry it with a clean cloth
+    intervals: [weekly]
+    cite: [manual, maint]
+    supplies: [clean-cloth]
+  - task: Take off the top and clean the block thoroughly, then renew the B 431 silicone
+    intervals: [several-times-a-year]
+    cite: [manual, maint]
+    supplies: [stainless-tools, st-silicone-b431]
+    note: How often depends on how dirty the stainless steel gets.
+  - task: Check the cable connections
+    intervals: [six-monthly]
+    cite: [manual]
+  - task: Check that the block is fixed rigidly
+    intervals: [yearly]
+    cite: [manual]
 ---
 
 <!--
@@ -290,6 +316,10 @@ step-by-step instructions, dated December 2025, for gluing a replacement anti-sl
 platform or footrest with a primer and a roller. The sheet does not name a block
 model.[^antislip]
 
+The Quantum software manual asks for more. It has the blocks, relay sensor included, cleaned with
+fresh water and a cloth weekly and after every use, and their sensors calibrated before
+use.[^quantum]
+
 ## Research on starts from the block
 
 This section summarizes independent studies that used the OSB11; the kick start technique itself
@@ -416,3 +446,4 @@ Swiss Timing's October 2015 datasheet gave the weight as 47 kg, matching the man
 [^techtuesday]: [Swimming World, Tech Tuesday: New starting block tested at World Championships](https://www.swimmingworldmagazine.com/news/tech-tuesday-new-starting-block-tested-at-world-championships/) (2023).
 [^sw2009jan]: Swimming World, January 2009, Year in Review: February 2008.
 [^sw2009may]: Swimming World, May 2009, FINA Bureau announces rulings on technology.
+[^quantum]: Swiss Timing, Quantum Swimming Software User's Manual (3480.509.02, version 1.4, October 2019), 8.1.4.

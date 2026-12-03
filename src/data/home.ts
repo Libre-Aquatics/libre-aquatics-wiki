@@ -105,7 +105,7 @@ export const PORTALS: Portal[] = [
   },
   {
     title: 'Tools',
-    blurb: 'Free in-browser tools for opening and checking competition files.',
+    blurb: 'Free in-browser tools for competition files and equipment maintenance checklists.',
     href: 'tools/index.md',
     sections: ['tools/index.md'],
   },

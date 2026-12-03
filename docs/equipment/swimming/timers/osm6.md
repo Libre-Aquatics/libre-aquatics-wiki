@@ -39,6 +39,10 @@ infobox:
     value: Discontinued
   - label: Manual
     value: OSM 6 User's manual (3085-503); data sheet E 0013-0141
+maintenance:
+  - task: Clean the console and dry it fully before storage
+    intervals: [after-use]
+    cite: [manual]
 ---
 
 <!--
@@ -182,6 +186,7 @@ Not found: introduction and withdrawal dates; whether "OSM" expands to Omega Swi
 printed heading pairs them; no source spells it out); what distinguishes the Marc II from the
 first build; the DH-1 part number in Omega's own documents; prices for the console alone; the
 US distributor between Sportyme (last seen 1985) and Kiefer (first seen May 1988).
+Maintenance checklist (3 December 2026): OSM 6 manual section 3.3 Maintenance (OCR, p. 27) was read.
 -->
 
 The OSM 6 is a portable swim timing console made by Omega Electronics, the Swiss sports-timing
@@ -380,6 +385,12 @@ OSM 6.[^ares][^hytek] [Quantum Aquatics](quantum.md) keeps a one-way OSM6 data h
 output for results systems.[^sw] Daktronics' SW-2000 scoreboards have an address setting for
 the OSM6 protocol.[^dak] Swiss Timing's [StartTime II](../starter/starttime-ii.md) start system
 can be set to refuse a start until an ARES or OSM6 has been cleared.[^st2]
+
+## Care and maintenance
+
+Omega's manual asks for the OSM 6 to be kept from heat, damp and direct sun, shaded if needed and
+placed away from the blocks or behind a clear shield against splashes. After a race it is cleaned
+and dried before being stored.[^manual]
 
 ## Specifications
 

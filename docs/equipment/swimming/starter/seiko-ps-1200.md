@@ -32,6 +32,8 @@ infobox:
     value: Seiko swimming products index (2009 archive)
     href: >-
       http://web.archive.org/web/20090418201441if_/http://www.seiko-sts.co.jp/products/sports/cat01/001.html
+maintenance:
+  needs: "Seiko's instruction manual for the PS-1200, which is not in Seiko's manual index"
 ---
 
 The PS-1200 is a discontinued electronic starting device for competitive swimming made

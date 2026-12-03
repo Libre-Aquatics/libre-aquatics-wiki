@@ -26,6 +26,8 @@ infobox:
   - label: Source
     value: Seiko touch plate (full-frame type) product page
     href: 'https://www.seiko-stc.co.jp/products/detail/sts_1313.html'
+maintenance:
+  needs: "Seiko's instruction manual for the full-frame touch plate"
 ---
 
 The full-frame touch plate is a swimming touch panel made by

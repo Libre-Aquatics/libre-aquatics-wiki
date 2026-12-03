@@ -1,6 +1,7 @@
 ---
 title: Colorado Time Systems Standard Touchpad
 description: "The discontinued CTS Standard touchpad: pneumatic operation and sensitivity, gutter and flat-wall models, mounting, care, and comparison with the AquaGrip touchpad."
+updated: 2026-11-25
 tags:
   - Equipment
   - Timing
@@ -29,6 +30,29 @@ infobox:
     value: CTS F147
     href: >-
       https://spanish.coloradotime.com/manuals/touchpad-man.pdf
+maintenance:
+  - task: Look for corrosion on the plug, and clean or replace it if there is any
+    intervals: [before-use, start-of-season, end-of-season]
+    cite: [checklist]
+  - task: 'Test the switch. On CTS''s test meter the bar stays dark until a fingertip press lights all of it'
+    intervals: [before-use, start-of-season]
+    cite: [checklist, f147]
+    supplies: [cts-test-meter]
+  - task: Rinse the connectors with fresh water rather than pool water
+    intervals: [after-use]
+    cite: [checklist]
+  - task: Wipe surplus grease off the plug and, if it is dirty, clean it with isopropyl alcohol on a soft cloth
+    intervals: [after-use]
+    cite: [f147]
+    supplies: [isopropyl-alcohol, soft-cloth]
+  - task: Clean the connectors with isopropyl alcohol (90% or stronger) on a cotton swab, then coat them with Strikehold spray
+    intervals: [monthly, start-of-season, end-of-season]
+    cite: [checklist]
+    supplies: [isopropyl-alcohol-90, cotton-swabs, strikehold]
+    note: The touchpad user guide (F147) does not mention the spray.
+  - task: Take the pads out of the pool and store them at 50–110 °F, out of the sun and foot traffic, with nothing resting on the face
+    intervals: [end-of-season]
+    cite: [f147]
 ---
 
 The Standard touchpad is a swimming touch panel made by
@@ -145,6 +169,11 @@ warns that sunlight can both warp a pad and lift its AquaGrip surface, where the
 revision of the same manual warned only about warping; the peeling risk belongs to the
 AquaGrip treatment, not to the plain non-skid finish.[^f147][^f147old]
 
+CTS's 2024 maintenance checklist has one touchpad timetable for both surfaces, with the peeling
+check limited to AquaGrip pads. For a Standard pad that leaves the plug inspection, the switch
+test, the rinse after use, and an alcohol cleaning finished with Strikehold spray, which is due
+monthly and at both ends of a season.[^checklist]
+
 ## Compared with the AquaGrip touchpad
 
 The two pads are the same panel with different finishes. Body, backbone, sealed
@@ -226,3 +255,4 @@ AquaGrip version of the same size, with the `G` added, wherever one exists.[^dat
 [^arch]: Colorado Time Systems, Architectural Guidelines: A Guide for Designing Competitive Aquatic Facilities (touchpad sizes, thickness, and bracket types).
 [^patent799]: [US Patent 5,702,799, Slip resistant texture for wet skin contact surfaces](https://patents.google.com/patent/US5702799A/en) (assignee Colorado Time Systems; filed 1995, granted 1997).
 [^frules]: [World Aquatics, Facilities Rules 2021–2025](https://resources.fina.org/fina/document/2022/02/08/77c3058d-b549-4543-8524-ad51a857864e/210805-Facilities-Rules_clean.pdf), FR 2.3 Automatic Officiating Equipment for Swimming (touch panels: FR 2.3.4).
+[^checklist]: [Colorado Time Systems, Maintenance Checklist](https://www.coloradotime.com/hubfs/CTS%20Website%20%20Assets/Datasheets/Maintenance-Checklist.pdf) (September 2024).

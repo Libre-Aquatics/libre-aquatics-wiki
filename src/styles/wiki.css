@@ -1096,6 +1096,176 @@ html { scroll-behavior: smooth; }
 .sdif-exports li { margin: 0.4em 0; }
 .sdif-pager button, .sdif-exports button { font: inherit; }
 
+/* ---- Maintenance checklists ------------------------------------------------ */
+/* The bar in a Care and maintenance section (rehype-maintenance.mjs) and the tool page
+   (MaintenanceTool.tsx). Controls carry a visible border at 3:1 or better. */
+.maint-bar :is(button, a, select):focus-visible,
+.maint :is(button, input, select, summary, .maint-catalogue):focus-visible { outline: 2px solid var(--wiki-fg); outline-offset: 2px; }
+
+.maint-bar:not([hidden]) {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4em 0.7em;
+  align-items: center;
+  margin: 1em 0;
+  padding: 0.5em 0.8em;
+  border: 1px solid var(--wiki-border);
+  background: var(--wiki-panel);
+  font-size: 0.9em;
+}
+.maint-bar select {
+  padding: 0.25em 0.4em;
+  border: 1px solid var(--wiki-muted);
+  border-radius: 4px;
+  background: var(--wiki-bg);
+  color: var(--wiki-fg);
+  font: inherit;
+}
+.wiki-article a.maint-bar__tool:is(:link, :visited) { margin-left: auto; color: var(--wiki-fg); text-decoration: none; }
+/* On and off differ by knob position and fill, not by colour alone. */
+.maint-switch {
+  display: inline-flex;
+  gap: 0.5em;
+  align-items: center;
+  padding: 0.25em 0.2em;
+  border: 0;
+  background: none;
+  color: var(--wiki-fg);
+  font: inherit;
+  cursor: pointer;
+}
+.maint-switch__track {
+  position: relative;
+  box-sizing: border-box;
+  flex: none;
+  width: 2.3em;
+  height: 1.3em;
+  border: 1px solid var(--wiki-muted);
+  border-radius: 1em;
+  background: var(--wiki-bg);
+}
+.maint-switch__track::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 0.2em;
+  width: 0.8em;
+  height: 0.8em;
+  border-radius: 50%;
+  background: var(--wiki-muted);
+  transform: translateY(-50%);
+  transition: left 0.15s;
+}
+.maint-switch[aria-checked="true"] .maint-switch__track { border-color: var(--wiki-accent); background: var(--wiki-accent); }
+.maint-switch[aria-checked="true"] .maint-switch__track::after { left: calc(100% - 1em); background: var(--wiki-bg); }
+/* Shown only when something failed. */
+.maint-error { flex-basis: 100%; margin: 0.5em 0 0; padding-left: 0.6em; border-left: 6px solid #d33; color: var(--wiki-fg); }
+.maint-error:empty { position: absolute; margin: 0; padding: 0; border: 0; }
+
+.maint { margin: 1em 0 1.5em; }
+/* The tool's parts are ordinary section headings (rule and all), set further apart
+   because what is between them is controls rather than text. */
+.wiki-article .maint-step { margin: 1.9em 0 0.8em; }
+.wiki-article .maint-step:first-child { margin-top: 1.2em; }
+.maint-row { display: flex; flex-wrap: wrap; gap: 0.4em; align-items: center; }
+.maint-filters { gap: 0.6em 1em; align-items: flex-end; }
+.maint-field { display: flex; flex-direction: column; gap: 0.2em; font-size: 0.9em; }
+.maint-field--grow { flex: 1 1 14em; }
+.maint :is(input[type="search"], input[type="text"], input[type="date"], select) {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 100%;
+  /* One height, so a text box and the menus beside it line up. */
+  height: 2.3em;
+  padding: 0 0.5em;
+  border: 1px solid var(--wiki-muted);
+  border-radius: 3px;
+  background: var(--wiki-bg);
+  color: var(--wiki-fg);
+  font: inherit;
+}
+.maint-button {
+  padding: 0.25em 0.8em;
+  border: 1px solid var(--wiki-muted);
+  border-radius: 4px;
+  background: var(--wiki-panel);
+  color: var(--wiki-fg);
+  font: inherit;
+  cursor: pointer;
+}
+.maint-button:hover { background: var(--wiki-titlebar); }
+/* A slow download (the first PDF, usually) gets a moving bar along the button's lower
+   edge, but only after two seconds and without changing the button's size, so a quick
+   one shows nothing. */
+.maint-button[aria-busy="true"] { position: relative; overflow: hidden; }
+.maint-button[aria-busy="true"]::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  height: 3px;
+  background: var(--wiki-accent);
+  animation: maint-appear 1ms linear 2s backwards, maint-slide 1.2s linear infinite;
+}
+@keyframes maint-appear { from { visibility: hidden; } to { visibility: hidden; } }
+@keyframes maint-slide { from { transform: translateX(-100%); } to { transform: translateX(100%); } }
+.maint-muted { color: var(--wiki-muted); font-size: 0.9em; }
+.maint-count { margin: 0.9em 0 0.5em; color: var(--wiki-muted); font-size: 0.9em; }
+.maint-empty { margin: 0.4em 0; color: var(--wiki-muted); }
+/* A fixed ceiling, so the rest of the tool stays put however many products there are. */
+.maint-catalogue { max-height: min(26rem, 60vh); overflow-y: auto; padding: 0 0.8em; border: 1px solid var(--wiki-border); }
+.maint-group + .maint-group { border-top: 1px solid var(--wiki-divider); }
+.maint-group > summary { padding: 0.45em 0; font-weight: 600; cursor: pointer; }
+.maint-group > summary .maint-muted { font-weight: 400; }
+.wiki-article .maint-options {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr));
+  gap: 0.15em 1.2em;
+  margin: 0 0 0.6em;
+  padding: 0;
+  list-style: none;
+}
+.wiki-article .maint-options > li { margin: 0; }
+.maint-pick { display: flex; gap: 0.5em; align-items: baseline; padding: 0.2em 0; cursor: pointer; }
+.wiki-article .maint-chips { display: flex; flex-wrap: wrap; gap: 0.5em; margin: 0 0 1em; padding: 0; list-style: none; }
+.wiki-article .maint-chips > li {
+  display: inline-flex;
+  gap: 0.4em;
+  align-items: center;
+  margin: 0;
+  padding: 0.1em 0.2em 0.1em 0.6em;
+  border: 1px solid var(--wiki-border);
+  border-radius: 3px;
+  background: var(--wiki-panel);
+  font-size: 0.9em;
+}
+.maint-chips button { min-width: 1.6rem; min-height: 1.6rem; padding: 0; border: 0; background: none; color: var(--wiki-fg); font: inherit; cursor: pointer; }
+.maint-chips button:hover { background: var(--wiki-titlebar); }
+.wiki-article .maint-files { margin: 1.2em 0 0; padding: 0; border-top: 1px solid var(--wiki-divider); list-style: none; }
+.wiki-article .maint-files > li {
+  display: flex;
+  gap: 1em;
+  align-items: center;
+  justify-content: space-between;
+  margin: 0;
+  padding: 0.55em 0.6em;
+  border-bottom: 1px solid var(--wiki-divider);
+}
+.maint-files > li:hover { background: var(--wiki-panel); }
+.maint-files .maint-muted { margin-left: 0.5em; }
+.maint-more { margin: 1.1em 0 0; }
+.maint-copy { min-width: 7em; }
+.maint .maint-files input[type="date"] { flex: none; width: auto; }
+.maint-button:disabled { color: var(--wiki-muted); cursor: default; }
+.maint-button:disabled:hover { background: var(--wiki-panel); }
+.maint-link { margin-top: 0.5em; }
+.maint-offer { margin: 0 0 1em; padding: 0.6em 0.8em; border: 1px solid var(--wiki-border); background: var(--wiki-titlebar); }
+.maint-offer p { margin: 0 0 0.5em; }
+@media (max-width: 640px) {
+  .wiki-article a.maint-bar__tool:is(:link, :visited) { margin-left: 0; }
+}
+
 /* ---- Lightbox -------------------------------------------------------------- */
 /* Enlarges a figure in place. The figure's link still works without JS, so this
    styles an enhancement rather than the only way to see the full-size file. */
@@ -1570,7 +1740,7 @@ button.theme-toggle:focus-visible,
 @media print {
   .topbar, .rail-left, .nav-drawer, .rail-right, .wiki-footer,
   .wiki-pagenav, .back-top, .page-actions, .search, .theme-toggle,
-  .mp-search, .mp-tags { display: none !important; }
+  .mp-search, .mp-tags, .maint, .maint-bar { display: none !important; }
   .mp-columns, .mp-portals { display: block; }
   .mp-box { break-inside: avoid; margin-bottom: 1em; }
   .layout { display: block; padding: 0; }

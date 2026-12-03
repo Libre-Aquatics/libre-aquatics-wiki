@@ -3,7 +3,7 @@ title: ALGE TP touchpads
 description: >-
   The TP touchpads are ALGE-Timing stainless-steel swimming touchpads with PVC slats over four tape
   switches, in a water-flow design since about 2017 and earlier with a closed back.
-updated: 2026-11-24
+updated: 2026-11-25
 tags:
   - Equipment
   - Timing
@@ -28,6 +28,12 @@ infobox:
     value: 'Current'
   - label: Manual
     value: '[Swimming Timing System manual (E24-08-29)](https://alge-timing.com/downloads/userGuides/Swimming-BE.pdf)'
+maintenance:
+  - task: Clean the pad by hand with tap water and dry it with a cotton cloth
+    intervals: [weekly]
+    cite: [manual]
+    supplies: [clean-cloth]
+    note: The manual gives a week as the starting point, adjusted so that salts never dry on the surface.
 ---
 
 <!--

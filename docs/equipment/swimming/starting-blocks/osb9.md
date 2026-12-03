@@ -25,6 +25,7 @@ infobox:
     value: Discontinued (by 2015)
   - label: Succeeded by
     value: '[OSB14](equipment/swimming/starting-blocks/osb14.md)'
+maintenance: none
 ---
 
 <!--
@@ -84,6 +85,7 @@ or positive gap between two swimmers; links a datasheet OSB9_10.pdf that the Way
 did not capture. The same site's baseId=28 page is an athletics block (3346.703), not swimming.
 Still open: introduction date; the RBD/relay function and its parts; the Sirocco and OSB8 names;
 the meaning of the 403/495 mm heights.
+Maintenance checklist (3 December 2026): the OSB drilling sheet and the OSB maintenance procedure 3454.517 were read; the procedure names the OSB14, not the OSB9, so it was not applied. So maintenance: none.
 -->
 
 The OSB9 is a discontinued swimming starting block made by

@@ -4,7 +4,7 @@ description: >-
   Daktronics deck plates are the permanent in-deck connection plates of an OmniSport 2000
   swimming installation: a lane plate at each lane, start location plates for the horn start,
   and a pair of bulkhead plates, all wired back to a wall plate.
-updated: 2026-10-16
+updated: 2026-11-25
 tags:
   - Equipment
   - Timing
@@ -27,6 +27,17 @@ infobox:
     href: equipment/swimming/starter/hs-200.md
   - label: Manual
     value: '[OmniSport 2000 Timing Console Operation Manual (ED-13312)](https://www.daktronics.com/web-documents/customer-service-manuals/ed13312.pdf)'
+maintenance:
+  - task: Brush out the jacks and fill them with fresh silicone lubricant
+    intervals: [after-use]
+    cite: [kbclean]
+    supplies: [daktronics-brush, daktronics-silicone]
+  - task: Inspect the plate, its connectors and its cable for damage and corrosion
+    intervals: [six-monthly]
+    cite: [maint]
+  - task: 'Plug a pushbutton into each jack in turn with the console''s test mode running. TP, B1, B2 or B3 should show'
+    intervals: [six-monthly]
+    cite: [maint]
 ---
 
 <!--
@@ -182,6 +193,10 @@ its cable to be inspected for damage and corrosion, and for corroded jacks to be
 brass brush and protected with silicone grease.[^maint] Its brushes are `TH-1024` and `TH-1025`
 and its grease `LU-1002`.[^maint]
 
+Daktronics' support page asks for more. After every event the jacks are brushed out and filled with
+fresh silicone lubricant.[^kbclean] The six-monthly checklist also has each jack tried with
+a pushbutton while the console is in its test mode.[^maint]
+
 ## Specifications
 
 | | |
@@ -223,3 +238,4 @@ This section lists the parts named with the plates.
 [^kbcheck]: [Daktronics, How to perform an Aquatics Systems Check (KB DD3536111)](https://www.daktronics.com/en-us/support/kb/DD3536111).
 [^maint]: Daktronics, Aquatics Maintenance Checklist (DD3691471, July 2017), in-deck equipment.
 [^brochure]: Daktronics, Aquatics Solutions brochure (DD1565872, Rev 07, June 2018), p. 7, deck harness systems. Print document, not hosted online.
+[^kbclean]: [Daktronics, How do I maintain or clean a pool's OmniSport 2000 and timing system? (KB DD2425415)](https://www.daktronics.com/en-us/support/kb/DD2425415).

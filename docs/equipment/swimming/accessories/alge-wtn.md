@@ -31,6 +31,14 @@ infobox:
     value: 'Current'
   - label: Manual
     value: '[WTN manual](https://alge-timing.com/downloads/userGuides/WTN-BE.pdf)'
+maintenance:
+  - task: Check that every WTN device in the system shows a good connection quality, at least two bars
+    intervals: [before-use]
+    cite: [manual]
+  - task: Take the batteries out of the WTN device
+    when: Devices that will sit unused for several weeks
+    intervals: [end-of-season]
+    cite: [manual]
 ---
 
 <!--
@@ -152,6 +160,7 @@ Web (read 2026-11-23):
 Not established: launch date (the firmware history begins in March 2013 but already speaks of
 new hardware, so WTN is older); what "WTN2" is; whether a Timy2W was a product or a drawing
 label; FCC identifier; the USB-WTN's own part number beyond its name.
+Maintenance checklist (3 December 2026): WTN manual E26-02-18 battery and radio connection sections were read.
 -->
 
 WTN, the Wireless Timing Network, is the radio system that [ALGE-Timing](../../../vendors/alge-timing.md)
@@ -280,6 +289,12 @@ not published a launch date.[^changelog] The log records the first `WTN-PB` firm
 2014. It adds BANG2 support in 2019 and support for a "WTN2 system" in March 2022, which ALGE's
 pages do not otherwise describe.[^changelog] The WTN, WTN-PB and WTN-DB manuals carry a European
 declaration of conformity dated 12 November 2016.[^manual][^pbmanual][^dbmanual]
+
+## Care and maintenance
+
+ALGE asks for the connection quality of every device to be checked before the network is used,
+since a stable network needs at least two bars on each. Devices that will go unused for several
+weeks have their batteries removed so that they cannot leak.[^manual]
 
 ## Specifications
 

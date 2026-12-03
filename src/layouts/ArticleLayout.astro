@@ -15,6 +15,8 @@ import Lightbox from '../components/Lightbox.astro';
 import AudioPlayers from '../components/AudioPlayers.astro';
 import DiagramLayers from '../components/DiagramLayers.astro';
 import SdifReaderMount from '../components/SdifReaderMount.astro';
+import MaintenancePanel from '../components/MaintenancePanel.astro';
+import MaintenanceToolMount from '../components/MaintenanceToolMount.astro';
 
 interface Heading {
   depth: number;
@@ -175,4 +177,10 @@ const tocHeadings = headings.filter((h) => h.depth === 2 || h.depth === 3);
 
   {/* SDIF file reader, loaded only on pages that place a data-sdif-reader mount. */}
   <SdifReaderMount />
+
+  {/* Behavior of the checklist bar in a Care and maintenance section. */}
+  <MaintenancePanel />
+
+  {/* Maintenance checklist tool, loaded only where a data-maintenance-tool mount is placed. */}
+  <MaintenanceToolMount />
 </BaseLayout>

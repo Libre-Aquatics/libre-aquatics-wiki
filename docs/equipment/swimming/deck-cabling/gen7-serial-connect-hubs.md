@@ -5,7 +5,7 @@ description: >-
   The Gen7 serial connect hubs are Colorado Time Systems' keyed, colour-coded titanium
   connection nodes for the timer, starter, scoreboard and bulkheads on a Gen7 Serial
   installation, set into the deck or built into a Gen7 wall plate.
-updated: 2026-10-16
+updated: 2026-11-25
 tags:
   - Equipment
   - Timing
@@ -31,6 +31,11 @@ infobox:
     value: US 10,137,353
   - label: Source
     value: '[CTS, Gen7 Swim Timing Serial Connect Hubs](https://coloradotime.com/products/gen7-swim-timing-serial-connect-hubs)'
+maintenance:
+  - task: Inspect the connectors for corrosion
+    intervals: [before-use]
+    cite: [f1034]
+    note: 'This is the Gen7 Serial Timer guide''s check for all in-deck connectors. The hub documents describe the hubs as needing almost no upkeep.'
 ---
 
 <!--
@@ -280,6 +285,9 @@ power-washed.[^g7ds][^product] CTS describes the hubs as needing almost no maint
 The Gen7 Serial Timer manual disagrees in part. Its general cleaning steps for cable and in-deck
 connectors call for rubbing alcohol and silicone grease, without saying whether the hubs are
 excluded.[^f1034] This article follows the hub documents as the more specific source.
+
+The timer guide also has every cable and in-deck connector inspected for corrosion before
+use.[^f1034]
 
 ## Specifications
 

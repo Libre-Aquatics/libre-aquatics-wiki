@@ -27,6 +27,10 @@ infobox:
     value: 'No longer listed as a product by 2026; spare parts still listed'
   - label: Manual
     value: '[GAZ5 manual (E120911)](https://alge-timing.com/downloads/userGuides/GAZ5-BE.pdf)'
+maintenance:
+  - task: Look over every connection and plug, and have an authorised electrician replace any damaged lead
+    intervals: [before-use]
+    cite: [manual]
 ---
 
 <!--
@@ -105,6 +109,7 @@ Sources:
   - ALGE-Timing, GAZ5 Spareparts (https://web.archive.org/web/20191212233434/https://alge-timing.com/AlgeTiming_V2/en/spare-parts/gaz5-spareparts.html)
   - ALGE-Timing, GAZ5 spare parts (https://alge-timing.com/en/product/2513/gaz5-spare-parts)
   - ALGE-Timing, Display boards (https://alge-timing.com/en/categories/display-boards)
+Maintenance checklist (3 December 2026): the manual's safety and cleaning sections were read; the before-use check of connections and plugs is the only care step with a stated time.
 -->
 
 The GAZ5 is a numeric display board made by [ALGE-Timing](../../../vendors/alge-timing.md) of
@@ -246,6 +251,14 @@ dimension table, the leaflet and the 2017 catalogue give 60, 20 and 11 hours for
 measured as a running clock at 20 °C.[^manual][^leaflet][^cat2017] The manual adds that cold cuts
 the runtime by about 20 % at −20 °C.[^manual] The leaflet calls the cells NiCad in one line, although
 it and every other source describe the `PP5` as NiMH.[^leaflet][^manual]
+
+## Care and maintenance
+
+ALGE's manual asks for all connections and plugs to be checked before the board is used, with
+damaged leads replaced straight away by an authorised electrician. The case is cleaned only with a
+soft dry cloth: no detergent, no wet cloth, no hose and no immersion.[^manual]
+The PP5 battery pack is recharged when the display shows "End"; the manual gives no fixed
+interval for it.[^manual]
 
 ## Specifications
 

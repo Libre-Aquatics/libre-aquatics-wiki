@@ -34,6 +34,7 @@ infobox:
     value: Discontinued; still listed by dealers in 2026
   - label: Manual
     value: '[Sky-Fi Wireless Adapter (WA-1) User Instructions (F929 Rev. 201401)](https://coloradotime.com/hubfs/CTS%20Website%20%20Assets/Manuals/Misc/Wireless%20Adapters/WA-1_F929.pdf)'
+maintenance: none
 ---
 
 <!--
@@ -119,6 +120,7 @@ a timing console as the source while F929 adds a laptop and the UPC-C.
 Still open: first year of sale (before 2008?); CTS list price; range (never stated by CTS); power
 supply rating; the radio module; whether the console channel override reaches the receiving
 unit over the air; when the CTS page was marked discontinued.
+Maintenance checklist (3 December 2026): the WA-1 user instructions and transmitter sheet were read; no care text. So maintenance: none.
 -->
 
 The Sky-Fi WA-1 is a 900 MHz wireless scoreboard adapter made by

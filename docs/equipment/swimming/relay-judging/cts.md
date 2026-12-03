@@ -1,7 +1,7 @@
 ---
 title: Colorado Time Systems RJP
 description: "Colorado Time Systems RJP relay judging platform: product generations, RJPLD sizes and weights, speedlights, mounting and connection, Train Right, and specs."
-updated: 2026-10-01
+updated: 2026-11-25
 tags:
   - Equipment
   - Timing
@@ -35,6 +35,30 @@ infobox:
   - label: Source
     value: CTS relay judging platforms
     href: 'https://coloradotime.com/products/relay-judging-platforms-for-competition'
+maintenance:
+  - task: Look for corrosion on the prongs and sockets, and clean or replace any connector that shows it
+    intervals: [before-use, start-of-season, end-of-season]
+    cite: [checklist]
+  - task: Inspect the grip surface for wear and damage
+    intervals: [before-use, after-use, start-of-season, end-of-season]
+    cite: [checklist]
+  - task: Test the platform for correct operation
+    intervals: [before-use, end-of-season]
+    cite: [checklist]
+  - task: See that each banana jack holds enough dielectric grease for a little to squeeze out as a plug goes in
+    intervals: [before-use]
+    cite: [f968]
+    supplies: [dielectric-grease]
+    note: The 2024 checklist does not mention grease for relay platforms. It uses Strikehold spray.
+  - task: Clean the banana jacks with isopropyl alcohol on a pipe cleaner, rinse them with fresh water and grease them again
+    intervals: [after-use]
+    cite: [f968]
+    supplies: [isopropyl-alcohol, cotton-pipe-cleaners, dielectric-grease]
+    note: The 2024 checklist makes the alcohol cleaning monthly and uses Strikehold spray instead of grease.
+  - task: Clean the connectors with isopropyl alcohol (90% or stronger) on a cotton pipe cleaner, then coat them with Strikehold spray
+    intervals: [monthly, start-of-season, end-of-season]
+    cite: [checklist]
+    supplies: [isopropyl-alcohol-90, cotton-pipe-cleaners, strikehold]
 ---
 
 The Colorado Time Systems RJP (relay judging platform) is a family of starting-block
@@ -184,6 +208,10 @@ CTS's connector maintenance routine applies: dielectric grease in each banana ja
 before use, cleaning with isopropyl alcohol after use, and a diluted calcium-lime-rust
 cleaner only as a last resort, never on Speedlight connectors.[^f968]
 
+CTS's 2024 maintenance checklist differs. It cleans the connectors monthly and at both ends of a
+season, and protects them with Strikehold spray rather than grease. It also has the grip surface
+inspected before and after each use.[^checklist]
+
 ## Specifications
 
 | | |
@@ -244,3 +272,4 @@ cleaner only as a last resort, never on Speedlight connectors.[^f968]
 [^wa-fr]: [World Aquatics, Facilities Rules 2021–2025](https://resources.fina.org/fina/document/2022/02/08/77c3058d-b549-4543-8524-ad51a857864e/210805-Facilities-Rules_clean.pdf), FR 2.3.6.3 (the manufacturer consulted for the relay take-off differential).
 [^usaswim]: [USA Swimming, 2025 Rules and Regulations](https://websitedevsa.blob.core.windows.net/sitefinity/docs/default-source/governance/governance-lsc-website/rules_policies/rulebooks/2025-mini-rulebook.pdf), 105.3 (visual starting signals for deaf and hard-of-hearing swimmers).
 [^brice]: [Google Patents, USD464699S1: Swimmer's starting block](https://patents.google.com/patent/USD464699S1/en) (design patent; Keith M. Brice; filed 2000, granted 2002; assigned to PlayCore Wisconsin).
+[^checklist]: [Colorado Time Systems, Maintenance Checklist](https://www.coloradotime.com/hubfs/CTS%20Website%20%20Assets/Datasheets/Maintenance-Checklist.pdf) (September 2024).

@@ -3,6 +3,7 @@ title: Swiss Timing OSB14
 description: >-
   The OSB14 is a Swiss Timing (Omega) swimming starting block with an adjustable inclined footrest
   and a small base, sold in a standard build and one with relay break detection.
+updated: 2026-11-25
 tags:
   - Equipment
   - Timing
@@ -29,6 +30,31 @@ infobox:
     value: '2014'
   - label: Manual
     value: OSB14 Swimming Starting Block User's Manual (3454.519.02)
+maintenance:
+  - task: Check the relay break sensor. The buzzer stays silent unloaded and sounds at 13–18 kg on the dynamometer
+    when: Blocks with relay break detection
+    intervals: [before-use]
+    cite: [quantum, manual]
+    supplies: [st-buzzer, st-dynamometer]
+  - task: Clean the block, relay sensor included, with fresh water and a cloth. Detergents and abrasives are ruled out
+    intervals: [after-use]
+    cite: [quantum]
+    supplies: [clean-cloth]
+  - task: Wash the block inside and out with fresh water, without taking it apart, and dry it with a clean cloth
+    intervals: [weekly]
+    cite: [manual, maint]
+    supplies: [clean-cloth]
+  - task: Take off the top and clean the block thoroughly, then renew the B 431 silicone
+    intervals: [several-times-a-year]
+    cite: [manual, maint]
+    supplies: [stainless-tools, st-silicone-b431]
+    note: How often depends on how dirty the stainless steel gets.
+  - task: Check the cable connections
+    intervals: [six-monthly]
+    cite: [manual]
+  - task: Check that the block is fixed rigidly
+    intervals: [yearly]
+    cite: [manual]
 ---
 
 <!--
@@ -249,6 +275,10 @@ OSB14 manual is the only one whose copy names the right block.[^manual][^osb11m]
 the footrest off, it is set to position 3, the platform is turned to reach the side screws, and
 the four screws are undone.[^manual]
 
+The Quantum software manual asks for more. It has the blocks, relay sensor included, cleaned with
+fresh water and a cloth weekly and after every use, and their sensors calibrated before
+use.[^quantum]
+
 ## Specifications
 
 This section lists the figures given by Swiss Timing; where the manual and the datasheet differ,
@@ -330,3 +360,4 @@ datasheet.[^hts][^ast]
 [^ast]: [Australasia Sports Timing, OSB14 Swimming Starting Blocks](https://www.sportstiming.com.au/shop/Aquatic+Sports/Swimming/OSB14+Swimming+Starting+Blocks%3Fsku=01424.html).
 [^varioplay]: [Varioplay, Starting blocks and accessories](https://varioplay.nl/en/products/starting-blocks-and-accessoires/).
 [^swimprod]: [Swim Systems Scandinavia, Omega starting blocks and platform](https://swimsystems.se/en/products/starting-blocks-and-accessories/omega-starting-blocks-and-platform/).
+[^quantum]: Swiss Timing, Quantum Swimming Software User's Manual (3480.509.02, version 1.4, October 2019), 8.1.4.

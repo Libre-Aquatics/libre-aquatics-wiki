@@ -31,7 +31,21 @@ infobox:
   - label: Manual
     value: Dolphin Starter Quick Reference (F923)
     href: 'https://coloradotime.com/hubfs/CTS%20Website%20%20Assets/Manuals/Swim%20Timing%20Components/Dolphin/DolphinStarterquickref-F923.pdf'
+maintenance:
+  - task: Open the Signals screen and confirm the signal strength and battery level of the starter and every watch
+    intervals: [before-use]
+    cite: [f912]
+  - task: Replace any battery that is below 50%
+    intervals: [before-use]
+    cite: [f912]
+    supplies: [9v-batteries]
+  - task: Keep the system off the pool deck between sessions, to limit corrosion
+    intervals: [after-use]
+    cite: [f911]
 ---
+<!--
+Maintenance checklist (3 December 2026): F912 Confirm Set Up and Signals screen, and F911 (Rev 201905 and 0707) battery note, were read.
+-->
 
 The Dolphin Starter Unit is a handheld wireless start trigger made by
 [Colorado Time Systems](../../../vendors/colorado-time-systems.md) (CTS) for its
@@ -164,6 +178,12 @@ The kits have carried these names since the 2007 setup sheet, which introduced
 start-system cable `015-571` in its system diagram; the current shop sells the
 heavy-duty starter cable as `R-015-595`, and the 2022 flyer lists the kits
 generically as `K-DSS-x`.[^f911r0707][^flyer22][^hdcable]
+
+## Care and maintenance
+
+Before a meet the Signals screen is used to check the signal and battery of the starter and each
+watch, and CTS recommends replacing any 9 V battery below 50% before the meet starts.[^f912]
+Between sessions the system is kept off the pool deck to limit corrosion.[^f911]
 
 ## Specifications
 
