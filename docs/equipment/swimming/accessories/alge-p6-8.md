@@ -38,7 +38,9 @@ thermal paper. Product page: -20 to 50 C, paper-feed button, 12 V plug for a sep
 paper, PS12A supply. Weight and size disagree between the two, as in the infobox.
 
 Predecessor: the 2013 catalogue shows the Printer P5 in the same job, and the SwimTime log names
-P5 up to 2023. The manual's system diagrams label a P5-8, which appears nowhere in the text.
+P5 up to 2023. The manual's system diagrams label a P5-8, which appears nowhere in the text. The P5
+manual E181221 (sources/vendors/alge-timing/printers/) settles it: the P5-8 is the P5 version with
+the plug for the Comet, TdC and TM-SWIM.
 Older still: Printer P4 on the Timer S4.
 
 Sources:

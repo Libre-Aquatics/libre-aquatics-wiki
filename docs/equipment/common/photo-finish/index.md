@@ -22,4 +22,4 @@ records it many times a second against a timing clock, so that the order and tim
 can be read from the images.
 
 See the [Scan'O'Vision](scan-o-vision.md) article for Swiss Timing's system, and the
-[OPTIc3](alge-optic3.md) and [IDCam](alge-idcam.md) articles for ALGE-Timing's.
+[OPTIc3](alge-optic3.md), [OPTIc](alge-optic.md) and [IDCam](alge-idcam.md) articles for ALGE-Timing's.

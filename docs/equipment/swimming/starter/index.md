@@ -358,6 +358,7 @@ smaller units on the start cable. Its semi-automatic systems use a speaker start
 | [SU start unit](alge-su.md) | `SU` | Start unit of the SWIM 2000 | 2002 brochure |
 | [Start Acoustic SA1](alge-sa1.md) | `SA1` | Start unit and horn driver of the Timer S4 system | 1997 guide |
 | [E-START](alge-e-start.md) | `E-START`, `E-START W` | Electronic starting device with strobe | Current |
+| [Start Judge](alge-start-judge.md) | `SJ`, `SJ2` | False-start detection unit for sprint races | SJ2 current |
 | [STB1 Startbeep](alge-stb1.md) | `STB1` | Portable start horn with countdowns | Current |
 | [ASC3 start clock](alge-asc3.md) | `ASC3` | LED start clock for interval starts | Current |
 
