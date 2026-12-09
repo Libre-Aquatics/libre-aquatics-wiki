@@ -58,7 +58,10 @@ scoreboards, pace clocks or more than one discipline are under
 | [BANG-HS](alge-bang-hs.md) | ALGE-Timing | Wireless microphone headset for a [BANG](../external-speaker/alge-bang.md) speaker |
 | [Q34](alge-q34.md) | ALGE-Timing | Headset for the Timer S4 and [SA1](../starter/alge-sa1.md) |
 | [K158](alge-k158.md) | ALGE-Timing | Telephone headset named in the English Timer S3 manual |
-| [SV4](alge-sv4.md) | ALGE-Timing | Speech amplifier between a starter's headset and the timing operator |
+| [SV4](alge-sv4.md) | ALGE-Timing | Belt-worn speech amplifier that links the starter's headset to the timing desk over the start line |
+| [SV5-BT](alge-sv5-bt.md) | ALGE-Timing | Rechargeable speech amplifier for Bluetooth and USB-C headsets |
+| [SV3](alge-sv3.md) | ALGE-Timing | Earlier speech amplifier shown with the Timer S4 |
+| [HS2-2, HS2-1](alge-hs2.md) | ALGE-Timing | Headsets for the SV4 between the Q34 and the HS4 |
 
 ### Start microphones and lights
 
@@ -66,7 +69,9 @@ scoreboards, pace clocks or more than one discipline are under
 |---|---|---|
 | [SM9](alge-sm9.md) | ALGE-Timing | Start microphone that straps to a blank pistol |
 | [SM8](alge-sm8.md) | ALGE-Timing | Start microphone used with the SU3 or an SV4/SM speech amplifier |
+| [SM7](alge-sm7.md) | ALGE-Timing | Start microphone named in the 1998 SV4 manual |
 | [SM6](alge-sm6.md) | ALGE-Timing | Earlier start microphone, shown with the Timer S4 |
+| [OCD1](alge-ocd1.md) | ALGE-Timing | Device named as a 5 V supply for the SM8 start microphone |
 | [IU](alge-iu.md) | ALGE-Timing | Impulse converter that turns a gunshot into a timing impulse |
 | [FLASH XL](alge-flash-xl.md) | ALGE-Timing | LED flash that gives a visual start signal |
 

@@ -39,7 +39,8 @@ Interpretation: SV3 is a speech amplifier (the S4 manual elsewhere says the SV3 
 a single pair of wires), SM6 the microphone; the arrangement matches the later SV4/SM plus SM8 pair,
 where the polarity LED is on the amplifier. Whether the LED is on the SM6 itself or the manual means
 the SV3 is not clear. Succession SM6 -> SM8 is inferred from model numbers and the identical
-arrangement; ALGE does not state it. No SM7 found.
+arrangement; ALGE does not state it. No SM7 found at first; the 1998 SV4 manual (see alge-sm7.md)
+later turned one up.
 
 Not established: anything about the SM6 itself (size, connector, supply), dates beyond the 2006
 manual version (the Timer S4 dates to the 1990s), and whether it was used with ALGE swimming

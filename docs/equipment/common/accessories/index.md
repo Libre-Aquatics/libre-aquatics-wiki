@@ -47,6 +47,7 @@ Adapters and receivers that carry data to a board are under
 | [Cable 010](alge-cable-010.md) | ALGE-Timing | Data cable from a Timer S4 to a GAZc display board |
 | [Cable 033](alge-cable-033.md) | ALGE-Timing | Power and data cables between GAZ4 display boards |
 | [Cable 005-02](alge-cable-005.md) | ALGE-Timing | Runs or charges a TdC 8000 or Timer S4 from a 12 V battery |
+| [Cable 000](alge-cable-000.md) | ALGE-Timing | Two-core banana-plug cable for start and speech lines |
 | [Cable 001-10](alge-cable-001.md) | ALGE-Timing | Photocell stop cable for a TdC 4000 |
 | [Cable 002](alge-cable-002.md) | ALGE-Timing | Photocell and start-pistol start cables for a TdC 4000 |
 | [Cable 003-10](alge-cable-003.md) | ALGE-Timing | Photocell cable for an intermediate time or a second parallel course |
