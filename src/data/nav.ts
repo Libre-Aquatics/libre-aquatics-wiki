@@ -616,6 +616,7 @@ export const nav: NavNode[] = [
                   {
                     title: 'ALGE-Timing',
                     children: [
+                      { title: 'PS12 Charger', page: 'equipment/swimming/accessories/alge-ps12.md' },
                       { title: 'PS12A Power Supply', page: 'equipment/swimming/accessories/alge-ps12a.md' },
                       { title: 'NLG4 Charging Set', page: 'equipment/swimming/accessories/alge-nlg4.md' },
                       { title: 'NLG8 Charger', page: 'equipment/swimming/accessories/alge-nlg8.md' },
@@ -1220,7 +1221,10 @@ export const nav: NavNode[] = [
                       { title: 'Cable 001-10', page: 'equipment/common/accessories/alge-cable-001.md' },
                       { title: 'Cable 002', page: 'equipment/common/accessories/alge-cable-002.md' },
                       { title: 'Cable 003-10', page: 'equipment/common/accessories/alge-cable-003.md' },
+                      { title: 'Cable 004', page: 'equipment/common/accessories/alge-cable-004.md' },
+                      { title: 'Cable 030-10', page: 'equipment/common/accessories/alge-cable-030.md' },
                       { title: 'Cable 037-10', page: 'equipment/common/accessories/alge-cable-037.md' },
+                      { title: 'Cable 060-10', page: 'equipment/common/accessories/alge-cable-060.md' },
                       { title: 'Cable 066-03', page: 'equipment/common/accessories/alge-cable-066.md' },
                       { title: 'Cable 067-02', page: 'equipment/common/accessories/alge-cable-067.md' },
                       { title: 'Cable 145-05', page: 'equipment/common/accessories/alge-cable-145.md' },

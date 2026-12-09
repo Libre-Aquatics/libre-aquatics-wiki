@@ -41,6 +41,7 @@ scoreboards, pace clocks or more than one discipline are under
 
 | Item | Manufacturer or seller | Use |
 |---|---|---|
+| [PS12](alge-ps12.md) | ALGE-Timing | Mains charger with a DIN plug for the [Comet](../timers/alge-comet.md) and the original Timy |
 | [PS12A](alge-ps12a.md) | ALGE-Timing | Mains power supply for [Timy](../timers/alge-timy.md) timers and printers and the E-START W |
 | [NLG4](alge-nlg4.md) | ALGE-Timing | Mains charging set for the Timer S4 |
 | [NLG8](alge-nlg8.md) | ALGE-Timing | Mains charging set for the [TdC 8000](../timers/alge-tdc-8000.md) and 8000 plus |

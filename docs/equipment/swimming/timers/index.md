@@ -122,7 +122,7 @@ The other ALGE timers covered here are hand-held or multi-sport timers and timin
 | [TdC 8000](alge-tdc-8000.md) | `TdC 8000`, `TdC 8000 plus`, `TdC 8001` | None; multi-sport timing computer with ten channels | Not a lane timer | In use by 1998; TdC 8001 in the 2017 catalogue, not listed in 2026 |
 | [TdC 4000](alge-tdc-4000.md) | `TdC 4000` | None; multi-sport timing computer with start, finish and intermediate inputs | Not a lane timer | In use by 1986; listed as a past product by 2001 |
 | [TdC 2000](alge-tdc-2000.md) | `TdC 2000` | Not documented here | Not documented here | Introduced 1978 or 1979; discontinued |
-| [Comet](alge-comet.md) | `Comet` | Not documented here | Not documented here | Discontinued; dates not established |
+| [Comet](alge-comet.md) | `Comet` | None; handheld timer and terminal with four timing inputs | Not a lane timer | Manuals from 1990; current in 2001, not listed in 2018 |
 
 The PowerTime timers are hand-held, and for swimming they run the
 [TOP-8](../../../software/timing/top-8.md) program:

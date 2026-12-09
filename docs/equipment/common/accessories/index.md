@@ -50,7 +50,10 @@ Adapters and receivers that carry data to a board are under
 | [Cable 001-10](alge-cable-001.md) | ALGE-Timing | Photocell stop cable for a TdC 4000 |
 | [Cable 002](alge-cable-002.md) | ALGE-Timing | Photocell and start-pistol start cables for a TdC 4000 |
 | [Cable 003-10](alge-cable-003.md) | ALGE-Timing | Photocell cable for an intermediate time or a second parallel course |
+| [Cable 004](alge-cable-004.md) | ALGE-Timing | Synchronizing cable that starts a Comet and other ALGE timers together |
+| [Cable 030-10](alge-cable-030.md) | ALGE-Timing | Data cable from a Comet to a GAZ4 board, with the board powering the Comet |
 | [Cable 037-10](alge-cable-037.md) | ALGE-Timing | Display-board data cable with banana plugs |
+| [Cable 060-10](alge-cable-060.md) | ALGE-Timing | Two-wire display-board data cable, without supply, for cable reels |
 | [Cable 066-03](alge-cable-066.md) | ALGE-Timing | RS232 cable from older ALGE timers to a PC's 25-pin serial port |
 | [Cable 067-02](alge-cable-067.md) | ALGE-Timing | RS232 cable from older ALGE timers to a PC's 9-pin serial port |
 | [Cable 145-05](alge-cable-145.md) | ALGE-Timing | PC cable for setting up a D-LINE or D-SAT board |
