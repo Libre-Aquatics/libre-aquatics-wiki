@@ -26,7 +26,7 @@ infobox:
   - label: Introduced
     value: 'By October 2000'
   - label: Succeeded by
-    value: '[TM-SWIM](equipment/swimming/timers/alge-tm-swim.md) (inferred)'
+    value: '[TM-SWIM](equipment/swimming/timers/alge-tm-swim.md)'
   - label: Status
     value: 'Discontinued; Hy-Tek and Splash interfaces remain'
   - label: Manual
@@ -114,6 +114,8 @@ are unrelated (years, a retailer).
 
 Stubs created in this pass: alge-swt.md, alge-so2.md, alge-swr2.md, alge-gaz4.md, alge-p5.md,
 software/meet-management/alge-swim-manager.md, vendors/split-second-timing.md.
+Succession: confirmed 2026-12-08 from ALGE's December 2007 TM-SWIM page (the wish for USB drove
+the move away from the SWC); the infobox no longer marks it inferred.
 Maintenance checklist (3 December 2026): SWIM2000 manual E-020222 (English and German) was read; its Maintenance chapter is marked as in progress. The three-to-five-yearly interval was added for the SWC calibration.
 -->
 
@@ -168,8 +170,9 @@ By October 2007 ALGE's swimming page offered the Timy PXE as its semi-automatic 
 [TM-SWIM](alge-tm-swim.md) TimeManager as its fully automatic system, and it no longer listed the
 SWIM 2000.[^swim2007] The TM-SWIM firmware page warns against loading its firmware onto "the old
 SWC".[^tmswim] The TM-SWIM keeps the same layout of chained lane terminals, a terminator on the
-last unit, and numbered 200 and 201 cables for terminals and speakers. This suggests the TM-SWIM
-succeeded it, though no ALGE document found says so.[^manual][^tmswim] No source gives a date
+last unit, and numbered 200 and 201 cables for terminals and speakers. ALGE's own TM-SWIM page of
+December 2007 names the wish for a built-in USB interface as the main reason for the move from the
+SWC to the TM-SWIM.[^manual][^tmswim][^tm2007] No source gives a date
 when the SWIM 2000 was withdrawn.
 
 ## Design and hardware
@@ -382,6 +385,7 @@ renamed.[^webcomp]
 [^faqfw]: [ALGE-Timing, FAQ for SWIM 2000](https://web.archive.org/web/20030106180123/http://www.alge-timing.com/alge/faq/faqswim2000.html) (archived January 2003).
 [^swim2007]: [ALGE-Timing, Timing Systems for Swimming](https://web.archive.org/web/20071026094015/http://www.alge-timing.com/alge/SWIM-01-E.htm) (archived October 2007).
 [^tmswim]: [ALGE-Timing, TM-SWIM TimeManager](https://alge-timing.com/en/product/2000/tm-swim) (product page, as of November 2026).
+[^tm2007]: [ALGE-Timing, TimeManager TM-SWIM](https://web.archive.org/web/20071219154804/http://www.alge-timing.com:80/alge/SWIM-TM-SWIM-E.html) (archived December 2007).
 [^sstau]: [Split Second Timing, Swimming](https://www.splitsecond.com.au/swimming.htm) (ALGE Australia; undated).
 [^hytek]: [Hy-Tek, ALGE SWIM 2000](https://hytek.active.com/user_guides_html/swmm8/algeswim2000.htm) (Meet Manager guide).
 [^ssrel]: [Splash Software, Release notes](https://web.archive.org/web/20100623045701/http://www.splash-software.ch/index.php?nav=,home,C) (archived June 2010).

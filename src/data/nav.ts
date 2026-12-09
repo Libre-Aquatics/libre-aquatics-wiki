@@ -253,6 +253,7 @@ export const nav: NavNode[] = [
                     children: [
                       { title: 'SWT3 Swim Terminal', page: 'equipment/swimming/deck-cabling/alge-swt3.md' },
                       { title: 'SWT Swim Terminal (SWIM 2000)', page: 'equipment/swimming/deck-cabling/alge-swt.md' },
+                      { title: 'SWT-END Terminator', page: 'equipment/swimming/deck-cabling/alge-swt-end.md' },
                       { title: 'S4-SWIM Lane Box', page: 'equipment/swimming/deck-cabling/alge-s4-swim.md' },
                       { title: 'FIN1 Finish Adapter', page: 'equipment/swimming/deck-cabling/alge-fin1.md' },
                       { title: 'MC8 Push-Button Cable', page: 'equipment/swimming/deck-cabling/alge-mc8.md' },
@@ -1241,6 +1242,7 @@ export const nav: NavNode[] = [
                       { title: 'Cable 060-10', page: 'equipment/common/accessories/alge-cable-060.md' },
                       { title: 'Cable 066-03', page: 'equipment/common/accessories/alge-cable-066.md' },
                       { title: 'Cable 067-02', page: 'equipment/common/accessories/alge-cable-067.md' },
+                      { title: 'Cable 068-02', page: 'equipment/common/accessories/alge-cable-068.md' },
                       { title: 'Cable 075-10', page: 'equipment/common/accessories/alge-cable-075.md' },
                       { title: 'Cable 076-10', page: 'equipment/common/accessories/alge-cable-076.md' },
                       { title: 'Cable 145-05', page: 'equipment/common/accessories/alge-cable-145.md' },

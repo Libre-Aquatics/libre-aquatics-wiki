@@ -58,6 +58,7 @@ Adapters and receivers that carry data to a board are under
 | [Cable 060-10](alge-cable-060.md) | ALGE-Timing | Two-wire display-board data cable, without supply, for cable reels |
 | [Cable 066-03](alge-cable-066.md) | ALGE-Timing | RS232 cable from older ALGE timers to a PC's 25-pin serial port |
 | [Cable 067-02](alge-cable-067.md) | ALGE-Timing | RS232 cable from older ALGE timers to a PC's 9-pin serial port |
+| [Cable 068-02](alge-cable-068.md) | ALGE-Timing | Serial cable from the SWC printer port to Splash Meet Manager |
 | [Cable 075-10](alge-cable-075.md) | ALGE-Timing | Data cable from a TdC 4000 or Timer S3 to a Comet repeating its display |
 | [Cable 076-10](alge-cable-076.md) | ALGE-Timing | As 075-10, with supply to the Comet |
 | [Cable 145-05](alge-cable-145.md) | ALGE-Timing | PC cable for setting up a D-LINE or D-SAT board |
