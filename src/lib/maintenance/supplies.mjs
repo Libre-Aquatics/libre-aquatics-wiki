@@ -17,6 +17,7 @@ export const SUPPLIES = [
   { id: 'neutral-detergent', label: 'Neutral or mild detergent' },
   { id: 'aa-batteries', label: 'New AA alkaline batteries' },
   { id: '9v-batteries', label: 'New 9 V batteries' },
+  { id: 'd-batteries', label: 'New D alkaline batteries' },
   { id: 'heat-gun', label: 'Heat gun or hair dryer' },
   { id: 'st-silicone-b431', label: 'Swiss Timing B 431 silicone paste' },
   { id: 'daktronics-silicone', label: 'Daktronics silicone lubricant (LU-1002)' },

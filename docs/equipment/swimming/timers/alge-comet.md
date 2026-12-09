@@ -253,7 +253,7 @@ of ALGE's combinations of five or six programs.[^manual] Most have their own man
   marks, works out the results and drives the display boards. The manual's example is ski
   jumping. ALGE's 2001 page lists figure skating, gymnastics, diving and boxing as
   well.[^terminal][^web2001]
-- Parallel Display: connects to the serial output of a TdC 4000, Timer S3, Timer S4 or SF2 self
+- Parallel Display: connects to the serial output of a TdC 4000, [Timer S3](alge-timer-s3.md), Timer S4 or SF2 self
   timer and repeats its display, for an announcer for example. With the Timer S4's swimming
   program it shows the lane and time of each swimmer.[^pd]
 

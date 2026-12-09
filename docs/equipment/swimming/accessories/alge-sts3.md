@@ -36,6 +36,9 @@ What the sources say:
     self-service timing with the ALGE SF2 self timer; STS3/D has a second, separate contact on red
     banana sockets, for example for backup timing. The TdC 4000 fixes the start dead time at about
     1 s. Verified from page images.
+  - ALGE Timer S3 manual, English, undated (held, timers-consoles/), part III c: the same
+    description, plus a variant STS3/II with two switches for backup timing (perhaps the same as
+    the STS3/D). Verified from page images.
 Not established: dates, successor model, dimensions. No maintenance block on this stub; the 9 V
 battery advice would qualify when the page is built out.
 

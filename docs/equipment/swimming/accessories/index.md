@@ -35,6 +35,7 @@ scoreboards, pace clocks or more than one discipline are under
 | [P6-8](alge-p6-8.md) | ALGE-Timing | Thermal printer that logs impulses from a [TM-SWIM](../timers/alge-tm-swim.md) |
 | [P5](alge-p5.md) | ALGE-Timing | Thermal printer used with the [SWIM 2000](../timers/alge-swim-2000.md) and, before the P6-8, the TM-SWIM |
 | [P4](alge-p4.md) | ALGE-Timing | Electrosensitive printer for the [Timer S4](../timers/alge-timer-s4.md) |
+| [P3](alge-p3.md) | ALGE-Timing | Electrosensitive printer powered by the [Timer S3](../timers/alge-timer-s3.md) |
 | [ARES online printer](ares-online-printer.md) | Swiss Timing | Serial printer for the [ARES 21](../timers/ares-21.md) |
 
 ### Power and charging
@@ -56,6 +57,7 @@ scoreboards, pace clocks or more than one discipline are under
 | [HS3-2](alge-hs3-2.md) | ALGE-Timing | Headset shown with the SU3 and BANG start systems |
 | [BANG-HS](alge-bang-hs.md) | ALGE-Timing | Wireless microphone headset for a [BANG](../external-speaker/alge-bang.md) speaker |
 | [Q34](alge-q34.md) | ALGE-Timing | Headset for the Timer S4 and [SA1](../starter/alge-sa1.md) |
+| [K158](alge-k158.md) | ALGE-Timing | Telephone headset named in the English Timer S3 manual |
 | [SV4](alge-sv4.md) | ALGE-Timing | Speech amplifier between a starter's headset and the timing operator |
 
 ### Start microphones and lights
@@ -65,6 +67,7 @@ scoreboards, pace clocks or more than one discipline are under
 | [SM9](alge-sm9.md) | ALGE-Timing | Start microphone that straps to a blank pistol |
 | [SM8](alge-sm8.md) | ALGE-Timing | Start microphone used with the SU3 or an SV4/SM speech amplifier |
 | [SM6](alge-sm6.md) | ALGE-Timing | Earlier start microphone, shown with the Timer S4 |
+| [IU](alge-iu.md) | ALGE-Timing | Impulse converter that turns a gunshot into a timing impulse |
 | [FLASH XL](alge-flash-xl.md) | ALGE-Timing | LED flash that gives a visual start signal |
 
 ### Wireless links
