@@ -517,6 +517,8 @@ export const nav: NavNode[] = [
                   { title: 'Track Start Competitor', page: 'equipment/swimming/starting-blocks/track-start-competitor.md' },
                   { title: 'Track Start PLUS+', page: 'equipment/swimming/starting-blocks/track-start-plus.md' },
                   { title: 'Quickset', page: 'equipment/swimming/starting-blocks/paragon-quickset.md' },
+                  { title: 'Competitor', page: 'equipment/swimming/starting-blocks/paragon-competitor.md' },
+                  { title: 'Paraflyte', page: 'equipment/swimming/starting-blocks/paragon-paraflyte.md' },
                   { title: 'Varsity', page: 'equipment/swimming/starting-blocks/paragon-varsity.md' },
                 ],
               },
@@ -524,6 +526,7 @@ export const nav: NavNode[] = [
                 title: 'S.R. Smith',
                 children: [
                   { title: 'Velocity', page: 'equipment/swimming/starting-blocks/velocity.md' },
+                  { title: 'Quikblox', page: 'equipment/swimming/starting-blocks/quikblox.md' },
                 ],
               },
               {

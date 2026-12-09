@@ -23,6 +23,7 @@ export const SUPPLIES = [
   { id: 'daktronics-silicone', label: 'Daktronics silicone lubricant (LU-1002)' },
   { id: 'daktronics-brush', label: 'Brass brush for connectors (Daktronics TH-1024 or TH-1025)' },
   { id: 'stainless-tools', label: 'Tools kept for stainless steel' },
+  { id: 'paste-car-wax', label: 'Soft paste car wax' },
   { id: 'alge-torque-wrench', label: 'Torque wrench' },
   { id: 'voltmeter', label: 'Voltmeter' },
   { id: 'st-buzzer', label: 'Swiss Timing test buzzer' },
