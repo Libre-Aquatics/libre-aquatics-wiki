@@ -60,6 +60,7 @@ scoreboards, pace clocks or more than one discipline are under
 | [K158](alge-k158.md) | ALGE-Timing | Telephone headset named in the English Timer S3 manual |
 | [SV4](alge-sv4.md) | ALGE-Timing | Belt-worn speech amplifier that links the starter's headset to the timing desk over the start line |
 | [SV5-BT](alge-sv5-bt.md) | ALGE-Timing | Rechargeable speech amplifier for Bluetooth and USB-C headsets |
+| [HS-BT1](alge-hs-bt1.md) | ALGE-Timing | Bluetooth headset that pairs with the SV5-BT |
 | [SV3](alge-sv3.md) | ALGE-Timing | Earlier speech amplifier shown with the Timer S4 |
 | [HS2-2, HS2-1](alge-hs2.md) | ALGE-Timing | Headsets for the SV4 between the Q34 and the HS4 |
 
@@ -67,7 +68,7 @@ scoreboards, pace clocks or more than one discipline are under
 
 | Item | Manufacturer or seller | Use |
 |---|---|---|
-| [SM9](alge-sm9.md) | ALGE-Timing | Start microphone that straps to a blank pistol |
+| [SM9](alge-sm9.md) | ALGE-Timing | Start microphone that straps to a blank pistol and plugs straight into a timer's start channel |
 | [SM8](alge-sm8.md) | ALGE-Timing | Start microphone used with the SU3 or an SV4/SM speech amplifier |
 | [SM7](alge-sm7.md) | ALGE-Timing | Start microphone named in the 1998 SV4 manual |
 | [SM6](alge-sm6.md) | ALGE-Timing | Earlier start microphone, shown with the Timer S4 |

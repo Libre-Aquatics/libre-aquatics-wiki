@@ -647,6 +647,7 @@ export const nav: NavNode[] = [
                       { title: 'K158 Headset', page: 'equipment/swimming/accessories/alge-k158.md' },
                       { title: 'SV4 Speech Amplifier', page: 'equipment/swimming/accessories/alge-sv4.md' },
                       { title: 'SV5-BT Speech Amplifier', page: 'equipment/swimming/accessories/alge-sv5-bt.md' },
+                      { title: 'HS-BT1 Bluetooth Headset', page: 'equipment/swimming/accessories/alge-hs-bt1.md' },
                       { title: 'SV3 Speech Amplifier', page: 'equipment/swimming/accessories/alge-sv3.md' },
                       { title: 'HS2 Headsets', page: 'equipment/swimming/accessories/alge-hs2.md' },
                     ],
