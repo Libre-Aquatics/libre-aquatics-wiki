@@ -471,6 +471,7 @@ export const nav: NavNode[] = [
                   { title: 'SO5', page: 'equipment/swimming/starting-blocks/alge-so5.md' },
                   { title: 'SO4 and So7', page: 'equipment/swimming/starting-blocks/alge-so4.md' },
                   { title: 'SO 2', page: 'equipment/swimming/starting-blocks/alge-so2.md' },
+                  { title: 'SO1', page: 'equipment/swimming/starting-blocks/alge-so1.md' },
                 ],
               },
               {
