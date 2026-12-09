@@ -242,7 +242,7 @@ This section lists the devices ALGE names as members of the WTN series.
 | [`PR1aW`](alge-pr1aw.md) | Photocell with the radio built in[^cat2017] |
 | [E-START W](../starter/alge-e-start.md) | Electronic start device with flash[^estartw] |
 | [BANG W, BANG CW and BANG2](../external-speaker/alge-bang.md) | Start speaker systems with the radio built in[^cat2017][^bang2] |
-| [`USB-WTN`](alge-usb-wtn.md) | USB adapter, first made to link a WTN unit to a PC[^usbwtn] |
+| [`USB-WTN`](../../common/accessories/alge-usb-wtn.md) | USB adapter, first made to link a WTN unit to a PC[^usbwtn] |
 
 The stand-alone unit connects to a Timy, Timy2, [TdC 8000](../timers/alge-tdc-8000.md) or TdC 8001 timer over
 a 25-pin cable, `280-03` or `280-09`, which carries timing channels 0–4, display-board data and the
@@ -321,9 +321,9 @@ This section lists the parts ALGE sells for the network.
 | [`WTN-PB`](../semi-automatic/pushbutton/alge-wtn-pb.md) | Radio push button[^pbmanual] |
 | [`WTN-DB`](../../common/scoreboard-control/alge-wtn-db.md) | Display-board receiver[^dbmanual] |
 | [`WTN-WS`](alge-wtn-ws.md) | Anemometer radio link[^leaflet] |
-| [`USB-WTN`](alge-usb-wtn.md) | USB adapter[^usbwtn] |
+| [`USB-WTN`](../../common/accessories/alge-usb-wtn.md) | USB adapter[^usbwtn] |
 | `WTN-SET1`, `WTN-SET2` | Training sets with a Timy3 W or WP and two PR1aW photocells[^cat2017] |
-| `280-03`, `280-09` | 25-pin cable, `WTN` unit to timer (3 m, 9 m)[^manual] |
+| [`280-03`, `280-09`](../../common/accessories/alge-cable-280.md) | 25-pin cable, `WTN` unit to timer (3 m, 9 m)[^manual] |
 | `283-02` | `WTN` unit to PC serial port, 2 m[^manual] |
 | `284-02` | `WTN` unit to display board, powering the unit from the board, 2 m[^manual] |
 | `SPB1` | Bracket with hook-and-loop strap[^manual] |

@@ -51,6 +51,7 @@ export const nav: NavNode[] = [
                   { title: 'E-START', page: 'equipment/swimming/starter/alge-e-start.md' },
                   { title: 'SA1 Start Acoustic', page: 'equipment/swimming/starter/alge-sa1.md' },
                   { title: 'STB1 Startbeep', page: 'equipment/swimming/starter/alge-stb1.md' },
+                  { title: 'ASC3 Start Clock', page: 'equipment/swimming/starter/alge-asc3.md' },
                 ],
               },
               {
@@ -658,7 +659,6 @@ export const nav: NavNode[] = [
                     title: 'ALGE-Timing',
                     children: [
                       { title: 'WTN Wireless Timing Network', page: 'equipment/swimming/accessories/alge-wtn.md' },
-                      { title: 'USB-WTN Adapter', page: 'equipment/swimming/accessories/alge-usb-wtn.md' },
                       { title: 'WTN-WS Anemometer Radio Link', page: 'equipment/swimming/accessories/alge-wtn-ws.md' },
                       { title: 'PR1aW Photocell', page: 'equipment/swimming/accessories/alge-pr1aw.md' },
                     ],
@@ -1199,8 +1199,16 @@ export const nav: NavNode[] = [
                     children: [
                       { title: 'Cable 010-10', page: 'equipment/common/accessories/alge-cable-010.md' },
                       { title: 'Cable 033', page: 'equipment/common/accessories/alge-cable-033.md' },
+                      { title: 'Cable 037-10', page: 'equipment/common/accessories/alge-cable-037.md' },
+                      { title: 'Cable 067-02', page: 'equipment/common/accessories/alge-cable-067.md' },
+                      { title: 'Cable 145-05', page: 'equipment/common/accessories/alge-cable-145.md' },
+                      { title: 'Cable 166-10', page: 'equipment/common/accessories/alge-cable-166.md' },
+                      { title: 'Cable 280', page: 'equipment/common/accessories/alge-cable-280.md' },
+                      { title: 'Cable 283-02', page: 'equipment/common/accessories/alge-cable-283.md' },
                       { title: 'Cable 292-05', page: 'equipment/common/accessories/alge-cable-292.md' },
+                      { title: 'Cable 302-02', page: 'equipment/common/accessories/alge-cable-302.md' },
                       { title: 'Cable 324-1.5', page: 'equipment/common/accessories/alge-cable-324.md' },
+                      { title: 'USB-MINI Cable', page: 'equipment/common/accessories/alge-usb-mini.md' },
                     ],
                   },
                   {
@@ -1227,6 +1235,12 @@ export const nav: NavNode[] = [
               {
                 title: 'Converters and USB Links',
                 children: [
+                  {
+                    title: 'ALGE-Timing',
+                    children: [
+                      { title: 'USB-WTN Adapter', page: 'equipment/common/accessories/alge-usb-wtn.md' },
+                    ],
+                  },
                   {
                     title: 'Colorado Time Systems',
                     children: [

@@ -46,8 +46,16 @@ Adapters and receivers that carry data to a board are under
 |---|---|---|
 | [Cable 010](alge-cable-010.md) | ALGE-Timing | Data cable from a Timer S4 to a GAZc display board |
 | [Cable 033](alge-cable-033.md) | ALGE-Timing | Power and data cables between GAZ4 display boards |
+| [Cable 037-10](alge-cable-037.md) | ALGE-Timing | Display-board data cable with banana plugs |
+| [Cable 067-02](alge-cable-067.md) | ALGE-Timing | RS232 cable from older ALGE timers to a PC's 9-pin serial port |
+| [Cable 145-05](alge-cable-145.md) | ALGE-Timing | PC cable for setting up a D-LINE or D-SAT board |
+| [Cable 166-10](alge-cable-166.md) | ALGE-Timing | RS485 cable from a USB-WTN to a D-LINE board |
+| [Cable 280](alge-cable-280.md) | ALGE-Timing | 25-pin cable joining a WTN to a timer or a USB-WTN |
+| [Cable 283-02](alge-cable-283.md) | ALGE-Timing | RS232 cable from a WTN to a PC's serial port |
 | [Cable 292-05](alge-cable-292.md) | ALGE-Timing | Runs a WTN-DB or WTN-WS radio unit from an external battery |
+| [Cable 302-02](alge-cable-302.md) | ALGE-Timing | Joins a TdC 8000 or 8001 directly to a USB-WTN |
 | [Cable 324-1.5](alge-cable-324.md) | ALGE-Timing | Powers a D-LINE and a radio unit on its socket from a PS-KP |
+| [USB-MINI](alge-usb-mini.md) | ALGE-Timing | USB cable supplied with the USB-WTN |
 | [RTD cable 0A-1240-0032](daktronics-rtd-cable.md) | Daktronics | Carries an OmniSport 2000's real-time data to a display controller |
 | [Hy-Tek data cable](hy-tek-data-cable.md) | Daktronics | Downloads workouts to the [PC-2001](../pace-clock/pc-2001.md) and [PC-2002](../pace-clock/pc-2002.md) |
 
@@ -62,6 +70,7 @@ Adapters and receivers that carry data to a board are under
 
 | Item | Manufacturer or seller | Use |
 |---|---|---|
+| [USB-WTN](alge-usb-wtn.md) | ALGE-Timing | Adapter between WTN units, timers, display boards and a PC |
 | [USB Connect](cts-usb-connect.md) | Colorado Time Systems | Serial link between two computers over USB cables |
 | [INT131 converter](swiss-timing-int131.md) | Swiss Timing | USB converter to two RS232 and two RS422/485 ports |
 | [INT004 converter](swiss-timing-int004.md) | Swiss Timing | Converts between RS232 and RS422 and feeds up to seven devices |

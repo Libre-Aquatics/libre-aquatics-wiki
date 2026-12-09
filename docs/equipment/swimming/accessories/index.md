@@ -69,7 +69,6 @@ scoreboards, pace clocks or more than one discipline are under
 | Item | Manufacturer or seller | Use |
 |---|---|---|
 | [WTN](alge-wtn.md) | ALGE-Timing | Radio network that replaces timing cables |
-| [USB-WTN](alge-usb-wtn.md) | ALGE-Timing | Adapter between WTN units, timers, display boards and a PC |
 | [WTN-WS](alge-wtn-ws.md) | ALGE-Timing | WTN unit for a track-and-field wind anemometer |
 | [PR1aW](alge-pr1aw.md) | ALGE-Timing | Photocell with a built-in WTN radio |
 

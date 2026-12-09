@@ -359,6 +359,7 @@ smaller units on the start cable. Its semi-automatic systems use a speaker start
 | [Start Acoustic SA1](alge-sa1.md) | `SA1` | Start unit and horn driver of the Timer S4 system | 1997 guide |
 | [E-START](alge-e-start.md) | `E-START`, `E-START W` | Electronic starting device with strobe | Current |
 | [STB1 Startbeep](alge-stb1.md) | `STB1` | Portable start horn with countdowns | Current |
+| [ASC3 start clock](alge-asc3.md) | `ASC3` | LED start clock for interval starts | Current |
 
 [Taroda Industries](../../../vendors/taroda-industries.md) and
 [Kyrotech](../../../vendors/kyrotech.md) sold start systems alongside their meet timers.

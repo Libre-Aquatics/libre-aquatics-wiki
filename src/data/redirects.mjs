@@ -132,7 +132,7 @@ export const REDIRECTS = {
   // 2026-11-25: cables and accessories out of the timers folder.
   '/equipment/swimming/timers/alge-p6-8/': '/equipment/swimming/accessories/alge-p6-8/',
   '/equipment/swimming/timers/alge-wtn/': '/equipment/swimming/accessories/alge-wtn/',
-  '/equipment/swimming/timers/alge-usb-wtn/': '/equipment/swimming/accessories/alge-usb-wtn/',
+  '/equipment/swimming/timers/alge-usb-wtn/': '/equipment/common/accessories/alge-usb-wtn/',
   '/equipment/swimming/timers/alge-wtn-ws/': '/equipment/swimming/accessories/alge-wtn-ws/',
   '/equipment/swimming/timers/alge-pr1aw/': '/equipment/swimming/accessories/alge-pr1aw/',
   '/equipment/swimming/timers/alge-mc9/': '/equipment/swimming/accessories/alge-mc9/',
@@ -211,4 +211,8 @@ export const REDIRECTS = {
   '/equipment/swimming/deck-cabling/alge-cable-309/': '/equipment/swimming/accessories/alge-cable-309/',
   '/equipment/swimming/deck-cabling/alge-mc2-s/': '/equipment/swimming/accessories/alge-mc2-s/',
   '/equipment/swimming/deck-cabling/quantum-start-cable/': '/equipment/swimming/accessories/quantum-start-cable/',
+
+  // 2026-12-08: the USB-WTN adapter out of the swimming accessories, since it serves
+  // display boards and several disciplines.
+  '/equipment/swimming/accessories/alge-usb-wtn/': '/equipment/common/accessories/alge-usb-wtn/',
 };
