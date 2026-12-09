@@ -119,7 +119,7 @@ The other ALGE timers covered here are hand-held or multi-sport timers and timin
 |---|---|---|---|---|
 | [Timy](alge-timy.md) | `TIMY3 WP-F`, `TIMY3 W-F`; earlier Timy2 and Timy | [MC8 push-button cable](../deck-cabling/alge-mc8.md) or WTN radio | Up to 8 | Timy3 sold for swimming in 2026 |
 | [Timer S3](alge-timer-s3.md) | Not published | Not documented here | Not documented here | Replaced by the Timer S4 |
-| [TdC 8000](alge-tdc-8000.md) | `TdC 8000` | Not documented here | Not documented here | Discontinued; dates not established |
+| [TdC 8000](alge-tdc-8000.md) | `TdC 8000`, `TdC 8000 plus`, `TdC 8001` | None; multi-sport timing computer with ten channels | Not a lane timer | In use by 1998; TdC 8001 in the 2017 catalogue, not listed in 2026 |
 | [TdC 4000](alge-tdc-4000.md) | `TdC 4000` | Not documented here | Not documented here | Discontinued; dates not established |
 | [TdC 2000](alge-tdc-2000.md) | `TdC 2000` | Not documented here | Not documented here | Introduced 1978 or 1979; discontinued |
 | [Comet](alge-comet.md) | `Comet` | Not documented here | Not documented here | Discontinued; dates not established |

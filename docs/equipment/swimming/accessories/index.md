@@ -43,6 +43,8 @@ scoreboards, pace clocks or more than one discipline are under
 |---|---|---|
 | [PS12A](alge-ps12a.md) | ALGE-Timing | Mains power supply for [Timy](../timers/alge-timy.md) timers and printers and the E-START W |
 | [NLG4](alge-nlg4.md) | ALGE-Timing | Mains charging set for the Timer S4 |
+| [NLG8](alge-nlg8.md) | ALGE-Timing | Mains charging set for the [TdC 8000](../timers/alge-tdc-8000.md) and 8000 plus |
+| [NG13](alge-ng13.md) | ALGE-Timing | Mains charging set for the TdC 8001 |
 | [NGL13](alge-ngl13.md) | ALGE-Timing | Mains charger for the [STB1 Startbeep](../starter/alge-stb1.md) |
 
 ### Headsets and audio
@@ -78,6 +80,8 @@ scoreboards, pace clocks or more than one discipline are under
 |---|---|---|
 | [TIDO](alge-tido.md) | ALGE-Timing | Docking station for the Timy3 |
 | [MC9](alge-mc9.md) | ALGE-Timing | Multichannel unit for lane timing with a Timy |
+| [MC18](alge-mc18.md) | ALGE-Timing | Banana-socket breakout for the channels of a Timer S4 or TdC 8000 |
+| [OC18](alge-oc18.md) | ALGE-Timing | Opto-isolated channel box for a TdC 8000 |
 | [MC2-S](alge-mc2-s.md) | ALGE-Timing | Adapter for a touchpad and starting platform on each of two lanes, for timing training on a Timy3 |
 | [ARES data switcher](ares-data-switcher.md) | Swiss Timing | Option listed for the ARES 21 |
 | [DH-1](dh-1.md) | Swiss Timing | Data handling module for the [OSM6](../timers/osm6.md) |

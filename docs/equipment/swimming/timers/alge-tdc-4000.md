@@ -14,6 +14,8 @@ infobox:
     value: '`TdC 4000`'
   - label: Type
     value: 'Timing computer with printer'
+  - label: Succeeded by
+    value: '[TdC 8000](equipment/swimming/timers/alge-tdc-8000.md)'
   - label: Status
     value: 'Discontinued; dates not established'
 ---

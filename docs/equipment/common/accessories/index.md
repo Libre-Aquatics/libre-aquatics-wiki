@@ -46,7 +46,9 @@ Adapters and receivers that carry data to a board are under
 |---|---|---|
 | [Cable 010](alge-cable-010.md) | ALGE-Timing | Data cable from a Timer S4 to a GAZc display board |
 | [Cable 033](alge-cable-033.md) | ALGE-Timing | Power and data cables between GAZ4 display boards |
+| [Cable 005-02](alge-cable-005.md) | ALGE-Timing | Runs or charges a TdC 8000 or Timer S4 from a 12 V battery |
 | [Cable 037-10](alge-cable-037.md) | ALGE-Timing | Display-board data cable with banana plugs |
+| [Cable 066-03](alge-cable-066.md) | ALGE-Timing | RS232 cable from older ALGE timers to a PC's 25-pin serial port |
 | [Cable 067-02](alge-cable-067.md) | ALGE-Timing | RS232 cable from older ALGE timers to a PC's 9-pin serial port |
 | [Cable 145-05](alge-cable-145.md) | ALGE-Timing | PC cable for setting up a D-LINE or D-SAT board |
 | [Cable 166-10](alge-cable-166.md) | ALGE-Timing | RS485 cable from a USB-WTN to a D-LINE board |

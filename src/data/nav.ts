@@ -618,6 +618,8 @@ export const nav: NavNode[] = [
                     children: [
                       { title: 'PS12A Power Supply', page: 'equipment/swimming/accessories/alge-ps12a.md' },
                       { title: 'NLG4 Charging Set', page: 'equipment/swimming/accessories/alge-nlg4.md' },
+                      { title: 'NLG8 Charger', page: 'equipment/swimming/accessories/alge-nlg8.md' },
+                      { title: 'NG13 Charger', page: 'equipment/swimming/accessories/alge-ng13.md' },
                       { title: 'NGL13 Charger', page: 'equipment/swimming/accessories/alge-ngl13.md' },
                     ],
                   },
@@ -673,6 +675,8 @@ export const nav: NavNode[] = [
                     children: [
                       { title: 'TIDO Docking Station', page: 'equipment/swimming/accessories/alge-tido.md' },
                       { title: 'MC9 Multichannel', page: 'equipment/swimming/accessories/alge-mc9.md' },
+                      { title: 'MC18 Multichannel', page: 'equipment/swimming/accessories/alge-mc18.md' },
+                      { title: 'OC18 Opto Channel', page: 'equipment/swimming/accessories/alge-oc18.md' },
                       { title: 'MC2-S Training Adapter', page: 'equipment/swimming/accessories/alge-mc2-s.md' },
                     ],
                   },
@@ -1199,7 +1203,9 @@ export const nav: NavNode[] = [
                     children: [
                       { title: 'Cable 010-10', page: 'equipment/common/accessories/alge-cable-010.md' },
                       { title: 'Cable 033', page: 'equipment/common/accessories/alge-cable-033.md' },
+                      { title: 'Cable 005-02', page: 'equipment/common/accessories/alge-cable-005.md' },
                       { title: 'Cable 037-10', page: 'equipment/common/accessories/alge-cable-037.md' },
+                      { title: 'Cable 066-03', page: 'equipment/common/accessories/alge-cable-066.md' },
                       { title: 'Cable 067-02', page: 'equipment/common/accessories/alge-cable-067.md' },
                       { title: 'Cable 145-05', page: 'equipment/common/accessories/alge-cable-145.md' },
                       { title: 'Cable 166-10', page: 'equipment/common/accessories/alge-cable-166.md' },
