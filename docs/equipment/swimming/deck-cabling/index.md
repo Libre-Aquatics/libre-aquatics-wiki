@@ -155,6 +155,13 @@ is screwed to the tile over a 4 × 4 × 6 in (10.2 × 10.2 × 15.2 cm) PVC box. 
 must sit level with the box's top edge to within a quarter of an inch.[^arch] At the two outside
 lanes the plates also take the start-system connection.[^arch]
 
+The deck box itself is ordinary electrical stock, and the makers name the same models. The site
+worksheet in CTS's System 6 guidelines offers the Carlon [E989NNR](carlon-e989nnr.md), the shallower
+Carlon [E987](carlon-e987.md) and the Scepter [JB446](scepter-jb446.md) as examples.[^arch] The
+E989NNR also appears in CTS's later pool layouts, in a Daktronics specification and in ALGE's
+installation manual for the [SWT-DP](alge-swt-dp.md), which offers the Cantex
+[5133707](cantex-5133707.md) as an alternative.[^archg7][^dakspec][^swtdp]
+
 Each manufacturer lays out the plate differently:
 
 - CTS has made three styles. The standard plate is a connection hub screwed over the deck box.
@@ -199,7 +206,8 @@ as an alternative.[^arch]
 At the other end of the conduit the cabling ends at a panel where the console connects. CTS
 uses a [wall plate](cts-wall-plate.md): a 15 × 15 in (38.1 × 38.1 cm) aluminium panel, pre-wired,
 set flush into a 12 × 12 × 6 in (30.5 × 30.5 × 15.2 cm) box 18–36 in (45.7–91.4 cm) above the
-floor. It also takes the scoreboard, start system, speaker and microphone, and diving judging
+floor. CTS's later layouts and the Daktronics specification both name a Carlon
+[E989R](carlon-e989r.md) for that box.[^archg7][^dakspec] It also takes the scoreboard, start system, speaker and microphone, and diving judging
 terminal connections.[^arch] Daktronics makes several wall plates, including single-ended and
 double-ended versions.[^manual] Swiss Timing terminates each deck plate's cable in an
 [ODB10-SW](odb10-sw.md) distribution box in the timing room. The box holds up to four racks:
@@ -451,6 +459,19 @@ covers the product itself, and this page is the shared overview they refer back 
 | [Deckplate adapter](swiss-timing-deckplate-adapter.md) | Swiss Timing | Tuchel adapter for a start deck plate | In-deck |
 | [Swiss Timing wall socket](swiss-timing-wall-socket.md) | Swiss Timing | Poolside wall socket | In-deck |
 
+### Junction boxes and cable
+
+Third-party installation hardware that the timing makers name in their installation documents:
+
+| Article | Manufacturer | Type | Named by |
+|---|---|---|---|
+| [E989NNR](carlon-e989nnr.md) | Carlon | 4 × 4 × 6 in deck box | CTS, Daktronics, ALGE-Timing |
+| [E989R](carlon-e989r.md) | Carlon | 12 × 12 × 6 in wall box | CTS, Daktronics |
+| [E987](carlon-e987.md) | Carlon | 4 × 4 × 4 in deck box | CTS |
+| [5133707](cantex-5133707.md) | Cantex | 4 × 4 × 6 in deck box | ALGE-Timing |
+| [JB446](scepter-jb446.md) | IPEX (Scepter) | 4 × 4 × 6 in deck box | CTS |
+| [ÖLFLEX CLASSIC 110 CY](olflex-classic-110-cy.md) | Lapp | Screened control cable, speaker supply | ALGE-Timing |
+
 ### Related accessories
 
 Items listed under [swimming cables and accessories](../accessories/index.md):
@@ -472,6 +493,8 @@ Items listed under [swimming cables and accessories](../accessories/index.md):
 
 [^arch]: Colorado Time Systems, Architectural Guidelines: A Guide for Designing Competitive Aquatic Facilities (deck plates and wall plates).
 [^archg7]: Colorado Time Systems, Gen7 Legacy Architectural Guidelines (©2026), deck plates and conduit.
+[^dakspec]: [Daktronics, Section 11480 specification (SL-06027)](https://www.centaurproducts.com/wp-content/uploads/2021/07/sl06027-9.doc), 2.05–2.06; dealer copy.
+[^swtdp]: [ALGE-Timing, Installation Manual SWT-DP](https://alge-timing.com/downloads/userGuides/Swimming-SWT-DP-Installation-BE.pdf) (Version E25-05-13).
 [^f870]: Colorado Time Systems, Swimming 6 for the System 6 Sports Timer Software User Guide (F870 Rev. 20241107), wiring systems.
 [^f1034]: [Colorado Time Systems, Gen7 Serial Timer User Guide (F1034)](https://coloradotime.com/hubfs/CTS%20Website%20%20Assets/Manuals/Swim%20Timing%20Components/Gen7/Gen7SerialTimerUserGuide_F1034.pdf).
 [^f897]: [Colorado Time Systems, Cleaning Deck Plates, Cable Harnesses and Wall Plates (F897 Rev. 201111)](https://coloradotime.com/hubfs/CTS%20Website%20%20Assets/Manuals/Misc/Maintenance/CleaningDP-CH.pdf).

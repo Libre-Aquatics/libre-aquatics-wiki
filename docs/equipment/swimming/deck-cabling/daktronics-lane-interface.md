@@ -181,7 +181,8 @@ console manual puts it behind the first wall plate.[^manual]
 
 Daktronics makes its deck plates in two hole patterns. A generic model is for anchoring directly
 into the deck, and a narrower pattern fits the Carlon junction boxes named in the
-specification.[^kbmount][^spec]
+specification, the [E989NNR](carlon-e989nnr.md) deck box and [E989R](carlon-e989r.md) wall
+box.[^kbmount][^spec]
 
 ## Connection to the timer
 

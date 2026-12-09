@@ -125,12 +125,16 @@ These companies sell, represent or maintain equipment made by others.
 
 ### Component and tool makers
 
-These companies make parts, converters, controllers or tools that timing and display
-manufacturers supply or recommend.
+These companies make parts, converters, controllers, tools or installation hardware that timing
+and display manufacturers supply or recommend.
 
 | Vendor | Headquarters | Equipment documented here |
 |---|---|---|
+| [Cantex](cantex.md) | Fort Worth, Texas, United States | No timing equipment; the 5133707 junction box ALGE-Timing names for its in-deck terminal |
+| [Carlon](carlon.md) | Not established (an ABB brand) | No timing equipment; junction boxes CTS, Daktronics and ALGE-Timing name for deck and wall plates |
 | [FTDI](ftdi.md) | Not established | USB interface products named in Superior Swim Timing documentation |
+| [IPEX](ipex.md) | Not established | No timing equipment; the Scepter JB446 junction box listed in CTS's architectural guidelines |
+| [Lapp](lapp.md) | Stuttgart, Germany | No timing equipment; the ÖLFLEX CLASSIC 110 CY cable ALGE-Timing names for its in-deck terminal |
 | [Mityvac](mityvac.md) | Not established | No timing equipment; the hand pump Colorado Time Systems sells as the VP-2 |
 | [MosChip Semiconductor](moschip.md) | India | No timing equipment; the MCS7840 bridge chip that the later Trycom TRP-C08H appears to use |
 | [NovaStar](novastar.md) | Xi'an, China | The MCTRL and VX4 LED display controllers CTS ships with its video boards |

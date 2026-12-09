@@ -354,6 +354,37 @@ export const nav: NavNode[] = [
                   },
                 ],
               },
+              {
+                title: 'Junction Boxes and Cable',
+                children: [
+                  {
+                    title: 'Cantex',
+                    children: [
+                      { title: '5133707 Junction Box', page: 'equipment/swimming/deck-cabling/cantex-5133707.md' },
+                    ],
+                  },
+                  {
+                    title: 'Carlon',
+                    children: [
+                      { title: 'E989NNR Junction Box', page: 'equipment/swimming/deck-cabling/carlon-e989nnr.md' },
+                      { title: 'E989R Junction Box', page: 'equipment/swimming/deck-cabling/carlon-e989r.md' },
+                      { title: 'E987 Junction Box', page: 'equipment/swimming/deck-cabling/carlon-e987.md' },
+                    ],
+                  },
+                  {
+                    title: 'IPEX (Scepter)',
+                    children: [
+                      { title: 'JB446 Junction Box', page: 'equipment/swimming/deck-cabling/scepter-jb446.md' },
+                    ],
+                  },
+                  {
+                    title: 'Lapp',
+                    children: [
+                      { title: 'ÖLFLEX CLASSIC 110 CY', page: 'equipment/swimming/deck-cabling/olflex-classic-110-cy.md' },
+                    ],
+                  },
+                ],
+              },
             ],
           },
           {
@@ -1735,7 +1766,11 @@ export const nav: NavNode[] = [
       {
         title: 'Component and Tool Makers',
         children: [
+          { title: 'Cantex', page: 'vendors/cantex.md' },
+          { title: 'Carlon', page: 'vendors/carlon.md' },
           { title: 'FTDI', page: 'vendors/ftdi.md' },
+          { title: 'IPEX', page: 'vendors/ipex.md' },
+          { title: 'Lapp', page: 'vendors/lapp.md' },
           { title: 'Mityvac', page: 'vendors/mityvac.md' },
           { title: 'MosChip Semiconductor', page: 'vendors/moschip.md' },
           { title: 'NovaStar', page: 'vendors/novastar.md' },

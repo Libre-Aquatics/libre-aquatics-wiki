@@ -372,7 +372,7 @@ the same node in the deck.[^f1064]
 
 This section follows CTS's architectural guidelines for the aluminium plate. The plate fits a 12 × 12 × 6 in (30.5 × 30.5 × 15.2 cm) wall junction box supplied by the building
 contractor. CTS prefers a PVC box to a steel one where the electrical code permits, and it
-specifies PVC for outdoor pools.[^arch][^archg7] Its sample layouts name a Carlon E989R-UPC box
+specifies PVC for outdoor pools.[^arch][^archg7] Its sample layouts name a Carlon [E989R-UPC](carlon-e989r.md) box
 for the purpose.[^archg7]
 
 The plate is mounted 18–36 in (45.7–91.4 cm) above the floor indoors, or above the deck
