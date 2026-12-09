@@ -285,7 +285,7 @@ See everything tagged [Scoring](../../../categories.md).
 
 [^f1079]: Colorado Time Systems, Single and Multi-line Numeric LED Scoreboards Installation Guide (F1079 Rev. 202604, ©2026).
 [^f1078]: Colorado Time Systems, LED Numeric Scoreboard Configuration (LED-R) (F1078 Rev. 202507, ©2025).
-[^f218]: [Colorado Time Systems, Single and Multi-line Scoreboard Display Modules Installation Guide (F218 Rev. 201705)](https://coloradotime.com/hubfs/CTS%20Website%20%20Assets/Manuals/Scoreboards/Scoreboard_Installation_Guide_F218.pdf).
+[^f218]: [Colorado Time Systems, Single and Multi-line Scoreboard Display Modules Installation Guide (F218 Rev. 201705)](https://coloradotime.com/hubfs/CTS%20Website%20%20Assets/Manuals/Aquatic%20Electronic%20Scoreboards/4009%20+%20LED-R/4009_LED_Installation_Guide_F218.pdf).
 [^ledsheet]: Colorado Time Systems, LED and Light Reflective Scoreboards datasheet (Rev. 08/12).
 [^cat]: Colorado Display Systems, Scoreboard Catalog, track scoreboards section (LED-R dimensions, weight and digit colours).
 [^cat11]: Colorado Time Systems, Complete Timing, Scoring, Training and Display Solutions catalogue (2011), LED-REX and 6-digit scoreboards.

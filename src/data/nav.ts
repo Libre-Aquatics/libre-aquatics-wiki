@@ -1359,6 +1359,7 @@ export const nav: NavNode[] = [
                   {
                     title: 'Colorado Time Systems',
                     children: [
+                      { title: 'Scoreboard Caddy', page: 'equipment/common/accessories/scoreboard-caddy.md' },
                       { title: 'Mini Scoreboard Caddy', page: 'equipment/common/accessories/cad-mini.md' },
                     ],
                   },

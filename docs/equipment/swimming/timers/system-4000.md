@@ -46,6 +46,11 @@ Note the letter does not mention a Swim IV, which is named as a console elsewher
 swim-iv.md research comment sets out that puzzle; do not reconcile the two without a
 source.
 
+Update 2026-12-09 (4009 pass): the warranty in the SS2 start system guide (F503 Rev. 0897,
+(c)1993, held under start-systems/) lists a "Model 4000A Sports Timer" with touchpads, the
+4009SB-MS scoreboards, CH41-xx harnesses and SS-xx start systems, under two years' cover. The
+4000A is presumably this console or a revision of it; not confirmed.
+
 Still to research: part numbers, the sport programs sold on cards, lane capacity, what the
 meet management computer was, dates of manufacture, the scoreboard interface (the mini
 scoreboard guide F927 warns that consoles older than the System 6 must be set to

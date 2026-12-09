@@ -157,7 +157,7 @@ the shared overview they refer back to.
 | [HWPM 110 and HWPM 220](hwpm.md) | Colorado Time Systems | Optional matrix-display parts, purpose unestablished | Named in the 2000 manual |
 | [Multisport portable scoreboard](multisport-portable-scoreboard.md) | Colorado Time Systems | Wheeled game-time and score board, `MS-` family | Attested 2015 |
 | [Mercury16](mercury16.md) | Colorado Time Systems | Indoor LED matrix display, with outdoor and Sun Series variants | Attested 1996; discontinued |
-| [4009](4009.md) | Colorado Time Systems | Light-reflective numeric scoreboard, 9 in sliding digits | Listed 2002; dropped from the 2026 installation guide |
+| [4009](4009.md) | Colorado Time Systems | Light-reflective numeric scoreboard module, 9 in sliding flip-segment digits | Named 1993; absent from the 2015 catalogue |
 | [3009](3009.md) | Colorado Time Systems | Numeric scoreboard series named beside the 4009 | Named 1995 and 2004 |
 | [Databoard](kyrotech-databoard.md) | Kyrotech | Single-line display for the Tec-Timer | Advertised 1985 |
 | [Calypso](calypso.md) | Swiss Timing | Modular LED board of 1–10 lines, eight 24 cm white digits per line, with a 17-character team-name line | Current; datasheet 2015 |
@@ -177,6 +177,7 @@ Items listed under [common cables and accessories](../accessories/index.md):
 
 | Product | Maker | Type | Status |
 |---|---|---|---|
+| [Scoreboard caddy](../accessories/scoreboard-caddy.md) | Colorado Time Systems | Wheeled frame for up to five full-size modules | Documented 2008 |
 | [Mini scoreboard caddy](../accessories/cad-mini.md) | Colorado Time Systems | Wheeled frame for four or five modules | Documented |
 
 ## See also
@@ -197,7 +198,7 @@ See everything tagged [Scoring](../../../categories.md).
 ## References
 
 [^ledsheet]: Colorado Time Systems, LED and Light Reflective Scoreboards datasheet (Rev. 08/12), specifications table.
-[^f218]: [Colorado Time Systems, Single and Multi-line Scoreboard Display Modules Installation Guide (F218 Rev. 201705)](https://coloradotime.com/hubfs/CTS%20Website%20%20Assets/Manuals/Scoreboards/Scoreboard_Installation_Guide_F218.pdf).
+[^f218]: [Colorado Time Systems, Single and Multi-line Scoreboard Display Modules Installation Guide (F218 Rev. 201705)](https://coloradotime.com/hubfs/CTS%20Website%20%20Assets/Manuals/Aquatic%20Electronic%20Scoreboards/4009%20+%20LED-R/4009_LED_Installation_Guide_F218.pdf).
 [^f853]: Colorado Time Systems, Myriad/Mercury16 Display Manual (F853 Rev. 0100), sections 1 and 2.
 [^dl37]: Colorado Time Systems, DisplayLink 3.7 Users Guide (F888 Rev. 0404).
 [^f837]: Colorado Time Systems, DisplayLink 3.6 Users Guide, for Myriad and Mercury Matrix Display Systems (F837 Rev. 0404).

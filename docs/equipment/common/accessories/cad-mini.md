@@ -49,6 +49,11 @@ A separate caddy, CAD-P, appears in the F290 scoreboard installation and service
 with its own assembly instructions. Whether it is an ancestor of this line or a different
 product is not established.
 
+Correction (2026-12-09, from the 4009 pass): F838's cross frames, 96.125 in for LED and
+100.5 in for flip-digit modules, fit the full-size LED-R and 4009 lines, not the 48 in mini
+boards, so F838 is the build sheet for the full-size caddy (scoreboard-caddy.md). The Manual
+row above and the assembly notes here need checking against a mini-specific document.
+
 Still to research: whether the caddies are still sold, their weight and load rating, how a
 board fastens to the frame, and the CAD-P relationship.
 -->
