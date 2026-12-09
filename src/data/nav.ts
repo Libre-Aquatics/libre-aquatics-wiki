@@ -252,6 +252,8 @@ export const nav: NavNode[] = [
                     title: 'ALGE-Timing',
                     children: [
                       { title: 'SWT3 Swim Terminal', page: 'equipment/swimming/deck-cabling/alge-swt3.md' },
+                      { title: 'SWT-DP Swim Terminal', page: 'equipment/swimming/deck-cabling/alge-swt-dp.md' },
+                      { title: 'SWT2 Swim Terminal', page: 'equipment/swimming/deck-cabling/alge-swt2.md' },
                       { title: 'SWT Swim Terminal (SWIM 2000)', page: 'equipment/swimming/deck-cabling/alge-swt.md' },
                       { title: 'SWT-END Terminator', page: 'equipment/swimming/deck-cabling/alge-swt-end.md' },
                       { title: 'S4-SWIM Lane Box', page: 'equipment/swimming/deck-cabling/alge-s4-swim.md' },

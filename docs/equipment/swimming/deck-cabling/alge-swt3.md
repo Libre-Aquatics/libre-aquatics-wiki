@@ -85,6 +85,7 @@ Re-read 2026-11-23 (sources/vendors/alge-timing/):
     touchpad failure pre-warning". Verified.
   - First generation SWT (SWIM 2000) and its details: see alge-swt.md.
 Web: no SWT3 leaflet or archived V2 page found. Independent sources: none found.
+SWT-DP settled 2026-12-08: a separate permanent-wiring terminal (installation manual E25-05-13).
 Not established: exact SWT3 introduction date; whether SWT-DP is a separate model or a revision of
 the SWT3; channel colour mapping; IP rating behind "sealed".
 
@@ -130,7 +131,7 @@ block.[^manual]
 
 This section covers the three terminal generations. The first, the [SWT](alge-swt.md), served the
 SWIM 2000 system of the early 2000s, with the same five inputs and the same chained bus ending in
-an SWT-END.[^swim2000] ALGE's 2013 swimming catalogue shows the SWT2 with the TM-SWIM: identical,
+an SWT-END.[^swim2000] ALGE's 2013 swimming catalogue shows the [SWT2](alge-swt2.md) with the TM-SWIM: identical,
 unnumbered terminals detected and numbered by the timer, with five channels each.[^cat2013] The
 SWT3 appears in the 2017 general catalogue and in an April 2017 leaflet, which says the SO5 can
 measure jump duration "in conjunction with the latest SWT3".[^cat2017][^leaflet17] ALGE's product
@@ -142,8 +143,8 @@ the software, a line apparently carried over from an earlier edition.[^manual]
 In December 2024 ALGE's TM-SWIM firmware history recorded that the terminal hardware had been
 extended to warn when a touchpad's resistance drops, reporting the fault as a held pulse on channel
 5 and passing it to the PC.[^tms] SwimTime added support for this "SWT-DP touchpad failure
-pre-warning" in February 2025.[^swimtime] Whether SWT-DP names a new model or a revision of the SWT3
-is not stated.
+pre-warning" in February 2025.[^swimtime] ALGE's installation manual of May 2025 shows that the
+[SWT-DP](alge-swt-dp.md) is a separate terminal, fixed in the deck for permanent wiring.[^swtdp]
 
 ## Design and construction
 
@@ -235,3 +236,4 @@ Sources: TM-SWIM manual, product page and cable-set page.[^manual][^product]
 [^tms]: [ALGE-Timing, History file for Time Manager Swim](https://alge-timing.com/alge/download/uC/Change_TMS.txt) (versions 15.91 to 25.71, 2015–2025).
 [^swimtime]: [ALGE-Timing, History file for SwimTime](https://alge-timing.com/alge/download/software/Change_SwimTime.txt) (version 2.5.2.1, February 2025).
 [^swim2000]: [ALGE, SWIM2000](https://www.splitsecond.com.au/brochures/swim2000-pe.pdf) (brochure, 2002; Split Second Timing copy).
+[^swtdp]: [ALGE-Timing, Installation Manual SWT-DP](https://web.archive.org/web/20260315232043/https://alge-timing.com/downloads/userGuides/Swimming-SWT-DP-Installation-BE.pdf) (Version E25-05-13; archived).

@@ -417,7 +417,9 @@ covers the product itself, and this page is the shared overview they refer back 
 | Article | Manufacturer | Type | Installation |
 |---|---|---|---|
 | [SWT3 swim terminal](alge-swt3.md) | ALGE-Timing | Bus lane terminal | On-deck |
-| [SWT swim terminal](alge-swt.md) | ALGE-Timing | Bus lane terminal of the SWIM 2000 | On-deck |
+| [SWT swim terminal](alge-swt.md) | ALGE-Timing | Bus lane terminal of the SWIM 2000, five inputs, no lane number | On-deck |
+| [SWT2 swim terminal](alge-swt2.md) | ALGE-Timing | Second-generation lane terminal for the TM-SWIM | On-deck |
+| [SWT-DP swim terminal](alge-swt-dp.md) | ALGE-Timing | Lane terminal fixed in the deck, with speaker output | In-deck |
 | [SWT-END terminator](alge-swt-end.md) | ALGE-Timing | Plug that closes the last terminal on a swim terminal bus | On-deck |
 | [S4-SWIM lane box](alge-s4-swim.md) | ALGE-Timing | Eight-lane switch box of the Timer S4 | On-deck |
 | [FIN1 finish adapter](alge-fin1.md) | ALGE-Timing | Two-lane adapter for the S4-SWIM | On-deck |
