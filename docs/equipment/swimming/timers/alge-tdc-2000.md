@@ -31,7 +31,8 @@ What the sources say:
     the TDC 2000 as the breakthrough. The German version says instead that it long led the field in
     timing technology. Verified.
   - TdC 4000 manual, page 1: introduced October 1979 as the first data-processing timing
-    installation, which is ALGE's claim. Taken from the TdC 4000 stub's reading, not re-read.
+    installation, which is ALGE's claim. Re-read 2026-12-08 in both the English and the German
+    (D-92-01-27) TdC 4000 manuals, which say the same.
   - 2001 and 2018 history pages: first data-processing timing device; the 2018 page marks it as no
     longer produced, and lists the 4000, 8000, 8000+ and 8001 after it. Verified.
 Not established: specifications, sports programs, swimming use, end of production. Searches for a

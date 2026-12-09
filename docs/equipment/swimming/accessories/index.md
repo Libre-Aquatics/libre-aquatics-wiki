@@ -74,6 +74,14 @@ scoreboards, pace clocks or more than one discipline are under
 | [WTN-WS](alge-wtn-ws.md) | ALGE-Timing | WTN unit for a track-and-field wind anemometer |
 | [PR1aW](alge-pr1aw.md) | ALGE-Timing | Photocell with a built-in WTN radio |
 
+### Photocells and start gates
+
+| Item | Manufacturer or seller | Use |
+|---|---|---|
+| [RLS1](alge-rls1.md) | ALGE-Timing | Reflex photocell for start, finish and intermediate impulses on a [TdC 4000](../timers/alge-tdc-4000.md) |
+| [STS3](alge-sts3.md) | ALGE-Timing | Start gate with a wand contact and a speech amplifier |
+| [LA3](alge-la3.md) | ALGE-Timing | Adapter that puts a photocell on the two-wire timing line |
+
 ### Interface units
 
 | Item | Manufacturer or seller | Use |

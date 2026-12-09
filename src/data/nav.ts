@@ -668,6 +668,19 @@ export const nav: NavNode[] = [
                 ],
               },
               {
+                title: 'Photocells and Start Gates',
+                children: [
+                  {
+                    title: 'ALGE-Timing',
+                    children: [
+                      { title: 'RLS1 Photocell', page: 'equipment/swimming/accessories/alge-rls1.md' },
+                      { title: 'STS3 Start Gate', page: 'equipment/swimming/accessories/alge-sts3.md' },
+                      { title: 'LA3 Photocell Adapter', page: 'equipment/swimming/accessories/alge-la3.md' },
+                    ],
+                  },
+                ],
+              },
+              {
                 title: 'Interface Units',
                 children: [
                   {
@@ -1204,6 +1217,9 @@ export const nav: NavNode[] = [
                       { title: 'Cable 010-10', page: 'equipment/common/accessories/alge-cable-010.md' },
                       { title: 'Cable 033', page: 'equipment/common/accessories/alge-cable-033.md' },
                       { title: 'Cable 005-02', page: 'equipment/common/accessories/alge-cable-005.md' },
+                      { title: 'Cable 001-10', page: 'equipment/common/accessories/alge-cable-001.md' },
+                      { title: 'Cable 002', page: 'equipment/common/accessories/alge-cable-002.md' },
+                      { title: 'Cable 003-10', page: 'equipment/common/accessories/alge-cable-003.md' },
                       { title: 'Cable 037-10', page: 'equipment/common/accessories/alge-cable-037.md' },
                       { title: 'Cable 066-03', page: 'equipment/common/accessories/alge-cable-066.md' },
                       { title: 'Cable 067-02', page: 'equipment/common/accessories/alge-cable-067.md' },

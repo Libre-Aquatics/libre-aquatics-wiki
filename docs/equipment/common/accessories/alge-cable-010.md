@@ -35,11 +35,16 @@ same manual. Inferred.
 GAZ5 manual (Version E120911), section 4.3: the S4 can feed a GAZ5 through 010-10, 037-10 or 060-10,
 extended with ordinary two-wire cable to about 1 km or with KT300/KT500 reels. 037-10 and 060-10 not
 researched.
+Added 2026-12-08: the TdC 4000 manual D-92-01-27 (German) connects a GAZ board on 010-01 (1 m)
+from a TdC 4000 display output, with up to 1000 m of line, and the GAZ5 manual E120911 also names
+010-01 for the TdC 4000 and says to turn the plug if the board does not run. Same family, shorter
+length (inferred from the suffix).
 
 Sources:
   - ALGE-Timing, Timer S4 manual, Version E-06-04-18 (https://alge-timing.com/downloads/userGuides/s4-be.pdf)
   - ALGE, Swimming System installation guide, Timer S4, Version E-97-03-24 (https://alge-timing.com/downloads/userGuides/s4-schwimmen-installation-be.pdf)
   - ALGE-Timing, GAZ5 manual, Version E120911 (https://alge-timing.com/downloads/userGuides/GAZ5-BE.pdf)
+  - ALGE, Timedata Computer TdC 4000 manual, V: D-92-01-27, in German (https://web.archive.org/web/20050529134251/http://www.alge-timing.com:80/alge/download/manual/tdc4000/TdC4000-BD.pdf)
 -->
 
 This article is a stub. The `010-10` is the [ALGE-Timing](../../../vendors/alge-timing.md) data
