@@ -65,12 +65,13 @@ equipment rather than timing systems.
 
 | Vendor | Headquarters | Equipment documented here |
 |---|---|---|
-| [Adolph Kiefer & Associates](kiefer.md) | Zion, Illinois, United States | Competitor pace clocks; Omega's exclusive US timing agent from 1988 |
+| [Adolph Kiefer & Associates](kiefer.md) | Zion, Illinois, United States | Competitor pace clocks; Omega's exclusive US timing agent from 1988; HT starting blocks |
 | [Counsilman Company](counsilman-company.md) | Bloomington, Indiana, United States | The Counsilman Pace Clock, advertised earlier by James Counsilman; stroke films and isokinetic exercisers |
 | [FINIS](finis.md) | Livermore, California, United States | The Backstroke Start Wedge |
+| [Myrtha Pools](myrtha-pools.md) | Castiglione delle Stiviere, Italy | No timing equipment; modular stainless steel pools and the Track Start starting blocks |
 | [Paragon Aquatics](paragon-aquatics.md) | LaGrangeville, New York, United States | No timing equipment; starting platforms, including the Track Start Competitor block used in the Colorado Block |
-| [S.R. Smith](s-r-smith.md) | Canby, Oregon, United States | No timing equipment; the Velocity starting block |
-| [Spectrum Aquatics](spectrum-aquatics.md) | Missoula, Montana, United States | No timing equipment; the Fusion Starting Platform with a built-in CTS relay platform |
+| [S.R. Smith](s-r-smith.md) | Canby, Oregon, United States | No timing equipment; the Velocity and Legacy starting blocks, the RockSolid anchor and block add-ons |
+| [Spectrum Aquatics](spectrum-aquatics.md) | Missoula, Montana, United States | No timing equipment; starting blocks including the Fusion with a built-in CTS relay platform, deck anchors and block add-ons |
 
 ### Stopwatch and clock makers
 
@@ -111,6 +112,7 @@ These companies sell, represent or maintain equipment made by others.
 | Vendor | Headquarters | Equipment documented here |
 |---|---|---|
 | [ALGE-Swim USA](alge-swim-usa.md) | Not established | No equipment of its own; sells ALGE-Timing systems in the United States and Canada |
+| [AVK Group](avk.md) | Austria | Swiss Timing's swimming representative; sells the Classic and Pro starting blocks and a track start top made in the EU |
 | [Dexstar Communications](dexstar-communications.md) | Pointe-Claire, Quebec, Canada | Swiss Timing distributor for Eastern Canada; the DC 204 Sports Timer |
 | [JS PROdisplays](js-prodisplays.md) | Not established | LED scoreboards supplied with ALGE-Timing systems |
 | [Mod International](mod-international.md) | Vancouver and St. Lambert, Canada; Burlingame, California | No equipment of its own; a swim equipment dealer |

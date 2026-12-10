@@ -19,7 +19,7 @@ infobox:
   - label: Industry
     value: Pool deck equipment
   - label: Key products
-    value: 'Starting platforms ([Track Start Competitor](equipment/swimming/starting-blocks/track-start-competitor.md), [Quickset](equipment/swimming/starting-blocks/paragon-quickset.md), [Varsity](equipment/swimming/starting-blocks/paragon-varsity.md)); diving towers; water polo goals; lifeguard chairs'
+    value: 'Starting platforms ([Standard](equipment/swimming/starting-blocks/paragon-standard-platforms.md), [Track Start](equipment/swimming/starting-blocks/paragon-track-start-platforms.md), [Competitor](equipment/swimming/starting-blocks/paragon-competitor.md), [Varsity](equipment/swimming/starting-blocks/paragon-varsity.md)); deck anchors ([Quickset](equipment/swimming/starting-blocks/paragon-quickset.md)); diving towers; water polo goals; lifeguard chairs'
   - label: Website
     value: pentair.com (Paragon starting platforms)
     href: 'https://www.pentair.com/products/business-industry/commercial-pool-products/commercial-pool-deck-equipment/starting-platforms.html'
@@ -181,14 +181,15 @@ track-style start.[^pca103]
 
 The 2015 catalog sorts the range by height, top size and number of legs:
 
-- Full-height single-leg platforms with a standard top, in Classic, Shortee, Florida and Long
-  Reach versions for different pool edges. The Florida model sits on a raised curb beside the
+- Full-height single-leg platforms with a standard top, the
+  [Standard Platforms](../equipment/swimming/starting-blocks/paragon-standard-platforms.md), in
+  Classic, Shortee, Florida and Long Reach versions for different pool edges. The Florida model sits on a raised curb beside the
   gutter, and the Long Reach sets the anchor further back for deck-level pools whose overflow
   gutter is broad.
-- Full-height platforms with a track start top: the single-leg Track Start Quickset and the
-  dual-leg [Track Start Competitor](../equipment/swimming/starting-blocks/track-start-competitor.md)
-  in side-step and Long Reach rear-mount versions.
-- The dual-leg Competitor with a standard top, in Classic and Long Reach versions.
+- Full-height [platforms with a track start top](../equipment/swimming/starting-blocks/paragon-track-start-platforms.md):
+  the single-leg Track Start Quickset and the dual-leg Track Start Competitor in side-step and
+  Long Reach rear-mount versions.
+- The dual-leg [Competitor](../equipment/swimming/starting-blocks/paragon-competitor.md) with a standard top, in Classic and Long Reach versions.
 - The low-height [Varsity](../equipment/swimming/starting-blocks/paragon-varsity.md) series.[^pca103]
 
 Some of these models date from the 1980s. A Long Reach version of the single-post Paraflyte
@@ -208,9 +209,11 @@ custom logos, and the company refinishes older tops with the current groove patt
 
 ### Anchors
 
-Three anchor families hold the platforms in the deck. The Paraflyte anchor is cast bronze, and
-the platform bolts to it, so tools are needed to fit or remove it. The Quickset anchor (single
-leg) and the Competitor anchor (dual leg, 6 in or 10 in deep depending on the setback) are
+Three anchor families hold the platforms in the deck. The
+[Paraflyte anchor](../equipment/swimming/starting-blocks/paragon-paraflyte-anchor.md) is cast bronze, and
+the platform bolts to it, so tools are needed to fit or remove it. The
+[Quickset anchor](../equipment/swimming/starting-blocks/paragon-quickset.md) (single
+leg) and the [Competitor anchor](../equipment/swimming/starting-blocks/paragon-competitor-anchor.md) (dual leg, 6 in or 10 in deep depending on the setback) are
 Dual-Wedge designs. In these a tapered base locks the bottom of the post, and a wedge tightened
 by a hand knob locks the top, so the platform comes out without tools. With the platform off the
 deck, the wedge parts sit in the socket and a cover closes it.[^pca103]
@@ -276,9 +279,13 @@ American Games in Guadalajara.[^pca103]
 
 ## See also
 
-- [Track Start Competitor](../equipment/swimming/starting-blocks/track-start-competitor.md),
-  [Quickset](../equipment/swimming/starting-blocks/paragon-quickset.md) and
+- [Standard Platforms](../equipment/swimming/starting-blocks/paragon-standard-platforms.md),
+  [Track Start Platforms](../equipment/swimming/starting-blocks/paragon-track-start-platforms.md),
+  [Competitor](../equipment/swimming/starting-blocks/paragon-competitor.md) and
   [Varsity](../equipment/swimming/starting-blocks/paragon-varsity.md): Paragon starting platforms
+- [Quickset](../equipment/swimming/starting-blocks/paragon-quickset.md),
+  [Paraflyte](../equipment/swimming/starting-blocks/paragon-paraflyte-anchor.md) and
+  [Competitor Dual-Wedge](../equipment/swimming/starting-blocks/paragon-competitor-anchor.md): Paragon deck anchors
 - [Track Start PLUS+](../equipment/swimming/starting-blocks/track-start-plus.md): backplate and grip kits
 - [Colorado Block](../equipment/swimming/starting-blocks/colorado-block.md): the timing-equipped block built on a Paragon platform
 - [Starting blocks](../equipment/swimming/starting-blocks/index.md): the starting-blocks overview

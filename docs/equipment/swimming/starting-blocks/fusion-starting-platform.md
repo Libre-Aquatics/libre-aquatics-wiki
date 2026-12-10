@@ -32,6 +32,15 @@ the RJP front and a step-side start indicator flash with the start; dealers disa
 (24-38 in versus 18-36 in) and colour (grey versus black). Spectrum's own product page
 (spectrumproducts.com/products/fusion-starting-platform-single-post) returned 404.
 
+Added 2026-12-09: Spectrum's Fusion manual, part 57281 Rev A (held as
+sources/vendors/spectrum-aquatics/catalogs-brochures/spectrum-fusion-manual-57281-rev-a.pdf, from
+https://cdn.shopify.com/s/files/1/0557/6084/7057/files/FUSION_REV_A.pdf, read in full) gives the
+anchor setback as 18-35 in with 30 in recommended, a third figure beside the dealers' two; ships
+with an RJP timing top, and a practice top can replace it (four push pins hold the RJP, two the
+practice top); numbered wedge positions; not for water under 4 ft deep; care is periodic
+(passivate stainless with a scratch pad and Spectra-Clean, maintenance kit 152155, no
+high-pressure or chlorinated water; check fasteners), with no interval, so no maintenance task
+yet. The brochure's 32 x 24 in top and black standard colour match the Xcellerator group.
 Still to research: introduction date (first seen in the 2015 catalog); how the RJP connects
 (QuickConnect hub, Titanium Deckplate or harness); current status; dual-post version.
 -->

@@ -40,7 +40,7 @@ Each overview carries the history, the rules and the product list for its class 
 | [Semi-automatic timing](swimming/semi-automatic/index.md) | [Pushbuttons](swimming/semi-automatic/pushbutton/index.md) and wireless stopwatch systems stopped by human timers |
 | [Relay take-off platforms](swimming/relay-judging/index.md) | The platforms and pads that time a relay exchange |
 | [Backstroke start devices](swimming/backstroke-start/index.md) | The ledges that give a foothold at the start and retract after it |
-| [Starting blocks](swimming/starting-blocks/index.md) | Starting platforms, including those with built-in relay sensing |
+| [Starting blocks](swimming/starting-blocks/index.md) | Starting platforms, including those with built-in relay sensing, the deck anchors they stand in, and add-ons such as retrofit tops, backplate kits and covers |
 | [Deck cabling](swimming/deck-cabling/index.md) | Harnesses, lane modules, deck plates, wall plates and distribution boxes |
 | [Cables and accessories](swimming/accessories/index.md) | Printers, power supplies, headsets, start microphones and lights, wireless links, service tools, holders and transport cases |
 

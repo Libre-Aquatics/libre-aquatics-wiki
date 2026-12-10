@@ -215,4 +215,8 @@ export const REDIRECTS = {
   // 2026-12-08: the USB-WTN adapter out of the swimming accessories, since it serves
   // display boards and several disciplines.
   '/equipment/swimming/accessories/alge-usb-wtn/': '/equipment/common/accessories/alge-usb-wtn/',
+
+  // 2026-12-09: Paragon platform pages regrouped by catalogue series.
+  '/equipment/swimming/starting-blocks/track-start-competitor/': '/equipment/swimming/starting-blocks/paragon-track-start-platforms/',
+  '/equipment/swimming/starting-blocks/paragon-paraflyte/': '/equipment/swimming/starting-blocks/paragon-standard-platforms/',
 };

@@ -1,25 +1,37 @@
 ---
-title: Paragon Track Start Competitor
+title: Paragon Track Start Platforms
 description: >-
-  The Track Start Competitor is a Paragon Aquatics twin-leg starting platform with a 24 by 32 inch
-  track start top, sold in side-step and long reach rear-mount versions.
+  Paragon Aquatics' full-height starting platforms with a 24 by 32 inch track start top: the
+  single-leg Track Start Quickset and the twin-leg Track Start Competitor in side-step and long
+  reach rear-mount versions.
 tags:
   - Equipment
   - Facilities
   - Swimming
-infoboxTitle: Track Start Competitor
+infoboxTitle: Paragon Track Start Platforms
 infobox:
   - label: Manufacturer
     value: '[Paragon Aquatics](vendors/paragon-aquatics.md)'
   - label: Type
-    value: Twin-leg starting platform
+    value: Full-height starting platform, one or two legs
+  - label: Models
+    value: Track Start Quickset; Track Start Competitor (side step, Long Reach rear mount)
   - label: Dimensions
     value: 24 × 32 in top
 ---
 
 <!--
-Research notes, Paragon Track Start Competitor. Surfaced 2026-10-19 while building out
-colorado-block.md, whose base it is.
+Research notes, Paragon Track Start Platforms. Began 2026-10-19 as track-start-competitor.md,
+surfaced while building out colorado-block.md, whose base it is. On 2026-12-09 it was renamed and
+widened to cover every Paragon platform with the track start top, following the catalogue's
+section for p. 8 ("Full Height Track Start Size"), when the Paragon platform pages were regrouped
+by catalogue section; the old URL redirects here. "Track Start Platforms" is this wiki's label.
+
+Added 2026-12-09, PCA-103 p. 8, read in full: the Track Start Quickset puts the 24 x 32 in top on a
+single-leg Quickset pedestal; B 21-26 in; rear step standard, side step where the deck needs it;
+Quickset anchor 23302; SP 10.60.7; Paragon offers it as a replacement for existing Quickset
+platforms that reuses their anchors. p. 16 chart: IDs 24700-24726, A 17.0-30.0 in. p. 7: safety
+cover 23967 for 24 x 32 in tops. The Track Start Quickset rows moved here from paragon-quickset.md.
 
 Sources:
 - Pentair, Paragon Commercial Swimming Pool Deck Equipment Catalog, PCA-103 10/15
@@ -44,9 +56,11 @@ Sources:
 Still to research: introduction date, the KDI history, spec sheet SP 10.60.x drawings, height.
 -->
 
-This article is a stub. The Track Start Competitor is a Paragon Aquatics starting platform with a
-stainless steel twin-leg frame and a 24 × 32 in polypropylene track start top, made in a
-side-step version and a long reach rear-mount version for wide overflow gutters, and is the base
+This article is a stub. Paragon Track Start Platforms are the [Paragon Aquatics](../../../vendors/paragon-aquatics.md)
+full-height platforms with a 24 × 32 in track start top: the single-leg Track Start Quickset
+(`24700`–`24726`, on the [Quickset anchor](paragon-quickset.md)) and the twin-leg Track Start
+Competitor in side-step and Long Reach rear-mount versions (on the
+[Competitor Dual-Wedge anchor](paragon-competitor-anchor.md)), the side-step version being the base
 of the [Colorado Block](colorado-block.md).
 
 See the [starting blocks overview](index.md) for the shared background that applies to every

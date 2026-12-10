@@ -15,7 +15,7 @@ infobox:
   - label: Part number
     value: '`3454.702.TS.BL` (with RBD, datasheet); `3454.951`, `3454.961` (dealers); platform `3454.041`'
   - label: Type
-    value: Starting platform for fitting to an existing block
+    value: '[Retrofit top](equipment/swimming/starting-blocks/index.md#retrofit-tops) with footrest, for fitting to an existing block'
   - label: Platform
     value: 740 mm long, adjustable footrest (200 mm in 5 steps)
   - label: Relay detection
@@ -330,7 +330,7 @@ set numbers.[^datasheet][^osb11ds] The Australian dealer lists the same set numb
 - [Colorado Time Systems RJP](../relay-judging/cts.md): relay judging platforms made to fit the OSB12
 - [OBL2 Pro Backstroke Ledge](../backstroke-start/swiss-timing.md): the backstroke ledge made for it
 - [Omega OSB6](../relay-judging/osb6.md): the first Omega block with a relay contact
-- [Starting blocks](index.md): the starting blocks overview
+- [Starting blocks](index.md): the starting blocks overview, including [retrofit tops and other add-ons](index.md#add-ons)
 - [Swiss Timing](../../../vendors/swiss-timing.md): the manufacturer
 - [Equipment](../../index.md): the equipment reference
 

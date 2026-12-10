@@ -18,7 +18,7 @@ infobox:
   - label: Type
     value: Starting block with built-in timing equipment
   - label: Base platform
-    value: '[Paragon Track Start Competitor](equipment/swimming/starting-blocks/track-start-competitor.md) and other Paragon platforms'
+    value: '[Paragon Track Start Competitor](equipment/swimming/starting-blocks/paragon-track-start-platforms.md) and other Paragon platforms'
   - label: Connection
     value: '[QuickConnect](equipment/swimming/deck-cabling/cts-quickconnect-deck-plate.md) connection hub under the top'
   - label: Introduced
@@ -102,7 +102,7 @@ It is a Paragon starting platform fitted with CTS's
 [relay judging platform](../relay-judging/cts.md) (RJP) and speedlights, a start speaker under the
 top, and a connection hub that moves the timing connections from the deck to the underside of the
 block.[^pr2002][^arch] The original base was Paragon's
-[Track Start Competitor](track-start-competitor.md), and Paragon also offers the same fittings
+[Track Start Competitor](paragon-track-start-platforms.md), and Paragon also offers the same fittings
 for several of its other platforms.[^pr2002][^paragon] The two companies registered a joint
 design patent for the block in 2003.[^patent]
 
@@ -165,7 +165,7 @@ guide and the 2008 catalogue name a lighted RJP, an under-block speaker and the 
 The 2011 and 2015 catalogues name the RJP with speedlights and the under-block start
 speaker.[^f507][^cat08][^cat11][^cat15]
 
-Paragon sells the fittings as an adapter kit. A stainless steel sponsor panel fits on slide
+Paragon sells the fittings as an [adapter kit](paragon-colorado-block-adapter-kit.md). A stainless steel sponsor panel fits on slide
 brackets along the side of the platform and can carry a school or sponsor logo. The kit also
 carries the brackets for the horn and the deck plate (the connection hub), and the panel slides
 open to reach them. It comes off the platform without tools, and comes with fixing hardware,
@@ -260,7 +260,7 @@ This section lists the numbers in Paragon's catalogue and a dealer's listings.
 
 ## See also
 
-- [Paragon Track Start Competitor](track-start-competitor.md): the base platform
+- [Paragon Track Start Competitor](paragon-track-start-platforms.md): the base platform
 - [Fusion Starting Platform](fusion-starting-platform.md): CTS's later block with Spectrum Aquatics
 - [Colorado Time Systems RJP](../relay-judging/cts.md): the relay judging platform fitted to it
 - [Colorado Time Systems QuickConnect deck plate](../deck-cabling/cts-quickconnect-deck-plate.md):

@@ -80,6 +80,20 @@ Second pass, 2026-10-14 (expanded on request):
     backstroke start variants at London 2012 and Barcelona 2013.
 Still to research: Paragon's Track Start Plus kit and Spectrum's wedges from primary pages;
 pre-1980 block history (Olympic reports held for 1960-1972); anchors and setback in US pools.
+Add-ons section, 2026-12-09. Moved in from a short-lived separate add-ons overview (never
+published) when the user made add-ons a sub-category of starting blocks. Scope: products sold on
+their own to fit a block already installed, either at the factory or as a field retrofit, in four
+kinds: retrofit tops (a new standing surface on the existing base; the user ruled these add-ons, so
+the Swiss Timing OSB12 is listed here), backplates and wedges, timing adapter kits, and covers.
+Relay take-off platforms, backstroke ledges and in-block speakers keep their own sections.
+  - Pentair, Paragon catalog PCA-103 (10/15), pp. 6-7 and 12, read in full: the PLUS+ backplate
+    and hand-grip kits fit new or existing Track Start platforms, factory fitted or added later;
+    Paragon aims the STS at standard 24 x 20 in tops that are still serviceable and calls it the
+    cheapest way to add a backplate; the Colorado Block adapter kits carry a sponsor panel and
+    brackets for the horn and deck plate, come factory fitted or as retrofit kits, and include a
+    drill bit for the field fit; the safety covers are light plastic, held by a bungee cord, orange
+    to ANSI, and stack for storage.
+  - Other makers' add-ons are stubbed one maker at a time; see each page's notes.
 -->
 
 A starting block, or starting platform, is the raised platform at the end of each lane that
@@ -402,10 +416,49 @@ NFHS require the outgoing swimmer to keep part of at least one foot on the platf
 the back plate or wedge. The NCAA requires the take-off to be from the block or relay platform,
 not the wedge.[^usas][^nfhs][^ncaa]
 
+## Add-ons
+
+This section covers products fitted to a block that is already installed, to give it a feature
+it was not built with. Most can be fitted at the factory or added later on the deck.[^pca103]
+Relay take-off platforms and backstroke ledges also mount on a block, but each has its own
+section: [relay take-off platforms](../relay-judging/index.md) and
+[backstroke start devices](../backstroke-start/index.md).
+
+### Retrofit tops
+
+A retrofit top is a new standing surface bolted onto an existing block or base, usually to add a
+footrest for the kick start without replacing the whole block. The Swiss Timing
+[OSB12](osb12.md) is one: a footrest top made to fit an existing block, with or without a relay
+contact.
+
+### Backplates and wedges
+
+Backplate kits add an inclined footrest at the back of the top. Paragon's
+[Track Start PLUS+](track-start-plus.md) kits do this for its track start tops, with side hand
+grips as a separate kit, and its STS kit brings a sliding backplate to standard-size tops. Paragon
+pitches the STS at facilities whose platforms are still serviceable, as a cheaper alternative to
+replacing them.[^pca103] The rule changes that allowed backplates are described under
+[the kick start](#the-kick-start).
+
+### Timing adapter kits
+
+Timing adapter kits fit the brackets and panel that hold a start horn and a timing deck plate on
+the block. Paragon's [Colorado Block adapter kits](paragon-colorado-block-adapter-kit.md) turn its
+platforms into the [Colorado Block](colorado-block.md), and come with a drill bit for fitting on
+the deck.[^pca103]
+
+### Covers
+
+Covers go over the top when the pool is open to the public, to keep swimmers off the block.
+Paragon's [platform safety covers](paragon-platform-safety-covers.md) are lightweight plastic in
+safety orange, held on by a bungee cord.[^pca103]
+
 ## Products
 
-This section lists the starting blocks this wiki covers; this page is the shared overview they
-refer back to.
+This section lists the platforms, anchors and add-ons this wiki covers; this page is the shared
+overview they refer back to.
+
+### Platforms
 
 | Product | Manufacturer | Back plate | Timing equipment | Status |
 |---|---|---|---|---|
@@ -413,20 +466,61 @@ refer back to.
 | [ALGE-Timing SO4 and So7](alge-so4.md) | ALGE-Timing | Five-position footrest | Integrated sensor | `So7` current; `SO4` absent from the 2026 catalogue |
 | [ALGE-Timing SO 2](alge-so2.md) | ALGE-Timing | None | Integrated sensor | Listed 2001–2007; discontinued |
 | [ALGE-Timing SO1](alge-so1.md) | ALGE-Timing | None | Integrated sensor | Listed 2001; discontinued |
+| [AVK Pro starting block](avk-pro.md) | Sold by AVK Group; maker not named | Track start | Opening for electronics | Current |
+| [AVK Classic starting block](avk-classic.md) | Sold by AVK Group; maker not named | None, or track start (`AVML1033`) | Opening for electronics | Current |
 | [Colorado Block](colorado-block.md) | Paragon Aquatics and Colorado Time Systems | Track start platform | Relay platform, speaker, connection hub | See article |
 | [Fusion Starting Platform](fusion-starting-platform.md) | Spectrum Aquatics and Colorado Time Systems | See article | Built-in relay platform | See article |
-| [Paragon Quickset](paragon-quickset.md) | Paragon Aquatics | Not documented here | Not documented here | Introduced 1986; anchor `23302` current |
+| [Kiefer HT starting blocks](kiefer-ht-starting-blocks.md) | Sold by Adolph Kiefer & Associates | HT foot chock available | Not documented here | Current |
+| [Myrtha Track Start Racing Pro](myrtha-track-start-racing-pro.md) | Myrtha Pools | Adjustable footrest | Not documented here | Current |
+| [Myrtha Track Start Absolute](myrtha-track-start-absolute.md) | Myrtha Pools | Five-position footrest | Platform licensed from Omega | Introduced 2009 |
+| [Paragon Standard Platforms](paragon-standard-platforms.md) | Paragon Aquatics | None; STS kit available | Colorado Block adapter kit available | Paraflyte by 1966; catalogued 2015 |
+| [Paragon Track Start Platforms](paragon-track-start-platforms.md) | Paragon Aquatics | Track start top; PLUS+ kit available | Base of the Colorado Block | Catalogued 2015 |
+| [Paragon Competitor](paragon-competitor.md) | Paragon Aquatics | None; STS kit available | Colorado Block adapter kit available | Catalogued 2015 |
 | [Paragon Varsity](paragon-varsity.md) | Paragon Aquatics | Not documented here | Not documented here | Introduced 1990; catalogued 2015 |
-| [Paragon Track Start Competitor](track-start-competitor.md) | Paragon Aquatics | Track start top | Base of the Colorado Block | Catalogued 2015 |
-| [Paragon Track Start PLUS+](track-start-plus.md) | Paragon Aquatics | Add-on adjustable backplate | Not documented here | Catalogued 2015 |
 | [S.R. Smith Velocity](velocity.md) | S.R. Smith | Fold-away wedge | Compatible with CTS and Daktronics timing | Current |
+| [S.R. Smith Legacy](srsmith-legacy.md) | S.R. Smith | None | Not documented here | Listed 2021 |
+| [S.R. Smith Legacy II](srsmith-legacy-ii.md) | S.R. Smith | None | Not documented here | Listed 2021 |
+| [S.R. Smith Quikblox](quikblox.md) | S.R. Smith | Not documented here | Built-in strobe | Advertised 2002 |
+| [Spectrum Xcellerator](spectrum-xcellerator.md) | Spectrum Aquatics | Footrest, 12 positions | Not documented here | Sell sheet by 2020 |
+| [Spectrum Record Breaker](spectrum-record-breaker.md) | Spectrum Aquatics | Removable track wedge | Timing top sold separately | Drawn 2012; succeeded by the Dash |
+| [Spectrum Dash](spectrum-dash.md) | Spectrum Aquatics | Not documented here | Not documented here | Announced after the Sprint |
+| [Spectrum Bighorn](spectrum-bighorn.md) | Spectrum Aquatics | None | Not documented here | Listed in the brochure |
+| [Spectrum Cougar](spectrum-cougar.md) | Spectrum Aquatics | Not documented here | Not documented here | Listed in the brochure |
+| [Spectrum Growler](spectrum-growler.md) | Spectrum Aquatics | None | Not documented here | Listed in the brochure |
+| [Spectrum Grizzly](spectrum-grizzly.md) | Spectrum Aquatics | None | Not documented here | Listed in the brochure |
 | [Swiss Timing OSB9](osb9.md) | Swiss Timing (Omega) | None | Relay contact | Discontinued by 2015 |
 | [Swiss Timing OSB11](osb11.md) | Swiss Timing (Omega) | Adjustable footrest | Optional RBD contact, in-block speaker | Current |
-| [Swiss Timing OSB12](osb12.md) | Swiss Timing (Omega) | Adjustable footrest | Optional RBD contact | Current; fits existing blocks |
 | [Swiss Timing OSB14](osb14.md) | Swiss Timing (Omega) | Adjustable footrest | Optional RBD contact, in-block speaker | Current |
 
 The OSB11 article also holds the relay contact adjustment and the maintenance schedule that the
-three Swiss Timing footrest blocks share.
+OSB11 and OSB14 blocks and the OSB12 top share.
+
+### Deck anchors
+
+| Anchor | Manufacturer | Platforms | Fitting | Part numbers |
+|---|---|---|---|---|
+| [Paragon Quickset anchor](paragon-quickset.md) | Paragon Aquatics | Single leg | By hand, no tools | `23302` |
+| [Paragon Paraflyte anchor](paragon-paraflyte-anchor.md) | Paragon Aquatics | Single leg | Bolted, tools needed | `22201`, `22501` |
+| [Paragon Competitor Dual-Wedge anchor](paragon-competitor-anchor.md) | Paragon Aquatics | Two legs | By hand, no tools | `23103DW`, `23140DW` |
+| [S.R. Smith RockSolid anchor](srsmith-rocksolid-anchor.md) | S.R. Smith | Single or dual post | Bolt-tightened wedge | `27-107`, `27-108` |
+| [Spectrum single-post anchor](spectrum-single-post-anchor.md) | Spectrum Aquatics | Single post | By hand, pin and slot | `21700` |
+| [Spectrum dual-post anchor](spectrum-dual-post-anchor.md) | Spectrum Aquatics | Dual post | Sleeves, lids | `24070`, `24071` |
+
+### Add-ons
+
+| Product | Kind | Manufacturer | Fits | Status |
+|---|---|---|---|---|
+| [AVK track start top](avk-track-start-top.md) | Retrofit top | Sold by AVK Group; maker not named | Existing blocks, including the AVK Classic | Current |
+| [S.R. Smith Anti Wave retrofit platform](srsmith-anti-wave-retrofit-platform.md) | Retrofit top | S.R. Smith (Australia) | Swimplex and PoolDeck block frames | Listed 2019 |
+| [Spectrum Sprint with Rapid Lock](spectrum-sprint-rapid-lock.md) | Retrofit top | Spectrum Aquatics | Spectrum bases and, Spectrum says, most others | Current |
+| [Swiss Timing OSB12](osb12.md) | Retrofit top | Swiss Timing (Omega) | Existing blocks; adjustable footrest, optional RBD contact | Current |
+| [Kiefer HT foot chock](kiefer-ht-foot-chock.md) | Wedge | Sold by Adolph Kiefer & Associates | Kiefer HT starting block tops | Current |
+| [Paragon Track Start PLUS+](track-start-plus.md) | Backplate and hand grips | Paragon Aquatics | Paragon track start tops; STS for standard tops | Catalogued 2015 |
+| [S.R. Smith track start upgrade kit](srsmith-track-start-upgrade-kit.md) | Wedge | S.R. Smith | Velocity blocks ordered without the wedge | Listed 2021 |
+| [Paragon Colorado Block adapter kit](paragon-colorado-block-adapter-kit.md) | Timing adapter kit | Paragon Aquatics | Paragon Track Start, Competitor, Paraflyte and Quickset platforms | Catalogued 2015 |
+| [Paragon platform safety covers](paragon-platform-safety-covers.md) | Cover | Paragon Aquatics | Paragon standard, track start and Track Start PLUS+ tops | Catalogued 2015 |
+| [S.R. Smith starting block safety covers](srsmith-starting-block-safety-covers.md) | Cover | S.R. Smith | S.R. Smith blocks; full-surface version for the Velocity | Listed 2021 |
+| [Spectrum starting block covers](spectrum-starting-block-covers.md) | Cover | Spectrum Aquatics | Tops up to 25 × 32 in (hard cover) | Listed in the brochure |
 
 ## See also
 
@@ -462,3 +556,4 @@ three Swiss Timing footrest blocks share.
 [^dejesus2014]: de Jesus et al., Backstroke starting variants under the current rules and block configuration (Journal of Swimming Research 22, 2014).
 [^dejesus2015]: [de Jesus et al., Neuromuscular activity during two backstroke start variants](https://pmc.ncbi.nlm.nih.gov/articles/PMC4541124/) (J Sports Sci Med, 2015).
 [^nfhs2012]: [NFHS, Swimming and Diving Rules Book 2012-13](https://ihsaa-static.s3.amazonaws.com/swimming/2012-13%20Swimming%20Rule%20Book%20for%20IA.pdf), Rules 2-1 and 2-7-2.
+[^pca103]: [Pentair, Paragon Commercial Swimming Pool Deck Equipment Catalog (PCA-103)](https://flowandfiltrationsolutions.pentair.com/content/dam/extranet/nam/pentair-pool/commercial/deck-equipment/paragon/paragon-deck-catalog-english.pdf) (October 2015), pp. 6–7, 12.

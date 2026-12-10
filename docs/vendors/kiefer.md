@@ -44,6 +44,9 @@ lane lines; merged with The Lifeguard Store in 2019 as Kiefer Aquatics (dealroom
 
 Still to research: Adolph Kiefer's own biography (1936 Olympic backstroke champion, per general
 knowledge; needs a source); when the McNeil connection ended; when the Omega agency ended.
+Added 2026-12-09: Kiefer's web store sells Kiefer-branded starting blocks (HT tops, foot chock
+369000HT, grab rail 300140HT; Elite, Freestyle and Evolution blocks named) alongside Spectrum,
+S.R. Smith and CTS goods; see kiefer-ht-starting-blocks.md for the sources.
 -->
 
 This article is a stub. Adolph Kiefer & Associates is an American swimming equipment company
@@ -51,5 +54,7 @@ whose Kiefer Sports Timing Systems division, then of Northfield, Illinois, was t
 United States agent for Omega Electronics timing from 1988 and advertised the
 [OSM6](../equipment/swimming/timers/osm6.md) console.
 
-It took over the Omega agency from [Sportyme](sportyme.md); see the [vendors](index.md)
-register for the companies this wiki covers.
+It took over the Omega agency from [Sportyme](sportyme.md), and today it also sells its own
+[HT starting blocks](../equipment/swimming/starting-blocks/kiefer-ht-starting-blocks.md) and their
+[HT foot chock](../equipment/swimming/starting-blocks/kiefer-ht-foot-chock.md); see the
+[vendors](index.md) register for the companies this wiki covers.

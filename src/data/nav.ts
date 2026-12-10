@@ -497,51 +497,199 @@ export const nav: NavNode[] = [
             indexTitle: 'Starting Blocks Overview',
             children: [
               {
-                title: 'ALGE-Timing',
+                title: 'Platforms',
                 children: [
-                  { title: 'SO5', page: 'equipment/swimming/starting-blocks/alge-so5.md' },
-                  { title: 'SO4 and So7', page: 'equipment/swimming/starting-blocks/alge-so4.md' },
-                  { title: 'SO 2', page: 'equipment/swimming/starting-blocks/alge-so2.md' },
-                  { title: 'SO1', page: 'equipment/swimming/starting-blocks/alge-so1.md' },
+                  {
+                    title: 'ALGE-Timing',
+                    children: [
+                      { title: 'SO5', page: 'equipment/swimming/starting-blocks/alge-so5.md' },
+                      { title: 'SO4 and So7', page: 'equipment/swimming/starting-blocks/alge-so4.md' },
+                      { title: 'SO 2', page: 'equipment/swimming/starting-blocks/alge-so2.md' },
+                      { title: 'SO1', page: 'equipment/swimming/starting-blocks/alge-so1.md' },
+                    ],
+                  },
+                  {
+                    title: 'AVK Group',
+                    children: [
+                      { title: 'Pro', page: 'equipment/swimming/starting-blocks/avk-pro.md' },
+                      { title: 'Classic', page: 'equipment/swimming/starting-blocks/avk-classic.md' },
+                    ],
+                  },
+                  {
+                    title: 'Colorado Time Systems',
+                    children: [
+                      { title: 'Colorado Block', page: 'equipment/swimming/starting-blocks/colorado-block.md' },
+                    ],
+                  },
+                  {
+                    title: 'Kiefer',
+                    children: [
+                      { title: 'HT Starting Blocks', page: 'equipment/swimming/starting-blocks/kiefer-ht-starting-blocks.md' },
+                    ],
+                  },
+                  {
+                    title: 'Myrtha Pools',
+                    children: [
+                      { title: 'Track Start Racing Pro', page: 'equipment/swimming/starting-blocks/myrtha-track-start-racing-pro.md' },
+                      { title: 'Track Start Absolute', page: 'equipment/swimming/starting-blocks/myrtha-track-start-absolute.md' },
+                    ],
+                  },
+                  {
+                    title: 'Paragon Aquatics',
+                    children: [
+                      { title: 'Standard Platforms', page: 'equipment/swimming/starting-blocks/paragon-standard-platforms.md' },
+                      { title: 'Track Start Platforms', page: 'equipment/swimming/starting-blocks/paragon-track-start-platforms.md' },
+                      { title: 'Competitor', page: 'equipment/swimming/starting-blocks/paragon-competitor.md' },
+                      { title: 'Varsity', page: 'equipment/swimming/starting-blocks/paragon-varsity.md' },
+                    ],
+                  },
+                  {
+                    title: 'S.R. Smith',
+                    children: [
+                      { title: 'Velocity', page: 'equipment/swimming/starting-blocks/velocity.md' },
+                      { title: 'Legacy', page: 'equipment/swimming/starting-blocks/srsmith-legacy.md' },
+                      { title: 'Legacy II', page: 'equipment/swimming/starting-blocks/srsmith-legacy-ii.md' },
+                      { title: 'Quikblox', page: 'equipment/swimming/starting-blocks/quikblox.md' },
+                    ],
+                  },
+                  {
+                    title: 'Spectrum Aquatics',
+                    children: [
+                      { title: 'Fusion Starting Platform', page: 'equipment/swimming/starting-blocks/fusion-starting-platform.md' },
+                      { title: 'Dash', page: 'equipment/swimming/starting-blocks/spectrum-dash.md' },
+                      { title: 'Xcellerator', page: 'equipment/swimming/starting-blocks/spectrum-xcellerator.md' },
+                      { title: 'Record Breaker', page: 'equipment/swimming/starting-blocks/spectrum-record-breaker.md' },
+                      { title: 'Bighorn', page: 'equipment/swimming/starting-blocks/spectrum-bighorn.md' },
+                      { title: 'Cougar', page: 'equipment/swimming/starting-blocks/spectrum-cougar.md' },
+                      { title: 'Growler', page: 'equipment/swimming/starting-blocks/spectrum-growler.md' },
+                      { title: 'Grizzly', page: 'equipment/swimming/starting-blocks/spectrum-grizzly.md' },
+                    ],
+                  },
+                  {
+                    title: 'Swiss Timing',
+                    children: [
+                      { title: 'OSB14', page: 'equipment/swimming/starting-blocks/osb14.md' },
+                      { title: 'OSB11', page: 'equipment/swimming/starting-blocks/osb11.md' },
+                      { title: 'OSB9', page: 'equipment/swimming/starting-blocks/osb9.md' },
+                    ],
+                  },
                 ],
               },
               {
-                title: 'Colorado Time Systems',
+                title: 'Deck Anchors',
                 children: [
-                  { title: 'Colorado Block', page: 'equipment/swimming/starting-blocks/colorado-block.md' },
+                  {
+                    title: 'Paragon Aquatics',
+                    children: [
+                      { title: 'Quickset Anchor', page: 'equipment/swimming/starting-blocks/paragon-quickset.md' },
+                      { title: 'Paraflyte Anchor', page: 'equipment/swimming/starting-blocks/paragon-paraflyte-anchor.md' },
+                      { title: 'Competitor Dual-Wedge Anchor', page: 'equipment/swimming/starting-blocks/paragon-competitor-anchor.md' },
+                    ],
+                  },
+                  {
+                    title: 'S.R. Smith',
+                    children: [
+                      { title: 'RockSolid Anchor', page: 'equipment/swimming/starting-blocks/srsmith-rocksolid-anchor.md' },
+                    ],
+                  },
+                  {
+                    title: 'Spectrum Aquatics',
+                    children: [
+                      { title: 'Single-Post Anchor', page: 'equipment/swimming/starting-blocks/spectrum-single-post-anchor.md' },
+                      { title: 'Dual-Post Anchor', page: 'equipment/swimming/starting-blocks/spectrum-dual-post-anchor.md' },
+                    ],
+                  },
                 ],
               },
               {
-                title: 'Paragon Aquatics',
+                title: 'Add-ons',
                 children: [
-                  { title: 'Track Start Competitor', page: 'equipment/swimming/starting-blocks/track-start-competitor.md' },
-                  { title: 'Track Start PLUS+', page: 'equipment/swimming/starting-blocks/track-start-plus.md' },
-                  { title: 'Quickset', page: 'equipment/swimming/starting-blocks/paragon-quickset.md' },
-                  { title: 'Competitor', page: 'equipment/swimming/starting-blocks/paragon-competitor.md' },
-                  { title: 'Paraflyte', page: 'equipment/swimming/starting-blocks/paragon-paraflyte.md' },
-                  { title: 'Varsity', page: 'equipment/swimming/starting-blocks/paragon-varsity.md' },
-                ],
-              },
-              {
-                title: 'S.R. Smith',
-                children: [
-                  { title: 'Velocity', page: 'equipment/swimming/starting-blocks/velocity.md' },
-                  { title: 'Quikblox', page: 'equipment/swimming/starting-blocks/quikblox.md' },
-                ],
-              },
-              {
-                title: 'Spectrum Aquatics',
-                children: [
-                  { title: 'Fusion Starting Platform', page: 'equipment/swimming/starting-blocks/fusion-starting-platform.md' },
-                ],
-              },
-              {
-                title: 'Swiss Timing',
-                children: [
-                  { title: 'OSB14', page: 'equipment/swimming/starting-blocks/osb14.md' },
-                  { title: 'OSB12', page: 'equipment/swimming/starting-blocks/osb12.md' },
-                  { title: 'OSB11', page: 'equipment/swimming/starting-blocks/osb11.md' },
-                  { title: 'OSB9', page: 'equipment/swimming/starting-blocks/osb9.md' },
+                  {
+                    title: 'Retrofit Tops',
+                    children: [
+                      {
+                        title: 'AVK Group',
+                        children: [
+                          { title: 'Track Start Top', page: 'equipment/swimming/starting-blocks/avk-track-start-top.md' },
+                        ],
+                      },
+                      {
+                        title: 'S.R. Smith',
+                        children: [
+                          { title: 'Anti Wave Retrofit Platform', page: 'equipment/swimming/starting-blocks/srsmith-anti-wave-retrofit-platform.md' },
+                        ],
+                      },
+                      {
+                        title: 'Spectrum Aquatics',
+                        children: [
+                          { title: 'Sprint with Rapid Lock', page: 'equipment/swimming/starting-blocks/spectrum-sprint-rapid-lock.md' },
+                        ],
+                      },
+                      {
+                        title: 'Swiss Timing',
+                        children: [
+                          { title: 'OSB12', page: 'equipment/swimming/starting-blocks/osb12.md' },
+                        ],
+                      },
+                    ],
+                  },
+                  {
+                    title: 'Backplates and Wedges',
+                    children: [
+                      {
+                        title: 'Kiefer',
+                        children: [
+                          { title: 'HT Foot Chock', page: 'equipment/swimming/starting-blocks/kiefer-ht-foot-chock.md' },
+                        ],
+                      },
+                      {
+                        title: 'Paragon Aquatics',
+                        children: [
+                          { title: 'Track Start PLUS+', page: 'equipment/swimming/starting-blocks/track-start-plus.md' },
+                        ],
+                      },
+                      {
+                        title: 'S.R. Smith',
+                        children: [
+                          { title: 'Track Start Upgrade Kit', page: 'equipment/swimming/starting-blocks/srsmith-track-start-upgrade-kit.md' },
+                        ],
+                      },
+                    ],
+                  },
+                  {
+                    title: 'Timing Adapter Kits',
+                    children: [
+                      {
+                        title: 'Paragon Aquatics',
+                        children: [
+                          { title: 'Colorado Block Adapter Kit', page: 'equipment/swimming/starting-blocks/paragon-colorado-block-adapter-kit.md' },
+                        ],
+                      },
+                    ],
+                  },
+                  {
+                    title: 'Covers',
+                    children: [
+                      {
+                        title: 'Paragon Aquatics',
+                        children: [
+                          { title: 'Platform Safety Covers', page: 'equipment/swimming/starting-blocks/paragon-platform-safety-covers.md' },
+                        ],
+                      },
+                      {
+                        title: 'S.R. Smith',
+                        children: [
+                          { title: 'Starting Block Safety Covers', page: 'equipment/swimming/starting-blocks/srsmith-starting-block-safety-covers.md' },
+                        ],
+                      },
+                      {
+                        title: 'Spectrum Aquatics',
+                        children: [
+                          { title: 'Starting Block Covers', page: 'equipment/swimming/starting-blocks/spectrum-starting-block-covers.md' },
+                        ],
+                      },
+                    ],
+                  },
                 ],
               },
             ],
@@ -1719,6 +1867,7 @@ export const nav: NavNode[] = [
           { title: 'Adolph Kiefer & Associates', page: 'vendors/kiefer.md' },
           { title: 'Counsilman Company', page: 'vendors/counsilman-company.md' },
           { title: 'FINIS', page: 'vendors/finis.md' },
+          { title: 'Myrtha Pools', page: 'vendors/myrtha-pools.md' },
           { title: 'Paragon Aquatics', page: 'vendors/paragon-aquatics.md' },
           { title: 'S.R. Smith', page: 'vendors/s-r-smith.md' },
           { title: 'Spectrum Aquatics', page: 'vendors/spectrum-aquatics.md' },
@@ -1754,6 +1903,7 @@ export const nav: NavNode[] = [
         title: 'Distributors and Service',
         children: [
           { title: 'ALGE-Swim USA', page: 'vendors/alge-swim-usa.md' },
+          { title: 'AVK Group', page: 'vendors/avk.md' },
           { title: 'Dexstar Communications', page: 'vendors/dexstar-communications.md' },
           { title: 'JS PROdisplays', page: 'vendors/js-prodisplays.md' },
           { title: 'Mod International', page: 'vendors/mod-international.md' },

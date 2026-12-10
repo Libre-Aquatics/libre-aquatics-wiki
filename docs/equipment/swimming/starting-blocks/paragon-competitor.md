@@ -21,7 +21,7 @@ infobox:
 
 <!--
 Research notes, Paragon Competitor (standard top). Surfaced 2026-12-09 while building out
-paragon-quickset.md. The track start version has its own page, track-start-competitor.md.
+paragon-quickset.md. The track start version is on paragon-track-start-platforms.md.
 
 Sources:
 - Pentair catalog PCA-103 (10/15), pp. 3, 5, 9, 11, 13, 16: dual-leg Competitor takes standard or
@@ -38,14 +38,18 @@ Sources:
 - Swimming World, October 1987 (TJ's Swim & Trophy catalog): the two-legged QuickSet #PG8 carries IDs
   23001-23027, the same series the 2015 catalog gives the Classic Standard Competitor. Inference
   only: the 1986 QuickSet became the Competitor. See paragon-quickset.md.
+Scope set 2026-12-09, when the Paragon platforms were regrouped by catalogue section: this page
+covers the two-legged standard-top models of p. 9 (Classic Standard and Long Reach Standard
+Competitor); the track start versions are on paragon-track-start-platforms.md and the Varsity
+Standard Competitor on paragon-varsity.md.
 Still to research: when the Competitor name replaced QuickSet for the two-leg model, and when the
 T316 cast anchor appeared.
 -->
 
 This article is a stub. The Competitor is a [Paragon Aquatics](../../../vendors/paragon-aquatics.md)
 starting platform on two stainless steel legs with a standard 24 × 20 in top, standing in a cast
-stainless Dual-Wedge anchor (`23103DW` or `23140DW`) and removable without tools, and its
-identification numbers match those of the first [Quickset](paragon-quickset.md) platform of 1986.
+stainless [Dual-Wedge anchor](paragon-competitor-anchor.md) (`23103DW` or `23140DW`) and removable without tools, made as the Classic Standard and Long Reach Standard Competitor, and its identification numbers
+match those of the first [Quickset](paragon-quickset.md) platform of 1986.
 
 See the [starting blocks overview](index.md) for the shared background that applies to every
 starting block.

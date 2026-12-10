@@ -10,7 +10,7 @@ infobox:
   - label: Industry
     value: Pool deck equipment
   - label: Key products
-    value: 'Springboards, ladders, slides, lifts; the [Velocity](equipment/swimming/starting-blocks/velocity.md) starting platform'
+    value: 'Springboards, ladders, slides, lifts; [Velocity](equipment/swimming/starting-blocks/velocity.md) and [Legacy](equipment/swimming/starting-blocks/srsmith-legacy.md) starting blocks'
   - label: Headquarters
     value: Canby, Oregon, United States
   - label: Founders
@@ -37,8 +37,17 @@ Sources: https://srsmith.com/en-us/blog/archive/from-1932-to-2022-srsmith-90-yea
 Still to research: read the timeline page directly; a Fluidra press release for the 2021 sale;
 the Anti Wave lane line and backstroke ledge lines; its other starting platforms (Legacy frame,
 LR850 long reach).
+Added 2026-12-09: the 2021 Starting Blocks brochure (M-E-BRO-170) and its later edition, held under
+sources/vendors/s-r-smith/catalogs-brochures/, list the Velocity, Velocity Advantage, Velocity VR,
+Legacy and Legacy II blocks, the RockSolid anchor, track start upgrade kits, side handles, safety
+covers and the BSS1000 backstroke start system; a 2019 S.R.Smith Australia sheet adds the Anti Wave
+retrofit platform. The 2022 lien on the RockSolid patent also names Zodiac Pool Systems and Custom
+Molded Products (Google Patents, US 8,033,077), which hints at a corporate link not researched here.
 -->
 
 This article is a stub. S.R. Smith is an American maker of pool deck equipment, founded in
-Portland, Oregon in 1932 and based in Canby, Oregon, whose products include the
-[Velocity](../equipment/swimming/starting-blocks/velocity.md) starting platform.
+Portland, Oregon in 1932 and based in Canby, Oregon, whose starting blocks include the
+[Velocity](../equipment/swimming/starting-blocks/velocity.md),
+[Legacy](../equipment/swimming/starting-blocks/srsmith-legacy.md) and
+[Legacy II](../equipment/swimming/starting-blocks/srsmith-legacy-ii.md) on its
+[RockSolid](../equipment/swimming/starting-blocks/srsmith-rocksolid-anchor.md) anchor.
