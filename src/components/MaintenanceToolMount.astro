@@ -3,18 +3,34 @@
 //   <div class="maint" data-maintenance-tool></div>
 // The React bundle is imported only when such an element exists. Without JS, the
 // element's own fallback text stays in place.
+//
+// On the tool page, [...slug].astro has already put the tool's build-time markup in the
+// element (marked data-prerendered and inert). The products are fetched before React
+// takes over, so the first render matches that markup and nothing on the page moves.
 ---
 
 <script>
+  import type { Product } from '../lib/maintenance/client';
+
   const el = document.querySelector<HTMLElement>('[data-maintenance-tool]');
   if (el) {
+    const prerendered = el.hasAttribute('data-prerendered');
+    const products: Promise<Product[] | undefined> = prerendered
+      ? import('../lib/maintenance/client').then(({ loadProducts }) => loadProducts()).catch(() => undefined)
+      : Promise.resolve(undefined);
     Promise.all([
       import('react'),
+      import('react-dom'),
       import('react-dom/client'),
       import('./MaintenanceTool.tsx'),
-    ]).then(([React, { createRoot }, { default: MaintenanceTool }]) => {
-      el.replaceChildren();
-      createRoot(el).render(React.createElement(MaintenanceTool));
+      products,
+    ]).then(([React, { flushSync }, { createRoot }, { default: MaintenanceTool }, initialProducts]) => {
+      // A failed fetch renders without products, so the tool shows its own error.
+      // flushSync commits in this task: React clears the old markup and puts in its own
+      // without a frame between, where an empty box would let the page below jump.
+      const root = createRoot(el);
+      flushSync(() => root.render(React.createElement(MaintenanceTool, { initialProducts })));
+      el.inert = false;
     });
   }
 </script>

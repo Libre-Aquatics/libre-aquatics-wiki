@@ -21,9 +21,14 @@ const OPEN_ALL_UP_TO = 12;
 
 const unique = (values: string[]) => [...new Set(values)];
 
-export default function MaintenanceTool() {
-  const [products, setProducts] = useState<Product[]>([]);
-  const [loading, setLoading] = useState(true);
+/**
+ * `initialProducts` skips the loading line: the tool page renders it at build time with
+ * the products, and MaintenanceToolMount.astro waits for them before taking over that
+ * markup, so the tool never changes size as it starts.
+ */
+export default function MaintenanceTool({ initialProducts }: { initialProducts?: Product[] } = {}) {
+  const [products, setProducts] = useState<Product[]>(initialProducts ?? []);
+  const [loading, setLoading] = useState(!initialProducts);
   const [list, setList] = useState<List>(loadList);
   const [query, setQuery] = useState('');
   const [maker, setMaker] = useState('');

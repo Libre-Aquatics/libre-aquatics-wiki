@@ -9,6 +9,8 @@ import { aboutEntity, subjectMentions } from '../lib/entity';
 import { relatedArticles } from '../lib/related';
 import { resolveNoindex } from '../lib/stub.mjs';
 import MaintenanceNeeds from '../components/MaintenanceNeeds.astro';
+import MaintenanceTool from '../components/MaintenanceTool.tsx';
+import { buildProducts } from '../lib/maintenance/products';
 
 export async function getStaticPaths() {
   const articles = await getCollection('articles');
@@ -28,6 +30,18 @@ const noindex = resolveNoindex(article.data.noindex, article.body);
 const modified = contentModifiedISO(article.data.updated, article.filePath);
 // The checklist tool page ends with the list of documents still needed.
 const isTool = article.id === 'tools/maintenance-checklists';
+const toolProducts = isTool ? await buildProducts() : [];
+// Runs as the page parses, right after the template: puts the prerendered tool in its
+// mount and marks it for MaintenanceToolMount.astro, which makes it live.
+const PRERENDER_MOVE = `(() => {
+  const t = document.getElementById('maint-prerender');
+  const el = document.querySelector('[data-maintenance-tool]');
+  if (!t || !el) return;
+  el.replaceChildren(t.content);
+  el.inert = true;
+  el.dataset.prerendered = '';
+  t.remove();
+})();`;
 const pageHeadings = isTool
   ? [...headings, { depth: 2, slug: 'documents-needed', text: 'Documents needed' }]
   : headings;
@@ -58,5 +72,18 @@ const pageHeadings = isTool
   maintenancePanel={Array.isArray(article.data.maintenance)}
 >
   <Content />
-  {isTool && <MaintenanceNeeds />}
+  {
+    isTool && (
+      <>
+        {/* The tool as a first-time reader sees it, moved into its mount before first
+            paint so the page does not shift when the tool starts. A template stays inert
+            without JavaScript, which leaves the mount's own note in place. */}
+        <template id="maint-prerender" data-pagefind-ignore>
+          <MaintenanceTool initialProducts={toolProducts} />
+        </template>
+        <script is:inline set:html={PRERENDER_MOVE} />
+        <MaintenanceNeeds />
+      </>
+    )
+  }
 </ArticleLayout>
