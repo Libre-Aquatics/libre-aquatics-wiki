@@ -1,8 +1,6 @@
 ---
 title: ALGE USB-WTN adapter
-description: >-
-  The USB-WTN is the ALGE-Timing USB interface adapter first made to connect a WTN radio unit to a
-  PC, now used to link several ALGE timers, start clocks and display boards to a computer.
+description: "The USB-WTN is an ALGE-Timing USB adapter, first made to connect a WTN radio unit to a PC, now used to link ALGE timers and display boards to a computer."
 tags:
   - Equipment
   - Timing

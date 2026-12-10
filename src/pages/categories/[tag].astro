@@ -63,7 +63,9 @@ for (const entry of entries) {
 const sections = [...groups.values()].sort((a, b) => a.order - b.order);
 
 const introParts = page.intro ? parseHook(page.intro) : [];
-const description = page.intro
+const description = page.description
+  ? page.description
+  : page.intro
   ? summarize(page.intro)
   : `Every article on Libre Aquatics Wiki tagged ${tag}.`;
 const canonical = new URL(Astro.url.pathname, Astro.site).href;

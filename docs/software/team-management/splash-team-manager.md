@@ -1,8 +1,6 @@
 ---
 title: Splash Team Manager
-description: >-
-  Splash Team Manager is the Windows club program from Splash Software that keeps members,
-  meet entries, results and records, and is compulsory for entering swimmers in Switzerland.
+description: "Splash Team Manager is the Windows club program from Splash Software for members, entries, results and records, compulsory for Swiss meet entries."
 tags:
   - Software
   - Team management

@@ -1,8 +1,6 @@
 ---
 title: ALGE D-SW display boards
-description: >-
-  D-SW is the ALGE-Timing family of numeric LED swimming scoreboards, sold since at least 2007 in
-  single-line, multi-line and event-heat versions and driven by the TM-SWIM, SWC or Timy.
+description: "D-SW is the ALGE-Timing family of numeric LED swimming scoreboards in single-line, multi-line and event-heat versions, driven by the TM-SWIM, SWC or Timy."
 tags:
   - Equipment
   - Scoring

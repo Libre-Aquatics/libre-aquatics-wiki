@@ -1,8 +1,6 @@
 ---
 title: ALGE TP touchpads
-description: >-
-  The TP touchpads are ALGE-Timing stainless-steel swimming touchpads with PVC slats over four tape
-  switches, in a water-flow design since about 2017 and earlier with a closed back.
+description: "The TP touchpads are ALGE-Timing stainless-steel swimming touchpads with PVC slats over four tape switches, in a water-flow design since about 2017."
 updated: 2026-11-25
 tags:
   - Equipment

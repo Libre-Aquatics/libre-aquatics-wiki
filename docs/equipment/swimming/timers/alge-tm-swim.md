@@ -1,9 +1,7 @@
 ---
 title: ALGE TM-SWIM
-description: >-
-  The TM-SWIM is the ALGE-Timing swim timing console, a TimeManager unit that runs the race
-  itself while the SwimTime PC software displays it, with RS485 lane terminals, up to 16 lanes a
-  side and a built-in amplifier for the start tone.
+seoTitle: ALGE TM-SWIM swim timing console
+description: "The TM-SWIM is the ALGE-Timing swim timing console, a TimeManager unit that runs the race while SwimTime PC software displays it, for up to 16 lanes."
 updated: 2026-11-04
 tags:
   - Equipment

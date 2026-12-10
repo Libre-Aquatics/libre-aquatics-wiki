@@ -1,9 +1,6 @@
 ---
 title: Colorado Time Systems Titanium Deckplate
-description: >-
-  The Titanium Deckplate is the Colorado Time Systems in-deck lane plate with titanium jacks
-  set on a domed, water-shedding top, made in a passive version for parallel-wired CTS timers
-  and an intelligent version for the Gen7 Serial system.
+description: "The Titanium Deckplate is the Colorado Time Systems in-deck lane plate with titanium jacks on a domed top, in passive and Gen7 Serial intelligent versions."
 updated: 2026-11-25
 tags:
   - Equipment

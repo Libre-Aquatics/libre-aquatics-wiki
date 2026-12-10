@@ -4,9 +4,17 @@
 // page; a group with an index page links its title to that overview page.
 // currentId is the collection entry id of the open page ('index' for the
 // Main Page, 'categories' for the tag index).
+//
+// Stubs are left out of the sidebar: they are noindexed (src/lib/stub.mjs), so
+// linking every one from every page spent link weight on pages that cannot rank
+// and roughly doubled the size of each page. They stay in nav.ts, in breadcrumbs
+// and prev/next, and appear here on their own once built out. A stub still
+// lists itself while it is the page being viewed.
+import { getCollection } from 'astro:content';
 import { nav, isGroup, type NavNode } from '../data/nav';
-import { pageToId, isOnTrail } from '../lib/navigation';
+import { pageToId, isOnTrail, pruneNav } from '../lib/navigation';
 import { docPathToRoute } from '../lib/routes';
+import { resolveNoindex } from '../lib/stub.mjs';
 
 interface Props {
   currentId: string;
@@ -14,7 +22,16 @@ interface Props {
   depth?: number;
   root?: boolean;
 }
-const { currentId, nodes = nav, depth = 1, root = true } = Astro.props;
+const { currentId, nodes: given, depth = 1, root = true } = Astro.props;
+let nodes = given ?? nav;
+if (root) {
+  const stubs = new Set(
+    (await getCollection('articles'))
+      .filter((article) => resolveNoindex(article.data.noindex, article.body))
+      .map((article) => article.id),
+  );
+  nodes = pruneNav(nav, stubs, currentId);
+}
 const level = Math.min(depth, 4);
 ---
 

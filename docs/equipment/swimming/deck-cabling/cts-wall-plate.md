@@ -1,9 +1,6 @@
 ---
 title: Colorado Time Systems wall plate
-description: >-
-  The Colorado Time Systems wall plate is the panel on a pool wall where in-deck timing wiring
-  ends and the timing console, start system and scoreboard plug in, made in a black early
-  version, the aluminium Universal Wall Plate, and a Gen7 Serial plate with status lights.
+description: "The Colorado Time Systems wall plate is the pool-wall panel where in-deck timing wiring ends and the console, start system and scoreboard plug in."
 updated: 2026-11-25
 tags:
   - Equipment

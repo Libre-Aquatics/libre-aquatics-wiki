@@ -1,9 +1,6 @@
 ---
 title: Counsilman Pace Clock
-description: >-
-  The Counsilman Pace Clock was a sweep-hand training clock that Indiana University coach James
-  Counsilman sold by mail from Bloomington, Indiana, advertised from 1964 to 1971, with the
-  battery Porta-Pace model from 1967.
+description: "The Counsilman Pace Clock was a sweep-hand training clock sold by mail by Indiana University coach James Counsilman, advertised from 1964 to 1971."
 tags:
   - Equipment
   - Timing

@@ -1,8 +1,6 @@
 ---
 title: Daktronics OmniSport Pro Synchro
-description: >-
-  OmniSport Pro Synchro is Daktronics' discontinued Windows program for scoring synchronized
-  swimming, which works through an OmniSport 2000 timing console set to its synchro mode.
+description: "OmniSport Pro Synchro is Daktronics' discontinued Windows program for scoring synchronized swimming through an OmniSport 2000 timing console."
 tags:
   - Software
   - Artistic swimming

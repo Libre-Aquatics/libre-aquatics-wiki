@@ -1,8 +1,6 @@
 ---
 title: Colorado Time Systems judging interface box
-description: >-
-  The judging interface box is the Colorado Time Systems box that gathers up to ten wired
-  judging terminals and joins them to the judges port of a System 5 or System 6 console.
+description: "The judging interface box is the Colorado Time Systems box that joins up to ten wired judging terminals to the judges port of a System 5 or System 6."
 tags:
   - Equipment
   - Diving

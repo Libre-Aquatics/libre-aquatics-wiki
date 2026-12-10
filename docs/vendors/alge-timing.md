@@ -1,8 +1,7 @@
 ---
 title: ALGE-Timing
-description: >-
-  ALGE-Timing is an Austrian sports-timing manufacturer in Lustenau, part of Microgate, that makes
-  the TM-SWIM and Timy swim timing systems: history, products and competition use.
+seoTitle: ALGE-Timing sports timing manufacturer
+description: "ALGE-Timing is an Austrian sports-timing manufacturer in Lustenau, part of Microgate, that makes the TM-SWIM and Timy swim timing systems."
 updated: 2026-11-24
 tags:
   - Equipment

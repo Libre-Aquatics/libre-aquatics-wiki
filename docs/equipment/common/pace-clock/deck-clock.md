@@ -1,8 +1,6 @@
 ---
 title: Colorado Time Systems Deck Clock
-description: >-
-  The deck clock is a Colorado Time Systems portable multisport clock that shows game
-  and shot time in competition and doubles as a pace clock the rest of the time.
+description: "The deck clock is a Colorado Time Systems portable multisport clock that shows game and shot time in competition and serves as a pace clock otherwise."
 tags:
   - Equipment
   - Timing

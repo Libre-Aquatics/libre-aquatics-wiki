@@ -1,9 +1,6 @@
 ---
 title: ALGE SWT swim terminal
-description: >-
-  The SWT is the ALGE-Timing lane terminal of the SWIM 2000 system: one unit per lane at each
-  end, chained on an RS485 bus to the SWC controller, with five timing inputs and no lane number
-  of its own.
+description: "The SWT is the ALGE-Timing lane terminal of the SWIM 2000 system: one per lane at each end, chained on an RS485 bus to the SWC controller."
 tags:
   - Equipment
   - Timing

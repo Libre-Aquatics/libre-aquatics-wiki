@@ -1,9 +1,6 @@
 ---
 title: ALGE MC8 push-button cable
-description: >-
-  The MC8 is the ALGE-Timing eight-lane cable that carries the finish push buttons of a
-  semi-automatic swimming system to the multiport socket of a Timy timer, sold as the MC8-SWIM
-  and later the MC8-S2.
+description: "The MC8 is the ALGE-Timing eight-lane cable that carries a semi-automatic swimming system's finish push buttons to the multiport socket of a Timy."
 tags:
   - Equipment
   - Timing

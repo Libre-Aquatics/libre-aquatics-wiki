@@ -1,8 +1,6 @@
 ---
 title: Colorado Time Systems WTTC-1
-description: >-
-  The WTTC-1 is the Colorado Time Systems wireless tabletop controller that runs a
-  multisport scoreboard, deck clocks and shot clocks for water polo and other sports.
+description: "The WTTC-1 is the Colorado Time Systems wireless tabletop controller that runs a multisport scoreboard, deck clocks and shot clocks for water polo."
 updated: 2026-10-01
 tags:
   - Equipment

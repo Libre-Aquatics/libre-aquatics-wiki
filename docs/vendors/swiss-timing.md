@@ -1,6 +1,9 @@
 ---
 title: Swiss Timing
-description: "Swiss Timing, the Swatch Group timekeeping company in Corgémont, Switzerland, whose aquatics equipment appears under the Omega brand: history, products, and use."
+seoTitle: Swiss Timing aquatics timing (Omega)
+description: "Swiss Timing, the Swatch Group timekeeping company in Corgémont, Switzerland, whose aquatics equipment appears under the Omega brand: history and products."
+sameAs:
+  - https://www.wikidata.org/wiki/Q3506652
 updated: 2026-10-01
 tags:
   - Equipment

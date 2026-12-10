@@ -1,9 +1,6 @@
 ---
 title: ALGE SV4 speech amplifier
-description: >-
-  The SV4 is the ALGE-Timing belt-worn speech amplifier that lets a starter talk to the timing
-  operator over the two-wire start line, made since 1998 in versions with and without a
-  start-microphone socket.
+description: "The SV4 is the ALGE-Timing belt-worn speech amplifier that lets a starter talk to the timing operator over the two-wire start line, made since 1998."
 tags:
   - Equipment
   - Timing

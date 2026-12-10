@@ -1,9 +1,7 @@
 ---
 title: Colorado Block
-description: >-
-  The Colorado Block is a starting block introduced in 2002 by Colorado Time Systems and Paragon
-  Aquatics: a Paragon platform fitted with a CTS relay judging platform with speedlights, an
-  under-block start speaker and a connection hub mounted under the top.
+seoTitle: Colorado Block swimming starting block
+description: "The Colorado Block is a starting block introduced in 2002 by Colorado Time Systems and Paragon Aquatics, with relay judging and a start speaker built in."
 updated: 2026-10-19
 tags:
   - Equipment

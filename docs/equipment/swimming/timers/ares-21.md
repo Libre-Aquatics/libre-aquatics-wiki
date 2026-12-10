@@ -1,9 +1,6 @@
 ---
 title: Swiss Timing ARES 21
-description: >-
-  ARES 21 is the swim timing system that Omega Electronics and then Swiss Timing sold from the
-  mid-1990s until Quantum: an IF-ARES interface box that time-stamps the pool contacts and a PC
-  running ARES Swimming that processes the races.
+description: "ARES 21 is the Omega and Swiss Timing swim timing system sold from the mid-1990s until Quantum: an interface box and a PC running ARES Swimming."
 updated: 2026-10-08
 tags:
   - Equipment

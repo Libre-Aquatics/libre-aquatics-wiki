@@ -1,8 +1,6 @@
 ---
 title: Colorado Time Systems VP-1 vacuum pump
-description: >-
-  The VP-1 is the Colorado Time Systems T-handle plunger vacuum pump and needle for adjusting
-  the air inside a touchpad, documented from 2002 and later replaced by the VP-2.
+description: "The VP-1 is the Colorado Time Systems plunger vacuum pump and needle for adjusting the air inside a touchpad, later replaced by the VP-2."
 tags:
   - Equipment
   - Timing

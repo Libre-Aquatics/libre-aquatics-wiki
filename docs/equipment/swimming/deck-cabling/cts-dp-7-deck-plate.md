@@ -1,9 +1,6 @@
 ---
 title: Colorado Time Systems DP-7 deck plate
-description: >-
-  The DP-7 is the 7.5 in square flat Colorado Time Systems in-deck lane plate, with six two-jack
-  positions for a lane's touchpad, buttons, start and speaker, later replaced by the Titanium
-  Deckplate.
+description: "The DP-7 is the 7.5 in square Colorado Time Systems in-deck lane plate, with jack positions for a lane's touchpad, buttons, start and speaker."
 updated: 2026-11-25
 tags:
   - Equipment

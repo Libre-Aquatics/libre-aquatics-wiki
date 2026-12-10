@@ -1,6 +1,7 @@
 ---
 title: FINIS
-description: "FINIS, an American manufacturer of swim training and pool equipment founded in 1993 by John Mix and Pablo Morales: its history, products, and use in competition."
+seoTitle: FINIS swim training equipment maker
+description: "FINIS, an American maker of swim training and pool equipment founded in 1993 by John Mix and Pablo Morales: its history, products, and competition use."
 tags:
   - Equipment
   - Reference

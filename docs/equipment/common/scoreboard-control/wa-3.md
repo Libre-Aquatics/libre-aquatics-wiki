@@ -1,8 +1,6 @@
 ---
 title: Colorado Time Systems WA-3
-description: >-
-  The WA-3 is the Colorado Time Systems 2.4 GHz wireless scoreboard adapter that carries
-  data from a timing console, laptop or controller to CTS scoreboards and video boards.
+description: "The WA-3 is the Colorado Time Systems 2.4 GHz wireless scoreboard adapter that carries data from a console, laptop or controller to CTS scoreboards."
 updated: 2026-10-01
 tags:
   - Equipment

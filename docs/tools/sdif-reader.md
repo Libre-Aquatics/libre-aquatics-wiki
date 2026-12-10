@@ -3,9 +3,7 @@ title: SDIF file reader
 seoTitle: SDIF file reader and validator
 schemaType: none
 noindex: false
-description: >-
-  A free in-browser reader for SDIF swimming files (.sd3 and .cl2): meet results, every
-  record field by field, a check against the version 3 specification, and CSV export.
+description: "A free in-browser reader for SDIF swimming files (.sd3 and .cl2): meet results, every record field by field, a version 3 specification check, CSV export."
 tags:
   - Software
   - Meet management

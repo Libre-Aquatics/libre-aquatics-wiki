@@ -1,8 +1,6 @@
 ---
 title: Daktronics Gen VI radio
-description: >-
-  Gen VI is the sixth generation of the Daktronics 2.4 GHz radio link between All Sport and
-  OmniSport consoles and the receivers inside scoreboards and portable clocks.
+description: "Gen VI is the sixth generation of the Daktronics 2.4 GHz radio link between All Sport and OmniSport consoles and the receivers inside scoreboards."
 tags:
   - Equipment
   - Scoring

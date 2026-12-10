@@ -1,5 +1,6 @@
 ---
 title: CTS AquaSync
+seoTitle: CTS AquaSync live video overlay software
 description: >-
   CTS AquaSync is Colorado Time Systems software that overlays live timing and
   scoring graphics onto a video stream.

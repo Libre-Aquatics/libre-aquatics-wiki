@@ -1,8 +1,6 @@
 ---
 title: Daktronics OmniSport Pro Diving
-description: >-
-  OmniSport Pro Diving is Daktronics' discontinued Windows diving scoring program, which works
-  through an OmniSport 2000 timing console to collect judges' marks and drive scoreboards.
+description: "OmniSport Pro Diving is Daktronics' discontinued Windows diving scoring program, which uses an OmniSport 2000 console to collect judges' marks."
 tags:
   - Software
   - Diving

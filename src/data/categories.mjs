@@ -8,18 +8,24 @@
 // should rank for those searches, and Reference is a meta tag for vendor and
 // about pages. Tags with too few articles to make a useful page stay out too.
 //
+// `description` is the meta description (120–160 characters, see "Search
+// metadata" in CLAUDE.md). Without one the intro is cut down to fit, which on a
+// long intro ends mid-thought in an ellipsis; every indexed tag carries one.
+//
 // Intro links are `[text](path.md)` with docs-root-relative paths, the same
 // form the Main Page hooks use; scripts/check-links.mjs checks them.
 //
 // Plain .mjs so astro.config.mjs can read `index` for the sitemap filter.
 
 /**
- * @typedef {{ seoTitle: string, index: boolean, intro: string }} CategoryPage
+ * @typedef {{ seoTitle: string, description?: string, index: boolean, intro: string }} CategoryPage
  * @type {Record<string, CategoryPage>}
  */
 export const CATEGORY_PAGES = {
   Timing: {
     seoTitle: 'Swim timing equipment and software',
+    description:
+      'Timing equipment for swimming: timing consoles, start systems, touchpads, backup pushbuttons, relay take-off platforms, pace clocks and display software.',
     index: true,
     intro:
       'The Timing category covers the equipment that measures a race. A ' +
@@ -33,6 +39,8 @@ export const CATEGORY_PAGES = {
   },
   Swimming: {
     seoTitle: 'Swimming competition equipment and software',
+    description:
+      'Equipment and software for pool swimming meets: touchpads, backstroke start devices, relay platforms, start systems, meet programs and file formats.',
     index: true,
     intro:
       'The Swimming category covers the equipment and software used to run a pool swimming competition. ' +
@@ -44,6 +52,8 @@ export const CATEGORY_PAGES = {
   },
   Scoring: {
     seoTitle: 'Aquatics scoreboards and scoring displays',
+    description:
+      'Scoreboards, scoreboard controllers and radio links, and the display programs that show times, places and scores at aquatics competitions.',
     index: true,
     intro:
       'The Scoring category covers how results reach athletes and spectators: ' +
@@ -54,6 +64,8 @@ export const CATEGORY_PAGES = {
   },
   'Water polo': {
     seoTitle: 'Water polo scoreboards and displays',
+    description:
+      'Scoreboards, shot clocks, table controllers and display software used at water polo matches, which run a game clock and a shot clock together.',
     index: true,
     intro:
       'The Water polo category lists the equipment and software used at water polo matches. A match runs a ' +
@@ -63,6 +75,8 @@ export const CATEGORY_PAGES = {
   },
   Diving: {
     seoTitle: 'Diving scoreboards and display software',
+    description:
+      "Scoreboards and display software used at diving competitions, which show the judges' awards and running scores rather than a race time.",
     index: true,
     intro:
       "The Diving category lists the displays and software used at diving competitions. Diving is judged rather than " +
@@ -71,6 +85,8 @@ export const CATEGORY_PAGES = {
   },
   'Meet management': {
     seoTitle: 'Swim meet management software',
+    description:
+      'Software that builds, seeds, runs and scores swim meets, such as Hy-Tek Meet Manager, and the SDIF, HY3 and Lenex formats for entries and results.',
     index: true,
     intro:
       'The Meet management category covers the programs that build, seed, run and score a swimming ' +

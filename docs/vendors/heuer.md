@@ -1,9 +1,10 @@
 ---
 title: Heuer
-description: >-
-  Heuer is a Swiss maker of watches and stopwatches, founded in 1860, whose mechanical swim
-  timers and Microsplit digital stopwatches were sold to swimmers from the 1960s, and which was a
-  member of Swiss Timing from 1973 to about 1980; it has traded as TAG Heuer since 1985.
+seoTitle: Heuer stopwatches and swim timing
+description: "Heuer is a Swiss watch and stopwatch maker, founded in 1860, whose swim timers and Microsplit stopwatches were sold to swimmers from the 1960s."
+sameAs:
+  - https://en.wikipedia.org/wiki/TAG_Heuer
+  - https://www.wikidata.org/wiki/Q645984
 updated: 2026-11-16
 tags:
   - Reference

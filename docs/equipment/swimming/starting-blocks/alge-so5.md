@@ -1,8 +1,6 @@
 ---
 title: ALGE SO5 starting platform
-description: >-
-  The SO5 is an ALGE-Timing polyethylene starting platform, sold since about 2013, with a
-  six-position footrest and an integrated sensor for reaction, relay take-off and block-off times.
+description: "The SO5 is an ALGE-Timing polyethylene starting platform with a six-position footrest and a sensor for reaction, relay take-off and block-off times."
 updated: 2026-11-25
 tags:
   - Equipment

@@ -61,8 +61,10 @@ jobs:
         id: deployment
         uses: actions/deploy-pages@v5
 
-      # Sends only the pages changed by this push. The scheduled run is skipped
-      # because it redeploys without new content; a manual run sends every page.
+      # Sends only the pages changed by this push, plus the old URLs of any
+      # redirects it added. The scheduled run is skipped because it redeploys
+      # without new content; a manual run sends every page and every redirected
+      # old URL.
       - name: Notify IndexNow
         if: github.event_name != 'schedule'
         run: node scripts/indexnow-ping.mjs

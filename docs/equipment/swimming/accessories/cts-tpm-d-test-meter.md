@@ -1,8 +1,6 @@
 ---
 title: Colorado Time Systems TPM-D test meter
-description: >-
-  The TPM-D is the Colorado Time Systems handheld test meter for checking touchpads, pushbuttons,
-  cable harnesses, deck plates, connection hubs and a timing console's scoreboard output.
+description: "The TPM-D is the Colorado Time Systems handheld test meter for checking touchpads, pushbuttons, harnesses, deck plates and a console's scoreboard output."
 tags:
   - Equipment
   - Timing

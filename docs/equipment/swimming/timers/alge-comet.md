@@ -1,8 +1,7 @@
 ---
 title: ALGE Comet
-description: >-
-  The Comet is an ALGE-Timing handheld timer and terminal from around 1990 whose interchangeable
-  programs cover timing, speed, judges' scoring and display-board control, including water polo.
+seoTitle: ALGE Comet handheld timer
+description: "The Comet is an ALGE-Timing handheld timer and terminal from around 1990 whose interchangeable programs cover timing, judges' scoring and display control."
 tags:
   - Equipment
   - Timing

@@ -1,9 +1,7 @@
 ---
 title: SynchroMM
-description: >-
-  SynchroMM, also sold as Wireless Synchro and later as Artistic Swimming Meet Management, is
-  Colorado Time Systems' discontinued Windows program for scoring synchronized (artistic)
-  swimming from wireless judging terminals.
+seoTitle: SynchroMM artistic swimming software
+description: "SynchroMM is Colorado Time Systems' discontinued Windows program for scoring synchronized (artistic) swimming from wireless judging terminals."
 tags:
   - Software
   - Artistic swimming

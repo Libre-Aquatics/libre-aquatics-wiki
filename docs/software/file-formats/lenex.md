@@ -2,10 +2,7 @@
 title: Lenex
 seoTitle: Lenex swimming data format
 schemaType: none
-description: >-
-  Lenex is the XML data exchange format for swimming maintained by Christian Kaufmann
-  since 1999, the recommended format for European Aquatics rankings and the European
-  counterpart to United States Swimming's fixed-width SDIF.
+description: "Lenex is the XML data exchange format for swimming maintained by Christian Kaufmann since 1999 and recommended for European Aquatics rankings."
 tags:
   - Software
   - Meet management

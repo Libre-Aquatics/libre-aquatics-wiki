@@ -1,9 +1,6 @@
 ---
 title: Seagull Enterprises
-description: >-
-  Seagull Enterprises, later Seagull Inc., was a California distributor that represented Omega
-  swim timing in the United States and Canada from about 1972 until about 1979, and also sold
-  stopwatches and training aids.
+description: "Seagull Enterprises was a California distributor that represented Omega swim timing in the United States and Canada from about 1972 until about 1979."
 updated: 2026-11-04
 tags:
   - Reference

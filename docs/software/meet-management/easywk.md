@@ -1,9 +1,7 @@
 ---
 title: EasyWk
-description: >-
-  EasyWk is German meet-management software for swimming, written by Björn Stickan and first
-  sold in 2000, which runs entries, heats, timing-system links, results and DSV-Standard and
-  Lenex files for German meets.
+seoTitle: EasyWk swim meet management software
+description: "EasyWk is German swimming meet-management software by Björn Stickan, first sold in 2000, handling entries, heats, timing links, results and DSV files."
 updated: 2026-10-28
 tags:
   - Software

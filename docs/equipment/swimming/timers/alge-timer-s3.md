@@ -1,8 +1,7 @@
 ---
 title: ALGE Timer S3
-description: >-
-  The Timer S3 is an ALGE-Timing two-clock bench timer from the late 1980s whose optional
-  eight-lane module timed swimming with touchpads. The Timer S4 replaced it.
+seoTitle: ALGE Timer S3 bench timer
+description: "The Timer S3 is a late-1980s ALGE-Timing two-clock bench timer whose optional eight-lane module timed swimming with touchpads, replaced by the Timer S4."
 tags:
   - Equipment
   - Timing

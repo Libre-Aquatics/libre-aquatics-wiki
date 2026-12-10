@@ -1,7 +1,7 @@
 ---
 title: Deck cabling
 seoTitle: Swim timing deck plates and harnesses
-description: "Swimming timing deck cabling: on-deck harnesses and lane modules, in-deck plates, wall plates and distribution boxes, how the timer tells lanes apart, care, rules, and models from each manufacturer."
+description: "Swimming timing deck cabling: on-deck harnesses and lane modules, in-deck plates, wall plates, how the timer tells lanes apart, care, and rules."
 tags:
   - Equipment
   - Timing

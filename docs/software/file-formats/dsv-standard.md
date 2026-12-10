@@ -1,9 +1,8 @@
 ---
 title: DSV-Standard
+seoTitle: DSV-Standard swim meet file format
 schemaType: none
-description: >-
-  The DSV-Standard is the German Swimming Federation's plain-text format for meet definitions,
-  entries and results, begun in 1989 in West German regional swimming and now at Format 8.
+description: "The DSV-Standard is the German Swimming Federation's plain-text format for meet definitions, entries and results, begun in 1989 and now at Format 8."
 updated: 2026-10-28
 tags:
   - Software

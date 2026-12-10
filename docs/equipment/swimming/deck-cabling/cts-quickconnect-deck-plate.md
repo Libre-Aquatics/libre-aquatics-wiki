@@ -1,9 +1,7 @@
 ---
 title: Colorado Time Systems QuickConnect deck plate
-description: >-
-  The QuickConnect deck plate is a discontinued Colorado Time Systems in-deck system that set a
-  sealed military-style connector in the pool deck and moved each lane's jacks, including a
-  speedlight socket, to a connection hub under the starting block.
+seoTitle: CTS QuickConnect deck plate
+description: "The QuickConnect deck plate is a discontinued Colorado Time Systems in-deck system with a sealed connector that moved each lane's jacks under the block."
 updated: 2026-11-25
 tags:
   - Equipment

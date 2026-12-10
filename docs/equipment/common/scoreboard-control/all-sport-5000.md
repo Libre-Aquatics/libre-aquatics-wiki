@@ -1,9 +1,6 @@
 ---
 title: Daktronics All Sport 5000
-description: >-
-  The All Sport 5000 series is the Daktronics keyboard console for fixed-digit scoreboards,
-  released in 2000, which runs water polo, a practice segment timer and some twenty other
-  sports through interchangeable keypad inserts.
+description: "The All Sport 5000 series is the Daktronics keyboard console for fixed-digit scoreboards, released in 2000, which runs water polo and other sports."
 tags:
   - Equipment
   - Scoring

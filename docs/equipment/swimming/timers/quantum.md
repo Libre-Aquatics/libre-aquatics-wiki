@@ -1,9 +1,6 @@
 ---
 title: Swiss Timing Quantum Aquatics
-description: >-
-  Quantum Aquatics is the Swiss Timing swim timer sold under the Omega name since about 2012,
-  an interface box that logs every pool contact and hands race processing to a PC running
-  Swiss Timing's Quantum Swimming software.
+description: "Quantum Aquatics is the Swiss Timing swim timer sold under the Omega name since about 2012: an interface box that logs pool contacts for a PC to process."
 updated: 2026-10-07
 tags:
   - Equipment

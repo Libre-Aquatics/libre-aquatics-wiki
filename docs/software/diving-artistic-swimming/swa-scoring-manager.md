@@ -1,9 +1,6 @@
 ---
 title: SWA Scoring Manager
-description: >-
-  SWA Scoring Manager, formerly SY Scoring Manager, is the Swiss Timing artistic swimming
-  competition program, written by Integrated Sports Systems, that runs meets from registration
-  and draws through scoring, displays and results under each World Aquatics rule set since 2014.
+description: "SWA Scoring Manager is the Swiss Timing artistic swimming competition program, written by Integrated Sports Systems, covering draws, scoring and results."
 updated: 2026-10-28
 tags:
   - Software

@@ -1,8 +1,6 @@
 ---
 title: ALGE SM8 start microphone
-description: >-
-  The SM8 is the ALGE-Timing start microphone that mounts on a blank-firing pistol and turns its
-  report into a start impulse, powered through an SV4/SM speech amplifier or an SU3.
+description: "The SM8 is the ALGE-Timing start microphone that mounts on a blank-firing pistol and turns its report into a start impulse. The SM9 replaced it."
 tags:
   - Equipment
   - Timing

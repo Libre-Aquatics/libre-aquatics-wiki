@@ -1,9 +1,6 @@
 ---
 title: Colorado Time Systems QuickStart
-description: >-
-  QuickStart is a Colorado Time Systems portable LED display of the mid-1990s that runs as a
-  pace clock and, with timing equipment plugged in, times starts, relay exchanges,
-  break-outs and turns.
+description: "QuickStart is a mid-1990s Colorado Time Systems portable LED display that runs as a pace clock and, with timing equipment, times starts, relays and turns."
 tags:
   - Equipment
   - Timing

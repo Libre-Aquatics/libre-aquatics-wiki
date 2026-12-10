@@ -1,9 +1,6 @@
 ---
 title: Daktronics deck plates
-description: >-
-  Daktronics deck plates are the permanent in-deck connection plates of an OmniSport 2000
-  swimming installation: a lane plate at each lane, start location plates for the horn start,
-  and a pair of bulkhead plates, all wired back to a wall plate.
+description: "Daktronics deck plates are the in-deck connection plates of an OmniSport 2000 swimming installation: lane plates, start location plates and bulkhead plates."
 updated: 2026-11-25
 tags:
   - Equipment

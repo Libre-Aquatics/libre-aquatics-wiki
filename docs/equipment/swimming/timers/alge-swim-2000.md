@@ -1,8 +1,7 @@
 ---
 title: ALGE SWIM 2000
-description: >-
-  The SWIM 2000 is an ALGE-Timing PC-based swimming timing system of about 2000, in which an SWC
-  controller gathers impulses from chained SWT lane terminals for up to 12 lanes.
+seoTitle: ALGE SWIM 2000 swimming timing system
+description: "The SWIM 2000 is an ALGE-Timing PC-based swimming timing system in which an SWC controller gathers impulses from SWT lane terminals for up to 12 lanes."
 tags:
   - Equipment
   - Timing

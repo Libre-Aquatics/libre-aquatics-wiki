@@ -1,9 +1,7 @@
 ---
 title: Cronus
-description: >-
-  Cronus was a brand of electronic stopwatches launched by the semiconductor maker Intersil in
-  1973, later made by Cronus Precision Products of Santa Clara, California, and sold to swim
-  coaches and timers into the 2000s.
+seoTitle: Cronus electronic stopwatches
+description: "Cronus was a brand of electronic stopwatches launched by Intersil in 1973, later made by Cronus Precision Products and sold to swim coaches and timers."
 updated: 2026-11-16
 tags:
   - Reference

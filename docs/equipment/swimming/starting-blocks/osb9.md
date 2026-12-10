@@ -1,8 +1,6 @@
 ---
 title: Swiss Timing OSB9
-description: >-
-  The OSB9 is a discontinued Swiss Timing (Omega) swimming starting block with a flat platform and
-  a force-operated start contact, replaced by the OSB11 and OSB14 footrest blocks.
+description: "The OSB9 is a discontinued Swiss Timing (Omega) starting block with a flat platform and a start contact, replaced by the OSB11 and OSB14 footrest blocks."
 tags:
   - Equipment
   - Timing

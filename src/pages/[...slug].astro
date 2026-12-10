@@ -53,6 +53,9 @@ const pageHeadings = isTool
   mentions={subjectMentions(article, Astro.site!)}
   related={related}
   noindex={noindex}
+  sdifReader={article.body?.includes('data-sdif-reader') ?? false}
+  maintenanceTool={isTool || (article.body?.includes('data-maintenance-tool') ?? false)}
+  maintenancePanel={Array.isArray(article.data.maintenance)}
 >
   <Content />
   {isTool && <MaintenanceNeeds />}

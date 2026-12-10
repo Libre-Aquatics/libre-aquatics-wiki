@@ -1,8 +1,6 @@
 ---
 title: ALGE WTN wireless timing network
-description: >-
-  WTN is ALGE-Timing's 2.4 GHz radio network that links Timy timers, push buttons, start devices,
-  photocells and display boards without cables, with every device relaying for the others.
+description: "WTN is ALGE-Timing's 2.4 GHz radio network linking Timy timers, push buttons, start devices and display boards, with each device relaying for the others."
 tags:
   - Equipment
   - Timing

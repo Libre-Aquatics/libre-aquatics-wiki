@@ -1,9 +1,7 @@
 ---
 title: ALGE Timy
-description: >-
-  The Timy is ALGE-Timing's hand-held multi-sport timer, in three generations (Timy, Timy2 and
-  Timy3), and the timing device in ALGE's semi-automatic swimming systems and swim training
-  setups.
+seoTitle: ALGE Timy hand-held timer
+description: "The Timy is ALGE-Timing's hand-held multi-sport timer, in Timy, Timy2 and Timy3 generations, used in ALGE's semi-automatic swimming systems."
 tags:
   - Equipment
   - Timing

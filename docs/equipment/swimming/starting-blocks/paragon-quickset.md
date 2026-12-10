@@ -1,9 +1,6 @@
 ---
 title: Paragon Quickset anchor
-description: >-
-  Quickset is Paragon Aquatics' stainless steel deck anchor for single-leg starting platforms, in
-  which the platform post drops into a covered socket and is locked and released by hand. The name
-  began on a 1986 platform.
+description: "Quickset is Paragon Aquatics' stainless steel deck anchor for single-leg starting platforms, in which the post drops into a socket and locks by hand."
 tags:
   - Equipment
   - Facilities

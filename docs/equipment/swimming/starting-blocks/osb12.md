@@ -1,8 +1,6 @@
 ---
 title: Swiss Timing OSB12
-description: >-
-  The OSB12 is a Swiss Timing (Omega) starting platform with an adjustable inclined footrest,
-  made to bolt onto an existing starting block, with or without relay break detection.
+description: "The OSB12 is a Swiss Timing (Omega) starting platform with an adjustable inclined footrest that bolts onto an existing starting block."
 updated: 2026-11-25
 tags:
   - Equipment

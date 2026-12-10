@@ -1,8 +1,7 @@
 ---
 title: Colorado Time Systems Dolphin Scoreboard Adapter
-description: >-
-  The Dolphin Scoreboard Adapter is a small Colorado Time Systems radio receiver that lets a
-  CTS numeric scoreboard show results directly from a Dolphin wireless stopwatch timing system.
+seoTitle: CTS Dolphin Scoreboard Adapter
+description: "The Dolphin Scoreboard Adapter is a Colorado Time Systems radio receiver that lets a CTS scoreboard show results from a Dolphin wireless stopwatch system."
 tags:
   - Equipment
   - Timing

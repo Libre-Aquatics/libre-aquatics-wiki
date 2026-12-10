@@ -1,8 +1,6 @@
 ---
 title: ALGE GAZ5 display board
-description: >-
-  The GAZ5 is the ALGE-Timing numeric display board that succeeded the GAZ4, with bistable
-  seven-segment digits and both RS-232 and RS-485 inputs, sold from about 2012 into the early 2020s.
+description: "The GAZ5 is the ALGE-Timing numeric display board that succeeded the GAZ4, with bistable seven-segment digits and both RS-232 and RS-485 inputs."
 tags:
   - Equipment
   - Scoring

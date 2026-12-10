@@ -1,7 +1,7 @@
 ---
 title: Team management
 seoTitle: Swim team management programs
-description: "Team management for swimming clubs: rosters, best times, entries and results, and the programs from Hy-Tek, TeamUnify, SwimTopia, Splash and others that handle them."
+description: "Team management for swimming clubs: rosters, best times, entries and results, and the programs from Hy-Tek, TeamUnify, SwimTopia and Splash."
 updated: 2026-11-25
 tags:
   - Software

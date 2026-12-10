@@ -1,9 +1,6 @@
 ---
 title: ALGE D-LINE display board
-description: >-
-  D-LINE is the ALGE-Timing series of numeric LED display boards, sold since about 2004 in indoor
-  and outdoor models from 57 mm to 1500 mm digit height and used as the time board of ALGE's
-  semi-automatic swimming systems.
+description: "D-LINE is the ALGE-Timing series of numeric LED display boards, sold since about 2004 in indoor and outdoor models and used as a swimming time board."
 tags:
   - Equipment
   - Scoring

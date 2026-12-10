@@ -1,9 +1,6 @@
 ---
 title: Colorado Time Systems Mercury16
-description: >-
-  The Mercury16 is a discontinued Colorado Time Systems LED matrix display of the late 1990s
-  and early 2000s, sold in indoor red or green and outdoor Sun Series red forms and driven by
-  DisplayLink software.
+description: "The Mercury16 is a discontinued Colorado Time Systems LED matrix display of the late 1990s and early 2000s, in indoor and outdoor forms, run by DisplayLink."
 tags:
   - Equipment
   - Scoring

@@ -1,9 +1,6 @@
 ---
 title: Swiss Timing Programmer AQ
-description: >-
-  The Programmer AQ is a hand-held Swiss Timing RFID tool that reads and writes the lane
-  number stored in Quantum Mobile Harness modules and ODB10-SW harness circuits, used when a
-  module or circuit is replaced on site.
+description: "The Programmer AQ is a hand-held Swiss Timing RFID tool that sets the lane number stored in Quantum Mobile Harness modules and ODB10-SW harness circuits."
 tags:
   - Equipment
   - Timing

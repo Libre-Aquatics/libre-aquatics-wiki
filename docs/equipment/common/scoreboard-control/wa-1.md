@@ -1,8 +1,6 @@
 ---
 title: Colorado Time Systems Sky-Fi WA-1
-description: >-
-  The Sky-Fi WA-1 is the Colorado Time Systems 900 MHz wireless scoreboard adapter, the
-  first of its three wireless adapters, sold from at least 2008 and succeeded by the WA-2.
+description: "The Sky-Fi WA-1 is the Colorado Time Systems 900 MHz wireless scoreboard adapter, the first of three, sold from at least 2008 and succeeded by the WA-2."
 updated: 2026-10-01
 tags:
   - Equipment

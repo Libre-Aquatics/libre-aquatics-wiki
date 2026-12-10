@@ -1,9 +1,7 @@
 ---
 title: Accusplit
-description: >-
-  Accusplit is an American maker of handheld electronic stopwatches, based in Pleasanton,
-  California, whose Accusplit I of 1973 was among the first digital stopwatches sold for swimming
-  and whose 760 of 1978 introduced split memory.
+seoTitle: Accusplit stopwatch maker
+description: "Accusplit is an American maker of handheld electronic stopwatches in Pleasanton, California, whose 1973 Accusplit I was an early digital swim stopwatch."
 tags:
   - Reference
   - Equipment

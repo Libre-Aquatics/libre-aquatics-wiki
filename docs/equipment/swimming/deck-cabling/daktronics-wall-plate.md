@@ -1,8 +1,6 @@
 ---
 title: Daktronics wall plate
-description: >-
-  The Daktronics wall plate is where an OmniSport 2000 console connects to a pool's in-deck
-  wiring, made in single-ended and double-ended versions with the lane interface behind it.
+description: "The Daktronics wall plate is where an OmniSport 2000 console connects to a pool's in-deck wiring, made in single-ended and double-ended versions."
 updated: 2026-11-25
 tags:
   - Equipment

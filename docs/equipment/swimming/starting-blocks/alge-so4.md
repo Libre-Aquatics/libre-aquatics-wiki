@@ -1,9 +1,6 @@
 ---
 title: ALGE SO4 and So7 starting platforms
-description: >-
-  The SO4 and So7 are ALGE-Timing stainless-steel starting platforms with a five-position footrest
-  and an integrated relay take-off sensor; the SO4 is documented from 2013 and the So7 appears in
-  ALGE's 2026 catalogue.
+description: "The SO4 and So7 are ALGE-Timing stainless-steel starting platforms with a five-position footrest and an integrated relay take-off sensor."
 updated: 2026-11-25
 tags:
   - Equipment

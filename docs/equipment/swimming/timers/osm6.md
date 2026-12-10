@@ -1,9 +1,7 @@
 ---
 title: Omega OSM6
-description: >-
-  The OSM 6 is the Omega Electronics swim timing console of the 1980s, a briefcase unit with a
-  keyboard, a liquid crystal display and a built-in printer, used at the 1984 Olympic Games and
-  still in club service two decades later.
+seoTitle: Omega OSM6 swim timing console
+description: "The OSM 6 is the 1980s Omega Electronics briefcase swim timing console with a keyboard, LCD and printer, used at the 1984 Olympic Games."
 updated: 2026-10-07
 tags:
   - Equipment

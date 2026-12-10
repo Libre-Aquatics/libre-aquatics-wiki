@@ -1,10 +1,7 @@
 ---
 title: Colorado Time Systems Gen7 serial connect hubs
 seoTitle: CTS Gen7 serial connect hubs
-description: >-
-  The Gen7 serial connect hubs are Colorado Time Systems' keyed, colour-coded titanium
-  connection nodes for the timer, starter, scoreboard and bulkheads on a Gen7 Serial
-  installation, set into the deck or built into a Gen7 wall plate.
+description: "The Gen7 serial connect hubs are Colorado Time Systems' keyed titanium connection nodes for the timer, starter, scoreboard and bulkheads on Gen7 Serial."
 updated: 2026-11-25
 tags:
   - Equipment

@@ -1,5 +1,6 @@
 ---
 title: DisplayLink
+seoTitle: CTS DisplayLink matrix display software
 description: >-
   DisplayLink is the Colorado Time Systems matrix-display software of the 1990s
   and 2000s, replaced by DisplayLink Plus.

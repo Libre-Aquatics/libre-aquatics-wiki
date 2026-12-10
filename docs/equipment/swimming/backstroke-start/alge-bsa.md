@@ -1,8 +1,6 @@
 ---
 title: ALGE BSA backstroke start aid
-description: >-
-  The BSA is an ALGE-Timing backstroke start ledge that hooks onto any starting platform and
-  hangs on straps against the wall, with a footrest the swimmer sets by turning a sprung ring.
+description: "The BSA is an ALGE-Timing backstroke start ledge that hooks onto a starting platform and hangs on straps against the wall, with an adjustable footrest."
 updated: 2026-11-25
 tags:
   - Equipment

@@ -1,7 +1,7 @@
 ---
 title: Training software
 seoTitle: Swim training software
-description: "Swim training software: programs that build interval sets for a pace clock or console, record times and stroke rates on deck, and keep a swimmer's training diary."
+description: "Swim training software: programs that build interval sets for a pace clock, record times and stroke rates on deck, and keep a training diary."
 tags:
   - Software
   - Team management

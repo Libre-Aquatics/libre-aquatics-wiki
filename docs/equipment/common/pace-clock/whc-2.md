@@ -1,9 +1,7 @@
 ---
 title: Colorado Time Systems Handheld Segment Timer
 seoTitle: CTS Handheld Segment Timer (WHC-2)
-description: >-
-  The handheld segment timer, WHC-2, is a Colorado Time Systems wireless controller
-  that runs interval sets on slim pace clocks, deck clocks and portable scoreboards.
+description: "The WHC-2 handheld segment timer is a Colorado Time Systems wireless controller that runs interval sets on slim pace clocks, deck clocks and scoreboards."
 tags:
   - Equipment
   - Timing

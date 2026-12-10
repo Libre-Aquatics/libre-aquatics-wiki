@@ -1,9 +1,7 @@
 ---
 title: Water polo consoles
 seoTitle: Water polo game and shot-clock consoles
-description: >-
-  Water polo consoles: the controllers at the officials' table that run the game clock, the
-  shot clock, exclusions and timeouts together, and the models from each manufacturer.
+description: "Water polo consoles: the controllers at the officials' table that run the game clock, shot clock, exclusions and timeouts, and models by maker."
 tags:
   - Equipment
   - Timing

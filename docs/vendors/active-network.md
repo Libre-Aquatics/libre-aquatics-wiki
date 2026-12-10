@@ -1,6 +1,9 @@
 ---
 title: The Active Network
-description: "The Active Network, an American event registration and participation software company, listed in this wiki because it has owned Hy-Tek Sports Software since 2008."
+description: "The Active Network, an American event registration software company, listed here because it has owned Hy-Tek Sports Software since 2008."
+sameAs:
+  - https://en.wikipedia.org/wiki/Active_Network,_LLC
+  - https://www.wikidata.org/wiki/Q18204835
 tags:
   - Software
   - Reference

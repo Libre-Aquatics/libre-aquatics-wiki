@@ -1,9 +1,6 @@
 ---
 title: Starting blocks
-description: >-
-  Starting blocks for competitive swimming: the adjustable back plate and the kick start, how
-  blocks carry timing equipment, the World Aquatics, NCAA, USA Swimming and NFHS rules, and the
-  blocks this wiki covers.
+description: "Starting blocks for competitive swimming: the back plate and kick start, how blocks carry timing equipment, and World Aquatics, NCAA and NFHS rules."
 tags:
   - Equipment
   - Facilities

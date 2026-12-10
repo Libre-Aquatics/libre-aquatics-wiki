@@ -1,9 +1,6 @@
 ---
 title: ALGE SO 2 starting block
-description: >-
-  The SO 2 is the ALGE-Timing stainless-steel starting block of the SWIM 2000 system, with a
-  top that acts as a relay take-off contact, made in a low version and a high SO 2-EX version
-  from about 2001 to 2007.
+description: "The SO 2 is the ALGE-Timing stainless-steel starting block of the SWIM 2000 system, with a top that doubles as a relay take-off contact."
 tags:
   - Equipment
   - Timing

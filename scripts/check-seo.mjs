@@ -25,10 +25,15 @@
  * contentUrl.
  *
  * Warnings are printed and never fail: descriptions that fell back to the site
- * description, descriptions shared by two indexable pages, titles long enough
- * to be cut off in a results list, and indexable pages that no other page links
+ * description, descriptions shared by two indexable pages, descriptions longer
+ * than a results list shows (160 characters) or ending in an ellipsis (a lead
+ * cut off mid-thought), titles long enough to be cut off in a results list,
+ * bare-name titles (a short <title> equal to the h1, so nothing says what kind
+ * of thing the page is; fix with `seoTitle:`), indexable pages with under 300
+ * words of article text, and indexable pages that no other page links
  * to from its content (the nav, header, footer and prev/next links are not
- * counted, since they reach every page by construction).
+ * counted, since they reach every page by construction). See "Search metadata"
+ * in CLAUDE.md for how an article avoids these.
  *
  * Redirect stubs (meta refresh) and the Pagefind and Open Graph trees are
  * skipped.
@@ -44,6 +49,13 @@ const SITE = 'https://wiki.libreaquatics.org';
 const SITE_DESCRIPTION_START = 'A free reference for the equipment, timing hardware';
 // Google truncates a results-list title at roughly 600px, about 60 characters.
 const TITLE_WARN_LENGTH = 65;
+// Google shows about 155-160 characters of a description before cutting it.
+const DESCRIPTION_WARN_LENGTH = 160;
+// A page title (suffix removed) this short and equal to the h1 is a bare name.
+const BARE_TITLE_LENGTH = 15;
+// Fewer words of article text than this is thin for an indexable page.
+const THIN_WORDS = 300;
+const TITLE_SUFFIX = ' - Libre Aquatics Wiki';
 const SKIP_DIRS = new Set(['pagefind', 'open-graph', '_astro', 'assets']);
 
 function htmlFiles(dir) {
@@ -171,8 +183,24 @@ for (const file of htmlFiles(distDir)) {
   const body = html.slice(html.search(/<body[\s>]/i));
   const h1Count = (body.match(/<h1[\s>]/gi) ?? []).length;
 
+  const h1Text = decodeEntities(
+    (body.match(/<h1\b[^>]*>([\s\S]*?)<\/h1>/i)?.[1] ?? '').replace(/<[^>]+>/g, ''),
+  )
+    .replace(/\s+/g, ' ')
+    .trim();
+  // Article text only: <main> without its nav, asides, scripts and comments.
+  const mainText = decodeEntities(
+    (body.match(/<main\b[\s\S]*<\/main>/i)?.[0] ?? body)
+      .replace(/<!--[\s\S]*?-->/g, '')
+      .replace(/<(nav|aside|script|style)\b[\s\S]*?<\/\1>/gi, '')
+      .replace(/<[^>]+>/g, ' '),
+  );
+  const words = mainText.split(/\s+/).filter((w) => /[a-z]/i.test(w)).length;
+
   const page = {
     route,
+    h1: h1Text,
+    words,
     title: titles[0] ?? '',
     description: descTag ? (attr(descTag[0], 'content') ?? '') : '',
     noindex,
@@ -315,6 +343,19 @@ for (const p of indexable) {
   byDescription.set(p.description, [...(byDescription.get(p.description) ?? []), p.route]);
   if (p.title.length > TITLE_WARN_LENGTH) {
     warnings.push(`${p.route}: <title> is ${p.title.length} characters, may be cut off in results`);
+  }
+  if (p.description.length > DESCRIPTION_WARN_LENGTH) {
+    warnings.push(`${p.route}: description is ${p.description.length} characters, over ${DESCRIPTION_WARN_LENGTH}`);
+  }
+  if (/(…|\.\.\.)$/.test(p.description)) {
+    warnings.push(`${p.route}: description ends in an ellipsis`);
+  }
+  const listTitle = p.title.endsWith(TITLE_SUFFIX) ? p.title.slice(0, -TITLE_SUFFIX.length) : p.title;
+  if (p.route !== '/' && listTitle === p.h1 && listTitle.length < BARE_TITLE_LENGTH) {
+    warnings.push(`${p.route}: <title> is the bare name "${listTitle}"; add a seoTitle`);
+  }
+  if (p.route !== '/' && p.words < THIN_WORDS) {
+    warnings.push(`${p.route}: ${p.words} words of article text, under ${THIN_WORDS}`);
   }
 }
 for (const [, routes] of byDescription) {

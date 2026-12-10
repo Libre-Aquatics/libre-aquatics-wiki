@@ -1,9 +1,7 @@
 ---
 title: Omega OSM-5
-description: >-
-  The OSM-5 is a portable Omega printing swim timing console of 1975 to the early 1980s, sold in
-  North America as a low-cost touchpad system for six to ten lanes and used at major meets in
-  Canada, Europe and Australia.
+seoTitle: Omega OSM-5 swim timing console
+description: "The OSM-5 is a portable Omega printing swim timing console of 1975 to the early 1980s, sold in North America as a low-cost touchpad system."
 updated: 2026-10-07
 tags:
   - Equipment

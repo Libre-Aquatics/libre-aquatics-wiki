@@ -1,9 +1,6 @@
 ---
 title: Colorado Time Systems Ultimate Pace Clock
-description: >-
-  The Ultimate Pace Clock is a Colorado Time Systems pace clock system of the mid-1990s,
-  a keypad workout console sold with or without a portable 9-inch display that doubled
-  as a start and relay reaction trainer.
+description: "The Ultimate Pace Clock is a mid-1990s Colorado Time Systems keypad workout console, sold with or without a portable display, that doubled as a start trainer."
 updated: 2026-11-25
 tags:
   - Equipment

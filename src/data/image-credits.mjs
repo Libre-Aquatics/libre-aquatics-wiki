@@ -19,7 +19,7 @@ const CC_BY_SA_4 = 'https://creativecommons.org/licenses/by-sa/4.0/';
 const OWN_PHOTO = { creator: 'Ethan Herstedt', license: CC_BY_SA_4, owned: true, year: 2026 };
 
 export const IMAGE_CREDITS = {
-  '/assets/hs-200-flagpole-mount.jpg': OWN_PHOTO,
+  '/assets/hs-200-flagpole-mount.webp': OWN_PHOTO,
   '/assets/gen7-serial-timer.webp': OWN_PHOTO,
   '/assets/gen7-serial-timer-rear-panel.webp': OWN_PHOTO,
   '/assets/gen7-serial-timer-underside.webp': OWN_PHOTO,

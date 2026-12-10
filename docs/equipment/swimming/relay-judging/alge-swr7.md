@@ -1,8 +1,6 @@
 ---
 title: ALGE SWR7 relay take-off sensor
-description: >-
-  The SWR7 and SWR7M are ALGE-Timing stainless-steel sensor plates, sold since about 2017, that add
-  relay take-off, reaction and block-off timing to other makers' starting platforms.
+description: "The SWR7 and SWR7M are ALGE-Timing stainless-steel sensor plates that add relay take-off, reaction and block-off timing to other makers' platforms."
 updated: 2026-11-25
 tags:
   - Equipment

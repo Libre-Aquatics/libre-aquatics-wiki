@@ -1,8 +1,6 @@
 ---
 title: ALGE SWR 2 relay take-off pad
-description: >-
-  The SWR 2 is an ALGE-Timing stainless-steel relay take-off pad that fits onto an existing
-  starting block, made for the SWIM 2000 system and still catalogued in 2013.
+description: "The SWR 2 is an ALGE-Timing stainless-steel relay take-off pad that fits onto an existing starting block, made for the SWIM 2000 system."
 tags:
   - Equipment
   - Timing

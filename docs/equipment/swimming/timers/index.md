@@ -1,7 +1,7 @@
 ---
 title: Timers
 seoTitle: Swim timing consoles
-description: "Swim timing consoles: how the timer links touchpads, start system and scoreboard, its history, and the CTS, Daktronics, Swiss Timing and ALGE consoles covered here."
+description: "Swim timing consoles: how the timer links touchpads, start system and scoreboard, its history, and the CTS, Daktronics, Swiss Timing and ALGE consoles."
 tags:
   - Equipment
   - Timing

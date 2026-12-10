@@ -1,9 +1,6 @@
 ---
 title: Colorado Time Systems wireless judging
-description: >-
-  Colorado Time Systems wireless judging pairs handheld judges' terminals with a radio
-  interface on the timing console, in 900 MHz and 2.4 GHz generations, for diving and
-  artistic swimming scoring.
+description: "Colorado Time Systems wireless judging pairs handheld judges' terminals with a radio interface on the console, for diving and artistic swimming scoring."
 updated: 2026-10-07
 tags:
   - Equipment

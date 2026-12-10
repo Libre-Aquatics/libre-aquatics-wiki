@@ -1,5 +1,5 @@
 import { createHash } from 'node:crypto';
-import { existsSync, readFileSync } from 'node:fs';
+import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
 import matter from 'gray-matter';
 import { defineConfig } from 'astro/config';
@@ -28,32 +28,84 @@ function docFile(url) {
 // src/lib/gitDates.ts (which cannot be imported here because the config is
 // evaluated before Astro's TS pipeline): front-matter `updated` when set,
 // otherwise the date the file was first committed, never the latest commit.
-// Only routes backed by a docs/ Markdown file get a date; the virtual pages
-// (Main Page, categories) are left without one. CI must check out with
-// fetch-depth: 0 or git reports no date and the entry is skipped.
-function docLastmod(url) {
-  const file = docFile(url);
-  if (!file) return undefined;
+// CI must check out with fetch-depth: 0 or git reports no date and the entry is
+// skipped. Memoized per file, since the Main Page and tag pages reuse them.
+const fileLastmodCache = new Map();
+function fileLastmod(file) {
+  if (fileLastmodCache.has(file)) return fileLastmodCache.get(file);
+  let result;
   try {
     // YAML reads a bare date as a Date at UTC midnight.
     const { updated } = matter(readFileSync(file, 'utf8')).data;
-    if (updated instanceof Date) return updated.toISOString().slice(0, 10);
-    if (updated) return String(updated);
+    if (updated instanceof Date) result = updated.toISOString().slice(0, 10);
+    else if (updated) result = String(updated);
   } catch {
     // Unreadable front matter: fall through to git.
   }
-  try {
-    const dates = execFileSync(
-      'git',
-      ['log', '--follow', '--diff-filter=A', '--format=%cI', '--', file],
-      { encoding: 'utf8' },
-    ).trim();
-    // Newest first; the last line is the original addition.
-    return dates.split('\n').pop() || undefined;
-  } catch {
-    // git unavailable: leave the entry without lastmod.
-    return undefined;
+  if (!result) {
+    try {
+      const dates = execFileSync(
+        'git',
+        ['log', '--follow', '--diff-filter=A', '--format=%cI', '--', file],
+        { encoding: 'utf8' },
+      ).trim();
+      // Newest first; the last line is the original addition.
+      result = dates.split('\n').pop() || undefined;
+    } catch {
+      // git unavailable: leave the entry without lastmod.
+    }
   }
+  fileLastmodCache.set(file, result);
+  return result;
+}
+
+// The indexable articles as { tags, file }, read once. Stubs and other
+// noindex pages are left out: they are not in the sitemap either.
+let indexableDocs;
+function listIndexableDocs() {
+  if (indexableDocs) return indexableDocs;
+  const walk = (dir) =>
+    readdirSync(dir, { withFileTypes: true }).flatMap((entry) => {
+      const full = `${dir}/${entry.name}`;
+      if (entry.isDirectory()) return walk(full);
+      return entry.name.endsWith('.md') ? [full] : [];
+    });
+  indexableDocs = walk('docs').flatMap((file) => {
+    try {
+      const { data, content } = matter(readFileSync(file, 'utf8'));
+      return resolveNoindex(data.noindex, content) ? [] : [{ file, tags: data.tags ?? [] }];
+    } catch {
+      return [];
+    }
+  });
+  return indexableDocs;
+}
+
+/** The newest lastmod among the given docs, or undefined. */
+function newestLastmod(docs) {
+  let best;
+  for (const { file } of docs) {
+    const date = fileLastmod(file);
+    if (date && (!best || Date.parse(date) > Date.parse(best))) best = date;
+  }
+  return best;
+}
+
+// A route's <lastmod>. An article takes its own file's date. The Main Page and
+// a tag page have no file of their own, so they take the newest date among the
+// indexable articles they cover: every one for the Main Page, those carrying
+// the tag for a tag page. Other Astro pages are left without one.
+function docLastmod(url) {
+  const pathname = new URL(url).pathname;
+  if (pathname === '/') return newestLastmod(listIndexableDocs());
+  const tagPage = pathname.match(/^\/categories\/([^/]+)\/$/);
+  if (tagPage) {
+    return newestLastmod(
+      listIndexableDocs().filter((doc) => doc.tags.some((tag) => tagSlug(tag) === tagPage[1])),
+    );
+  }
+  const file = docFile(url);
+  return file ? fileLastmod(file) : undefined;
 }
 
 // Routes carrying `noindex` that are Astro pages, so they have no front matter

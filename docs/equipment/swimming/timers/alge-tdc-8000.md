@@ -1,8 +1,7 @@
 ---
 title: ALGE TdC 8000
-description: >-
-  The TdC 8000 is an ALGE-Timing briefcase timing computer with a built-in printer, made in TdC
-  8000, TdC 8000 plus and TdC 8001 versions for skiing, equestrian, cycling and other sports.
+seoTitle: ALGE TdC 8000 timing computer
+description: "The TdC 8000 is an ALGE-Timing briefcase timing computer with a built-in printer, made in TdC 8000, TdC 8000 plus and TdC 8001 versions."
 tags:
   - Equipment
   - Timing

@@ -1,9 +1,6 @@
 ---
 title: Kyroscope pace clock
-description: >-
-  The Kyroscope programmable digital pace clock, Model 2001 and 2001A, was a mains-powered
-  interval clock sold by Taroda Industries of Chicago from 1974 to 1982, later as a multi-use
-  pace, split and game clock.
+description: "The Kyroscope Model 2001 and 2001A was a mains-powered programmable digital pace clock sold by Taroda Industries of Chicago from 1974 to 1982."
 tags:
   - Equipment
   - Timing

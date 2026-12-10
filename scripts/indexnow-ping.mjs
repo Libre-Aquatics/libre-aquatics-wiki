@@ -9,6 +9,11 @@
 // IndexNow is for changed URLs, and resending an unchanged site on every
 // deploy risks being throttled. Deleted pages are sent too, so engines drop
 // them. INDEXNOW_ALL=true (a manual workflow run) sends every sitemap URL.
+//
+// Moved pages: the old URL of each redirect in src/data/redirects.mjs is sent
+// too, because an engine has to recrawl the old address to see the move. A push
+// sends the redirects it added; a manual run sends all of them.
+// INDEXNOW_DRY_RUN=true prints the list and sends nothing.
 import { readFileSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
 import { setTimeout as delay } from 'node:timers/promises';
@@ -61,6 +66,25 @@ function docUrl(file) {
   return `https://${HOST}/${route ? `${route}/` : ''}`;
 }
 
+// Old routes in a version of the redirect map, keyed '/old/': '/new/'.
+function redirectSources(text) {
+  return new Set([...text.matchAll(/^\s*'(\/[^']*)'\s*:\s*'\//gm)].map((m) => m[1]));
+}
+
+function redirectsAt(rev) {
+  try {
+    return execFileSync('git', ['show', `${rev}:src/data/redirects.mjs`], {
+      encoding: 'utf8',
+      stdio: ['ignore', 'pipe', 'ignore'],
+    });
+  } catch {
+    // The map did not exist yet at that commit.
+    return '';
+  }
+}
+
+const routeUrl = (route) => `https://${HOST}${route}`;
+
 function changedUrls(before, after) {
   const diff = execFileSync(
     'git',
@@ -77,13 +101,19 @@ function changedUrls(before, after) {
     // the sitemap, which already leaves out noindex pages and stubs.
     if (status === 'D' || indexed.has(url)) urls.add(url);
   }
+  // Redirects this push added: their old URLs now forward to new pages.
+  const earlier = redirectSources(redirectsAt(before));
+  for (const route of redirectSources(redirectsAt(after))) {
+    if (!earlier.has(route)) urls.add(routeUrl(route));
+  }
   return [...urls];
 }
 
-const { BEFORE, AFTER = 'HEAD', INDEXNOW_ALL } = process.env;
+const { BEFORE, AFTER = 'HEAD', INDEXNOW_ALL, INDEXNOW_DRY_RUN } = process.env;
 let urlList;
 if (INDEXNOW_ALL === 'true') {
-  urlList = sitemapUrls;
+  const moved = [...redirectSources(readFileSync('src/data/redirects.mjs', 'utf8'))].map(routeUrl);
+  urlList = [...new Set([...sitemapUrls, ...moved])];
 } else if (!BEFORE || /^0+$/.test(BEFORE)) {
   console.warn('indexnow: no previous commit to diff against, skipping ping');
   process.exit(0);
@@ -98,6 +128,12 @@ if (INDEXNOW_ALL === 'true') {
 
 if (urlList.length === 0) {
   console.log('indexnow: no changed pages, nothing to submit');
+  process.exit(0);
+}
+
+if (INDEXNOW_DRY_RUN === 'true') {
+  console.log(`indexnow: dry run, would submit ${urlList.length} URLs`);
+  for (const url of urlList) console.log(`  ${url}`);
   process.exit(0);
 }
 

@@ -1,9 +1,6 @@
 ---
 title: Paragon Standard Platforms
-description: >-
-  Paragon Aquatics' full-height single-leg starting platforms with a 24 by 20 inch top, in Classic,
-  Shortee, Florida and Long Reach shapes, each sold in a bolted Paraflyte or tool-free Quickset
-  version. The line began as the Paraflyte platform of the 1960s.
+description: "Paragon Aquatics' full-height single-leg starting platforms in Classic, Shortee, Florida and Long Reach shapes, each in Paraflyte or Quickset versions."
 tags:
   - Equipment
   - Facilities

@@ -1,9 +1,6 @@
 ---
 title: Omega OCP5 touchpad
-description: >-
-  The OCP5 is the Omega touchpad made by Swiss Timing, a stainless steel frame carrying
-  hooked PVC slats over tape-switch contact strips, sold under that name since at least 1976
-  and now built in four sizes.
+description: "The OCP5 is the Omega touchpad made by Swiss Timing, a stainless steel frame with PVC slats over tape-switch strips, sold under that name since 1976."
 updated: 2026-11-25
 tags:
   - Equipment

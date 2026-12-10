@@ -1,9 +1,6 @@
 ---
 title: Swiss Timing Quantum Mobile Harness
-description: >-
-  The Quantum Mobile Harness is Swiss Timing's on-deck lane cabling for the Quantum Aquatics
-  timer: a chain of addressed lane modules, one per lane, carrying touchpad, starting-block and
-  pushbutton contacts to the console over one powered data cable.
+description: "The Quantum Mobile Harness is Swiss Timing's on-deck lane cabling for the Quantum Aquatics timer: a chain of addressed lane modules on one data cable."
 updated: 2026-11-25
 tags:
   - Equipment

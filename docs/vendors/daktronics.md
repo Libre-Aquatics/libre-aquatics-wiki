@@ -1,9 +1,11 @@
 ---
 title: Daktronics
-description: "Daktronics, an American manufacturer of scoreboards and LED video displays based in Brookings, South Dakota: its history, products, swim timing, and competition use."
+seoTitle: Daktronics scoreboards and swim timing
+description: "Daktronics, an American maker of scoreboards and LED video displays in Brookings, South Dakota: its history, products, swim timing, and competition use."
 updated: 2026-10-01
 sameAs:
   - https://en.wikipedia.org/wiki/Daktronics
+  - https://www.wikidata.org/wiki/Q1157767
 tags:
   - Equipment
   - Reference

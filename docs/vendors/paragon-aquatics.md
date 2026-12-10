@@ -1,9 +1,6 @@
 ---
 title: Paragon Aquatics
-description: >-
-  Paragon Aquatics is an American manufacturer of pool deck equipment, based in LaGrangeville,
-  New York, and part of Pentair since 1999, known in swimming for its stainless steel starting
-  platforms and as the maker of the base of the Colorado Block.
+description: "Paragon Aquatics is an American pool deck equipment maker in LaGrangeville, New York, part of Pentair since 1999, known for stainless starting platforms."
 tags:
   - Reference
   - Equipment

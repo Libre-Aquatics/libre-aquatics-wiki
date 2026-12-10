@@ -1,7 +1,7 @@
 ---
 title: Cables and accessories
 seoTitle: Swim timing cables and accessories
-description: "Cables and accessories for swim timing systems: printers, power supplies, headsets, start microphones, wireless links, service tools, holders and transport cases by type."
+description: "Cables and accessories for swim timing systems: printers, power supplies, headsets, start microphones, wireless links, service tools and cases."
 tags:
   - Equipment
   - Timing

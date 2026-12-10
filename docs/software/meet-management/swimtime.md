@@ -1,8 +1,7 @@
 ---
 title: SwimTime
-description: >-
-  SwimTime is the free ALGE-Timing Windows program that operates the TM-SWIM timing console and
-  exchanges start lists and results with Splash, Hy-Tek and other meet-management software.
+seoTitle: ALGE SwimTime timing console software
+description: "SwimTime is the free ALGE-Timing Windows program that operates the TM-SWIM console and exchanges start lists and results with meet-management software."
 updated: 2026-11-24
 tags:
   - Software

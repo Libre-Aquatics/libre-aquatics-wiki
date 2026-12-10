@@ -1,9 +1,6 @@
 ---
 title: ALGE D-RTNM display boards
-description: >-
-  The D-RTNM is an ALGE-Timing single-colour LED matrix board for names, messages and
-  advertising, sold since about 2005 and used in pools to show event names and heat numbers
-  beside a D-SW scoreboard.
+description: "The D-RTNM is an ALGE-Timing single-colour LED matrix board for names and messages, used in pools to show event and heat numbers beside a D-SW scoreboard."
 tags:
   - Equipment
   - Scoring

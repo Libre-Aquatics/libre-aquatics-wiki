@@ -1,8 +1,6 @@
 ---
 title: ALGE Printer P5
-description: >-
-  The P5 is an ALGE-Timing thermal printer, built in versions for different timers, that prints
-  every timing impulse as it arrives on SWIM 2000, TM-SWIM and Timer S4 systems.
+description: "The P5 is an ALGE-Timing thermal printer, built in versions for different timers, that prints each timing impulse on SWIM 2000, TM-SWIM and Timer S4 systems."
 tags:
   - Equipment
   - Timing

@@ -1,8 +1,6 @@
 ---
 title: Daktronics RC-100 base station
-description: >-
-  The RC-100 base station is the Daktronics 900 MHz radio receiver that links RC-100 handhelds
-  to a scoreboard or, for judging, to an OmniSport 2000 timing console.
+description: "The RC-100 base station is the Daktronics 900 MHz radio receiver that links RC-100 handhelds to a scoreboard or to an OmniSport 2000 console."
 tags:
   - Equipment
   - Diving

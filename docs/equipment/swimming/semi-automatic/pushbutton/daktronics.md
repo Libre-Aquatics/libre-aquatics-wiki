@@ -1,6 +1,6 @@
 ---
 title: Daktronics Pushbutton
-description: "The Daktronics pushbutton, a hand-held backup timing button: use with the OmniSport 2000, design, connection, cross-compatibility with CTS, care, and part numbers."
+description: "The Daktronics pushbutton, a hand-held backup timing button: use with the OmniSport 2000, design, connection, CTS compatibility, care, and part numbers."
 updated: 2026-11-25
 tags:
   - Equipment

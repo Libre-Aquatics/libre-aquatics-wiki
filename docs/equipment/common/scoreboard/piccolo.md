@@ -1,9 +1,6 @@
 ---
 title: Swiss Timing Piccolo
-description: >-
-  The Piccolo is a compact Swiss Timing (Omega) LED scoreboard of eight lines of twelve 10 cm
-  characters, used as a small results board or a repeater for swimming, water polo and indoor
-  athletics.
+description: "The Piccolo is a compact Swiss Timing (Omega) LED scoreboard of eight lines of twelve 10 cm characters, used as a small results board or a repeater."
 tags:
   - Equipment
   - Scoring

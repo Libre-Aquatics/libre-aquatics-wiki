@@ -1,9 +1,6 @@
 ---
 title: Swiss Timing Calypso
-description: >-
-  Calypso is the Swiss Timing range of modular LED scoreboards for aquatics, built from
-  2.4 m lines of eight 24 cm white digits, with an alphanumeric team-name line and a water
-  polo console in the same family.
+description: "Calypso is the Swiss Timing range of modular LED aquatics scoreboards, built from 2.4 m lines of eight 24 cm digits, with a water polo console in the family."
 updated: 2026-10-07
 tags:
   - Equipment

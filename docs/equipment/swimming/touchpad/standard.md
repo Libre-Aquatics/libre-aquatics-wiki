@@ -1,6 +1,6 @@
 ---
 title: Colorado Time Systems Standard Touchpad
-description: "The discontinued CTS Standard touchpad: pneumatic operation and sensitivity, gutter and flat-wall models, mounting, care, and comparison with the AquaGrip touchpad."
+description: "The discontinued CTS Standard touchpad: pneumatic operation, gutter and flat-wall models, mounting, care, and comparison with the AquaGrip touchpad."
 updated: 2026-11-25
 tags:
   - Equipment

@@ -1,8 +1,6 @@
 ---
 title: ALGE SWT-DP swim terminal
-description: >-
-  The SWT-DP is an ALGE-Timing swim lane terminal built into the pool deck for permanent wiring,
-  with banana sockets for the timing inputs and a built-in speaker amplifier, used with the TM-SWIM.
+description: "The SWT-DP is an ALGE-Timing swim lane terminal built into the pool deck for permanent wiring, with a built-in speaker amplifier, used with the TM-SWIM."
 tags:
   - Equipment
   - Timing

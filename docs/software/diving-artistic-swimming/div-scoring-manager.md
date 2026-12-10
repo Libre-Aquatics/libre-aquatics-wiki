@@ -1,9 +1,6 @@
 ---
 title: DIV Scoring Manager
-description: >-
-  DIV Scoring Manager is the Swiss Timing diving competition program, written by Integrated
-  Sports Systems, that sets up meets, runs events from judges' keypads or tablets, and feeds
-  scoreboards, video displays and results files.
+description: "DIV Scoring Manager is the Swiss Timing diving program, written by Integrated Sports Systems, that runs events from judges' keypads and feeds displays."
 updated: 2026-10-07
 tags:
   - Software

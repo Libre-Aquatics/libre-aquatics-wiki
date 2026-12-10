@@ -1,9 +1,6 @@
 ---
 title: Daktronics OmniSport Pro Swimming
-description: >-
-  OmniSport Pro Swimming is Daktronics' discontinued Windows program for running swim races
-  through an OmniSport 2000 timing console, storing results and passing them to meet
-  management software and displays.
+description: "OmniSport Pro Swimming is Daktronics' discontinued Windows program for running swim races through an OmniSport 2000 console and storing results."
 tags:
   - Software
   - Swimming

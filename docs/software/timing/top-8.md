@@ -1,9 +1,7 @@
 ---
 title: TOP-8
-description: >-
-  TOP-8 is the Omega and Swiss Timing program for the PowerTime and PowerTime II hand-held timers
-  that times up to eight lanes from judges' pushbuttons, or a single finish line by bib number, in
-  swimming and athletics.
+seoTitle: Omega TOP-8 hand-held timer software
+description: "TOP-8 is the Omega and Swiss Timing program for PowerTime hand-held timers that times up to eight lanes from judges' pushbuttons in swimming."
 updated: 2026-11-16
 tags:
   - Software

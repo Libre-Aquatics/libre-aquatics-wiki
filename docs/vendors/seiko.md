@@ -1,6 +1,10 @@
 ---
 title: Seiko
-description: "Seiko, the Japanese sports timing manufacturer based in Tokyo, and its subsidiary Seiko Time Creation: history, products, swim timing equipment, and competition use."
+seoTitle: Seiko sports and swim timing
+description: "Seiko, the Japanese sports timing manufacturer in Tokyo, and its subsidiary Seiko Time Creation: history, products, swim timing, and competition use."
+sameAs:
+  - https://en.wikipedia.org/wiki/Seiko
+  - https://www.wikidata.org/wiki/Q322601
 updated: 2026-10-01
 tags:
   - Equipment

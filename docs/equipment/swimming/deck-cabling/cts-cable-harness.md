@@ -1,9 +1,6 @@
 ---
 title: Colorado Time Systems cable harness
-description: >-
-  The Colorado Time Systems CH41 cable harness is the portable multi-conductor cable laid along
-  the pool deck to connect each lane's touchpad and backup buttons to a CTS timing console
-  through a 50-pin connector, from the System 4000 to the Gen7 Legacy.
+description: "The Colorado Time Systems CH41 cable harness is the portable deck cable that connects each lane's touchpad and backup buttons to a CTS timing console."
 updated: 2026-11-25
 tags:
   - Equipment

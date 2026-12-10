@@ -1,8 +1,6 @@
 ---
 title: Swiss Timing OSB14
-description: >-
-  The OSB14 is a Swiss Timing (Omega) swimming starting block with an adjustable inclined footrest
-  and a small base, sold in a standard build and one with relay break detection.
+description: "The OSB14 is a Swiss Timing (Omega) swimming starting block with an adjustable inclined footrest and a small base, with optional relay break detection."
 updated: 2026-11-25
 tags:
   - Equipment

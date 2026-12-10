@@ -1,8 +1,6 @@
 ---
 title: Splash Meet Manager
-description: >-
-  Splash Meet Manager is a Swiss Windows program for running swimming competitions, required
-  for sanctioned meets in Switzerland and licensed nationally by several European federations.
+description: "Splash Meet Manager is a Swiss Windows program for running swimming competitions, required for sanctioned meets in Switzerland."
 tags:
   - Software
   - Meet management

@@ -1,8 +1,7 @@
 ---
 title: ALGE E-START
-description: >-
-  The E-START is the ALGE-Timing hand-held electronic starting device with a push button and a
-  four-LED strobe flash, made in a cabled version and a radio version, the E-START W.
+seoTitle: ALGE E-START hand-held starting device
+description: "The E-START is the ALGE-Timing hand-held electronic starting device with a push button and a four-LED strobe, in cabled and radio (E-START W) versions."
 tags:
   - Equipment
   - Timing

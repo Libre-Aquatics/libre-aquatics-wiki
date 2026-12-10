@@ -65,7 +65,8 @@ for (const tag of new Set(articles.flatMap((article) => article.data.tags))) {
   const page = categoryPage(tag);
   pages[`categories/${tagSlug(tag)}`] = {
     title: page.seoTitle,
-    description: page.intro ? summarize(page.intro) : `Every article tagged ${tag}.`,
+    description:
+      page.description ?? (page.intro ? summarize(page.intro) : `Every article tagged ${tag}.`),
   };
 }
 for (const article of articles) {

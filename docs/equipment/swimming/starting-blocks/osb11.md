@@ -1,8 +1,6 @@
 ---
 title: Swiss Timing OSB11
-description: >-
-  The OSB11 is a Swiss Timing (Omega) swimming starting block with an adjustable inclined
-  footrest, approved by FINA in 2008 and built in standard and relay break detection versions.
+description: "The OSB11 is a Swiss Timing (Omega) swimming starting block with an adjustable inclined footrest, approved by FINA in 2008, with optional relay detection."
 updated: 2026-11-25
 tags:
   - Equipment

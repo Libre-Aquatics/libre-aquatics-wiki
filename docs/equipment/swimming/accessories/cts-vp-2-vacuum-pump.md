@@ -1,8 +1,6 @@
 ---
 title: Colorado Time Systems VP-2 vacuum pump
-description: >-
-  The VP-2 is the Colorado Time Systems hand-squeezed vacuum pump and needle for adjusting the
-  air inside a touchpad, used with the TPM-D test meter and sold since 2006.
+description: "The VP-2 is the Colorado Time Systems hand-squeezed vacuum pump for adjusting the air inside a touchpad, used with the TPM-D test meter since 2006."
 tags:
   - Equipment
   - Timing

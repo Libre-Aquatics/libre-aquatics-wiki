@@ -1,8 +1,6 @@
 ---
 title: ALGE Q34 headset
-description: >-
-  The Q34 is the ALGE-Timing headset of about 1989 to 2006 that let a starter and a timing
-  operator talk over the two-wire start line, through a timer, start gate or SV4 speech amplifier.
+description: "The Q34 is the ALGE-Timing headset of about 1989 to 2006 that let a starter and a timing operator talk over the two-wire start line."
 tags:
   - Equipment
   - Timing

@@ -1,8 +1,6 @@
 ---
 title: Colorado Time Systems Gen7 wired judging
-description: >-
-  Gen7 wired judging is the Colorado Time Systems diving and artistic swimming judging
-  system of cabled terminals, breakout boxes and a USB interface hub, released in 2016.
+description: "Gen7 wired judging is the Colorado Time Systems diving and artistic swimming judging system of cabled terminals and a USB hub, released in 2016."
 tags:
   - Equipment
   - Diving

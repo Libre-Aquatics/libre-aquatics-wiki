@@ -1,8 +1,9 @@
 ---
 // Full-page search results. The topbar search navigates here on Enter with
-// ?q=<query>; this page runs its own Pagefind UI instance inline (the
-// pagefind-ui.js script is already loaded by the topbar Search component)
-// and triggers the search from the query string.
+// ?q=<query>; this page runs its own Pagefind UI instance inline and triggers
+// the search from the query string. The topbar loads pagefind-ui.js only on
+// intent, so this page asks its loader (window.loadPagefindUI, defined by the
+// Search component) for it straight away.
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { PAGE_META } from '../lib/seo';
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
@@ -19,9 +20,10 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
   </main>
 
   <script is:inline define:vars={{ base }}>
-    window.addEventListener('DOMContentLoaded', () => {
-      if (!window.PagefindUI) return;
-      const ui = new window.PagefindUI({
+    window.addEventListener('DOMContentLoaded', async () => {
+      const PagefindUI = await window.loadPagefindUI?.().catch(() => undefined);
+      if (!PagefindUI) return;
+      const ui = new PagefindUI({
         element: '#search-page-ui',
         bundlePath: base + '/pagefind/',
         showSubResults: true,

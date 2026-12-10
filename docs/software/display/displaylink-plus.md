@@ -1,6 +1,6 @@
 ---
 title: DisplayLink Plus
-description: "DisplayLink Plus, the CTS scoreboard software: templates, water polo and diving setup, transparent overlays, and its link to CTS timing consoles and meet software."
+description: "DisplayLink Plus, the CTS scoreboard software: templates, water polo and diving setup, transparent overlays, and its link to CTS consoles."
 updated: 2026-11-03
 tags:
   - Software

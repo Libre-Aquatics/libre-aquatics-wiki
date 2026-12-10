@@ -1,9 +1,6 @@
 ---
 title: ALGE SWC controller
-description: >-
-  The SWC (SWIM Controller) is the ALGE-Timing timing device of the SWIM 2000 swimming system,
-  in use by 1999, which kept every time itself and treated the PC as its display and keyboard,
-  and which the TM-SWIM replaced.
+description: "The SWC (SWIM Controller) is the ALGE-Timing timing device of the SWIM 2000 swimming system, which kept every time itself. The TM-SWIM replaced it."
 tags:
   - Equipment
   - Timing

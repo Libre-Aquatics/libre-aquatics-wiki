@@ -1,8 +1,6 @@
 ---
 title: Kyrotech AutoCoach
-description: >-
-  The Kyrotech AutoCoach was a microprocessor-controlled, pushbutton-programmed digital pace clock
-  made by Kyrotech Industries of Northbrook, Illinois, advertised from 1982 to 1986.
+description: "The Kyrotech AutoCoach was a microprocessor-controlled digital pace clock made by Kyrotech Industries of Northbrook, Illinois, advertised 1982–1986."
 tags:
   - Equipment
   - Timing

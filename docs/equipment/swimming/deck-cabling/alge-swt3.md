@@ -1,8 +1,6 @@
 ---
 title: ALGE SWT3 swim terminal
-description: >-
-  The SWT3 is the ALGE-Timing lane terminal, sold since about 2017, that chains on a bus to the
-  TM-SWIM and takes a touchpad, three push buttons and a starting-block sensor for its lane.
+description: "The SWT3 is the ALGE-Timing lane terminal, sold since about 2017, that chains to the TM-SWIM and takes a lane's touchpad, push buttons and block sensor."
 tags:
   - Equipment
   - Timing

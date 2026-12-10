@@ -109,3 +109,23 @@ export function isOnTrail(node: NavNode, currentId: string): boolean {
   }
   return pageToId(node.page) === currentId;
 }
+
+/**
+ * The nav tree with the given pages left out, for the sidebar. A group left
+ * with no children and no index page of its own is dropped too. The page being
+ * viewed is always kept, so a reader on a hidden page still sees where it sits.
+ * Breadcrumbs and prev/next read the full tree, not this one.
+ */
+export function pruneNav(nodes: NavNode[], hidden: Set<string>, currentId: string): NavNode[] {
+  const out: NavNode[] = [];
+  for (const node of nodes) {
+    if (isGroup(node)) {
+      const children = pruneNav(node.children, hidden, currentId);
+      if (children.length > 0 || node.index) out.push({ ...node, children });
+    } else {
+      const id = pageToId(node.page);
+      if (!hidden.has(id) || id === currentId) out.push(node);
+    }
+  }
+  return out;
+}

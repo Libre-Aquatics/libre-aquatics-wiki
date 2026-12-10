@@ -1,9 +1,6 @@
 ---
 title: Colorado Time Systems judging terminals
-description: >-
-  Colorado Time Systems judging terminals are wired keypads that send diving and
-  synchronized swimming scores to a System 5 or System 6 console through a judging
-  interface box.
+description: "Colorado Time Systems judging terminals are wired keypads that send diving and synchronized swimming scores to a System 5 or System 6 console."
 tags:
   - Equipment
   - Diving

@@ -1,9 +1,6 @@
 ---
 title: Daktronics lane interface
-description: >-
-  The Daktronics lane interface (lane module interface, LMI) is the unit behind an in-deck
-  pool's wall plate where the lane deck plates' cables end and the OmniSport 2000 console reads
-  the lanes.
+description: "The Daktronics lane interface (LMI) is the unit behind an in-deck pool's wall plate where lane cables end and the OmniSport 2000 console reads the lanes."
 tags:
   - Equipment
   - Timing

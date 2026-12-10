@@ -1,8 +1,7 @@
 ---
 title: ALGE TdC 4000
-description: >-
-  The TdC 4000 Timedata Computer is an ALGE timing computer with a built-in printer, sold in the
-  1980s and 1990s for skiing and other sports as the successor to the TdC 2000.
+seoTitle: ALGE TdC 4000 timing computer
+description: "The TdC 4000 Timedata Computer is an ALGE timing computer with a built-in printer, sold in the 1980s and 1990s as the successor to the TdC 2000."
 tags:
   - Equipment
   - Timing

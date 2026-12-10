@@ -61,6 +61,12 @@ interface Props {
   related?: { title: string; route: string }[];
   /** Keep the page out of search results; forwarded to BaseLayout. */
   noindex?: boolean;
+  /** The page places a data-sdif-reader mount. */
+  sdifReader?: boolean;
+  /** The page places a data-maintenance-tool mount. */
+  maintenanceTool?: boolean;
+  /** The page gets a checklist bar (it has `maintenance:` tasks). */
+  maintenancePanel?: boolean;
   /** Generated index pages are not articles, so they can opt out of 'article'. */
   ogType?: 'website' | 'article';
 }
@@ -85,6 +91,9 @@ const {
   jsonLd,
   related = [],
   noindex = false,
+  sdifReader = false,
+  maintenanceTool = false,
+  maintenancePanel = false,
   ogType = 'article',
 } = Astro.props;
 const tocHeadings = headings.filter((h) => h.depth === 2 || h.depth === 3);
@@ -106,14 +115,26 @@ const tocHeadings = headings.filter((h) => h.depth === 2 || h.depth === 3);
   jsonLd={jsonLd}
 >
   <div class="layout">
-    <div class="rail-left">
-      <SiteNav currentId={entryId} />
-    </div>
-
-    <details class="nav-drawer">
+    {/* One copy of the nav serves both layouts. On desktop it is the left
+        column, always open with its summary hidden; under 1000px it is the
+        collapsed Navigation drawer. The script closes it on narrow screens
+        before first paint and keeps it open whenever the window is wide.
+        Without JavaScript it simply stays open. */}
+    <details class="nav-panel" open>
       <summary>Navigation</summary>
       <SiteNav currentId={entryId} />
     </details>
+    <script is:inline>
+      (function () {
+        var panel = document.currentScript.previousElementSibling;
+        var narrow = window.matchMedia('(max-width: 1000px)');
+        function sync() {
+          panel.open = !narrow.matches;
+        }
+        sync();
+        narrow.addEventListener('change', sync);
+      })();
+    </script>
 
     <main id="content" class="article" data-pagefind-body>
       <h1>{title}</h1>
@@ -175,12 +196,14 @@ const tocHeadings = headings.filter((h) => h.depth === 2 || h.depth === 3);
   {/* Layer toggles on diagrams; without JS every layer is drawn. */}
   <DiagramLayers />
 
-  {/* SDIF file reader, loaded only on pages that place a data-sdif-reader mount. */}
-  <SdifReaderMount />
+  {/* The three tool scripts below are rendered only on pages that use them, so
+      Astro emits their <script> nowhere else and other pages load none of it. */}
+  {/* SDIF file reader, on pages that place a data-sdif-reader mount. */}
+  {sdifReader && <SdifReaderMount />}
 
   {/* Behavior of the checklist bar in a Care and maintenance section. */}
-  <MaintenancePanel />
+  {maintenancePanel && <MaintenancePanel />}
 
-  {/* Maintenance checklist tool, loaded only where a data-maintenance-tool mount is placed. */}
-  <MaintenanceToolMount />
+  {/* Maintenance checklist tool, where a data-maintenance-tool mount is placed. */}
+  {maintenanceTool && <MaintenanceToolMount />}
 </BaseLayout>

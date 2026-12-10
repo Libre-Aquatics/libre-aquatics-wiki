@@ -1,8 +1,6 @@
 ---
 title: Daktronics lane extension module
-description: >-
-  The Daktronics lane extension module is the lead that joins an OmniSport 2000 console to the
-  nearest lane module in an on-deck swimming harness, made in lengths from 25 to 200 ft.
+description: "The Daktronics lane extension module is the lead that joins an OmniSport 2000 console to the nearest lane module, made in lengths from 25 to 200 ft."
 updated: 2026-11-25
 tags:
   - Equipment

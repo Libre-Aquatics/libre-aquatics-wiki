@@ -1,9 +1,6 @@
 ---
 title: Swiss Timing Calypso WPO console
-description: >-
-  The Calypso WPO console is Swiss Timing's keypad controller for water polo: it runs the game
-  clock, shot clocks, scores, fouls, exclusions and timeouts and drives Calypso and Piccolo
-  scoreboards, shot clocks and a horn.
+description: "The Calypso WPO console is Swiss Timing's water polo keypad controller for the game clock, shot clocks, scores and exclusions on Calypso scoreboards."
 tags:
   - Equipment
   - Scoring

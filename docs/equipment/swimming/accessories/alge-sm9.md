@@ -1,8 +1,6 @@
 ---
 title: ALGE SM9 start microphone
-description: >-
-  The SM9 is the ALGE-Timing start microphone that straps to a blank pistol and plugs by banana
-  plugs straight into a timer's start channel, which also powers it. It replaced the SM8.
+description: "The SM9 is the ALGE-Timing start microphone that straps to a blank pistol and plugs straight into a timer's start channel. It replaced the SM8."
 tags:
   - Equipment
   - Timing

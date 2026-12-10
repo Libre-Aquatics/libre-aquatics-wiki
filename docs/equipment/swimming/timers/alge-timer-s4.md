@@ -1,8 +1,7 @@
 ---
 title: ALGE Timer S4
-description: >-
-  The Timer S4 is an ALGE-Timing multi-sport timer whose swimming program, with an S4-SWIM lane
-  box, FIN1 finish adapters and a Start Acoustic SA1, formed an eight-lane swimming system.
+seoTitle: ALGE Timer S4 multi-sport timer
+description: "The Timer S4 is an ALGE-Timing multi-sport timer whose swimming program, with an S4-SWIM lane box and finish adapters, formed an eight-lane system."
 tags:
   - Equipment
   - Timing

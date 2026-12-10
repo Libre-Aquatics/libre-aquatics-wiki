@@ -1,8 +1,6 @@
 ---
 title: ALGE BANG speaker systems
-description: >-
-  BANG is the ALGE-Timing series of portable amplified speakers that sound the start and
-  false-start signals; the current BANG2 combines cable and WTN radio triggering.
+description: "BANG is the ALGE-Timing series of portable amplified speakers that sound the start and false-start signals; the BANG2 takes cable or WTN radio triggers."
 updated: 2026-11-25
 tags:
   - Equipment

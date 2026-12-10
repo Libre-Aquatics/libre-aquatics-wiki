@@ -1,8 +1,6 @@
 ---
 title: Colorado Time Systems QuickStart Pro
-description: >-
-  The QuickStart Pro is a Colorado Time Systems portable LED training display of the
-  late 2000s with fifteen modes, from pace clock and lap counter to start, relay and turn timing.
+description: "The QuickStart Pro is a late-2000s Colorado Time Systems portable LED training display with fifteen modes, from pace clock to start and relay timing."
 tags:
   - Equipment
   - Timing

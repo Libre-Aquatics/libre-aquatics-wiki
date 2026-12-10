@@ -1,9 +1,6 @@
 ---
 title: Swiss Timing PowerTime II
-description: >-
-  The PowerTime II is a battery-powered Swiss Timing hand-held timer with a built-in thermal
-  printer, used for athletics, skiing and small swimming meets, where its TOP-8 program times up
-  to eight lanes from judges' pushbuttons.
+description: "The PowerTime II is a battery-powered Swiss Timing hand-held timer with a thermal printer, which times small swimming meets with its TOP-8 program."
 updated: 2026-11-16
 tags:
   - Equipment

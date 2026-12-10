@@ -1,8 +1,6 @@
 ---
 title: Hy-Tek Team Manager
-description: >-
-  Team Manager is the club-side half of the Hy-Tek pair, holding a team's roster and
-  best times and producing the entries that Meet Manager seeds a competition from.
+description: "Team Manager is the club-side half of the Hy-Tek pair, holding a team's roster and best times and producing the entries Meet Manager seeds from."
 tags:
   - Software
   - Team management

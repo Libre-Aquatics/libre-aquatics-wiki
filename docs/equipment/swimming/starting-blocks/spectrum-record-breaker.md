@@ -1,8 +1,6 @@
 ---
 title: Spectrum Record Breaker
-description: >-
-  The Record Breaker is a Spectrum Aquatics stainless steel competition starting platform with a
-  24 by 32 inch non-slip top, made in single-post and dual-post versions and drawn by 2012.
+description: "The Record Breaker is a Spectrum Aquatics stainless steel starting platform with a 24 by 32 inch non-slip top, in single-post and dual-post versions."
 tags:
   - Equipment
   - Facilities

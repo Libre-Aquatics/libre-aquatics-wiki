@@ -1,8 +1,6 @@
 ---
 title: Swiss Timing INT131 converter
-description: >-
-  The INT131 is a Swiss Timing USB converter that gives a computer two RS232 and two RS422/485
-  serial ports, used to cable Omega MTE judges' keypads to Swiss Timing's scoring software.
+description: "The INT131 is a Swiss Timing USB converter with two RS232 and two RS422/485 ports, used to cable Omega MTE judges' keypads to Swiss Timing scoring software."
 tags:
   - Equipment
   - Timing

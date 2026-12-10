@@ -1,7 +1,7 @@
 ---
 title: Data tools
 seoTitle: Swim meet data tools
-description: "Tools that work on swim meet file formats without defining them: an SDIF validator, a TypeScript library for SDIF and Hy-Tek files, and a DSV-Standard converter."
+description: "Tools that work on swim meet files without defining them: an SDIF validator, a TypeScript library for SDIF and Hy-Tek files, and a DSV-Standard converter."
 tags:
   - Software
 ---

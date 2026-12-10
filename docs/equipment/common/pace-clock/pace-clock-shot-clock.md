@@ -1,9 +1,6 @@
 ---
 title: Colorado Time Systems Pace Clock/Shot Clock
-description: >-
-  The Colorado Time Systems Pace Clock/Shot Clock is a line of portable 10-inch LED clocks,
-  wired or 900 MHz wireless, sold in Standard, Portable and Pro versions for training and
-  water polo.
+description: "The Colorado Time Systems Pace Clock/Shot Clock is a line of portable 10-inch LED clocks, wired or 900 MHz wireless, for training and water polo."
 updated: 2026-10-01
 tags:
   - Equipment

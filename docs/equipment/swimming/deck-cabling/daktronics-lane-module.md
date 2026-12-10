@@ -1,9 +1,6 @@
 ---
 title: Daktronics lane module
-description: >-
-  The Daktronics lane module is the on-deck connection box for one lane of an OmniSport 2000
-  swimming system, taking a touchpad and three backup buttons; identical modules daisy-chain
-  along the deck, and the console reads each lane from its module's place in the chain.
+description: "The Daktronics lane module is the on-deck connection box for one lane of an OmniSport 2000 swimming system, taking a touchpad and three backup buttons."
 updated: 2026-11-25
 tags:
   - Equipment

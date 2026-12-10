@@ -1,6 +1,6 @@
 ---
 title: Daktronics OmniSport 2000
-description: "The Daktronics OmniSport 2000 multi-sport timing console: its role in swim timing, history, hardware, connectivity, operation, the 2000e model, and specifications."
+description: "The Daktronics OmniSport 2000 multi-sport timing console: its role in swim timing, history, hardware, connectivity, operation, and the 2000e model."
 tags:
   - Equipment
   - Timing

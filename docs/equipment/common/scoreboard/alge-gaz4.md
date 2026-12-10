@@ -1,9 +1,6 @@
 ---
 title: ALGE GAZ4 display board
-description: >-
-  The GAZ4 is an ALGE-Timing numeric display board with bistable electromagnetic seven-segment
-  digits 15, 25 or 45 cm high, used with ALGE timers including the Timer S4 and the SWIM 2000
-  swimming system.
+description: "The GAZ4 is an ALGE-Timing numeric display board with bistable electromagnetic seven-segment digits 15, 25 or 45 cm high, used with ALGE timers."
 tags:
   - Equipment
   - Scoring

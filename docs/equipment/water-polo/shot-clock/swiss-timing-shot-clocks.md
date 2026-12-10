@@ -1,8 +1,6 @@
 ---
 title: Swiss Timing water polo shot clocks
-description: >-
-  Swiss Timing's water polo shot clocks are free-standing LED displays with 24 cm digits,
-  sold in kits of two or four with a power and horn unit and run from the Calypso WPO console.
+description: "Swiss Timing's water polo shot clocks are free-standing LED displays with 24 cm digits, sold in kits with a horn unit and run from the Calypso WPO console."
 tags:
   - Equipment
   - Timing

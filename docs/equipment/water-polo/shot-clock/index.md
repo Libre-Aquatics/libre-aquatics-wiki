@@ -1,10 +1,7 @@
 ---
 title: Water polo shot clocks
 seoTitle: Water polo shot clocks and horns
-description: >-
-  Water polo shot clocks: the deck displays that show the possession time and often the game
-  time at each end of the pool, the horn units that power them, and the models from each
-  manufacturer.
+description: "Water polo shot clocks: the deck displays at each end of the pool that show possession time, the horn units that power them, and models by maker."
 tags:
   - Equipment
   - Timing

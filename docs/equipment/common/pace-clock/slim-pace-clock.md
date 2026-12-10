@@ -1,8 +1,6 @@
 ---
 title: Colorado Time Systems Slim Pace Clock
-description: >-
-  The slim pace clocks are Colorado Time Systems wall-mounted LED clocks in four- and
-  six-digit forms, driven wirelessly or run as synchronized time-of-day clocks.
+description: "The slim pace clocks are Colorado Time Systems wall-mounted LED clocks in four- and six-digit forms, driven wirelessly or run as time-of-day clocks."
 tags:
   - Equipment
   - Timing

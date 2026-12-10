@@ -1,9 +1,6 @@
 ---
 title: Display Results
-description: >-
-  Display Results is the Integrated Sports Systems program that shows diving and artistic
-  swimming events in progress on projectors, televisions and scoreboards, and posts them to live
-  Internet results pages.
+description: "Display Results is the Integrated Sports Systems program that shows diving and artistic swimming events on screens and scoreboards and posts live results."
 updated: 2026-10-28
 tags:
   - Software
