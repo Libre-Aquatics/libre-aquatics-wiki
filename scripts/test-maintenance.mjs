@@ -230,7 +230,7 @@ test('calendar reminders repeat on real dates and follow the file format', () =>
 
   assert.equal(make(['before-use', 'after-use'], { 'before-use': '2026-01-05' }), '');
   assert.equal(make(['monthly'], {}), '');
-  const dated = ['weekly', 'monthly', 'six-monthly', 'start-of-season', 'end-of-season', 'yearly', 'three-monthly', 'three-to-five-yearly', 'four-yearly', 'five-to-seven-yearly'];
+  const dated = ['weekly', 'monthly', 'six-monthly', 'start-of-season', 'end-of-season', 'yearly', 'three-monthly', 'monthly-to-yearly', 'three-to-five-yearly', 'four-yearly', 'five-to-seven-yearly'];
   assert.deepEqual(reminderIntervals(due(INTERVAL_IDS)).map((i) => i.id), dated);
 
   const plain = make(['monthly'], { monthly: '2026-01-05' });
@@ -249,6 +249,7 @@ test('calendar reminders repeat on real dates and follow the file format', () =>
   // A rule with an INTERVAL keeps it, and a yearly one is not turned into a monthly one.
   assert.equal(line(make(['four-yearly'], { 'four-yearly': '2026-08-31' }), 'RRULE'), 'RRULE:FREQ=YEARLY;INTERVAL=4');
   assert.equal(line(make(['three-to-five-yearly'], { 'three-to-five-yearly': '2026-08-31' }), 'RRULE'), 'RRULE:FREQ=YEARLY;INTERVAL=3');
+  assert.equal(line(make(['monthly-to-yearly'], { 'monthly-to-yearly': '2026-08-15' }), 'RRULE'), 'RRULE:FREQ=MONTHLY');
   assert.equal(line(make(['four-yearly'], { 'four-yearly': '2028-02-29' }), 'RRULE'), 'RRULE:FREQ=YEARLY;INTERVAL=4;BYMONTH=2;BYMONTHDAY=-1');
   assert.equal(line(make(['three-monthly'], { 'three-monthly': '2026-01-31' }), 'RRULE'), 'RRULE:FREQ=MONTHLY;INTERVAL=3;BYMONTHDAY=-1');
   assert.equal(make(['start-of-season'], { monthly: '2026-01-05' }), '');
@@ -288,7 +289,7 @@ function checkFields(doc, model) {
 }
 
 test('a product-only interval is offered only with a product that uses it', () => {
-  const special = INTERVAL_IDS.filter((id) => id === 'four-yearly' || id === 'three-monthly' || id === 'five-to-seven-yearly' || id === 'three-to-five-yearly');
+  const special = INTERVAL_IDS.filter((id) => id === 'four-yearly' || id === 'three-monthly' || id === 'five-to-seven-yearly' || id === 'three-to-five-yearly' || id === 'monthly-to-yearly');
   const plain = [{ ...all[0], tasks: [{ intervals: ['monthly'], cite: [] }] }];
   const odd = [{ ...all[0], id: 'x', tasks: [{ intervals: ['four-yearly'], cite: [] }] }];
   for (const id of special) assert.ok(!availableIntervals(plain).some((i) => i.id === id));
