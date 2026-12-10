@@ -19,6 +19,7 @@ export const INTERVALS = [
   // the reader's list has a task at it (availableIntervals), so these appear only for
   // the products whose sources state them. Give each one a REPEATS rule in reminders.mjs.
   { id: 'three-monthly', label: 'Every three months', short: 'Three-monthly', productOnly: true },
+  { id: 'monthly-to-yearly', label: 'Every month to every year', short: 'Monthly-to-yearly', productOnly: true },
   { id: 'three-to-five-yearly', label: 'Every three to five years', short: 'Three-to-five-yearly', productOnly: true },
   { id: 'four-yearly', label: 'Every four years', short: 'Four-yearly', productOnly: true },
   { id: 'five-to-seven-yearly', label: 'Every five to seven years', short: 'Five-to-seven-yearly', productOnly: true },

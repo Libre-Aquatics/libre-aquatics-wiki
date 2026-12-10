@@ -36,6 +36,11 @@ Sources and what each supports:
   (https://poolweb.com/products/starting-block-hard-cover), item 153174; Kiefer
   (https://kiefer.com/products/spectrum-starting-block-cover) and a separate Kiefer soft cover
   listing.
+Added 2026-12-10 from the Spectrum 2026 catalogue "Commercial Stainless Steel Starting Blocks" (August 2026, held as sources/vendors/spectrum-aquatics/catalogs-brochures/spectrum-starting-blocks-with-dash-brochure-2026.pdf, from https://spectrumproducts.com/hubfs/Brochures/Starting%20Blocks%20with%20Dash_2026.pdf, read in full), p. 23: hard top 153174, vacuum-formed
+ABS, stackable; soft top 26315, UV-rated polyethylene with a draw cord; both fit tops up to 25 x
+32 in, with or without wedges; drawn 26 x 33 in. The soft cover's number differs from the
+brochure's 21400; the Record Breaker product page (2026) still gives 21400. 153174 is confirmed as
+Spectrum's own number.
 Not verified: whether 153174 is a Spectrum part number or Poolweb's item code; the hard cover's
 launch date; soft cover material.
 -->

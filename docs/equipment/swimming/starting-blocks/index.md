@@ -482,12 +482,13 @@ overview they refer back to.
 | [S.R. Smith Legacy II](srsmith-legacy-ii.md) | S.R. Smith | None | Not documented here | Listed 2021 |
 | [S.R. Smith Quikblox](quikblox.md) | S.R. Smith | Not documented here | Built-in strobe | Advertised 2002 |
 | [Spectrum Xcellerator](spectrum-xcellerator.md) | Spectrum Aquatics | Footrest, 12 positions | Not documented here | Sell sheet by 2020 |
-| [Spectrum Record Breaker](spectrum-record-breaker.md) | Spectrum Aquatics | Removable track wedge | Timing top sold separately | Drawn 2012; succeeded by the Dash |
+| [Spectrum Record Breaker](spectrum-record-breaker.md) | Spectrum Aquatics | Optional; pre-drilled for a track wedge | Timing top sold separately | Drawn by 2012; still listed in 2026; Dash announced as successor |
 | [Spectrum Dash](spectrum-dash.md) | Spectrum Aquatics | Not documented here | Not documented here | Announced after the Sprint |
 | [Spectrum Bighorn](spectrum-bighorn.md) | Spectrum Aquatics | None | Not documented here | Listed in the brochure |
 | [Spectrum Cougar](spectrum-cougar.md) | Spectrum Aquatics | Not documented here | Not documented here | Listed in the brochure |
 | [Spectrum Growler](spectrum-growler.md) | Spectrum Aquatics | None | Not documented here | Listed in the brochure |
 | [Spectrum Grizzly](spectrum-grizzly.md) | Spectrum Aquatics | None | Not documented here | Listed in the brochure |
+| [Spectrum Quicksilver](spectrum-quicksilver.md) | Spectrum Aquatics | None | Not documented here | 2026 catalogue; not rule-compliant, per Spectrum |
 | [Swiss Timing OSB9](osb9.md) | Swiss Timing (Omega) | None | Relay contact | Discontinued by 2015 |
 | [Swiss Timing OSB11](osb11.md) | Swiss Timing (Omega) | Adjustable footrest | Optional RBD contact, in-block speaker | Current |
 | [Swiss Timing OSB14](osb14.md) | Swiss Timing (Omega) | Adjustable footrest | Optional RBD contact, in-block speaker | Current |
@@ -505,6 +506,8 @@ OSB11 and OSB14 blocks and the OSB12 top share.
 | [S.R. Smith RockSolid anchor](srsmith-rocksolid-anchor.md) | S.R. Smith | Single or dual post | Bolt-tightened wedge | `27-107`, `27-108` |
 | [Spectrum single-post anchor](spectrum-single-post-anchor.md) | Spectrum Aquatics | Single post | By hand, pin and slot | `21700` |
 | [Spectrum dual-post anchor](spectrum-dual-post-anchor.md) | Spectrum Aquatics | Dual post | Sleeves, lids | `24070`, `24071` |
+| [Spectrum square single-post anchor](spectrum-square-single-post-anchor.md) | Spectrum Aquatics | Square single post | Not documented here | `193401` |
+| [Spectrum Expansion Post Anchoring System](spectrum-expansion-post-anchor.md) | Spectrum Aquatics | Dual round post, square single post | Wedges spread the post in the anchor; bolt | Not sold separately |
 
 ### Add-ons
 

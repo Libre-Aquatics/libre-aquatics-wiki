@@ -192,6 +192,12 @@ export const nav: NavNode[] = [
                 ],
               },
               {
+                title: 'Spectrum Aquatics',
+                children: [
+                  { title: 'Stationary Backstroke Start Wedge', page: 'equipment/swimming/backstroke-start/spectrum.md' },
+                ],
+              },
+              {
                 title: 'Swiss Timing',
                 children: [
                   { title: 'Omega OBL2 Pro Backstroke Ledge', page: 'equipment/swimming/backstroke-start/swiss-timing.md' },
@@ -563,6 +569,7 @@ export const nav: NavNode[] = [
                       { title: 'Cougar', page: 'equipment/swimming/starting-blocks/spectrum-cougar.md' },
                       { title: 'Growler', page: 'equipment/swimming/starting-blocks/spectrum-growler.md' },
                       { title: 'Grizzly', page: 'equipment/swimming/starting-blocks/spectrum-grizzly.md' },
+                      { title: 'Quicksilver', page: 'equipment/swimming/starting-blocks/spectrum-quicksilver.md' },
                     ],
                   },
                   {
@@ -597,6 +604,8 @@ export const nav: NavNode[] = [
                     children: [
                       { title: 'Single-Post Anchor', page: 'equipment/swimming/starting-blocks/spectrum-single-post-anchor.md' },
                       { title: 'Dual-Post Anchor', page: 'equipment/swimming/starting-blocks/spectrum-dual-post-anchor.md' },
+                      { title: 'Square Single-Post Anchor', page: 'equipment/swimming/starting-blocks/spectrum-square-single-post-anchor.md' },
+                      { title: 'Expansion Post Anchoring System', page: 'equipment/swimming/starting-blocks/spectrum-expansion-post-anchor.md' },
                     ],
                   },
                 ],

@@ -31,6 +31,13 @@ Sources and what each supports:
 - Bighorn DP specification 21095 (held, read in full; see the Bighorn page): two 2.06 in OD
   stainless sleeves on a 12-gauge stainless channel, 20 in on centre, sleeve tops reinforced with
   3/8 in rod; bonding bolt; tamper-resistant lids and removal tools.
+Added 2026-12-10 from the Spectrum 2026 catalogue "Commercial Stainless Steel Starting Blocks" (August 2026, held as sources/vendors/spectrum-aquatics/catalogs-brochures/spectrum-starting-blocks-with-dash-brochure-2026.pdf, from https://spectrumproducts.com/hubfs/Brochures/Starting%20Blocks%20with%20Dash_2026.pdf, read in full), p. 20: 24070-00 (6 in) and 24071-00
+(10 in); 304L stainless welded fixture, set exactly 20 in on centre; supplied with a bonding
+lug, caps and a key for taking the caps out; engineering data ANCHOR - 6in DUALPOST 1.90 - 24070, 600 grit, August 2019.
+Installation: centre on the lane's racing-line tile markers; bond with No. 8 solid copper to the
+deck grid; set flush with the deck and plumb; cap in place while the concrete is poured; seven
+days' cure. The Record Breaker product page (2026) lists both, as 24070-00 and 24071-00, for the
+dual-post Record Breaker, which settles the question below for that model.
 Not verified: whether the same set serves the Record Breaker and Xcellerator dual-post models
 (likely, not stated).
 -->

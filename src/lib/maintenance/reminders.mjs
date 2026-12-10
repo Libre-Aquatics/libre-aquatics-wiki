@@ -11,6 +11,8 @@ export const REPEATS = {
   yearly: { rule: 'FREQ=YEARLY', every: 'every year' },
   'three-monthly': { rule: 'FREQ=MONTHLY;INTERVAL=3', every: 'every three months' },
   // A range: the reminder falls at its earliest point.
+  'monthly-to-yearly': { rule: 'FREQ=MONTHLY', every: 'every month (the source gives monthly to yearly)' },
+  // A range: the reminder falls at its earliest point.
   'three-to-five-yearly': { rule: 'FREQ=YEARLY;INTERVAL=3', every: 'every three years (the source gives three to five)' },
   'four-yearly': { rule: 'FREQ=YEARLY;INTERVAL=4', every: 'every four years' },
   // A range: the reminder falls at its earliest point.
