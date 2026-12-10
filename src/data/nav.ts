@@ -632,6 +632,7 @@ export const nav: NavNode[] = [
                         title: 'Spectrum Aquatics',
                         children: [
                           { title: 'Sprint with Rapid Lock', page: 'equipment/swimming/starting-blocks/spectrum-sprint-rapid-lock.md' },
+                          { title: 'Fusion Top', page: 'equipment/swimming/starting-blocks/spectrum-fusion-top.md' },
                         ],
                       },
                       {

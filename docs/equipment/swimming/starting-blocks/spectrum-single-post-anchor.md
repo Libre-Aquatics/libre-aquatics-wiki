@@ -45,7 +45,23 @@ bulkhead anchor and an anchor set tool.
 Lead: US Patent 10,035,034 B1 (2018, Everlast Climbing Industries) cites US 7,058,994 B2 and
 US 2004/0199990 A1, both Spectrum Products, "Starting platform and anchor system" (from a fetch
 summary of the citation table, not read). Possibly the patent Spectrum means.
-Not verified: the patent Spectrum refers to (not found yet); whether the Dash's square post uses
+Added 2026-12-10 (Fusion build-out): Spectrum's own anchor manual, "21700 Man Rev B" (PDF created
+14 March 2014), filed as sources/vendors/spectrum-aquatics/catalogs-brochures/
+spectrum-single-post-anchor-manual-21700-rev-b.pdf from
+https://assets.poolweb.com/products/Spectrum/Single-Post-Anchor-Part-21700.pdf, read in full.
+Same installation steps as the Fusion manual, with these differences: core-drill alternative 5 in
+(Fusion manual: 4 in); the retention-pin slot must face parallel to the pool wall or the block's
+front edge will be out of line, with an anchor set tool sold to help; 30 in setback recommended
+"for most single post blocks", other setbacks to be checked with Spectrum; unauthorised changes
+void the warranty; tape over the retention slots as well as the bore before pouring.
+Patent lead checked 2026-12-10 (Google Patents, fetch summary): US 7,058,994 B2, "Starting
+platform and anchor system", Joey Bill Gene Weimer and John Maguire, Spectrum Products LLC (later
+Everlast Climbing Industries), filed 15 October 2003, priority 9 April 2003, granted 13 June 2006,
+shown expired. Close-fit post in the anchor bore (about 0.003 in clearance) against wobble, and
+radial pins, preferably one rod through the post, keyed into slots in the anchor lip to set
+direction without bearing weight. Matches the brochure's "patented anti-wobble locator pinned"
+description; inferred, since no Spectrum document names the number.
+Not verified: the patent Spectrum refers to (US 7,058,994 is the likely one, see above) (not found yet); whether the Dash's square post uses
 a different anchor.
 -->
 

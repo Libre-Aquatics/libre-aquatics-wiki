@@ -466,7 +466,7 @@ overview they refer back to.
 | [AVK Pro starting block](avk-pro.md) | Sold by AVK Group; maker not named | Track start | Opening for electronics | Current |
 | [AVK Classic starting block](avk-classic.md) | Sold by AVK Group; maker not named | None, or track start (`AVML1033`) | Opening for electronics | Current |
 | [Colorado Block](colorado-block.md) | Paragon Aquatics and Colorado Time Systems | Track start platform | Relay platform, speaker, connection hub | See article |
-| [Fusion Starting Platform](fusion-starting-platform.md) | Spectrum Aquatics and Colorado Time Systems | See article | Built-in relay platform | See article |
+| [Fusion Starting Platform](fusion-starting-platform.md) | Spectrum Aquatics and Colorado Time Systems | Track start wedge, 12 positions | Built-in relay platform | By 2010; no page in the 2026 catalogue |
 | [Kiefer HT starting blocks](kiefer-ht-starting-blocks.md) | Sold by Adolph Kiefer & Associates | HT foot chock available | Not documented here | Current |
 | [Myrtha Track Start Racing Pro](myrtha-track-start-racing-pro.md) | Myrtha Pools | Adjustable footrest | Not documented here | Current |
 | [Myrtha Track Start Absolute](myrtha-track-start-absolute.md) | Myrtha Pools | Five-position footrest | Platform licensed from Omega | Introduced 2009 |
