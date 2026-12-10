@@ -56,7 +56,7 @@ scoreboards, pace clocks or more than one discipline are under
 | [HS4-1 and HS4-2](alge-hs4-1.md) | ALGE-Timing | Headsets for the [SU3](../starter/alge-su3.md) and TM-SWIM |
 | [HS3-2](alge-hs3-2.md) | ALGE-Timing | Headset shown with the SU3 and BANG start systems |
 | [BANG-HS](alge-bang-hs.md) | ALGE-Timing | Wireless microphone headset for a [BANG](../external-speaker/alge-bang.md) speaker |
-| [Q34](alge-q34.md) | ALGE-Timing | Headset for the Timer S4 and [SA1](../starter/alge-sa1.md) |
+| [Q34](alge-q34.md) | ALGE-Timing | Headset for ALGE timers, start gates and the SV4, about 1989–2006 |
 | [K158](alge-k158.md) | ALGE-Timing | Telephone headset named in the English Timer S3 manual |
 | [SV4](alge-sv4.md) | ALGE-Timing | Belt-worn speech amplifier that links the starter's headset to the timing desk over the start line |
 | [SV5-BT](alge-sv5-bt.md) | ALGE-Timing | Rechargeable speech amplifier for Bluetooth and USB-C headsets |
@@ -90,6 +90,8 @@ scoreboards, pace clocks or more than one discipline are under
 |---|---|---|
 | [RLS1](alge-rls1.md) | ALGE-Timing | Reflex photocell for start, finish and intermediate impulses on a [TdC 4000](../timers/alge-tdc-4000.md) |
 | [STS3](alge-sts3.md) | ALGE-Timing | Start gate with a wand contact and a speech amplifier |
+| [STSc](alge-stsc.md) | ALGE-Timing | Start-gate series with a speech amplifier, named with the Timer S4 and TdC 8000 |
+| [STSn](alge-stsn.md) | ALGE-Timing | Start-gate series with manual or automatic reset and optional amplifier |
 | [LA3](alge-la3.md) | ALGE-Timing | Adapter that puts a photocell on the two-wire timing line |
 
 ### Interface units

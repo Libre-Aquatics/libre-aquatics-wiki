@@ -874,6 +874,8 @@ export const nav: NavNode[] = [
                     children: [
                       { title: 'RLS1 Photocell', page: 'equipment/swimming/accessories/alge-rls1.md' },
                       { title: 'STS3 Start Gate', page: 'equipment/swimming/accessories/alge-sts3.md' },
+                      { title: 'STSc Start Gate', page: 'equipment/swimming/accessories/alge-stsc.md' },
+                      { title: 'STSn Start Gate', page: 'equipment/swimming/accessories/alge-stsn.md' },
                       { title: 'LA3 Photocell Adapter', page: 'equipment/swimming/accessories/alge-la3.md' },
                     ],
                   },
