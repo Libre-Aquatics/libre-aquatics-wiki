@@ -400,7 +400,7 @@ start-system socket. One cable carries the start signal, the starter's audio for
 speakers, the speedlight signal and power for an external strobe.[^f875][^f1064] The Infinity Pro starter
 uses a start jumper to the plate's start jacks instead.[^f1063] On a
 Gen7 Serial plate, the timer uses cable `R-015-715-xx` to the timer node and the Elite starter
-uses `R-015-706-xx` to the `WPI-S2` node.[^f1034][^f1064]
+uses [`R-015-706-xx`](../accessories/cts-r-015-706-cable.md) to the `WPI-S2` node.[^f1034][^f1064]
 
 Video display data also passes through the plate. CTS's matrix-display manuals route the data
 from the [DisplayLink](../../../software/display/displaylink.md) computer into a wall plate and on to

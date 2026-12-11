@@ -218,7 +218,7 @@ Swiss Timing says the box itself needs no preventive maintenance. A faulty harne
 replaced and, if necessary, reprogrammed.[^manual] The box is stored clean and dry.[^manual] The
 deck plates need more care. Between meets the Quantum is switched off and disconnected. The
 banana plugs of the touchpads, pushbuttons, relay platforms and other peripherals are greased,
-and the plate terminals are filled with silicone grease `9038.7047`.[^manual]
+and the plate terminals are filled with silicone grease [`9038.7047`](../accessories/swiss-timing-9038-7047-silicone-paste.md).[^manual]
 
 ## Specifications
 
@@ -250,7 +250,7 @@ This section lists the parts Swiss Timing names.
 | `3494.720` | ODB10-SW Primary & Secondary, 10 lanes[^manual] |
 | `3494.600` | Harness circuit, one per lane[^manual] |
 | `3494.901` | Programmer for harness circuits, with a spare circuit[^manual] |
-| `1865.010` | [Quantum start cable](../accessories/quantum-start-cable.md), box to timer[^manual] |
+| `1865.010` | [1865 start cable](../accessories/quantum-start-cable.md), box to timer[^manual] |
 | `1892.010` | [Quantum harness cable](quantum-harness-cable.md), box to timer[^manual] |
 | `9071.3003` | Tool for the WAGO terminals, supplied[^manual] |
 | `9038.7047` | Silicone grease for plugs and deck plates[^manual] |

@@ -32,7 +32,7 @@ infobox:
   - label: Succeeded by
     value: StartTime V (2015)
   - label: Manual
-    value: Swiss Timing 3481.0511-01
+    value: Swiss Timing 3481.501.02
 maintenance: none
 ---
 
@@ -128,9 +128,9 @@ Maintenance checklist (3 December 2026): manual 3481.501.02 (section 7 covers fu
 
 ## Connections
 
-A cable on winder (article 1865.050) links the StartTime IV to the timing device over a
+A cable on winder (article [1865.050](../accessories/quantum-start-cable.md)) links the StartTime IV to the timing device over a
 50 m cable, and a multipurpose tripod (article 9051.6339, rated up to 8 kg) mounts the
-unit on deck.[^datasheet] The e-gun is supplied with a starter headset (article
+unit on deck.[^datasheet] The [e-gun](../accessories/swiss-timing-e-gun.md) is supplied with a [starter headset](../accessories/swiss-timing-starter-headsets.md) (article
 3481.981, one ear and a microphone) or a starter telephone (article 3481.982, two ears
 and a microphone).[^datasheet] The separate e-GUN datasheet numbers the one-ear headset
 3431.921 instead; it is not clear which number is current.[^egun]
@@ -153,7 +153,8 @@ protected to IP41, and delivers up to 2 x 19 W; the StartTime V main unit is sma
 395 by 192 by 160 mm and lighter at 5.8 kg, is protected to IP43, and delivers up to
 2 x 20 W.[^datasheet][^stv] The StartTime IV lists a telephone line and two start-out
 connections among its features; the StartTime V pairs its e-gun (820 g, IP64) with a
-handheld microphone unit and a 50 m cable on winder.[^datasheet][^stv]
+handheld microphone unit, with a 50 m cable on winder offered as a separate
+option.[^datasheet][^stv]
 
 ## Specifications
 

@@ -112,7 +112,7 @@ beside the block, and the side judge, who watches a row of lanes from the pool e
 judge takes two to four lanes and a lane judge one to four, and the guide prefers giving
 lane judges the smaller share.[^usaguide] The guide treats double confirmation as the normal
 practice, while the current rulebook applies it only where dual judging is used.[^usaguide][^usaswim]
-The NFHS manual for high school officials is more specific about the spot. Its judge stands
+The [NFHS](../../../vendors/nfhs.md) manual for high school officials is more specific about the spot. Its judge stands
 close to the corner of the side wall and the end wall, and covers the half of the pool
 nearer to that corner. At championship meets one judge takes four lanes at most.[^nfhs-om]
 

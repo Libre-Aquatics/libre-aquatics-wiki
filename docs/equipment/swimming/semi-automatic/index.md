@@ -173,7 +173,7 @@ head judge confirms a malfunction there, level two is acceptable, and if level t
 malfunctions, level three; no other level is accepted for championship
 qualification.[^ncaa]
 
-The NFHS defines a semiautomatic timing device as one that starts manually or
+The [NFHS](../../../vendors/nfhs.md) defines a semiautomatic timing device as one that starts manually or
 automatically and stops automatically or manually respectively, calibrated like every
 other device to a hundredth of a second.[^nfhs] It names one automatic configuration and
 two backup classes.

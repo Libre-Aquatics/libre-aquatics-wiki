@@ -258,7 +258,7 @@ scoreboard only as an option.[^f1041]
 
 The start system has two routes. It can be wired straight to the timer, with one cable for the
 start signal and one for the speaker, or it can plug into a starter node through
-`R-015-706-xx`, which has a green key.[^f1034] On the Championship Elite that cable runs from
+[`R-015-706-xx`](../accessories/cts-r-015-706-cable.md), which has a green key.[^f1034] On the Championship Elite that cable runs from
 the starter's WALLPLATE connector, comes in 8 m and 15 m lengths, and carries both the start
 signal and the audio for the lane speakers into the deck.[^f1064]
 

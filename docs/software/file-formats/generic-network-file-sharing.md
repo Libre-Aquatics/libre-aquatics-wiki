@@ -33,6 +33,6 @@ would allow a format page.
 This article is a stub. Generic network file sharing is a timing interface in
 [Hy-Tek Meet Manager](../meet-management/hy-tek-meet-manager.md) that writes the event schedule to a `generic.sch`
 file in a shared folder, where a timing program such as
-[SST](../timing/sst-timing-software.md) reads it and leaves its results.
+[SST](../timing/sst-timing-software.md) reads it and leaves its results as [`.gen`](gen.md) files.
 
 See the [software overview](../index.md) for the other interchange methods this wiki covers.

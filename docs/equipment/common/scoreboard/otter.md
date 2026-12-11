@@ -213,7 +213,7 @@ radius, an RS-232 cable not tighter than 1.0 in.[^f1004]
 
 Both jacks sit on the underside of the board. A Gen7 timer connects to the quarter-inch
 RS-485 jack with an `R-015-674-xx` cable; an older console connects to the quarter-inch
-RS-232 jack with an `R-xxDC` cable.[^f1004][^f995]
+RS-232 jack with an [`R-xxDC`](../accessories/cts-r-dc-data-cable.md) cable.[^f1004][^f995]
 
 A board with nothing to show falls back to the clock. After 30 seconds without data it
 displays the time of day in lane 1, taken from the console: a Gen7 passes on the time from

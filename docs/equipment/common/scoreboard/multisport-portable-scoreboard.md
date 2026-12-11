@@ -48,8 +48,9 @@ handle and a caddy. It is a different product line and belongs to the aquatic bo
 the MS- family.
 
 The legacy light-reflective and LED portables P-1, P-3 and P-4, which appear in the
-scoreboard catalogue and the 2008 display catalogue, are the boards the Ultimate Pace Clock
-drove in the 1990s. They predate the 2.4 GHz equipment entirely.
+scoreboard catalogue and the 2008 display catalogue, are older flip-digit and LED boards. An
+earlier note here said the Ultimate Pace Clock drove them in the 1990s; F819 names only the 4009,
+3009 and the UPC's own displays, so that link is unsupported. They predate the 2.4 GHz equipment entirely.
 
 Still to research, and this page should not be built out until at least the first is
 answered: any MS- part number for the product; whether a user guide exists at all, since CTS

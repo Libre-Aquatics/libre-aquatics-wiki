@@ -143,7 +143,7 @@ board at one end.[^f927]
 This section covers wiring and power. The adapter's cord plugs into either of the board's round
 RS-485 DIN jacks. The adapter's own instructions call these 4-pin jacks, while the mini
 scoreboard guide calls the same jacks 5-pin.[^f928][^f927] On a board with several lines, the
-lines are linked to each other with CTS `R-DC4` RS-485 cables, so that one adapter feeds them
+lines are linked to each other with CTS [`R-DC4`](../accessories/cts-r-dc4-data-cable.md) RS-485 cables, so that one adapter feeds them
 all.[^f928][^datasheet] Any RS-232 cables already on the board can stay, provided no other
 source, such as a System 6 console or a pace clock controller, is sending data to it at the
 same time.[^f928]

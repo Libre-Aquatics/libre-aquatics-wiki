@@ -39,7 +39,9 @@ Discrepancy to resolve: cad-mini.md cites F838 as the mini caddy's build sheet. 
 lengths here fit the 102 in 4009 and 97.625 in LED-R modules, not the 48 in mini boards, so
 F838 documents this larger caddy. The mini caddy may share its construction; nothing held says so.
 
-Still to research: part number, weight and load rating, how a module fastens to the frame,
+Still to research: part number (probably CAD-LED: the 2008 Making Time Count catalogue, p. 24,
+lists a CAD-LED wheeled frame holding as many as five LED board lines, matching F838's LED-length
+cross frames; inferred, not confirmed), weight and load rating, how a module fastens to the frame,
 price, and whether it is still sold. The CAD-P caddy in the F290 manual is for portable
 multisport boards and is a separate product.
 -->

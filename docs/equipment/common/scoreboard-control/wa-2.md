@@ -122,7 +122,7 @@ after the 900 MHz [Sky-Fi WA-1](wa-1.md), and it first appears in CTS documents 
 This section covers what the WA-2 connects and when a second unit is needed.
 
 F987 names three kinds of data source. A [System 6](../../swimming/timers/system-6.md) or
-another CTS timing console connects to the adapter by an R-DC cable. A laptop with
+another CTS timing console connects to the adapter by an [R-DC](../accessories/cts-r-dc-data-cable.md) cable. A laptop with
 [SynchroMM](../../../software/diving-artistic-swimming/synchromm.md) or another CTS program on it connects by USB. CTS's
 wireless controllers, the [WTTC-1](wttc-1.md) and [WHC-1](whc-1.md), carry their own radios
 and transmit without one.[^f987]
@@ -130,7 +130,7 @@ and transmit without one.[^f987]
 At the display end, the guide covers three cases:
 
 - An [LED-R](../scoreboard/led-r.md) or a P01-style [mini scoreboard](../scoreboard/mini-scoreboard.md)
-  takes a second WA-2 on an R-DC4 cable. Further boards can be chained from the first with
+  takes a second WA-2 on an [R-DC4](../accessories/cts-r-dc4-data-cable.md) cable. Further boards can be chained from the first with
   more R-DC4 cables.
 - A video board takes the second WA-2 at the computer running
   [DisplayLink Plus](../../../software/display/displaylink-plus.md), plugged into a USB port.

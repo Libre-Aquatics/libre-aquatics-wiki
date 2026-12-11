@@ -116,7 +116,7 @@ scoreboards, pace clocks or more than one discipline are under
 | [CMP-WP cable](cts-cmp-wp-cable.md) | Colorado Time Systems | Joins a Championship or Championship Elite start system to a wall plate |
 | [R-015-027 cable](cts-r-015-027-cable.md) | Colorado Time Systems | Joins a speedlight [relay judging platform](../relay-judging/cts.md) to the deck cabling |
 | [USB-NMC-2.5m](usb-nmc-2-5m.md) | Superior Swim Timing | FTDI null modem cable tested for the link between the [SST timing software](../../../software/timing/sst-timing-software.md) and a meet computer |
-| [Quantum start cable](quantum-start-cable.md) | Swiss Timing | Carries start and ready signals from an [ODB10-SW](../deck-cabling/odb10-sw.md) box |
+| [1865 start cable](quantum-start-cable.md) | Swiss Timing | Carries start and ready signals to the timer from an [ODB10-SW](../deck-cabling/odb10-sw.md) box or a StartTime start device |
 
 ### Service tools
 

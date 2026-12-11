@@ -16,6 +16,14 @@ infobox:
     value: 'Bolzano, Italy'
   - label: Industry
     value: Sports timing and measurement
+  - label: Timers
+    value: '[REI2](equipment/swimming/timers/microgate-rei2.md), [ReiPro](equipment/swimming/timers/microgate-reipro.md), [RTPro](equipment/swimming/timers/microgate-rtpro.md), [Racetime2](equipment/swimming/timers/microgate-racetime2.md)'
+  - label: Radio links
+    value: '[Linkpod](equipment/swimming/accessories/microgate-linkpod.md), [LinkGate](equipment/swimming/accessories/microgate-linkgate.md), [HiLink](equipment/swimming/accessories/microgate-hilink.md)'
+  - label: Swimming
+    value: '[FINA norm contact pads](equipment/swimming/touchpad/microgate-fina-contact-pads.md), [training pads](equipment/swimming/touchpad/microgate-training-pads.md), [starting horn](equipment/swimming/starter/microgate-starting-horn.md), [panel trolley](equipment/swimming/accessories/microgate-panel-transporter-trolley.md)'
+  - label: Displays and apps
+    value: '[MicroTab](equipment/common/scoreboard/microgate-microtab.md), [HiTiming](software/timing/microgate-hitiming.md)'
   - label: Website
     value: microgate.it
     href: 'https://www.microgate.it/en'
@@ -40,7 +48,9 @@ What the sources say:
 Dates differ for the deal: 6 October (press, and PitchBook in a search summary), 12 October 2023
 (Microgate's news page, search summary only), register entries of 23 and 27 September 2023.
 Do not confuse with Shenzhen Microgate Technology, a Chinese electronics firm.
-Still to check: which Microgate timer is offered for swimming, and any shared ALGE products.
+Still to check: any shared ALGE products. Update (2026-12-11): the swimming timers are now on
+their own pages (REI2, ReiPro, RTPro). Microgate's old site also had a Solutions for Swimming page
+(FINA-norm contact pads, a starting horn, a panel trolley), now stubbed (microgate-fina-contact-pads.md and siblings).
 
 Sources:
   - https://salto.bz/de/article/06102023/zeit-ist-geld

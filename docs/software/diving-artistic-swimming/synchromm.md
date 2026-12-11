@@ -151,7 +151,7 @@ generation of adapter guide describes the laptop link:
 
 | Adapter | Laptop connection | Source |
 |---|---|---|
-| [WA-1](../../equipment/common/scoreboard-control/wa-1.md) (Sky-Fi) | Cable `R-0002-0428` and USB-to-serial adapter `015-467`, both ordered separately | [^f929] |
+| [WA-1](../../equipment/common/scoreboard-control/wa-1.md) (Sky-Fi) | Cable [`R-0002-0428`](../../equipment/common/accessories/cts-r-0002-0428-cable.md) and USB-to-serial adapter [`015-467`](../../equipment/common/accessories/cts-015-467-usb-serial-adapter.md), both ordered separately | [^f929] |
 | WA-2 | USB cable `R-015-203` | [^f987] |
 | WA-3 | USB cable `R-015-606` | [^f1045] |
 

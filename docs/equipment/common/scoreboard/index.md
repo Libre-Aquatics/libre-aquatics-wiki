@@ -159,6 +159,22 @@ the shared overview they refer back to.
 | [Mercury16](mercury16.md) | Colorado Time Systems | Indoor LED matrix display, with outdoor and Sun Series variants | Attested 1996; discontinued |
 | [4009](4009.md) | Colorado Time Systems | Light-reflective numeric scoreboard module, 9 in sliding flip-segment digits | Named 1993; absent from the 2015 catalogue |
 | [3009](3009.md) | Colorado Time Systems | Numeric scoreboard series named beside the 4009 | Named 1995 and 2004 |
+| [P-1](cts-p-1.md) | Colorado Time Systems | Portable two-line flip-digit board, clock and scores | Documented 2000 and 2008 |
+| [P-3](cts-p-3.md) | Colorado Time Systems | Portable one-line flip-digit board, scores and inning | Documented 2000 and 2008 |
+| [P-4](cts-p-4.md) | Colorado Time Systems | Portable two-line flip-digit board, baseball count | Documented 2000 and 2008 |
+| [MS-9 and MS-12](cts-ms-9.md) | Colorado Time Systems | Flip-digit multi-sport boards | Documented 2000 |
+| [BA-1](cts-ba-1.md), [BA-2](cts-ba-2.md), [BA-3](cts-ba-3.md), [BA-4](cts-ba-4.md) | Colorado Time Systems | Flip-digit baseball boards | Documented 2000 |
+| [FS-1](cts-fs-1.md) | Colorado Time Systems | Flip-digit football and soccer board | Documented 2000 |
+| [BB-1 to BB-3](cts-bb-1.md) | Colorado Time Systems | Flip-digit basketball board in modules | Documented 2000 |
+| [FB-1 and FB-2](cts-fb-1.md) | Colorado Time Systems | Flip-digit football board, FB-2 football and baseball | Documented 2000 |
+| [TN-1 and TN-2](cts-tn-1.md) | Colorado Time Systems | Flip-digit tennis boards, 3 or 5 sets | Documented 2000 |
+| [RaceTimer](cts-racetimer.md) | Colorado Time Systems | Flip-digit race clocks RT-1, RT-2, RT-4, RT-5 | Documented 2000 |
+| [9200](cts-9200.md) and [9210](cts-9210.md) | Colorado Time Systems | Colorado Display Systems portable LED boards | Catalogued 2006 |
+| [TC-1 and TC-2](cts-tc-clocks.md) | Colorado Time Systems | One-line flip-digit clock modules | Documented 2000 |
+| [1200 series](cts-1200-clocks.md) | Colorado Time Systems | Colorado Display Systems wall-mounted LED clocks | Catalogued 2006 |
+| [4000](cts-4200-soccer.md), [5000](cts-5200-basketball.md), [6000](cts-6200-hockey.md), [7000](cts-7200-baseball.md) and [8000](cts-8200-football.md) series | Colorado Time Systems | Colorado Display Systems LED soccer, basketball, hockey, baseball and football boards | Catalogued 2006 |
+| [Countdown Clock](cts-countdown-clock.md) | Colorado Time Systems | LED countdown display | Catalogued 2006 |
+| [Shot on Goal Counter Clock](cts-shot-on-goal-clock.md) | Colorado Time Systems | Colorado Display Systems LED shot counter | Catalogued 2006 |
 | [Databoard](kyrotech-databoard.md) | Kyrotech | Single-line display for the Tec-Timer | Advertised 1985 |
 | [Calypso](calypso.md) | Swiss Timing | Modular LED board of 1–10 lines, eight 24 cm white digits per line, with a 17-character team-name line | Current; datasheet 2015 |
 | [Piccolo](piccolo.md) | Swiss Timing | Indoor alphanumeric board, eight lines of twelve 10 cm characters | Documented 2015 |
@@ -179,6 +195,7 @@ Items listed under [common cables and accessories](../accessories/index.md):
 |---|---|---|---|
 | [Scoreboard caddy](../accessories/scoreboard-caddy.md) | Colorado Time Systems | Wheeled frame for up to five full-size modules | Documented 2008 |
 | [Mini scoreboard caddy](../accessories/cad-mini.md) | Colorado Time Systems | Wheeled frame for four or five modules | Documented |
+| [SP-A to SP-E sponsor panels](../accessories/cts-sp-sponsor-panel.md) | Colorado Time Systems | Sponsor module mounted above a flip-digit board | Documented 2000 |
 
 ## See also
 

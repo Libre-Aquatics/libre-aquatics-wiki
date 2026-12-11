@@ -1,0 +1,73 @@
+---
+title: Microgate Linkpod
+description: >-
+  Linkpod is a Microgate system of chained input pods that adds up to 80 isolated wired timing
+  lines to an REI2 or ReiPro chronometer, listed by Microgate for swimming.
+tags:
+  - Equipment
+  - Timing
+infoboxTitle: Linkpod
+infobox:
+  - label: Manufacturer
+    value: '[Microgate](vendors/microgate.md)'
+  - label: Type
+    value: Timing line expansion pods
+  - label: Channels
+    value: '3-input and 8-input pods; up to 80 extra lines'
+  - label: Connection
+    value: 'Pods chained by a thin 6-pole cable; RS-485 port on the REI2'
+  - label: Works with
+    value: '[REI2](equipment/swimming/timers/microgate-rei2.md), [ReiPro](equipment/swimming/timers/microgate-reipro.md), [RTPro](equipment/swimming/timers/microgate-rtpro.md)'
+---
+
+<!--
+Research notes, Microgate Linkpod (Microgate writes both "LinkPod" and "LINKPOD"; the REI2 and
+ReiPro pages on this wiki write "Linkpod"). Stub created 2026-12-11. Named without a page in the
+infoboxes and research comments of equipment/swimming/timers/microgate-rei2.md,
+microgate-reipro.md and microgate-rtpro.md (80 lines by Linkpod).
+
+Filed under swimming accessories because Microgate's own page lists swimming and diving among its
+fields and gives the electrical isolation a swimming reason. It is also listed for Nordic skiing
+and snowboard.
+
+What the sources say:
+  - Microgate timing site, Accessories > LinkPod (timing.microgate.it/en/products/accessories/linkpod,
+    read through the Internet Archive copy of 19 January 2026, as the old timing site now redirects
+    to microgate.it). Verified:
+      - Line expansion for the REI2: besides the chronometer's own 4 inputs, up to 80 further lines.
+      - Two pod sizes, 3 inputs and 8 inputs, daisy-chained with a small 6-pole cable.
+      - The external lines are electrically isolated from the chronometer's supply, which
+        Microgate ties to swimming regulations.
+      - Pods can sit several hundred metres from the chronometer; each line can be disabled, given
+        its own lockout time and mapped to another logical channel in software.
+      - Listed sports: swimming and diving, snowboard, and Nordic skiing.
+  - Current Microgate ReiPro and RTPro product pages (cited on those wiki pages): 80 lines by
+    Linkpod. Verified there.
+  - REI2 manual 1.07.9 contents summary (cited on microgate-rei2.md): Linkpod on RS-485. Verified
+    there in summary only. So the pods probably talk to the chronometer over RS-485. Inferred.
+  - Search summary only (not opened): a dealer describes a "LinkPod Radio hub" that relays pulses
+    from up to 12 lines with programmable frequency, ID, line type and GPS sync, configured from the
+    HiSettings app. This looks like a newer radio product sharing the name, not the wired pods
+    above. Inferred; not checked.
+
+Discrepancy, not resolved: the ReiPro wiki page gives 4 wired timing lines from the ReiPro product
+page, while a dealer search summary gives 8 for the ReiPro. Not this product's figure, but it
+changes the total line count.
+
+Not established: part numbers of the 3- and 8-input pods; introduction date; how the 80-line limit
+divides between pod sizes; whether the current microgate.it site still sells the wired pods (no
+product page found there on 2026-12-11).
+
+Sources:
+  - Microgate, LinkPod accessory page,
+    https://timing.microgate.it/en/products/accessories/linkpod (Internet Archive, 19 January
+    2026). Verified.
+  - Microgate, ReiPro product page, https://microgate.it/en/products/rei-pro/. Verified.
+-->
+
+This article is a stub. Linkpod is a [Microgate](../../../vendors/microgate.md) set of 3-input and
+8-input pods, chained by a thin cable, that adds up to 80 electrically isolated timing lines to the
+[REI2](../timers/microgate-rei2.md) and its successors, and which Microgate lists for swimming and
+diving as well as Nordic skiing and snowboard.
+
+See the [swimming accessories overview](index.md) for the other accessories this wiki covers.

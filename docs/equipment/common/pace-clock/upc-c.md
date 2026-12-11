@@ -264,10 +264,10 @@ The manual lists what ships in the box.[^f901]
 
 | Part | Number |
 |---|---|
-| Adapter cable, 7 ft | `0002-0437` |
-| DB9 to RJ45 converter | `1004-0388` |
-| RJ45 cable, 14 ft | `015-342` |
-| AC power adapter | `015-555` |
+| Adapter cable, 7 ft | [`0002-0437`](../accessories/cts-0002-0437-adapter-cable.md) |
+| DB9 to RJ45 converter | [`1004-0388`](../accessories/cts-1004-0388-converter.md) |
+| RJ45 cable, 14 ft | [`015-342`](../accessories/cts-015-342-rj45-cable.md) |
+| AC power adapter | [`015-555`](../accessories/cts-015-555-ac-adapter.md) |
 | Data cable, 25 ft | `25DC` |
 
 Sources disagree on the cable supplied. The manual ships the 7 ft adapter cable and a

@@ -303,7 +303,7 @@ memory has to be cleared before an event rather than during it.[^memory]
 Splash Meet Manager reads the S4 through a one-way serial interface, listed as "ALGE S4" in its May
 2010 guide and October 2011 FAQ and as "ALGE S-4" in its 2018 brochure.[^howto][^faq][^brochure]
 Splash's release notes record a correction to the S4 interface in March 2008 and a fix in October
-2008 for timing printouts in English.[^ssrel] Outside swimming, Split Second Sports Timing's ski
+2008 for timing printouts in English.[^ssrel] Outside swimming, [Split Second Sports Timing](../../../vendors/split-second-sports-timing.md)'s ski
 software reads the S4 in its 18-channel program at 4800 baud.[^splitsecond]
 
 ## Care and maintenance

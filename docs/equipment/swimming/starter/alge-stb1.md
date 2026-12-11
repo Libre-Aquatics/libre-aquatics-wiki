@@ -99,8 +99,9 @@ rechargeable 9 V cell.
 Not established: tone frequencies of the low and high beeps; sound level; introduction date
 before 2011; whether the 1990s ALGE start devices (SA1) are related. No independent review found.
 
-Not stubbed: ASC3 start clock, SSD1 start door, TED radio link, contact mats (non-swimming, named
-only here). Stubbed: NGL13 charger.
+Not stubbed: SSD1 start door, contact mats (non-swimming, named
+only here). Stubbed: NGL13 charger; since then also the ASC3 start clock (alge-asc3.md) and
+the TED radio link (alge-ted.md).
 Maintenance checklist (3 December 2026): manual E23-11-02 and the 2025 leaflet were read; a charge time but no interval. So maintenance: none.
 -->
 

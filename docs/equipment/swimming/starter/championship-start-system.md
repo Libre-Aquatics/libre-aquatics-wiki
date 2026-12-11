@@ -89,14 +89,14 @@ CTS website. The unit itself is simply badged "Championship Start System." CTS's
 current product page catalogs the system under the part number `SS`.[^product] Its
 power-supply compatibility list groups several Championship variants, `SS`,
 `SSF`, `WSS`, and `WSSF`, alongside the Infinity (`INF-SSM`/`INF-SSMF`) and two
-legacy start systems, `SS-01` and `SS-02`.[^psu] Following the suffix conventions
+legacy start systems, `SS-01` and `SS-02`, which CTS's support pages identify as the
+[SS-1](ss-1.md) and [SS2](ss2.md).[^psu][^ctsts] Following the suffix conventions
 CTS uses elsewhere in the line, the `F` denotes the 230 V international-power
 variant and the `W` prefix denotes a wireless variant (the unit has a
 wireless-receiver connector on its front and right panels).[^f875]
 
 The earlier, pre-2005 generation of the unit, badged the same "Championship
-Start System" but carrying the designation `CHAMP-SSM`, and likely the same
-generation the `SS-01`/`SS-02` legacy numbers refer to, is documented separately
+Start System" but carrying the designation `CHAMP-SSM`, is documented separately
 as the [Championship Start System (CHAMP-SSM)](champ-ssm.md).
 
 CTS also sold the Championship as the start system of its Train Right one-lane
@@ -170,12 +170,12 @@ every CTS timer, [System 5](../timers/system-5.md), System 6 and the
 [Dolphin](../semi-automatic/dolphin.md) among them. A
 timer expecting a normally-closed pulse means sending the unit back for factory
 modification.[^f875] The Championship interfaces to a CTS timer through a start
-jumper cable, models `SJ-50` through `SJ-200` (the number is the cable
+jumper cable, models [`SJ-50`](../accessories/cts-r-sj-start-jumper-cable.md) through `SJ-200` (the number is the cable
 length).[^f875] It can be wired on-deck, with lane speakers, speedlights, and the
 timer cabled directly to the start system, or in-deck through the wallplate
 connector and a facility's deck plates and cable harnesses. The unit mounts on a
-tabletop, a wall (with the wall-mount kit), the `TR-3` tripod, or a flagpole
-(`START-FPM-2`); CTS specifies not to use a standard camera tripod.[^f875]
+tabletop, a wall (with the wall-mount kit), the [`TR-3`](../accessories/cts-tr-3-tripod.md) tripod, or a flagpole
+([`START-FPM-2`](../accessories/cts-start-fpm-2.md)); CTS specifies not to use a standard camera tripod.[^f875]
 
 ## Care and maintenance
 
@@ -194,7 +194,7 @@ Lime-A-Way clean if they are badly corroded.[^f875]
 | Dimensions (H × W × D) | 13.25 × 13 × 5.75 in (33.7 × 33 × 14.6 cm) |
 | Weight | 17.4 lb (7.9 kg) |
 | Power | 110–240 VAC or internal batteries; operates while charging |
-| Battery | Two 12 V gel cells (`R-420-003`) |
+| Battery | Two 12 V gel cells ([`R-420-003`](../accessories/cts-r-420-003-battery.md)) |
 | Built-in speaker | None; audio through the external speakers |
 | Fuses | AC circuit plus one per battery; all 5 × 20 mm, 5 A slow-blow |
 | Lane speakers | Up to 12 × 6 W, 45 Ω under-block reflex speakers |
@@ -209,18 +209,18 @@ Lime-A-Way clean if they are badly corroded.[^f875]
 
 - `SS`, Championship Start System; `SSF`, 230 V-charger variant; `WSS` /
   `WSSF`, wireless variants (suffix meanings follow the CTS line convention).[^psu]
-- `M-25` / `M-50` / `M-150` / `M-200`, replacement wired microphones (`M2-C15`
+- [`M-25`](../accessories/cts-m-microphone.md) / `M-50` / `M-150` / `M-200`, replacement wired microphones ([`M2-C15`](../accessories/cts-m2-microphone.md)
   with a coiled 15 ft cable); the number is the cable length in feet.[^f875][^champ-mic]
 - `SJ-50` … `SJ-200`, start jumper cable to the timer; the number is the length.[^f875]
-- `LS40-6` / `-8` / `-10` / `-12`, lane-speaker cable harness; the number is the
+- [`LS40-6`](../deck-cabling/cts-ls40-speaker-harness.md) / `-8` / `-10` / `-12`, lane-speaker cable harness; the number is the
   lane count.[^f875]
-- `SL-6` / `-8` / `-10` / `-12`, speedlight cable; the number is the lane count.[^f875]
-- `SP-6/45`, 6-watt, 45-ohm under-block lane speaker; `SP-UND`, underwater
-  speaker.[^f875]
+- [`SL-6`](../accessories/cts-sl-speedlight-cable.md) / `-8` / `-10` / `-12`, speedlight cable; the number is the lane count.[^f875]
+- `SP-6/45`, 6-watt, 45-ohm under-block lane speaker; [`SP-UND`](../external-speaker/cts-sp-und.md), underwater
+  speaker.[^f875][^spund]
 - `CMP-WP5` / `-WP25` / `-WP50`, start-system-to-wallplate cable, 5, 25, or 50 ft.[^f875]
-- `CES-25` / `-50` / `-100` / `-50m`, external-strobe cable; the number is the
+- [`CES-25`](../accessories/cts-ces-strobe-cable.md) / `-50` / `-100` / `-50m`, external-strobe cable; the number is the
   length (ft, or metres for `-50m`).[^f875]
-- `R-920-059`, replacement power supply; `R-420-003`, replacement battery;
+- [`R-920-059`](../accessories/cts-r-920-059-power-supply.md), replacement power supply; `R-420-003`, replacement battery;
   `TR-3`, tripod; `START-FPM-2`, flagpole mount.[^psu]
 
 ## See also
@@ -243,6 +243,8 @@ Lime-A-Way clean if they are badly corroded.[^f875]
 [^tones]: [Libre Aquatics Wiki, Start systems: start tones](index.md#start-tones) (recordings measured for the wiki, 2026).
 [^product]: [Colorado Time Systems, Championship Start System (SS) product page](https://coloradotime.com/products/championship-start-system-ss).
 [^psu]: [Colorado Time Systems shop, Start System Power Supply (R-920-059)](https://shop.coloradotime.com/products/start-system-power-supply-920-029), compatibility list covering `SS`/`SSF`/`WSS`/`WSSF`, `INF-SSM`/`INF-SSMF`, and legacy `SS-01`/`SS-02`.
+[^ctsts]: [Colorado Time Systems, Start System Troubleshooting Guide](https://coloradotime.com/support/start-system-troubleshooting-guide), SS1 and SS2 sections (`SS-01`, `SS-02`, upgrade kit).
+[^spund]: [Colorado Time Systems, Underwater Speaker (SP-UND)](https://coloradotime.com/products/underwater-speaker-sp-und), product page.
 [^champ-mic]: [Colorado Time Systems shop, Start System Microphone (M2-C15)](https://shop.coloradotime.com/collections/start-systems).
 [^wacr]: [World Aquatics, Competition Regulations (Part Two: Swimming Rules)](https://resources.fina.org/fina/document/2026/02/18/e6815ecc-06d9-4f0b-98e9-4c441cf5e6a3/2026-02-18_World-Aquatics_CR-Final.pdf), article 15.16.3 (loudspeakers at each starting block; false-start detection equipment required).
 [^f958]: [Colorado Time Systems, Train Right with Championship Start System (F958, Rev. 201102)](https://coloradotime.com/hubfs/CTS%20Website%20%20Assets/Manuals/Training%20Tools/Training%20Systems/Train_Right_Championship_F958.pdf).

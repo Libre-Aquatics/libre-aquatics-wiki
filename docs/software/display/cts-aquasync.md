@@ -105,7 +105,7 @@ relates to AquaSync.[^relnotes]
 
 ## Sports and compatible systems
 
-CTS lists AquaSync as working with Gen7 Swimming and Diving, System 6 Swimming and Diving,
+CTS lists AquaSync as working with [Gen7 Swimming](../timing/gen7-swimming.md) and Diving, System 6 Swimming and Diving,
 and water polo on both System 6 and the WTTC tabletop controller. The graphics and layouts
 for swimming, diving and water polo are supplied with the program rather than designed by
 the operator, which is the opposite of the template model DisplayLink Plus uses for the

@@ -221,7 +221,7 @@ length.[^harness][^concept] Neither document says whether the 100 m cable replac
 
 After each use Swiss Timing asks for the modules to be wiped with a damp cloth, using water
 without additives. The banana sockets are then filled with silicone paste, Rhodorsil B431,
-part number `9038.7047`.[^harness] According to the Quantum software manual, cleaning and
+part number [`9038.7047`](../accessories/swiss-timing-9038-7047-silicone-paste.md).[^harness] According to the Quantum software manual, cleaning and
 regreasing should happen weekly as well as after every use.[^sw] The modules are stored clean
 and dry, between −10 and 60 °C, and are rated for use between 0 and 45 °C.[^harness]
 
@@ -260,7 +260,7 @@ and dry, between −10 and 60 °C, and are rated for use between 0 and 45 °C.[^
 - `2872.003`: [OIT3 pushbutton](../semi-automatic/pushbutton/swiss-timing.md), one per lane in each
   set.[^ds2013]
 - `9038.7047`: Rhodorsil silicone paste, 100 g, for the sockets.[^ds2013]
-- `9072.6005`: transport case.[^ds2013]
+- [`9072.6005`](../../common/accessories/swiss-timing-9072-6005-case.md): transport case.[^ds2013]
 
 ## See also
 

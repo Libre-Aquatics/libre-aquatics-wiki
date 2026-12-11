@@ -12,7 +12,7 @@ infobox:
   - label: Manufacturer
     value: Colorado Time Systems
   - label: Part number
-    value: '`SS-1`'
+    value: '`SS-1`; `SS-01` in later CTS support material'
   - label: Type
     value: Portable swimming start system
   - label: Speaker
@@ -45,8 +45,11 @@ Sources (all held under sources/):
   pistol transducer, and explains that such a unit plays the start tone through a loudspeaker
   while also starting the race timer.
 - CTS Ultimate Pace Clock User Guide F819 Rev. 0903: its QuickStart inputs take an SS-1 or SS-2.
-- ss2.md and champ-ssm.md discuss whether CTS's later "SS-01" power-supply listing refers to
-  this unit; unresolved.
+- CTS support page, Start System Troubleshooting Guide
+  (https://coloradotime.com/support/start-system-troubleshooting-guide, read 2026-12-11): its
+  SS1 and SS2 sections refer to the units as Model SS-01 and Model SS-02 and offer an SS-01 to
+  SS-02 upgrade kit (battery, circuit board, strobe and cabling, M-25 microphone). This settles
+  the SS-01 named in the R-920-059 power-supply listing as this unit, not the CHAMP-SSM.
 Still to research: introduction date (the 1985 advert says best seller since 1984), the
 end-of-sale date, dimensions, and how it differs from the SS2.
 -->

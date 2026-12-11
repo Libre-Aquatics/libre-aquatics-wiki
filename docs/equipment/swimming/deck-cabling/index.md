@@ -478,7 +478,7 @@ Items listed under [swimming cables and accessories](../accessories/index.md):
 
 | Article | Manufacturer | Type | Installation |
 |---|---|---|---|
-| [Quantum start cable](../accessories/quantum-start-cable.md) | Swiss Timing | Box-to-timer start cable | In-deck |
+| [1865 start cable](../accessories/quantum-start-cable.md) | Swiss Timing | Box-to-timer start cable | In-deck |
 
 ## See also
 

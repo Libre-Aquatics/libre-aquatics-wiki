@@ -114,7 +114,7 @@ console as a backup, a Judges I/O port, and keyboard and mouse connectors. The n
 and far-end harnesses each carry lanes 1 through 10, with a second connector on each side
 for lanes 11 and 12.[^f890]
 
-The power input is a DIN connector fed by an approved 15-volt supply (part `R-920-004`);
+The power input is a DIN connector fed by an approved 15-volt supply (part [`R-920-004`](../accessories/cts-r-920-004-power-supply.md));
 CTS warns that a [System 5](system-5.md) power supply, though it fits, can damage the console.[^f890] The
 Judges I/O connector accepts the judging expansion hardware and other CTS expansion
 devices.[^f890] The scoreboard connects through a quarter-inch jack to CTS fixed-digit

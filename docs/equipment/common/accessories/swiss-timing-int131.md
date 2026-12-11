@@ -164,7 +164,7 @@ direction and speed by itself, at any rate from 1.2 to 115.2 kbit/s, and the lin
 short circuits and voltage spikes.[^manual]
 
 The unit runs either from the USB bus, drawing 220 mA, or from an external 10–30 V DC supply, for
-which Swiss Timing lists its adapter `3418.910`. A switch beside the USB socket selects the
+which Swiss Timing lists its adapter [`3418.910`](swiss-timing-3418-910-adapter.md). A switch beside the USB socket selects the
 source.[^manual] The manual tells users not to use the DC jack, which belongs to the underlying
 Trycom unit.[^manual][^trycom] It gives the external input as 10–30 V in its text, while its panel
 drawing labels the same socket 9–30 V.[^manual]

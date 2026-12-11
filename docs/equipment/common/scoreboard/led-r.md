@@ -82,7 +82,8 @@ maintenance:
   portable multisport boards with 9 and 12 inch flip digits, a PA speaker and microphone, an
   MA-1 music adapter, a CA-1 cigarette lighter adapter, a BP-3 battery pack, the CAD-P
   caddy and the WB-1 wall box, with control boards numbered 2860 (before December 1998) and
-  0066-4290 (after). That is a separate product line and wants its own article.
+  0066-4290 (after). That is a separate product line; its boards now have their own pages
+  (P-1, P-3, P-4, BA-, FB-, FS-, BB-, TN- and RaceTimer).
 
   Still to research: part numbers per line configuration, which no source held gives; when
   the LED line replaced the 4009; what LED-REX costs or involves; the 6-digit boards; and

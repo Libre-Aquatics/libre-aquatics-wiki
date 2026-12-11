@@ -69,6 +69,8 @@ the cable length between two loudspeakers, 3 m or 6 m.[^stvds][^stvman]
 
 | Article | Set |
 |---|---|
+| 3399.931 | Single mobile loudspeaker (StartTime IV datasheet) |
+| 3399.932.06 | 2 mobile loudspeakers, 6 m cables (StartTime IV datasheet) |
 | 3399.933.06 | 3 mobile loudspeakers, 6 m cables |
 | 3399.934.03 / .06 | 4 mobile loudspeakers, 3 m or 6 m cables |
 | 3399.935.03 / .06 | 5 mobile loudspeakers, 3 m or 6 m cables |
@@ -78,7 +80,9 @@ the cable length between two loudspeakers, 3 m or 6 m.[^stvds][^stvman]
 
 The installation manual shows the external loudspeaker as a unit of about
 180 × 215 × 192 mm, and lists a multipurpose tripod (article 9051.6339,
-rated to 8 kg) among the start-system options.[^stconcept][^stvds]
+rated to 8 kg) among the start-system options.[^stconcept][^stvds] The older StartTime IV
+datasheet lists the same sets and adds two numbers the StartTime V documents leave out: the
+single loudspeaker 3399.931 and a two-speaker set, 3399.932.06.[^stivds]
 
 Swiss Timing's distributors publish the same sets independently. The Australian and
 New Zealand distributor lists the full run from 3399.933.06 to 3399.940.03 with the
@@ -147,6 +151,7 @@ limits, but no per-speaker wattage, impedance, or frequency figures.
 [^osb14]: [Swiss Timing, OSB14 Swimming Starting Block datasheet (V2, 03-2019)](https://www.swisstiming.com/fileadmin/Resources/Data/Datasheets/DOCM_AQ_OSB14_anTiSlip_0519_EN.pdf) (same internal loudspeaker option 3399.600 and deck-plate arrangement on the smaller-footprint block).
 [^stconcept]: [Swiss Timing, Swimming Concept installation manual (0017.509.02, Version 4.9, January 2017)](https://www.swisstiming.com/fileadmin/Resources/Instruction_Manuals/0017.509.02_AQU_Concept.pdf) (in-deck work may house each lane's speaker within the block itself, keeping the start area clear per FINA facilities recommendations; internal loudspeaker fitted to OSB11 or OSB14; external loudspeaker for mobile cabling, about 180 x 215 x 192 mm).
 [^stvds]: [Swiss Timing, StartTime V Electronic Starting Device datasheet (10-2015)](https://www.swisstiming.com/fileadmin/Resources/Data/Datasheets/DOCM_MS_StartTimeV_1015_EN.pdf) (mobile loudspeaker sets 3399.933.06 to 3399.940.03, positioned near each starting block; tripod 9051.6339).
+[^stivds]: Swiss Timing, StartTime IV Electronic Starting Device datasheet (document 3481.0511-01), options B and C.
 [^stvman]: [Swiss Timing, StartTime V User's Manual (3481.560.02, Version 1.2, March 2018)](https://www.swisstiming.com/fileadmin/Resources/Instruction_Manuals/3481.560.02_STV_Egun_User_Manual.pdf) (external loudspeakers connection: recommended load 3.2 to 16 Ω, 2 Ω possible with increased distortion; speaker phase note; cable extension limits).
 [^wafr]: [World Aquatics, Facilities Rules 2021–2025](https://resources.fina.org/fina/document/2022/02/08/77c3058d-b549-4543-8524-ad51a857864e/210805-Facilities-Rules_clean.pdf), FR 2.3.3.3 (loudspeakers at each starting block).
 [^usas103]: [USA Swimming, 2025 Rulebook](https://websitedevsa.blob.core.windows.net/sitefinity/docs/default-source/governance/governance-lsc-website/rules_policies/rulebooks/2025-mini-rulebook.pdf), 103.18 Loudspeaker Start System (sound dispersed equitably to all lanes; several permitted layouts).

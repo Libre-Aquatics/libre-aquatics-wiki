@@ -69,7 +69,7 @@ module:[^f503]
   mounting it on the backstroke flag poles, which brings a speaker within range
   of the far lanes.
 - `SS2-6`, `SS2-8`, and `SS2-10` take the base system and add six, eight, or ten
-  6-watt under-block speakers. Each count has its own harness: `LS40-6`,
+  6-watt under-block speakers. Each count has its own harness: [`LS40-6`](../deck-cabling/cts-ls40-speaker-harness.md),
   `LS40-8`, or `LS40-10`.
 
 The SS2 was the middle member of a series. The System 5 swimming software
@@ -82,18 +82,16 @@ gives "a CTS Infinity, ChampStart or SS-2" as its examples of loudspeaker start
 systems.[^f890]
 
 CTS's current power-supply compatibility list names two legacy start systems,
-`SS-01` and `SS-02`, without describing them. The
-[Championship Start System (CHAMP-SSM)](champ-ssm.md) article reads these as
-labels for the pre-2005 Championship generation, but the `SS-1`/SS2 series
-documented here is another plausible referent. The sources do not settle it. The
-numbering matches the SS2 era, but the listed power supply suits start
-systems that run from an external supply, and the SS2 instead uses a dedicated
-DC battery charger and cannot operate while charging.[^psu][^f503] An archived
-CTS product page of December 2003 strengthens the Championship reading, since it
-advertises that system as usable either from a 110 volt supply in a fixed
-position or from its battery as a portable one, which is the capability the SS2
-lacks.[^wbchamp] That is corroboration rather than proof, because a compatibility
-list may name a charger loosely.
+`SS-01` and `SS-02`.[^psu] Those are CTS's later catalog numbers for the
+[`SS-1`](ss-1.md) and the SS2. Its start-system troubleshooting page covers both
+under SS1 and SS2 headings while calling the units Model SS-01 and Model SS-02,
+and it sells a kit that brings an SS-01 up to SS-02 standard: a new battery,
+circuit board, strobe and cabling, and an `M-25` microphone.[^ctsts] One detail
+there conflicts with F503. When diagnosing a weak battery, the page suggests
+running the start system from its AC charging supply and lists an internal power
+transformer as a spare, whereas the 1990s guide says the SS2's charger cannot
+power the unit. The support page is undated, so it may describe a later board
+revision.[^ctsts][^f503]
 
 Archived copies of Colorado Time Systems' own site bracket the product's withdrawal.
 By November 2001 the company's aquatic listing offered the Infinity and no longer
@@ -131,8 +129,8 @@ the start and recall tones always sound at full volume. The rear panel carries a
 moulded rest that the microphone hangs on when it is not in
 use. The module sits on a tabletop or mounts through a standard
 1/4-20 tripod bracket or an optional wall-mount kit; the manual's setup
-chapter names the optional tripod `TR-1` while its specifications page names
-the `TR-2`, and it does not explain the difference.[^f503]
+chapter names the optional tripod [`TR-1`](../accessories/cts-tr-1-tripod.md) while its specifications page names
+the [`TR-2`](../accessories/cts-tr-2-tripod.md), and it does not explain the difference.[^f503]
 
 The module itself contains no built-in speaker: every speaker plugs into one
 of the two speaker jacks on the circuit board. The base speaker is a reflex
@@ -149,7 +147,7 @@ with the module switched off, and the SS2 does not operate while charging;
 CTS therefore advises recharging overnight after each day's use. A full
 charge runs the system for one to two days of typical use, and heavy
 public-address use shortens that; left unused, the battery drains by roughly a
-fifth over a two- to three-month period. The optional `BP-3` external
+fifth over a two- to three-month period. The optional [`BP-3`](../accessories/cts-bp-3.md) external
 battery pack matches the internal battery's capacity and extends operating
 time, but cannot recharge the internal battery. A 4 A automotive blade fuse
 protects the battery circuit.[^f503]
@@ -209,7 +207,7 @@ normally-open (N.O.) output used by all CTS timers, such as the
 output for other manufacturers' timers. The later
 [Championship](championship-start-system.md) dropped the built-in N.C.
 output, which on that system requires factory modification.[^f503][^f875]
-The start connection runs through a start jumper cable, model `SJ-25`
+The start connection runs through a start jumper cable, model [`SJ-25`](../accessories/cts-r-sj-start-jumper-cable.md)
 (25-foot) or `SJ-50M` (50-metre), to the timer's cable harness or to an
 in-deck wiring plate; in System 5 installations it plugs into the start
 connector of the touchpad-and-button-A cable harness.[^f503][^f506] Should the
@@ -256,9 +254,10 @@ checklist, which names only current start systems.
 - `LS40-6` / `-8` / `-10`, lane-speaker cable harness; the number is the lane
   count. The naming continues on the later Championship, which uses `LS40-6`
   through `LS40-12`.[^f503][^f875]
-- `SP-125`, an extra 40 W speaker on a 125-foot lead, used to reach the far
-  lanes; `SMK-1`, the backstroke-flag mounting kit that carries it.[^f503]
-- `M-50` / `M-100` / `M-200`, replacement microphones; the number is the cable
+- [`SP-125`](../external-speaker/cts-r-sp-40w.md), an extra 40 W speaker on a 125-foot lead, used to reach the far
+  lanes; [`SMK-1`](../accessories/cts-smk-1.md), the backstroke-flag mounting kit that carries it.[^f503]
+- [`SP-4`](../external-speaker/cts-sp-4.md), a 40 W speaker on a short 6-foot lead.[^f503]
+- [`M-50`](../accessories/cts-m-microphone.md) / `M-100` / `M-200`, replacement microphones; the number is the cable
   length in feet.[^f503]
 - `SJ-25` / `SJ-50M`, start jumper cable to the timer (25 ft or 50 m).[^f503]
 - `BP-3`, external battery pack.[^f503]
@@ -290,6 +289,7 @@ checklist, which names only current start systems.
 [^f506]: [Colorado Time Systems, Swimming 5 for the System 5 Sports Timer user guide (F506, Rev. 0698)](https://coloradotime.com/hubfs/CTS%20Website%20%20Assets/Manuals/Swim%20Timing%20Components/System5/System5swim-man.pdf), hardware-setup chapter (the SS2 as the standard package start system) and start-system appendix (the `SS-1`/SS2/LS series).
 [^f890]: [Colorado Time Systems, Swimming 6 for the System 6 Sports Timer user guide (F890)](https://coloradotime.com/hubfs/CTS%20Website%20%20Assets/Manuals/Swim%20Timing%20Components/System6/System_6_Swimming_Manual_F890.pdf), timing-corrections section ("a CTS Infinity, ChampStart or SS-2").
 [^psu]: [Colorado Time Systems shop, Start System Power Supply (R-920-059)](https://shop.coloradotime.com/products/start-system-power-supply-920-029), compatibility list covering `SS`/`SSF`/`WSS`/`WSSF`, `INF-SSM`/`INF-SSMF`, and legacy `SS-01`/`SS-02`.
+[^ctsts]: [Colorado Time Systems, Start System Troubleshooting Guide](https://coloradotime.com/support/start-system-troubleshooting-guide), SS1 and SS2 sections (`SS-01`, `SS-02`, upgrade kit).
 [^f875]: [Colorado Time Systems, Championship Start Instruction Guide (F875 Rev. 202202)](https://coloradotime.com/hubfs/CTS%20Website%20%20Assets/Manuals/Swim%20Timing%20Components/Start%20Systems/Champ_Start_User_Guide_F875.pdf).
 [^usas103]: [USA Swimming, 2025 Rulebook](https://websitedevsa.blob.core.windows.net/sitefinity/docs/default-source/governance/governance-lsc-website/rules_policies/rulebooks/2025-mini-rulebook.pdf), 103.18 Loudspeaker Start System and 101.1.1 (the preferred starting device).
 [^brown]: [Brown, Kenwell, Maraj and Collins, "Go" Signal Intensity Influences the Sprint Start](https://sites.ualberta.ca/~dcollins/Articles/Brown2008.pdf), Medicine & Science in Sports & Exercise 40(6), 2008 (PMID 18460990).

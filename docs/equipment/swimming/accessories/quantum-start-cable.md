@@ -1,26 +1,34 @@
 ---
-title: Swiss Timing Quantum start cable
+title: Swiss Timing 1865 start cable
+seoTitle: Swiss Timing 1865 start cable
 description: >-
-  The Quantum start cable is the Swiss Timing 4-pin Tuchel cable that carries the start and
-  ready signals between an ODB10-SW distribution box and a Quantum Aquatics timer.
+  The 1865 start cable is the Swiss Timing 4-pin Tuchel cable that carries the start and ready
+  signals to a timer, sold in 10 m, 50 m and 100 m lengths, the longer two on a winder.
 tags:
   - Equipment
   - Timing
   - Swimming
-infoboxTitle: Quantum start cable
+infoboxTitle: Swiss Timing 1865 start cable
 infobox:
   - label: Manufacturer
     value: Swiss Timing
-  - label: Part number
-    value: '`1865.010`'
+  - label: Part numbers
+    value: '`1865.010` (10 m, inferred); `1865.050` (50 m, on winder); `1865.100` (100 m, on winder)'
   - label: Type
     value: Start-signal cable
   - label: Connection
-    value: Tuchel 4-pin
+    value: Tuchel 4-pin (male to female on the winder versions)
+  - label: Not to be confused with
+    value: '[`1893.020`](equipment/swimming/accessories/swiss-timing-1893-020-extension-cable.md) e-gun extension cable'
+  - label: Used with
+    value: '[ODB10-SW](equipment/swimming/deck-cabling/odb10-sw.md) and [Quantum](equipment/swimming/timers/quantum.md); [StartTime IV](equipment/swimming/starter/starttime-iv.md) and [StartTime V](equipment/swimming/starter/starttime-v.md)'
 ---
 
 <!--
-Research notes, Quantum start cable. Surfaced 2026-10-13 while building out odb10-sw.md.
+Research notes, Swiss Timing 1865 start cable. Surfaced 2026-10-13 while building out
+odb10-sw.md as the Quantum start cable (1865.010); widened on 2026-12-11 to the 1865 family after
+the 50 m and 100 m winder versions turned up in the StartTime and e-GUN datasheets. The page path
+keeps its old name.
 
 Source: Swiss Timing, ODB10-SW User's Manual 3494.501.02 v1.7 (December 2018), held under
 sources/vendors/swiss-timing/accessories/. Cable 1865.010 joins the ODB10-SW START socket to a
@@ -33,11 +41,27 @@ cable's wiring as a drawing only.
 The suffix .010 probably means 10 m, by analogy with harness cables 1892.025/.050/.075/.100
 (25-100 m) listed on quantum-harness-cable.md; inferred, not stated.
 
-Still to research: lengths offered, whether other suffixes exist, and the cable type.
+Other lengths (added 2026-12-11):
+  - StartTime IV datasheet 3481.0511-01, option E, and StartTime V datasheet (10-2015): 1865.050
+    is a 50 m cable on a winder that links the start device to the timing device, 4-pin male
+    Tuchel to 4-pin female Tuchel, 1 mm2 conductors. Verified.
+  - e-GUN Electronic Starting System datasheet EGUN_3434_1303 (09-2013): 1865.100 is the 100 m
+    version on a winder, for the StartTime IV. Verified.
+  - The Australian distributor also lists 1865.050 (seen in wave-5 research; not re-checked).
+  - Treated as one product in three lengths because they share the 1865 base number, the 4-pin
+    Tuchel START wiring and the job of carrying the start signal to the timer. That the 1865.010
+    has the same cross-section and connector genders as the winder versions is inferred; the
+    ODB10-SW manual gives only the pinning and a drawing.
+  - Not to be confused with 1893.020, a 20 m extension between the e-gun and the start device.
+
+Still to research: whether other suffixes exist, and the cable type of 1865.010.
 -->
 
-This article is a stub. The Quantum start cable, Swiss Timing part `1865.010`, is the 4-pin
-Tuchel cable that carries the start and ready signals from an [ODB10-SW](../deck-cabling/odb10-sw.md)
-distribution box to a START input on a [Quantum Aquatics](../timers/quantum.md) timer.
+This article is a stub. The 1865 start cable is the Swiss Timing 4-pin Tuchel cable that
+carries the start and ready signals to a timer: `1865.010` joins an
+[ODB10-SW](../deck-cabling/odb10-sw.md) distribution box to a [Quantum Aquatics](../timers/quantum.md)
+timer, and the 50 m `1865.050` and 100 m `1865.100` on winders link a
+[StartTime IV](../starter/starttime-iv.md) or [StartTime V](../starter/starttime-v.md) to the
+timing device.
 
 See the [deck cabling overview](../deck-cabling/index.md) for the shared background on fixed in-deck wiring.

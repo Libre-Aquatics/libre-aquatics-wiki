@@ -67,8 +67,8 @@ itself Florida based.[^about2014]
   [SST App Server](../software/timing/sst-app-server.md) and
   [SST Stopwatch](../software/timing/sst-stopwatch.md) app.[^sst]
 - [Buttons](../equipment/swimming/semi-automatic/pushbutton/sst.md) and
-  [cables](../equipment/swimming/deck-cabling/sst-lane-harness.md), and replacement starter microphones for Colorado Time
-  Systems and Daktronics start systems.[^sst][^pricing]
+  [cables](../equipment/swimming/deck-cabling/sst-lane-harness.md), and starter microphones listed for Colorado Time
+  Systems and Daktronics systems.[^sst][^pricing]
 
 ## In swim timing
 

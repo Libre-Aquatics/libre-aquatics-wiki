@@ -222,6 +222,11 @@ that five of six did.[^usapdf][^usarefs]
 
 - [Microgate](microgate.md): the parent company
 - [ALGE-Swim USA](alge-swim-usa.md), [Nevco](nevco.md) and [Split Second Timing](split-second-timing.md): sellers of ALGE swimming equipment
+- [Phoenix Sports Technology](phoenix-sports-technology.md): a United States dealer of ALGE timing equipment
+- [Time.NET](../software/meet-management/alge-time-net.md), [Time.NET 2 Infomonitor](../software/meet-management/alge-time-net-infomonitor.md), [Time.NET Connector](../software/timing/alge-time-net-connector.md), [ALGE-Results](../software/meet-management/alge-results.md), [Excel Writer](../software/timing/alge-excel-writer.md), [Timy USB](../software/timing/alge-timy-usb.md), [ALGE-Timy-USB.NET](../software/timing/alge-timy-usb-net.md), [Timy USB for Linux](../software/timing/alge-timy-usb-linux.md), [Timy Channel Backup](../software/timing/alge-timy-channel-backup.md), [OPTIc3.NET](../software/timing/alge-optic3-net.md), [DogNow Connector](../software/timing/alge-dognow-connector.md) and [Timing Points](../software/meet-management/alge-timing-points.md): ALGE PC software and services
+- [USB-AB cable](../equipment/common/accessories/alge-usb-ab.md) and [adapter 069-02](../equipment/common/accessories/alge-adapter-069.md): ALGE cables and adapters
+- [MT1](../equipment/swimming/timers/alge-mt1.md), [TED2](../equipment/swimming/accessories/alge-ted2.md) and [ASC2](../equipment/swimming/starter/alge-asc2.md): ALGE devices sold mainly for other sports
+- [dbnetsoft](dbnetsoft.md): the developer named in ALGE's Time.NET 2 software
 - [Colorado Time Systems](colorado-time-systems.md), [Daktronics](daktronics.md), [Swiss Timing](swiss-timing.md) and [Seiko](seiko.md): peer aquatic-timing manufacturers
 - [Timers](../equipment/swimming/timers/index.md): the timing-console overview
 - [Vendors](index.md): other manufacturers referenced in Libre Aquatics Wiki

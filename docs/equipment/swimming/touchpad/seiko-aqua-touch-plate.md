@@ -60,7 +60,7 @@ statements of certification, not an independent test result.
 Seiko publishes no model number for this plate in Japanese. The product page and the
 swimming catalogue both call it タッチプレート（AQUAタイプ）, "touch plate (AQUA type)",
 and give a four-row specification table with no part number anywhere on
-it.[^jp][^catalogue] The storage cart, the lane box and the starting block are named the
+it.[^jp][^catalogue] The [storage cart](../accessories/seiko-touch-plate-storage-cart.md), the lane box and the starting block are named the
 same way, by description rather than by number, while the printing timer and the start
 sound generator in the same catalogue do carry model numbers.[^catalogue]
 
@@ -157,7 +157,7 @@ dark grey measuring 170 W × 50 H × 100 D mm excluding protrusions, weighing 45
 publish the connector type on the plate itself, the plate's own cable length, or a pin
 assignment.
 
-Timekeepers' pushbuttons run through the same box. Seiko sells a backup grip switch
+Timekeepers' pushbuttons run through the same box. Seiko sells a backup [grip switch](../semi-automatic/pushbutton/seiko-grip-switch.md)
 system in which three timekeepers per lane operate grip switches feeding the printing
 timer, using an `LB-10M` lane box and `GS-72` grip switches on a 5.5 m cable, with
 twelve lane boxes and thirty grip switches in a ten-lane configuration. The timer

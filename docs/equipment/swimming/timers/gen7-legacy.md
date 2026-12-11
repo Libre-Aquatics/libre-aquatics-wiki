@@ -85,7 +85,7 @@ The Legacy timer occupies the same place in a timing system as the
 connects back to. Each lane's touchpad, pushbuttons, and relay-judging platform run
 through deckplates or cable harnesses to the timer; the starter's console and speaker
 also connect to it. The timer measures the elapsed time for every lane and sends
-results to the scoreboard. A separate computer running CTS's Gen7 Swimming software is
+results to the scoreboard. A separate computer running CTS's [Gen7 Swimming](../../../software/timing/gen7-swimming.md) software is
 the operator's interface, and third-party meet-management software supplies start lists
 and receives results, but the console does the timing itself.[^f1058]
 
@@ -138,7 +138,7 @@ from its specifications.[^f1058]
 
 | Connector | What plugs in | Rating |
 |---|---|---|
-| Start System | The start system, on one `R-SJ-xx` start-signal cable | Start input, 3.3 V at 1.7 mA |
+| Start System | The start system, on the start jumper cable that matches it: [`R-SJ-xx`](../accessories/cts-r-sj-start-jumper-cable.md) for a Championship, [`R-INF-SJxx`](../accessories/cts-r-inf-sj-start-jumper-cable.md) for the Infinity, Infinity Pro and Championship Elite (see [CTS cable harness](../deck-cabling/cts-cable-harness.md#connection-to-the-timer)) | Start input, 3.3 V at 1.7 mA |
 | Lanes 1–10 Near End; Lanes 11 & 12 Near End (two connectors each) | The near-end cable harness, or the near-end cable of an in-deck system | Timing inputs, 3.6 V at 1.8 mA each |
 | Lanes 1–10 Far End; Lanes 11 & 12 Far End (two connectors each) | The far-end harness, or an in-deck system's far-end cable | Timing inputs, 3.6 V at 1.8 mA each |
 | Legacy Scoreboard | A scoreboard on the older RS-232 link | RS-232, ±12 V, 60 mA maximum |
@@ -147,7 +147,7 @@ from its specifications.[^f1058]
 | Meet Management USB | The meet-management computer, by USB B | Bidirectional; seen by the computer as a virtual COM port |
 | USB (type A) | A USB device | 5 V, 500 mA |
 | Ethernet | The interface computer, directly or through a network | 1 Gbit, isolated |
-| Power | The `R-920-055` power supply | 12 V, 8 A maximum; also charges the battery |
+| Power | The [`R-920-055`](../accessories/cts-r-920-055-power-supply.md) power supply | 12 V, 8 A maximum; also charges the battery |
 
 Lane equipment reaches the timer through the cable harness. The touchpads, buttons and
 relay platforms connect to the harness or deckplates at each lane, and the harness's
@@ -337,7 +337,7 @@ opening the enclosure voids the warranty.[^f1058]
 - `GEN7-TMR-L`, Gen7 Timer with legacy connections.
 - `R-920-05x`, power supply (regional plug variants).
 - `R-600-302`, laptop for the user interface.
-- `R-470-117`, Gen7 Swimming software (`R-470-118`, software maintenance).
+- [`R-470-117`](../../../software/timing/gen7-swimming.md), Gen7 Swimming software (`R-470-118`, software maintenance).
 - `USB2USB`, CTS USB-Connect coupler, linking a meet-management computer to the
   interface laptop over a simulated serial connection.
 

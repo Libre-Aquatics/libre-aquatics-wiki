@@ -74,7 +74,7 @@ In a Gen7 installation the timer is the head end that everything on the deck
 connects back to. Each lane's touchpad, pushbuttons, and relay-judging platform run
 through in-deck plates and cable harnesses to the timer; the starter's console and
 speaker also connect to it. The timer measures the elapsed time for every lane and
-sends results to the scoreboard. A separate computer running CTS's Gen7 Swimming
+sends results to the scoreboard. A separate computer running CTS's [Gen7 Swimming](../../../software/timing/gen7-swimming.md)
 software is the operator's interface, and third-party meet-management software
 supplies start lists and receives results, but the console does the timing
 itself.[^f1034]
@@ -175,7 +175,8 @@ governing body and the course configuration.[^f1034]
 The timer and its computer must share one network. The Gen7 software finds the timer
 by Zeroconf auto-discovery (UDP port 5353) and controls it over an encrypted,
 authenticated channel (TCP port 7105), with a separate SSH channel (TCP 22) used for
-diagnostics; a timer with a static IP address can instead be entered manually, and if no
+diagnostics; a timer given a static IP address (set over USB with CTS's
+[Gen7 NetworkConfig](../../../software/timing/gen7-networkconfig.md) utility) can instead be entered manually, and if no
 DHCP server is present the timer self-assigns an address in the 169.254.x.x range so a
 laptop can be cabled straight to it. The SSH login permits no remote root access, and each
 timer's login password is assigned randomly at the factory and shared with no other
@@ -349,9 +350,9 @@ enclosure voids the warranty.[^f1034]
 ## Part numbers and accessories
 
 - `GEN7-TMR`, Gen7 Timer.
-- `R-920-05x`, power supply (regional plug variants).
+- [`R-920-05x`](../accessories/cts-r-920-055-power-supply.md), power supply (regional plug variants).
 - `R-600-302`, laptop for the user interface.
-- `R-470-117`, Gen7 Swimming software (`R-470-118`, software maintenance).
+- [`R-470-117`](../../../software/timing/gen7-swimming.md), Gen7 Swimming software (`R-470-118`, software maintenance).
 - `USB2USB`, CTS USB-Connect coupler, linking a meet-management computer to the
   interface laptop over a simulated serial connection.
 - [Connect hubs](../deck-cabling/gen7-serial-connect-hubs.md) (timer, starter, scoreboard, bulkhead),

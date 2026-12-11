@@ -146,7 +146,7 @@ starter. It works only with a StartTime V fitted with the Recaller module (`3481
 menu entry appears only when the module is present. Each handset is paired through that menu,
 and several can be paired in turn. The handset's trigger then makes the recall.[^manual]
 
-The handset (`3481.705`) has the same 280 by 35 by 140 mm outline as the e-gun, weighs 320 g,
+The handset ([`3481.705`](../accessories/swiss-timing-wireless-recaller.md)) has the same 280 by 35 by 140 mm outline as the e-gun, weighs 320 g,
 and is protected to IP64. Its battery takes about 4 hours to charge by micro USB and runs for
 about 10 hours, and it switches off after 30 minutes. The table lists the radio frequency as
 868 MHz for the EMEA region. The manual's Recaller steps name athletics, speed skating and
@@ -195,7 +195,7 @@ The unit connects to Swiss Timing's Quantum timing console. Its front panel
 carries connections for the microphone or e-gun, timer, external flash,
 speakers, line out, and charger, and the internal flash and speaker sit at the
 rear.[^datasheet][^manual] A cable on winder (article
-1865.050) links the StartTime V to the timing device over a 50 m cable.[^datasheet]
+[1865.050](../accessories/quantum-start-cable.md)) links the StartTime V to the timing device over a 50 m cable.[^datasheet]
 
 The OMEGA Flash Start, a visual start signal for athletes who are deaf or hard
 of hearing, is powered by the StartTime and connects with a 25 m cable (article
@@ -274,20 +274,20 @@ The datasheet and the manual number the product differently. The datasheet's `34
 package.[^datasheet][^manual]
 
 - StartTime V main unit: `3481.770`; with Recaller module, `3481.773`
-- Start and microphone unit: `3481.772`
-- E-gun (electronic start device): `3481.704`
+- [Start and microphone unit](../accessories/swiss-timing-start-microphone-unit.md): `3481.772`
+- [E-gun](../accessories/swiss-timing-e-gun.md) (electronic start device): `3481.704`
 - Wireless Recaller: `3481.705`
-- Headset: `9051.8155`
-- Charger, 12 V DC, 2 A: `3418.753`
-- Mains cable for the charger, 2 m: `9051.3569` (Europe and Switzerland), `9051.3570` (UK),
+- Headset: [`9051.8155`](../accessories/swiss-timing-9051-8155-headset.md)
+- Charger, 12 V DC, 2 A: [`3418.753`](../accessories/swiss-timing-3418-753-charger.md)
+- Mains cable for the charger, 2 m: [`9051.3569`](../accessories/swiss-timing-9051-3569-mains-cable.md) (Europe and Switzerland), `9051.3570` (UK),
   `9051.3571` (US) and `9051.3572` (Australia)
-- Wireless Recaller kit items: a five-port USB charger (`9051.6084`) and a 1 m USB-A to micro-USB
-  cable (`9051.1344`), shipped in a transportation case
-- Transportation case: `9072.6001`, packed with the e-gun and Recaller versions and the Wireless
+- Wireless Recaller kit items: a five-port USB charger ([`9051.6084`](../accessories/swiss-timing-9051-6084-usb-charger.md)) and a 1 m USB-A to micro-USB
+  cable ([`9051.1344`](../accessories/swiss-timing-9051-1344-usb-cable.md)), shipped in a transportation case
+- Transportation case: [`9072.6001`](../../common/accessories/swiss-timing-9072-6001-case.md), packed with the e-gun and Recaller versions and the Wireless
   Recaller, but not listed in the microphone-unit package
-- OMEGA Flash Start: `3481.951.25`; with extension cable, `3481.951.05`
+- [OMEGA Flash Start](../accessories/omega-flash-start.md): `3481.951.25`; with extension cable, `3481.951.05`
 - Cable on winder to the timing device, 50 m: `1865.050`
-- Multipurpose tripod, for loads up to 8 kg: `9051.6339`
+- Multipurpose tripod, for loads up to 8 kg: [`9051.6339`](../accessories/swiss-timing-9051-6339-tripod.md)
 - Mobile loudspeaker sets: `3399.933.06` (3 with 6 m cables), `3399.934.06` and `3399.934.03`
   (4), `3399.935.06` and `3399.935.03` (5), `3399.936.03` (6), `3399.938.03` (8) and
   `3399.940.03` (10); the 3 m cable sets end in `.03` and the 6 m sets in `.06`

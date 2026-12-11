@@ -74,7 +74,10 @@ equipment, with a core focus on aquatics.[^about]
 - Scoreboards & displays, aquatic and multisport scoreboards and LED video
   displays.[^about][^campusrec]
 - Other sports, beyond aquatics, CTS also supplies scoreboards and timing for
-  sports such as basketball, football, and track.[^about]
+  sports such as basketball, football, and track.[^about] In the 2000s it sold its
+  multisport LED boards under the name Colorado Display Systems, whose 2006 catalogue
+  covers [basketball](../equipment/common/scoreboard/cts-5200-basketball.md), soccer,
+  hockey, baseball and football lines.[^cds2006]
 - Software, CTS AquaSync overlays official timing and scoring data onto a live
   video stream in real time for swimming, diving, and water polo. It works with the
   Gen7 and System 6 platforms and outputs graphics over NDI to streaming software
@@ -150,6 +153,7 @@ Smithsonian.[^wiki-cts][^blog]
 ## References
 
 [^wiki-cts]: [Wikipedia, Colorado Time Systems](https://en.wikipedia.org/wiki/Colorado_Time_Systems).
+[^cds2006]: Colorado Display Systems (Colorado Time Systems), Scoreboard Catalog (rev. 03/06, 2006).
 [^about]: [Colorado Time Systems, About Us](https://coloradotime.com/about-us).
 [^blog]: [Colorado Time Systems, Swim timing innovations since 1972 (blog)](https://coloradotime.com/blog/how-colorado-time-systems-has-led-swim-timing-innovations-since-1972).
 [^campusrec]: [Campus Rec Magazine, The Legacy of Colorado Time Systems](https://campusrecmag.com/the-legacy-of-colorado-time-systems/).

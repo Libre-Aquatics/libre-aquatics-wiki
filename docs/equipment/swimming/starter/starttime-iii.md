@@ -108,11 +108,13 @@ positioned so that all swimmers hear the start at the same instant.[^manual]
 
 The microphone cable can be extended to 30 m and the loudspeaker cables to 50 m.[^manual]
 An external loudspeaker (article 2850.712) and mobile loudspeaker harness sets (article
-3399.931, with harnessed sets carrying two to ten speakers on 1.5 mm² cable) place a
-speaker near each starting block for portable installations.[^manual] The OMEGA Flash
-Start (article 3399.951), a visual start signal for athletes who are deaf or hard of
-hearing, connects to the unit as an auxiliary flash positioned where the athlete can see
-it.[^manual] These 3399-series peripherals carried forward to the
+3399.9xx, where xx is the number of speakers, from 02 to 10, on 1.5 mm² cable) place a
+speaker near each starting block for portable installations. The manual also lists an
+auxiliary flash, a visual start signal for deaf and hard-of-hearing athletes, placed
+where the athlete can see it, but gives it no article number.[^manual] The StartTime IV
+datasheet sells the flash as the [OMEGA Flash Start](../accessories/omega-flash-start.md)
+(3399.951), lists a single mobile loudspeaker as 3399.931 and the harnessed sets as
+3399.932.06 to 3399.940.03, and these 3399-series peripherals carried forward to the
 [StartTime IV](starttime-iv.md).[^stiv]
 
 ## Compared with the StartTime IV

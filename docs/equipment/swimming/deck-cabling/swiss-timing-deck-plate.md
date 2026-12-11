@@ -64,7 +64,7 @@ Held and read, with drawing pages rendered by PyMuPDF:
     110 mm marked, conduit 75 mm, screws 4 x 45 Torx 9540.2200, nylon plugs 6 x 30 9039.8558.
     Page 20: protection steps (polyester resin and hardener 3274.511 round the soldered
     terminations, leaving spare cable because the resin cannot be removed; silicone glue
-    9036.7083 bead round the throat; silicone paste 9038.7047 on the external contacts, renewed
+    9038.7083 bead round the throat; silicone paste 9038.7047 on the external contacts, renewed
     after every competition because each plug wipes it off; paste kept on all contacts and
     internal joints). 3.3.3: deckplate adapter mounts on the start plate so a StartTime can be
     plugged in through Tuchel connectors for start and loudspeakers; drawing marked 3274.049,
@@ -111,6 +111,8 @@ plate, 3494.962 start set with adapters and cables, 3274.049 adapter. The bridge
 explained.
 Still to research: price; what the bridge plate 3494.012 is; whether the ARES-era 3274.044 plate has the same jack layout; the
 adapter's second connector (label not legible, presumably loudspeaker); materials.
+Correction (2026-12-11): the glue number was earlier given here as 9036.7083. A 200 dpi render of
+the guide's p. 20 shows both drawing labels reading 9038.7083, so the guide and the dealer list agree.
 -->
 
 The Swiss Timing deck plate is a 153 mm square plate set flush in the pool deck. It gives a
@@ -207,11 +209,11 @@ cable.[^concept]
 
 The terminations are sealed in three stages:[^concept]
 
-1. The cavity around the soldered joints is filled with polyester potting resin (`3274.511`,
+1. The cavity around the soldered joints is filled with polyester potting resin ([`3274.511`](../accessories/swiss-timing-3274-511-polyester-resin.md),
    resin and hardener). The resin cannot be removed later, so spare cable is left in the box
    for future service.
-2. A bead of silicone glue (`9036.7083`) seals the plate's throat to the floor.
-3. Silicone paste (`9038.7047`) covers the external contacts and all internal joints.
+2. A bead of silicone glue ([`9038.7083`](../accessories/swiss-timing-9038-7083-silicone-glue.md)) seals the plate's throat to the floor.
+3. Silicone paste ([`9038.7047`](../accessories/swiss-timing-9038-7047-silicone-paste.md)) covers the external contacts and all internal joints.
 
 ## Deckplate adapter
 
@@ -263,7 +265,7 @@ This section lists the parts Swiss Timing names.
 | `9540.2200` | Torx screw, Ø4 × 45 mm[^concept] |
 | `9039.8558` | Nylon plug, Ø6 × 30 mm[^concept] |
 | `3274.511` | Polyester potting resin with hardener[^concept] |
-| `9036.7083` | Silicone glue[^concept] |
+| `9038.7083` | Silicone glue[^concept] |
 | `9038.7047` | Silicone paste[^concept][^odb] |
 | `3399.930` | Mobile loudspeaker with 5 m cable for a deck plate[^stv] |
 | `3494.951` | Deck plate set for one lane (dealer listing)[^ast] |
@@ -275,19 +277,19 @@ This section lists the parts Swiss Timing names.
 | `9039.6006` | M6 crimp terminal (dealer listing)[^ast] |
 | `9071.3543` | Crimp pliers for DIN 46228 cable ferrules (dealer listing)[^ast] |
 | `9038.7083` | Transparent silicone cartridge, CAF 30, 310 ml (dealer listing)[^ast] |
-| `9038.7030` | Cartridge gun (dealer listing)[^ast] |
-| `9038.7034` | C255GR resin, 204 g with hardener (dealer listing)[^ast] |
-| `9038.7085` | Biothan 2MD2170 resin, 705 g with hardener (dealer listing)[^ast] |
+| `9038.7030` | [Cartridge gun](../accessories/swiss-timing-9038-7030-cartridge-gun.md) (dealer listing)[^ast] |
+| `9038.7034` | [C255GR resin](../accessories/swiss-timing-9038-7034-c255gr-resin.md), 204 g with hardener (dealer listing)[^ast] |
+| `9038.7085` | [Biothan 2MD2170 resin](../accessories/swiss-timing-9038-7085-biothan-resin.md), 705 g with hardener (dealer listing)[^ast] |
 
 Every Swiss Timing drawing of the plate labels it `3494.603`. The `3493.603` in the Swimming
 Concept text is probably a misprint, but no source corrects it.[^concept][^odb]
 
 The Australian distributor's kit list gives quantities for 6, 8 and 10 lanes: one deck plate and
 one bridge plate per lane, 75, 100 or 125 M6 nuts, and 30, 40 or 50 Torx screws and plugs, with
-one set of crimping tools, silicone and resins per kit.[^ast] Its numbers do not all agree with
-the Swimming Concept guide. It gives the CAF 30 silicone as `9038.7083`, where the guide's
-silicone glue is `9036.7083`. It also lists `3274.511` as the manual for the Biothan resin,
-where the guide uses that number for the potting resin itself.[^ast][^concept] The same listing
+one set of crimping tools, silicone and resins per kit.[^ast] It gives the CAF 30 silicone as
+`9038.7083`, the same number the Swimming Concept guide prints for its silicone glue. The two
+differ on `3274.511`, which the listing gives as the manual for the Biothan resin and the
+guide uses for the potting resin itself.[^ast][^concept] The same listing
 gives the face as 151 × 151 mm in one place and 153 × 153 mm in another.[^ast]
 
 ## See also

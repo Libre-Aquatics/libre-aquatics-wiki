@@ -85,7 +85,7 @@ digital signage, large display boards and baseball scoreboards, and provides tim
 support services at sporting events.[^overview]
 
 - Swimming, a system built around the `PS-1400` electronic start sound generator and
-  the `PT-9000` printing timer, Seiko's [swim timing console](../equipment/swimming/timers/index.md), with starting blocks carrying relay take-off sensors,
+  the `PT-9000` printing timer, Seiko's [swim timing console](../equipment/swimming/timers/index.md), with [starting blocks](../equipment/swimming/starting-blocks/seiko-starting-block.md) carrying relay take-off sensors,
   touch plates, per-lane lane boxes, underwater video, a light-stimulus start signal
   system for swimmers with a hearing impairment, and [scoreboards](../equipment/common/scoreboard/index.md).[^catalogue]
 - Athletics, photo-finish systems, the `PS-200` start signal generator and its
@@ -114,8 +114,8 @@ Timers and scoreboards are added as those pages are written.
 ## In swim timing
 
 Seiko's swimming equipment is sold as a certified system rather than as separate
-parts. The company states that the starter, the starting blocks, the backstroke ledge,
-the lane boxes, the
+parts. The company states that the starter, the starting blocks, the [backstroke ledge](../equipment/swimming/backstroke-start/seiko-backstroke-ledge.md),
+the [lane boxes](../equipment/swimming/deck-cabling/seiko-lane-box.md), the
 [AQUA-type touch plate](../equipment/swimming/touchpad/seiko-aqua-touch-plate.md) and
 the printing timer conform to World
 Aquatics rules and are certified Class AA and Class A by the Japan Swimming Federation.

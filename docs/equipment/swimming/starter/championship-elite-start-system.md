@@ -82,8 +82,8 @@ Compared with the older
 [Championship Start System](championship-start-system.md) (`SS`), the Elite
 has a smaller, taller enclosure and roughly the same weight, but replaces
 the older unit's fixed knobs and switches with an LCD menu, and drives more
-peripherals: a ceiling of 12 speedlights on relay-judging platforms, 13 External
-Visual Indicators (EVIs) or EXTSTROBE+ units, and either 20 auxiliary block
+peripherals: a ceiling of 12 speedlights on relay-judging platforms, 13 [External
+Visual Indicators](../accessories/cts-evi.md) (EVIs) or [EXTSTROBE+](../accessories/cts-extstrobe-plus.md) units, and either 20 auxiliary block
 speakers or 2 underwater ones.[^datasheet][^f1064] CTS's European declaration of conformity
 lists the product under the model names "Elite" and "SSE."[^f1064]
 
@@ -101,10 +101,10 @@ The built-in speaker is a 40-watt, 8-ohm moisture- and corrosion-resistant
 reflex speaker with its own volume setting in the audio menu; the manual does
 not identify the speaker's manufacturer. Beyond it the manual gives two
 alternatives: as many as 12 further 45-ohm lane speakers (`R-SP-6-45`) together
-with a single 8-ohm external unit (`R-SP-125` or `R-SP-200`), or a pair of 8-ohm
-externals on their own. The datasheet lists the `SP-UND` underwater speaker among the
+with a single 8-ohm external unit ([`R-SP-125`](../external-speaker/cts-r-sp-40w.md) or `R-SP-200`), or a pair of 8-ohm
+externals on their own. The datasheet lists the [`SP-UND`](../external-speaker/cts-sp-und.md) underwater speaker among the
 accessories.[^f1064][^datasheet] The system runs on two internal 12 V, 7.0 Ah
-gel-cell lead-acid batteries (PowerSonic PS-1270, CTS part `R-420-003`), charged
+gel-cell lead-acid batteries ([PowerSonic](../../../vendors/power-sonic.md) PS-1270, CTS part [`R-420-003`](../accessories/cts-r-420-003-battery.md)), charged
 by a 24 VDC supply. CTS rates the pack at over 15 hours in ordinary use with
 neither EVIs nor VSS running; EVIs, higher intensity settings, longer VSS times,
 or working the microphone as a public-address system all cut into that. As on the Infinity, the unit will
@@ -187,10 +187,10 @@ normally closed; CTS warns that setting the polarity wrong for a given timer
 makes the recorded times inaccurate.[^f1064] For older installations
 the wallplate connector carries the start, audio, speedlight, and strobe lines to
 a legacy wall plate through a `CMP-WPxx` cable, and a Gen7 starter cable
-(`R-015-706-xx`) connects the Elite to a Gen7 in-deck
+([`R-015-706-xx`](../accessories/cts-r-015-706-cable.md)) connects the Elite to a Gen7 in-deck
 [TDPI-S2 node](../deck-cabling/gen7-serial-connect-hubs.md).[^f1064] The
-unit mounts on a tabletop, the `TR-3` tripod, or a flagpole
-(`START-FPM-2`).[^f1064]
+unit mounts on a tabletop, the [`TR-3`](../accessories/cts-tr-3-tripod.md) tripod, or a flagpole
+([`START-FPM-2`](../accessories/cts-start-fpm-2.md)).[^f1064]
 
 ## Care and maintenance
 
@@ -223,22 +223,23 @@ unit stay plugged in, indoors in a cool, dry room, whenever it is not in use.[^f
 ## Part numbers and accessories
 
 - `SSE`, Championship Elite Start System.[^datasheet]
-- `M2-xx`, Championship-series microphone; the suffix is the cable length (15,
+- [`M2-xx`](../accessories/cts-m2-microphone.md), Championship-series microphone; the suffix is the cable length (15,
   25, 50, 100, 150, or 200 ft).[^datasheet]
-- `R-INF-SJ-xx`, start jumper cable to the timer or deck plate; lengths 10, 25,
+- [`R-INF-SJ-xx`](../accessories/cts-r-inf-sj-start-jumper-cable.md), start jumper cable to the timer or deck plate; lengths 10, 25,
   50, 75, 100, 165, or 264 ft.[^datasheet]
 - `CMP-WPxx`, Elite-to-wallplate cable (start, speaker, speedlight, strobe),
   25 ft or 50 ft.[^datasheet]
 - `R-015-706-xx`, Gen7 starter cable to a TDPI-S2/WPI-S2 node, 8 m or 15 m.[^f1064]
-- `R-LS40-x`, lane-speaker cable harness for 6, 8, or 10 lanes; `R-SP-6-45`,
+- [`R-LS40-x`](../deck-cabling/cts-ls40-speaker-harness.md), lane-speaker cable harness for 6, 8, or 10 lanes; `R-SP-6-45`,
   6-watt, 45-ohm lane speaker with 26 ft cable; `R-SP-xxx`, external 40 W
   speaker, 125 ft or 200 ft; `SP-UND`, underwater speaker.[^datasheet]
-- `EVI`, External Visual Indicator; `EVI-FPM`, its pole mount;
-  `R-015-747-xx`, EVI connection cable (15, 33, 125, or 165 ft);
-  `R-015-752`, Y-splitter to run EVIs and legacy speedlights together;
-  `R-015-755`, Elite-to-legacy-speedlight adapter.[^datasheet][^f1064]
-- `R-420-003`, replacement battery (PowerSonic PS-1270); `R-920-061`,
+- [`EVI`](../accessories/cts-evi.md), External Visual Indicator; [`EVI-FPM`](../accessories/cts-evi-fpm.md), its pole mount;
+  [`R-015-747-xx`](../accessories/cts-r-015-747-cable.md), EVI connection cable (15, 33, 125, or 165 ft);[^datasheet]
+  [`R-015-752`](../accessories/cts-r-015-752-splitter.md), Y-splitter to run EVIs and legacy speedlights together;
+  [`R-015-755`](../accessories/cts-r-015-755-adapter.md), Elite-to-legacy-speedlight adapter.[^f1064]
+- `R-420-003`, replacement battery (PowerSonic PS-1270); [`R-920-061`](../accessories/cts-r-920-061-power-supply.md),
   replacement power supply; `TR-3`, tripod; `START-FPM-2`, flagpole mount.[^f1064]
+  The datasheet adds [`R-085-040`](../accessories/cts-r-085-040-tripod-head.md), a replacement tripod head.[^datasheet]
 
 ## See also
 

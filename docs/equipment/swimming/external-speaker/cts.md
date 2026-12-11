@@ -57,7 +57,7 @@ start systems:
 
 - The [Championship Start System](../starter/championship-start-system.md) (`SS`)
   drives up to twelve `SP-6/45` speakers on its main circuit, wired through an
-  `LS40` cable harness.[^f875]
+  [`LS40`](../deck-cabling/cts-ls40-speaker-harness.md) cable harness.[^f875]
 - The [Championship Elite Start System](../starter/championship-elite-start-system.md)
   (`SSE`) uses the same speaker, cataloged `R-SP-6-45` with an attached cable, on an
   `R-LS40-x` harness.[^datasheet] The sources disagree on the cable length: the
@@ -68,7 +68,7 @@ start systems:
 - The legacy [CHAMP-SSM](../starter/champ-ssm.md) generation drove up to twelve
   6 watt, 45 ohm under-block speakers in the same way.[^f875]
 - The 1990s [SS2](../starter/ss2.md) offered six, eight, or ten 6 watt under-block
-  speakers on the matching `LS40-6`, `LS40-8`, or `LS40-10` harness.[^f503]
+  speakers on the matching `LS40-6`, `LS40-8`, or `LS40-10` harness. Its accessory list gives the 6 watt speaker, with a 6 ft cable, as `SP-6`.[^f503]
 
 The start tone on the lane-speaker circuit is fixed at full volume; only the
 public-address level is adjustable.[^f875]

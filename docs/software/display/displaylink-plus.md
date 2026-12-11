@@ -53,7 +53,7 @@ board from three kinds of content: templates, which lay out live timing and scor
 fixed positions; sequences, which play a preset series of items in turn; and media files
 sent straight to the board. The data that fills a template arrives from CTS timing
 consoles, CTS wireless tabletop controllers, CTS Synchro Meet Manager, and meet-management
-or FinishLynx software connected to the DisplayLink computer.[^help] CTS presents it as the
+or [FinishLynx](../../vendors/lynx-system-developers.md) software connected to the DisplayLink computer.[^help] CTS presents it as the
 software for its LED video displays, and describes it as content-management software written
 for aquatic facilities.[^ledvideo]
 
@@ -242,7 +242,7 @@ scoreboard interface is a separately licensed Hy-Tek feature, sometimes labeled 
 scoreboard interface.[^help][^support] Once configured, DisplayLink Plus can either accept a
 bulk transfer or ask for updated heat and event data whenever either one changes.[^help]
 
-The Gen7 consoles changed this arrangement. Gen7 Swimming can take swimmers' names itself,
+The Gen7 consoles changed this arrangement. [Gen7 Swimming](../timing/gen7-swimming.md) can take swimmers' names itself,
 either pre-loaded from `.scb` files on a USB drive or sent live over a UDP network link from
 the meet-management program, and pass them on to DisplayLink Plus inside the scoreboard
 data. That removes the need for a second cable running directly from the meet-management

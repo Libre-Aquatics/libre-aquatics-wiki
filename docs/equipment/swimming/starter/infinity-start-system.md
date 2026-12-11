@@ -153,8 +153,8 @@ The start output is an opto-isolated transistor circuit. It emits a normally-ope
 pulse and nothing else, which suits every CTS timer; a timer expecting a normally-closed
 pulse means sending the unit back for factory modification. The Infinity
 connects to a timer's cable harness or deck plate with a start jumper cable,
-model `INF-SJ25` (25 ft) or `INF-SJ50M` (50 m).[^f849] The unit sits on a
-tabletop, on the CTS `TR-3` tripod, or on a flagpole with the `START-FPM-2`
+model [`INF-SJ25`](../accessories/cts-r-inf-sj-start-jumper-cable.md) (25 ft) or `INF-SJ50M` (50 m).[^f849] The unit sits on a
+tabletop, on the CTS [`TR-3`](../accessories/cts-tr-3-tripod.md) tripod, or on a flagpole with the [`START-FPM-2`](../accessories/cts-start-fpm-2.md)
 mount.[^f849]
 
 ## Care and maintenance
@@ -187,13 +187,13 @@ Once a year the female connectors are swabbed with silicone grease.[^f849]
 
 - `INF-SSM`, Infinity Start System, 115 V charger; `INF-SSMF`, 230 V-charger
   variant (suffix meaning inferred from the Infinity Pro convention, above).[^psu]
-- `M2-25` / `M2-50` / `M2-100` / `M2-200`, replacement microphones; the number
+- [`M2-25`](../accessories/cts-m2-microphone.md) / `M2-50` / `M2-100` / `M2-200`, replacement microphones; the number
   is the straight-cable length in feet. `M2-C15` has a 15 ft coiled
   cable.[^f849][^product]
-- `INF-SP` (125 or 200), external 40 W speaker with 125 ft or 200 ft cable.[^f849]
+- [`INF-SP`](../external-speaker/cts-inf-sp.md) (125 or 200), external 40 W speaker with 125 ft or 200 ft cable.[^f849]
 - `INF-SJ25` / `INF-SJ50M`, start jumper cable to the timer, 25 ft or 50 m.[^f849]
-- `BP-3`, spare battery with external charger.[^f849]
-- `EXTSTROBE`, external strobe light (connects to a microphone jack).[^f849]
+- [`BP-3`](../accessories/cts-bp-3.md), spare battery with external charger.[^f849]
+- [`EXTSTROBE`](../accessories/cts-extstrobe.md), external strobe light (connects to a microphone jack).[^f849]
 - `TR-3`, tripod; `START-FPM-2`, flagpole mount kit.[^f849]
 - Battery replacement instructions are published separately as CTS document
   F851.[^f851]

@@ -111,7 +111,7 @@ gives the weight as about 70 lb, probably a shipping weight, not used. Search sn
 other PCW-PRO dealer prices from $2,050 to $2,337.66 (SwimZone, Kiefer, RecSupply MMPCPROWL);
 not read, not cited. Wayback Machine offline during this pass.
 
-Not used: the older SC-I/2/4/5 (F410) and SCS (F732) shot clocks, a separate product family.
+Not used: the older SC-1/2/4/5 shot clocks (F410, and the timer-driven version in F732, whose title says "SCs" as a plural), a separate product family; see cts-shot-clocks.md.
 
 Still open: first year of sale (before 2006?); firmware 2.0 date; when the PCW-PORTABLE was
 dropped (after the 2015 catalogue, before the 07/25 sheet; the 08/12 sheets already omit it);
@@ -339,7 +339,7 @@ This section lists the part numbers and dated prices.
 - `PC-STANDARD`, `PC-PORTABLE`, `PC-PRO-R`, `PCW-STANDARD`, `PCW-PRO`: the current models;
   `PCW-PORTABLE` in catalogues to 2015.[^ds25][^cat2015]
 - `-F` suffix: 220 V versions, in one copy of the 2012 datasheet.[^ds12p]
-- `TR-3`, tripod kit; `PC-WMK`, wall mount kit; `PC-FMK`, flush mount option (2008 and 2012
+- [`TR-3`](../../swimming/accessories/cts-tr-3-tripod.md), tripod kit; [`PC-WMK`](../../swimming/accessories/cts-pc-wmk.md), wall mount kit; `PC-FMK`, flush mount option (2008 and 2012
   only).[^ds25][^ds12][^mtc2008]
 - `K-PCW-1`, wireless upgrade kit for a wired clock.[^f917]
 - `R-905-001`, replacement antenna for the wireless clocks; $30.00 from CTS in

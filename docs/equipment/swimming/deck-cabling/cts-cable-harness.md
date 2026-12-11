@@ -159,8 +159,8 @@ can be connected at the harness, a deck plate or a wall plate.[^arch][^f870]
 
 CTS describes the CH41 harness only in terms of touchpads, pushbuttons and the start
 signal.[^cat15][^f870] Lane speakers and relay-platform speedlights are wired through separate
-harnesses: the `R-LS40` series for [CTS lane speakers](../external-speaker/cts.md) and the
-`R-SL` series for [CTS relay judging platforms](../relay-judging/cts.md).[^champ][^f1064]
+harnesses: the [`R-LS40`](cts-ls40-speaker-harness.md) series for [CTS lane speakers](../external-speaker/cts.md) and the
+[`R-SL`](cts-r-sl-speedlight-harness.md) series for [CTS relay judging platforms](../relay-judging/cts.md).[^champ][^f1064]
 
 ## Design and construction
 
@@ -191,7 +191,7 @@ This section lists the CH41 versions and the consoles that take them.
 |---|---|---|---|
 | Primary harness | 6, 8, 10, 12 | Touchpad and button A | `CH41-6`, `CH41-8`, `CH41-10`, `CH41-12`[^cat08][^cat15] |
 | Backup harness | 6, 8, 10 | Buttons B and C | `CH41-6-3`, `CH41-8-3`, `CH41-10-3`[^cat08][^cat15] |
-| Extension, primary harness only | Not stated | None | `CHE-41P-50M`[^cat08][^cat15] |
+| Extension, primary harness only | Not stated | None | [`CHE-41P-50M`](cts-che-41-harness-extension.md)[^cat08][^cat15] |
 | Extension, primary and backup | Not stated | None | `CHE-41-50M`[^cat08][^cat15] |
 
 The list is the same in CTS's 2008, 2011 and 2015 catalogues. None of them offers a 12-lane
@@ -255,9 +255,9 @@ Each CTS start system reaches the start jack on the primary harness through a st
 cable of its own:[^f875][^f849][^f1063][^f1064]
 
 - [Championship Start System](../starter/championship-start-system.md): `SJ-50` to `SJ-200` in
-  its instruction guide, listed as `R-SJ-xx` on its datasheet.[^f875][^champ]
+  its instruction guide, listed as [`R-SJ-xx`](../accessories/cts-r-sj-start-jumper-cable.md) on its datasheet.[^f875][^champ]
 - [Infinity Start System](../starter/infinity-start-system.md): `INF-SJ25` or `INF-SJ50M` in its
-  user guide, listed as `R-INF-SJxx` in the 2015 catalogue.[^f849][^cat15]
+  user guide, listed as [`R-INF-SJxx`](../accessories/cts-r-inf-sj-start-jumper-cable.md) in the 2015 catalogue.[^f849][^cat15]
 - [Infinity Pro Start System](../starter/infinity-pro-start-system.md): `R-INF-SJxx`.[^f1063]
 - [Championship Elite Start System](../starter/championship-elite-start-system.md):
   `R-INF-SJxx`.[^f1064]

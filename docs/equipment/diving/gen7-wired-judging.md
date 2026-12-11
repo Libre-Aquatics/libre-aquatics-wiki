@@ -107,7 +107,7 @@ Maintenance checklist (3 December 2026): F1022 was read; no care text. So mainte
 Colorado Time Systems (CTS) Gen7 wired judging is a cabled system for collecting diving and
 artistic swimming judges' scores. It has three parts: a `JT-01` terminal for each judge,
 `CB-01` breakout boxes, and an `IH-01` interface hub. The hub connects by USB to a computer
-running Gen7 Diving or [Gen7 Artistic Swimming](../../software/diving-artistic-swimming/gen7-artistic-swimming.md).[^f1022]
+running [Gen7 Diving](../../software/diving-artistic-swimming/gen7-diving.md) or [Gen7 Artistic Swimming](../../software/diving-artistic-swimming/gen7-artistic-swimming.md).[^f1022]
 CTS released the system in May 2016. It says it built the system because World Aquatics (then
 FINA) and USA Diving had asked for wired terminals at national and international
 events.[^ss2015][^ss2016] It is sold in packages of 3 to 15 judges, part numbers `JSYS-3` to
@@ -231,7 +231,7 @@ Gen7 Diving exchanges data with a meet-management computer over a serial link. C
 imported before an event. Each dive's marks go back once every judge has scored or, in Hold
 mode, once the operator sends them.[^f1022] Names can be exported as an XML file for
 [DisplayLink Plus](../../software/display/displaylink-plus.md) or as CSV, with a variant for the Indiana
-high school association's reporting system.[^f1022] The manual's troubleshooting table notes
+high school association's reporting system, [myIHSAA](../../software/meet-management/myihsaa.md).[^f1022] The manual's troubleshooting table notes
 that the software refuses events of more than eight divers when no hub is connected.[^f1022]
 
 ## Connections

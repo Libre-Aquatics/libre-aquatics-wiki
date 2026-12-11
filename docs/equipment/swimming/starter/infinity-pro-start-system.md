@@ -139,16 +139,16 @@ reason and the governing-body rules.[^product][^wacr]
 
 ## Connections
 
-A start jumper cable (`R-INF-SJxx`) connects the unit's start output to a deck
+A start jumper cable ([`R-INF-SJxx`](../accessories/cts-r-inf-sj-start-jumper-cable.md)) connects the unit's start output to a deck
 plate, wall plate, cable harness, or timer. Unlike the older Infinity, which sent
 only normally-open pulses, the Infinity Pro can signal a timer with either
 normally-open or normally-closed start signaling, so it works with a wider range
 of timers without factory modification.[^datasheet] The speaker port outputs a
-maximum of 40 W and accepts one external `R-INF-SPxxx` speaker; the manual
+maximum of 40 W and accepts one external [`R-INF-SPxxx`](../external-speaker/cts-inf-sp.md) speaker; the manual
 directs that only the CTS-approved Infinity external speaker be attached,
 because any other type of speaker can cause the start system to fail.[^datasheet]
-Integrated attachment points let the unit mount on a tabletop, on the `TR-3`
-tripod, or on a flagpole with the `START-FPM-2` mount.[^datasheet]
+Integrated attachment points let the unit mount on a tabletop, on the [`TR-3`](../accessories/cts-tr-3-tripod.md)
+tripod, or on a flagpole with the [`START-FPM-2`](../accessories/cts-start-fpm-2.md) mount.[^datasheet]
 
 ## Care and maintenance
 
@@ -179,8 +179,9 @@ hand.[^f1063]
 | Warranty / safety | Two-year limited; UL listed |
 
 <!-- TODO: needs source: operating temperature and humidity range (recorded for the
-     other CTS systems but not for this one), and the actual external-speaker part
-     numbers behind the `R-INF-SPxxx` wildcard. Both should be in CTS F1063. 
+     other CTS systems but not for this one), which should be in CTS F1063. The
+     external-speaker numbers behind the `R-INF-SPxxx` wildcard are not in F1063; the Infinity
+     datasheet Rev 04/14 gives INF-SP125 and INF-SP200 (see cts-inf-sp.md).
 Maintenance checklist (3 December 2026): the CTS checklist (September 2024) Start Systems rows ("Pro and Elite" charge 4–6 h) and F1063 Rev 202508 Battery Charging, Maintenance and Storage were read.
 -->
 
@@ -188,14 +189,14 @@ Maintenance checklist (3 December 2026): the CTS checklist (September 2024) Star
 
 - `INF-PRO`, Infinity Pro Start System, 115 V charger; `INF-PRO-F`, 230 V-charger
   variant.[^datasheet]
-- `M2-xx`, Infinity-series microphone; the suffix is the cable length. `M2-C15`
+- [`M2-xx`](../accessories/cts-m2-microphone.md), Infinity-series microphone; the suffix is the cable length. `M2-C15`
   has a 15 ft coiled cable; straight-cable options are 25, 50, 100, 150, or
   200 ft.[^datasheet][^product]
 - `R-INF-SJxx`, start jumper cable to the timer, in 25, 50, 75, 100, or
   165 ft lengths (the suffix is the length).[^datasheet]
 - `R-INF-SPxxx`, external 40 W speaker with 125 ft or 200 ft cable.[^datasheet]
-- `SMK-1`, kit to mount a speaker on a backstroke pole.[^datasheet]
-- `TR-3`, tripod; `R-085-040`, tripod replacement head; `START-FPM-2`,
+- [`SMK-1`](../accessories/cts-smk-1.md), kit to mount a speaker on a backstroke pole.[^datasheet]
+- `TR-3`, tripod; [`R-085-040`](../accessories/cts-r-085-040-tripod-head.md), tripod replacement head; `START-FPM-2`,
   flagpole mount.[^datasheet]
 
 ## See also

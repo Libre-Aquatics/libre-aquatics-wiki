@@ -291,7 +291,7 @@ This section lists the adapter's part number, its cables and dealer prices.
 - `WA-3`, the adapter. RecSupply listed it as item MMWA350 at $824.56 in September 2026.[^recsupply]
 - `R-015-606`, USB-A to USB-B cable for a laptop or DisplayLink Plus computer.[^f1045]
 - `R-015-638`, antenna extension cable for outdoor signs, sold separately.[^f1045]
-- R-DC console cable and R-DC4 scoreboard cable. F1045's drawing labels the console cable
+- [R-DC](../accessories/cts-r-dc-data-cable.md) console cable and [R-DC4](../accessories/cts-r-dc4-data-cable.md) scoreboard cable. F1045's drawing labels the console cable
   R-20C where the text says R-DC; the difference is not explained.[^f1045]
 - `WA-2`, the predecessor, sold by KAP7 at $725.00 in September 2026.[^kap7]
 

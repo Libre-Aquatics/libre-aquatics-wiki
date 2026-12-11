@@ -270,7 +270,7 @@ three months, and asks for a portable board to be stored somewhere safe and dry.
 - `SP-01-0001`, the separate sign panel, ordered on its own.[^poolweb]
 - `CAD-MINI-4` and `CAD-MINI-5`, the [caddies](../accessories/cad-mini.md) that hold four or five modules
   and roll the board to the deck.[^caddy]
-- `R-xxDC` and `R-2DC` data cables for the RS-232 side, and `R-DC4-xx` for RS-485, each
+- [`R-xxDC`](../accessories/cts-r-dc-data-cable.md) and `R-2DC` data cables for the RS-232 side, and [`R-DC4-xx`](../accessories/cts-r-dc4-data-cable.md) for RS-485, each
   ordered to length.[^f927]
 - Portable stands, sold with their own brackets, screws, speed pins and a 4 mm hex
   wrench.[^f927]

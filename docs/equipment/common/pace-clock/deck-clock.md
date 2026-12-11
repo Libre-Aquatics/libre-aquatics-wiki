@@ -342,7 +342,7 @@ F985 names four sources of data, and later CTS documents add a fifth.
   the clock. Two of the console's scoreboard channels must be at their factory defaults, channel 1
   shown on module 1 and channel 2 on module 3; the console's Define Module submenu restores
   both in one step. On a System 6 the game setup must also be set not to show running
-  tenths.[^f985] The console reaches the clock either through an `R-xxDC` data cable or
+  tenths.[^f985] The console reaches the clock either through an [`R-xxDC`](../accessories/cts-r-dc-data-cable.md) data cable or
   wirelessly through a [WA-2](../scoreboard-control/wa-2.md) adapter set for multisport
   scoreboards.[^f985][^ds18] The [WA-3](../scoreboard-control/wa-3.md) guide covers the same
   job: it lists deck clocks among the MS- multisport boards and requires them to be at address
@@ -357,7 +357,7 @@ page name only the System 6.[^f985][^cat15][^ctsdc]
 
 ## Power and batteries
 
-The clock runs on two Powersonic PS1270 sealed gel-cell batteries or on mains power. F985
+The clock runs on two [Powersonic](../../../vendors/power-sonic.md) PS1270 sealed gel-cell batteries or on mains power. F985
 gives the internal supply as 150 W, accepting 100–240 V at 50/60 Hz and at most 2 A. The
 datasheets describe the same input as 120/240 VAC, autosensing.[^f985][^ds18]
 
@@ -372,7 +372,7 @@ series have fallen to 22 V, and the clock powers down at 20 V.[^f985a] None of t
 documents cited here gives a run time.
 
 The clock ships with the batteries' red leads disconnected, and they must be connected
-before first use.[^f985] Replacement cells are CTS part `R-420-003`. They are always
+before first use.[^f985] Replacement cells are CTS part [`R-420-003`](../../swimming/accessories/cts-r-420-003-battery.md). They are always
 replaced as a pair, and are reached from under covers at the clock's feet.[^f985] CTS sells
 the same part as the battery for its start systems.[^ctsdc]
 

@@ -46,7 +46,7 @@ the half-way point, and each excluded players' re-entry area measures 2.0 by 1.0
 
 A water polo match runs two clocks at once, and both are shown counting down. The game clock
 shows the time left in the period, and the shot clock shows how long the team with the ball has
-left to shoot. World Aquatics does not say which way a clock must run, but the NFHS high school
+left to shoot. World Aquatics does not say which way a clock must run, but the [NFHS](../../vendors/nfhs.md) high school
 rules of 2012-13 required every visible clock to show time remaining, and Swiss Timing's water
 polo console counts down by default.[^wacr][^nfhs][^wpo] A clock that appears to run backward is
 therefore working as intended.

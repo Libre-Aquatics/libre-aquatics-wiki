@@ -39,6 +39,7 @@ Adapters and receivers that carry data to a board are under
 |---|---|---|
 | [Phone-jack junction box](daktronics-phone-jack-junction-box.md) | Daktronics | Connects a console or computer to permanent scoreboard wiring |
 | [Dual phone-jack junction box](daktronics-dual-phone-jack-junction-box.md) | Daktronics | Connects one or two consoles to a main and an auxiliary scoreboard |
+| [WB-1 wall box](cts-wb-1.md) | Colorado Time Systems | Wall socket for a console's data cable on permanently installed flip-digit scoreboards |
 
 ### Cables
 
@@ -71,6 +72,7 @@ Adapters and receivers that carry data to a board are under
 | [USB-MINI](alge-usb-mini.md) | ALGE-Timing | USB cable supplied with the USB-WTN |
 | [RTD cable 0A-1240-0032](daktronics-rtd-cable.md) | Daktronics | Carries an OmniSport 2000's real-time data to a display controller |
 | [Hy-Tek data cable](hy-tek-data-cable.md) | Daktronics | Downloads workouts to the [PC-2001](../pace-clock/pc-2001.md) and [PC-2002](../pace-clock/pc-2002.md) |
+| [SC-3](cts-sc-3-cable.md) | Colorado Time Systems | Short data cable from a flip-digit scoreboard console to a WB-1 wall box |
 
 ### Power
 
@@ -78,6 +80,7 @@ Adapters and receivers that carry data to a board are under
 |---|---|---|
 | [NGAZ/R](alge-ngaz-r.md) | ALGE-Timing | Mains supply for several display boards at once |
 | [PS-KP](alge-ps-kp.md) | ALGE-Timing | Battery pack for running a D-LINE board without mains power |
+| [CA-1](cts-ca-1.md) | Colorado Time Systems | 40 ft cord running a portable flip-digit scoreboard or shot clock from a vehicle lighter socket |
 
 ### Converters and USB links
 
@@ -99,6 +102,22 @@ Adapters and receivers that carry data to a board are under
 | [GTT carrying bags](alge-gtt-carrying-bags.md) | ALGE-Timing | Carry six-digit GAZ5 and D-LINE boards |
 | [Scoreboard caddy](scoreboard-caddy.md) | Colorado Time Systems | Wheeled frame for up to five full-size LED or light-reflective modules |
 | [Mini scoreboard caddy](cad-mini.md) | Colorado Time Systems | Wheeled frame for four or five scoreboard modules |
+| [WM-4 and WM-5](cts-wm-4.md) | Colorado Time Systems | Wall brackets for flip-digit scoreboard modules and shot clocks |
+| [CAD-P](cts-cad-p.md) | Colorado Time Systems | Wheeled frame for a 60 in portable flip-digit scoreboard |
+
+### Audio
+
+| Item | Manufacturer or seller | Use |
+|---|---|---|
+| [MIC-LC](cts-mic-lc.md) | Colorado Time Systems | Push-to-talk microphone for the console of the SC shot clocks |
+| [MA-1](cts-ma-1.md) | Colorado Time Systems | Adapter cable from a tape player to a flip-digit scoreboard console |
+
+### Replacement parts
+
+| Item | Manufacturer or seller | Use |
+|---|---|---|
+| [Control board 2860](cts-2860-control-board.md) | Colorado Time Systems | Main board of flip-digit scoreboards made before December 1998 |
+| [Control board 0066-4290](cts-0066-4290-control-board.md) | Colorado Time Systems | Main board of flip-digit scoreboards made from December 1998 |
 
 ### Tools
 

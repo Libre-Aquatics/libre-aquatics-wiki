@@ -18,6 +18,8 @@ infobox:
     value: 'Gigabit Ethernet; WTN radio'
   - label: Power
     value: 'PoE+ or 9–13.4 V DC'
+  - label: Software
+    value: '[OPTIc3.NET](software/timing/alge-optic3-net.md)'
   - label: Status
     value: 'Current'
 ---

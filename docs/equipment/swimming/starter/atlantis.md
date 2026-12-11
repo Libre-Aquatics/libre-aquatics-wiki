@@ -78,11 +78,13 @@ status. The batteries are rechargeable and replaceable.[^atlantis][^swimnerd]
 ## Operation
 
 The start strobe is a 360 degree LED unit that SST describes as visible even in
-full sun; an optional external strobe connects with an on/off switch and no
-cable changes.[^atlantis] SST says the Atlantis works with all swim timing
-systems and names Colorado Time Systems and Daktronics in particular. It sells
-starter microphones for those two systems as separate
-products.[^atlantis][^pricing]
+full sun. An optional external strobe has its own on/off switch, so it can be
+turned off without unplugging its cable.[^atlantis] SST says the Atlantis works
+with all swim timing systems and names Colorado Time Systems and Daktronics in
+particular.[^atlantis] SST also sells
+[starter microphones](../accessories/sst-starter-microphones.md) for those two
+timing systems, listed with its harness and speaker items rather than with the
+Atlantis.[^pricing]
 
 ## Audio
 
@@ -111,11 +113,10 @@ sold in six-, eight-, and ten-lane versions.[^atlantis][^pricing]
 
 SST lists the following accessories for the Atlantis:
 
-- Pole and wall mount.[^pricing][^swimnerd]
+- [Pole and wall mount](../accessories/sst-atlantis-pole-wall-mount.md).[^pricing][^swimnerd]
 - Spare microphone (25 foot cable).[^atlantis][^pricing]
-- External strobe.[^atlantis][^pricing]
+- [External strobe](../accessories/sst-atlantis-external-strobe.md).[^atlantis][^pricing]
 - SST Lane Speaker and 6-, 8-, or 10-lane speaker harness.[^pricing]
-- Colorado Time Systems and Daktronics starter microphones.[^pricing]
 
 ## See also
 

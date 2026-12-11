@@ -18,6 +18,6 @@ not an aquatics vendor; the page exists because its products appear in the timin
 
 This article is a stub. FTDI is an electronics company whose
 [USB-NMC-2.5m](../equipment/swimming/accessories/usb-nmc-2-5m.md) cable and USB drivers are named in
-Superior Swim Timing documentation.
+Superior Swim Timing documentation, and its drivers also ship as the [CTS USB drivers](../software/timing/cts-usb-drivers.md).
 
 See the [vendors overview](index.md) for the other companies this wiki covers.

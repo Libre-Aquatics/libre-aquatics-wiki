@@ -92,13 +92,11 @@ documentation uses `SS`. What ties the label to this generation:
   below).[^f875-0604]
 - CTS's current power-supply compatibility list, alongside the `SS`/`SSF`/`WSS`/
   `WSSF` Championship variants, names two legacy start systems, `SS-01` and
-  `SS-02`, which may be this earlier generation; the listed power supply fits
-  start systems that, like this one, run from an external supply. The numbering
-  also matches CTS's earlier `SS-1`/SS2 loudspeaker start systems, documented
-  in the [SS2 Electronic Start System](ss2.md) article, so the identification is
-  uncertain.[^psu]
+  `SS-02`.[^psu] These are not this generation: CTS's start-system troubleshooting
+  page files them under its SS1 and SS2 headings, which makes them the earlier
+  [`SS-1`](ss-1.md) and [SS2](ss2.md) loudspeaker start systems.[^ctsts]
 - CTS's manual library still includes "Championship Start System Legacy Tripod
-  Mounting Instructions" (document `TR-2`), separate from the current `TR-3`
+  Mounting Instructions" (form F845, for the [`TR-2`](../accessories/cts-tr-2-tripod.md) tripod), separate from the current [`TR-3`](../accessories/cts-tr-3-tripod.md)
   tripod; the 2004 manual specifies the `TR-2` as the unit's optional
   tripod.[^manuals][^f875-0604]
 - CTS's legacy Spanish-language site hosts the 2004 manual in its manuals
@@ -131,7 +129,7 @@ and public-address audio sounds through the deck-wired external speakers, on
 two speaker circuits. The main circuit drives up to twelve 6-watt, 45-ohm
 moisture-resistant reflex speakers mounted under the starting blocks; its start
 tone is fixed at full volume. The
-auxiliary circuit drives up to two 10-watt, 8-ohm compression speakers, for
+auxiliary circuit drives up to two 10-watt, 8-ohm compression speakers ([`SP-10/8`](../external-speaker/cts-sp-10-8.md)), for
 example on a backstroke pole, with an adjustable start-tone volume. The system
 also supports an optional underwater speaker, for underwater recall and for
 addressing swimmers in training. The unit also drives the speedlights on CTS
@@ -174,7 +172,7 @@ this model. It assumes the dual tone itself did not change between models. The
 [start-systems overview](index.md) gives the measurements and how they were
 made.[^tones]
 
-The optional wireless-microphone kit consists of a belt-clipped transmitter and
+The optional [wireless-microphone kit](../accessories/cts-cmpss-k.md) consists of a belt-clipped transmitter and
 a receiver that plugs into the rear panel; the receiver's model designation,
 `RXR`, appears on its FCC identification label. The receiver carries squelch and
 channel-select controls and an indicator LED that lights when it is receiving
@@ -265,6 +263,7 @@ start and end of each season.[^f875]
 [^tones]: [Libre Aquatics Wiki, Start systems: start tones](index.md#start-tones) (recordings measured for the wiki, 2026).
 [^advert]: Colorado Time Systems advertisement, "Tips for Training with the Championship Start System," *Swimming Technique* 41(1), April–June 2004, p. 16 (©2004 Colorado Time Systems). [Issue PDF](https://www.swimmingworldmagazine.com/premium/samples/200404st.pdf).
 [^psu]: [Colorado Time Systems shop, Start System Power Supply (R-920-059)](https://shop.coloradotime.com/products/start-system-power-supply-920-029), compatibility list covering `SS`/`SSF`/`WSS`/`WSSF`, `INF-SSM`/`INF-SSMF`, and legacy `SS-01`/`SS-02`.
-[^manuals]: [Colorado Time Systems, Manuals library](https://coloradotime.com/support/manuals) (lists "Championship Start System Legacy Tripod Mounting Instructions," document TR-2).
+[^ctsts]: [Colorado Time Systems, Start System Troubleshooting Guide](https://coloradotime.com/support/start-system-troubleshooting-guide), SS1 and SS2 sections (`SS-01`, `SS-02`, upgrade kit).
+[^manuals]: [Colorado Time Systems, Manuals library](https://coloradotime.com/support/manuals) (lists "Championship Start System Legacy Tripod Mounting Instructions," the sheet for the TR-2 tripod).
 [^f875]: [Colorado Time Systems, Championship Start Instruction Guide (F875 Rev. 202202)](https://coloradotime.com/hubfs/CTS%20Website%20%20Assets/Manuals/Swim%20Timing%20Components/Start%20Systems/Champ_Start_User_Guide_F875.pdf).
 [^checklist]: [Colorado Time Systems, Maintenance Checklist](https://www.coloradotime.com/hubfs/CTS%20Website%20%20Assets/Datasheets/Maintenance-Checklist.pdf) (September 2024).

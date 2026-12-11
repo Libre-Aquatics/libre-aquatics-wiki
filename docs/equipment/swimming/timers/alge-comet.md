@@ -115,7 +115,8 @@ as a terminal for diving judges, and as a repeater for the swimming results of a
 ## Role in the timing system
 
 A Comet can be a timer on its own, with bibs and times stored in memory and sent to a computer
-later. It can also be one of several units placed at the start, the intermediate points and the
+later; the Training program's manual pairs it with ALGE's
+[Com to File](../../../software/timing/alge-com-to-file.md) PC software for this.[^training] It can also be one of several units placed at the start, the intermediate points and the
 finish of a course, each recording the time of day.[^manual][^memo] Other programs turn it into a
 keypad for a display board, a scoring terminal for judges on a network, or a second display
 that repeats what a larger ALGE timer is showing.[^manual][^pd][^terminal]

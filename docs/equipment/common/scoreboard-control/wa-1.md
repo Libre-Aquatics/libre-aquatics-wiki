@@ -189,9 +189,9 @@ Each set-up pairs a switch setting with a particular cable.[^f929]
 
 | Role | Device | Switches 1 and 2 | Jack used | Cable |
 |---|---|---|---|---|
-| Transmit | System 6, other CTS timer or UPC-C | Down, down | RS-232 | `R-2DC` |
-| Transmit | Laptop running SynchroMM | Down, down | RS-232 | `R-0002-0428` and USB-to-serial adapter `015-467` |
-| Receive | LED scoreboard, pace clock or shot clock | Up, up | RS-485 | `R-DC4` |
+| Transmit | System 6, other CTS timer or UPC-C | Down, down | RS-232 | [`R-2DC`](../accessories/cts-r-dc-data-cable.md) |
+| Transmit | Laptop running SynchroMM | Down, down | RS-232 | [`R-0002-0428`](../accessories/cts-r-0002-0428-cable.md) and USB-to-serial adapter [`015-467`](../accessories/cts-015-467-usb-serial-adapter.md) |
+| Receive | LED scoreboard, pace clock or shot clock | Up, up | RS-485 | [`R-DC4`](../accessories/cts-r-dc4-data-cable.md) |
 | Receive | LED numeric scoreboard with no RS-485 jack | Up, down | RS-232 | `R-2DC` |
 | Receive | DisplayLink computer | Up, down | RS-232 | `R-0002-0428` |
 

@@ -167,7 +167,8 @@ The timer records the time of day and works out net times from it. Times go into
 the start number and channel. The Timy holds about 15,000 times and the Timy2 and Timy3 about
 30,000.[^timy][^timy2][^timy3] The original Timy manual is inconsistent on this point, giving
 about 13,000 times in its memory section.[^timy] Firmware sits in flash memory and is updated
-free of charge over USB.[^timy3][^leaflet]
+free of charge over USB; the Timy3 manual names both a USB update program and ALGE's
+[Install Manager](../../../software/timing/alge-install-manager.md) for this.[^timy3][^leaflet]
 
 All three generations run from six AA cells or an internal battery pack. The printer models
 must use the pack.[^timy3] Running time depends on the generation. ALGE gives about 25 hours
@@ -206,7 +207,7 @@ This section covers the three ways ALGE uses the timer at a pool.
 In ALGE's semi-automatic package, a timekeeper at each lane presses a push button at the finish.
 Each button has its own channel, so the timer ranks the lanes as the times arrive and prints
 the order.[^cat2013] The start signal enters on channel 0 and the eight lanes take the remaining
-channels. The TrackTimer program then records a separate finish time for each lane from its own
+channels. The [TrackTimer](../../../software/timing/alge-tracktimer.md) program then records a separate finish time for each lane from its own
 channel.[^tracktimer][^cat2026] In the wired form the buttons, ALGE's
 [023-02](../semi-automatic/pushbutton/alge-023-02.md), plug into an eight-lane
 [MC8](../deck-cabling/alge-mc8.md) cable. The 2013 catalogue pairs a Timy2 PXE with the
@@ -240,7 +241,7 @@ computer by the WTN radio.[^cat2026] For swimming results, ALGE's
 September 2018. It works with the PC-Timer, Backup, TrackTimer and Swim Trainer
 programs.[^swimtime] [Hy-Tek Meet Manager](../../../software/meet-management/hy-tek-meet-manager.md) takes Timy
 results through [Generic Network File Sharing](../../../software/file-formats/generic-network-file-sharing.md).
-An ALGE program on a computer cabled to the Timy writes one file per race into a shared folder,
+An [ALGE program](../../../software/timing/alge-hy-tek-interface.md) on a computer cabled to the Timy writes one file per race into a shared folder,
 and Meet Manager reads it from there. The operator enters each race on the Timy as a four-digit
 number, the event in the first two digits and the heat in the last two.[^hytek]
 
@@ -320,6 +321,8 @@ Sources: the 2013 and 2026 catalogues and the TrackTimer guide.[^cat2013][^cat20
 - [TM-SWIM](alge-tm-swim.md): ALGE's fully automatic swimming timing console
 - [Timer S4](alge-timer-s4.md): an earlier ALGE multi-sport timer with a swimming program
 - [023-02](../semi-automatic/pushbutton/alge-023-02.md): the push button used with it
+- [Timy USB](../../../software/timing/alge-timy-usb.md), [Time.NET](../../../software/meet-management/alge-time-net.md) and [Excel Writer](../../../software/timing/alge-excel-writer.md): ALGE PC software for the Timy
+- [Cable 205-02](../../common/accessories/alge-cable-205.md): ALGE's D-SUB serial cable for the Timy
 - [Semi-automatic timing](../semi-automatic/index.md): the semi-automatic timing overview
 - [Timers](index.md): the timers overview
 - [ALGE-Timing](../../../vendors/alge-timing.md): the manufacturer
