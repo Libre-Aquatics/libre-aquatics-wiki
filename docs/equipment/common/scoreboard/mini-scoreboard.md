@@ -196,7 +196,10 @@ outermost threaded holes, left standing 3 to 4 mm proud and treated with anti-se
 drops onto the keyholes. CTS has the installer test-fit a module at the lowest and highest
 positions before tightening the brackets, then build the column from the bottom up, and
 leaves the end trim until the data connections have been proved. The wall has to carry
-about 28 lb (13 kg) per module.[^f927]
+about 28 lb (13 kg) per module.[^f927] CTS's 2008 catalogue lists an "LED Portable
+Scoreboard" with the same 48 by 13.75 by 4 inch cabinet and 5 inch red digits, which
+appears to be this board under an earlier name; it gives that board's weight as 26 lb
+(11.8 kg), not 28 lb.[^mtc2008]
 
 Two columns can sit side by side, and boards stacked in a column are joined to each other
 with data cables, the last one reaching a wall plate, a cable left accessible, or a wireless
@@ -293,6 +296,7 @@ See everything tagged [Scoring](../../../categories.md).
 
 ## References
 
+[^mtc2008]: Colorado Time Systems, Making Time Count: High Impact Visual Display Systems (2008 catalogue), portable scoreboards.
 [^f927]: Colorado Time Systems, Mini Scoreboard User Guide (F927 Rev. 201202, ©2012).
 [^ds14]: Colorado Time Systems, Mini LED Scoreboard datasheet (Rev. 03/14), specifications and part-number table.
 [^ds26]: Colorado Time Systems, Mini LED Swimming Scoreboard datasheet (Rev. 03/26), specifications and part-number table.

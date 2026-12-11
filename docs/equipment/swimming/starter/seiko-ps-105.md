@@ -1,6 +1,7 @@
 ---
 title: Seiko PS-105 Electronic Starter
 description: "The Seiko PS-105, a discontinued portable electronic starter with a pistol and separate speaker box, the earliest documented model before the PS-110J."
+updated: 2026-12-11
 tags:
   - Equipment
   - Timing
@@ -42,6 +43,17 @@ maintenance:
 ---
 <!--
 Maintenance checklist (3 December 2026): PS-105 manual R-I3002 precautions were read.
+
+Review (11 December 2026): the whole of manual R-I3002 (10 pages, Japanese) was reread
+against this page, with the parts-and-functions page rendered from the PDF to confirm the
+OCR. Added from it: the pistol's microphone volume control and charge-complete lamp, the
+speaker box's own power switch and volume control, the three-step connection order, the
+battery-cover methods, the polarity precaution, and the headset's black ABS housing. The
+OCR reading of the S position as power off was checked against the page image and is what
+the manual prints. Nothing else in sources/ names the PS-105: the source tracker and a grep
+of every extraction found no other mention. The manual has no troubleshooting table, no
+safety warnings section and no maintenance interval beyond the battery checks already
+listed, so the maintenance block is unchanged.
 -->
 
 The Seiko PS-105 is a discontinued portable electronic starter made by
@@ -55,9 +67,9 @@ timer.[^manual] Like every unit in this line it is general sports equipment rath
 than swimming-specific. Seiko lists it under multi-timing rather than swimming and
 publishes no governing-body certification for it, where its poolside
 [PS-1200](seiko-ps-1200.md) generator of the same period was listed as conforming to
-FINA rules and certified by the Japan Swimming Federation.[^discidx][^ps1200] This
-article is a starting point; the overview of [starting systems](index.md) covers the shared
-background that applies to every starter.
+FINA rules and certified by the Japan Swimming Federation.[^discidx][^ps1200] The
+[start-systems overview](index.md) covers the history and governing-body rules common to
+every starter.
 
 ## Models and naming
 
@@ -93,8 +105,27 @@ and the contact signal together.[^manual] The manual glosses both OFF and S as �
 power off, which appears to be a misprint, since it gives the S position no other
 function. Later units in the line added a second, electronic tone.
 
-A separate whistle switch on the speaker box sounds a whistle at a fixed level that the
-volume control does not affect.[^manual]
+The pistol also carries the starter's voice. The `PS-60` headset plugs into a
+microphone connector on the pistol, a volume control beside it raises the level when
+turned to the right, and the voice reaches the speaker box over the same cable as the
+start sound, so the box doubles as a loudspeaker for commands. A charge-complete lamp on
+the pistol lights once the strobe has charged, after which a pull of the trigger fires
+it.[^manual]
+
+The speaker box has its own power switch and a volume control. A separate whistle switch
+on the box sounds a whistle at a fixed level that the volume control does not affect, and
+Seiko notes that this level is loud.[^manual]
+
+Seiko gives the reasons for the electronic design as the absence of misfires and smoke,
+which a powder pistol produces, and the strobe, which lets hand timers see the
+start.[^manual]
+
+Setting the system up takes three connections. The pistol's output goes to the cable
+with box, the box's audio jack goes to either the AUX or the MIC input of the speaker
+box, which accept it equally, and the headset goes into the pistol's microphone
+connector. The pistol's battery cover is held by a screw turned towards OPEN to release
+it and towards CLOSE to secure it; the speaker box's cover, on the back, slides upward
+off the case.[^manual]
 
 ## Audio
 
@@ -103,7 +134,7 @@ pressure level is 93 dB at 10 m. Its audio input is rated at -20 dB into 100 kΩ
 pistol delivers its microphone input at -50 dB and its pistol and microphone output at
 -10 dB.[^manual]
 
-Seiko states that the speaker box can be used on its own, in multiples, or connected to
+Seiko states that the speaker box works alone, in multiples, or connected to
 other equipment, but the manual sets no limit on the number of boxes and gives no
 maximum cable length. Those limits appear only in the later
 [PS-110](seiko-electronic-starting-system.md) manual and must not be read back onto
@@ -129,8 +160,8 @@ connector as well, to a Marushin `MJ-192`.[^ps110man]
 ## Care and maintenance
 
 Seiko asks for the batteries to be checked before each use, since weak cells can stop the starter
-working properly. If it will be unused for about two weeks or more, the dry cells are taken out so
-that leaks cannot corrode it.[^manual]
+working properly, and for each cell to go in the right way round. If it will be unused for about
+two weeks or more, the dry cells are taken out so that leaks cannot corrode it.[^manual]
 
 ## Specifications
 
@@ -175,6 +206,7 @@ Headset microphone (`PS-60`):
 | Type | Condenser microphone |
 | Output impedance | 1.6 kΩ ±30% |
 | Sensitivity | -68 dB ±3 dB |
+| Enclosure | ABS resin, black |
 | Dimensions | 160 W × 170 D × 68 H mm |
 | Weight | Approx. 45 g (including cable) |
 

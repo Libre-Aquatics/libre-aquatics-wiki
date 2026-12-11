@@ -1,6 +1,7 @@
 ---
 title: Seiko PS-107 Electronic Starter
 description: "The Seiko PS-107, a discontinued electronic starter that replaced the PS-105, adding a second start sound and a semiconductor relay for the start contact."
+updated: 2026-12-11
 tags:
   - Equipment
   - Timing
@@ -37,12 +38,26 @@ maintenance:
   - task: Check the batteries, and do not fit cells past their expiry date
     intervals: [before-use]
     cite: [manual]
+  - task: Test the system at the venue for hum, noise or picked-up radio before the event
+    intervals: [before-use]
+    cite: [manual]
   - task: Take the batteries out and store them separately
     intervals: [after-use]
     cite: [manual]
 ---
 <!--
 Maintenance checklist (3 December 2026): PS-107 manual precautions were read.
+
+Review (11 December 2026): the whole of manual R-I3003 (13 pages, Japanese) was reread
+against this page, with the connection-and-test page and the troubleshooting table rendered
+from the PDF to check the OCR. Added from it: the safety warnings (high-voltage strobe
+circuit, wet hands, flash near the eyes, whistle near the ears, audio interference), the
+ready-lamp behaviour, the headset's parts, the connection-and-test sequence, the
+troubleshooting table, and a before-use task for the venue test that precaution 5 asks for.
+The troubleshooting row for a dark ready lamp prints that the strobe still fires; that
+appears to be a misprint, since the cause it gives is weak strobe cells, so the page reports
+only the cause and the fix. No other document in sources/ names the PS-107 (source tracker
+and a grep of every extraction checked).
 -->
 
 The Seiko PS-107 is a discontinued portable electronic starter made by
@@ -55,9 +70,8 @@ every unit in this line it is general sports equipment rather than swimming-spec
 Seiko lists it under multi-timing rather than swimming and publishes no governing-body
 certification for it, where its poolside [PS-1200](seiko-ps-1200.md) generator of the
 same period was listed as conforming to FINA rules and certified by the Japan Swimming
-Federation.[^discidx][^ps1200] This article is a starting point; the
-overview of [swim start systems](index.md) covers the shared background that applies to every
-starter.
+Federation.[^discidx][^ps1200] The background common to every starter, including the
+governing-body rules, is set out in the [start-systems overview](index.md).
 
 ## Models and naming
 
@@ -97,9 +111,63 @@ start signal; at the ON position it produces a simulated pistol shot with the sa
 flash and signal.[^manual] The [PS-105](seiko-ps-105.md) before it had only the one
 simulated shot.
 
+A ready lamp on the pistol lights when the strobe has finished charging. Pulling the
+trigger before then still produces the start sound and the start signal, but the flash
+is weaker than normal. If the lamp is still dark several minutes after power-on, Seiko
+treats that as a possible fault and directs the user to check the cells and the
+cables.[^manual]
+
+The `PS-60` headset has a boom arm that is bent to bring the microphone near the mouth,
+a headband, an ear pad, a clip that keeps the cable from tangling around the body, and a
+pin plug that must be pushed fully home in the pistol's microphone connector. The
+pistol's microphone volume control raises the level when turned to the right.[^manual]
+
 A separate whistle switch on the speaker box sounds a whistle at a fixed, loud level
 that the volume control does not affect, which Seiko warns to bear in mind when
-operating it.[^manual]
+operating it. The box's horn is to be aimed at the athletes.[^manual]
+
+### Setup and testing
+
+The manual sets out an eight-step check. With cells fitted in the pistol and the
+speaker box, the pistol is connected to the cable with box, and the box's audio jack to
+either the AUX or the MIC input of the speaker box; the small box is then fixed to the
+side of the speaker box with the hook-and-loop strip there. The headset goes into the
+pistol. The pistol is switched to ON and its ready lamp should light within a few
+seconds; the speaker box is switched on with its volume at about the midpoint. A pull of
+the trigger should then produce the flash and the pistol sound, and the headset's voice
+should come out of the speaker box once the pistol's microphone volume is
+adjusted.[^manual] Seiko adds that both volume controls may need resetting for each
+venue to avoid feedback howl.[^manual]
+
+The later [PS-110](seiko-electronic-starting-system.md) changed this sequence: its
+manual has every volume control turned to minimum before power-on rather than the
+speaker box set to the midpoint.[^ps110man]
+
+### Safety and troubleshooting
+
+The manual opens with warnings. The pistol contains a high-voltage circuit for the
+strobe, so it is not to be taken apart or modified, and not to be used with wet hands,
+because of the risk of electric shock. The flash is not to be fired close to anyone's
+eyes, since it can blind for a moment, and the whistle is not to be sounded near
+anyone's ears. Because the speaker box contains an audio amplifier, the installation
+or the surroundings can let in noise or radio-frequency interference, heard as hum or
+a broadcast station; Seiko asks for a test at the venue beforehand and for care over the
+cabling, with shielded cable as the norm.[^manual]
+
+The troubleshooting table pairs each symptom with a cause and a remedy:
+
+| Symptom | Cause | Remedy |
+|---|---|---|
+| Neither sound nor flash at switch-on | Weak pistol cells, or cells fitted the wrong way round | Replace all four pistol cells |
+| Pistol sound but no ready lamp | Weak strobe cells | Replace the pistol cells |
+| Distorted or breaking-up sound | A volume control at maximum, or weak speaker-box cells | Turn the volume down, or replace the speaker-box cells |
+| Noise on the sound | Poor connector contact | Reseat each connector |
+| No start signal | Poor connector contact, weak pistol cells, or a faulty cable (long and high in resistance, broken or shorted) | Reseat the connectors, replace the cells, or replace the cable |
+
+Seiko also disclaims responsibility for damage arising from improper use, from handling
+contrary to the manual, from repair or modification by anyone it has not appointed,
+from a faulty installation, or from fire, natural disaster and other outside
+causes.[^manual]
 
 ## Audio
 
@@ -108,7 +176,7 @@ level of 93 dB at 10 m, with an audio input of -20 dB into 100 kΩ. The pistol t
 microphone input at -50 db, produces the simulated pistol sound at -18 db, and passes
 microphone audio at up to -5 db at full volume.[^manual]
 
-Seiko states that the speaker box can be used on its own, in multiples, or connected to
+Seiko states that the speaker box works alone, in multiples, or connected to
 other equipment, but the manual sets no limit on the number of boxes and gives no
 maximum total cable length; the supplied cable is 5 m. It does treat cable length as a
 fault condition, listing a long, high-resistance cable among the causes of a start
@@ -135,7 +203,14 @@ the two.
 ## Care and maintenance
 
 Seiko asks for the batteries to be checked before each use, since weak cells can stop the starter
-working properly, and for expired cells never to be used. After each use the batteries are taken out and kept apart from the unit, because cells left inside can leak and damage it.[^manual]
+working properly, and for expired cells never to be used. Cells go in according to the polarity
+marks. After each use the batteries are taken out and kept apart from the unit, because cells left
+inside can leak and damage it.[^manual] The venue test described under
+[Safety and troubleshooting](#safety-and-troubleshooting) is also a before-use step.[^manual]
+
+The pistol's battery cover is held by a screw turned towards OPEN to release it and towards
+CLOSE to secure it, and holds four AA cells as two pairs. The speaker box's
+cover, on the back, is pressed at its OPEN mark and slid upward to remove it.[^manual]
 
 ## Specifications
 
@@ -181,6 +256,7 @@ Headset microphone (`PS-60`):
 | Type | Condenser microphone |
 | Output impedance | 1.6 kΩ ±30% |
 | Sensitivity | -68 dB ±3 dB |
+| Enclosure | ABS resin, black |
 | Dimensions | 160 W × 170 D × 68 H mm |
 | Weight | Approx. 45 g (including cable) |
 
@@ -203,4 +279,4 @@ equipment.
 [^discidx]: [Seiko Time Creation, discontinued multi-timing products](https://www.seiko-stc.co.jp/support/discontinued_product/sports/multitiming/) (製造時期 1997年～2002年).
 [^discpolicy]: [Seiko Time Creation, discontinued products](https://www.seiko-stc.co.jp/support/discontinued_product/) (repair and parts supply run, as a rule, for seven years from the end of production).
 [^ps1200]: [Internet Archive, Seiko swimming products index, 18 April 2009 snapshot](http://web.archive.org/web/20090418201441if_/http://www.seiko-sts.co.jp/products/sports/cat01/001.html) (the PS-1200's FINA and Japan Swimming Federation certification lines).
-[^ps110man]: [Seiko Time Creation, Electronic Starting System PS-110 Operating Manual](https://www.seiko-stc.co.jp/products/uploads/pdf/st_ps-110.pdf) (the ten-box and 20 m limits).
+[^ps110man]: [Seiko Time Creation, Electronic Starting System PS-110 Operating Manual](https://www.seiko-stc.co.jp/products/uploads/pdf/st_ps-110.pdf) (the ten-box and 20 m limits; section 4-2).

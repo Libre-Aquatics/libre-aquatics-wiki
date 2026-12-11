@@ -1,7 +1,7 @@
 ---
 title: Swiss Timing StartTime V
 description: "The Swiss Timing StartTime V starting device: e-gun and microphone versions, sport presets, the Wireless Recaller, audio, connectors, specs, and part numbers."
-updated: 2026-11-03
+updated: 2026-12-11
 tags:
   - Equipment
   - Timing
@@ -15,7 +15,7 @@ infobox:
   - label: Type
     value: Electronic starting device
   - label: Speaker
-    value: Built-in high fidelity loudspeaker and amplifier
+    value: Built-in loudspeaker and amplifier
   - label: Amplifier
     value: 'Up to 2 x 20 W; external load 3.2 to 16 Ω'
   - label: Flash
@@ -42,8 +42,8 @@ covers the fuses and states no interval.
 
 The StartTime V is an electronic starting device made by Swiss Timing Ltd of
 Corgémont, Switzerland, for swimming, athletics, and speed skating. It generates
-the start signal for the race: a sound through its built-in high fidelity
-loudspeaker and any connected external loudspeakers, an optical flash, and a
+the start signal for the race: a sound through the high-fidelity speaker
+built into the unit and any connected external loudspeakers, an optical flash, and a
 start pulse to the timing console.[^datasheet] It is sold in two versions, with
 a start and microphone unit (article 3481.930) or with an e-gun trigger (article
 3481.931); neither the e-gun nor the microphone unit is compatible with the
@@ -59,7 +59,9 @@ battery holds its charge for up to 12 months when not in use, and a battery
 indicator shows four levels of charge. The manual rates a full charge at 1,000 starts with
 the unit working stand-alone.[^manual] The operating range is -10 to +50 degrees
 C, the storage range -20 to +70 degrees C, and the unit is rated for 20 to 80
-percent relative humidity, non-condensing.[^datasheet]
+percent relative humidity, non-condensing.[^datasheet] Three LEDs on the main unit's front panel
+report its state: a steady green light while it is on, a flashing green light while the battery
+charges, and a flashing red light when the battery is low.[^manual]
 
 In the microphone-unit version, the starter gives the start from the start and
 microphone unit (SMU) while the microphone amplifies the verbal commands; in
@@ -86,12 +88,18 @@ weighs 650 g with its cable, carries a 7 m cable, and is protected to IP43. It
 holds the START push button, the SPEAK connector for the microphone, the READY 1
 and READY 2 indicators, and a LOW BATTERY warning.[^datasheet][^manual]
 
+The e-gun carries its own small keypad and indicator lights. Its READY 1 light shows that the
+main (primary) timing device is ready and its READY 2 light the backup (secondary) one, the
+same pair the microphone unit has, and a FLASH CHARGE light stays on while the flash recharges.
+The keypad sets the audio channel. One press puts the gun in SPEAK mode, so that the starter's
+commands go out through the headset microphone, and a further key press selects a TEST mode that
+fires the gun without the start sound.[^manual]
+
 The e-gun is the current form of Swiss Timing's electronic start gun, a flash gun
 the company introduced to replace the powder pistol and its transducer. Swiss
 Timing first used the electronic gun at the 2010 Vancouver Winter Olympic Games,
 initially with the earlier StartTime IV; the StartTime V succeeds that unit, which
-is why its e-gun and microphone unit are not compatible with the
-StartTime IV.[^egunds][^datasheet] Independent coverage of the design notes that
+is why the StartTime IV cannot use its e-gun or microphone unit.[^egunds][^datasheet] Independent coverage of the design notes that
 the gun makes no report of its own and sounds only through the loudspeakers, so
 that every athlete hears the start at the same instant rather than as the sound
 reaches them across the pool or track.[^core77][^swisswatches]
@@ -147,7 +155,7 @@ March 2018 version of the manual.[^manual]
 
 ## Audio
 
-The StartTime V contains a high fidelity loudspeaker and an enhanced internal
+Inside the StartTime V are a high-fidelity speaker and what Swiss Timing calls an "enhanced"
 amplifier, with a public-address output of up to 2 x 20 W. A SPEAKER connection
 drives external loudspeakers, and a LINE OUT feeds an external amplifier with
 its own speakers; internal speaker, external speaker, headset, line out, and
@@ -155,11 +163,15 @@ microphone levels are adjusted separately.[^datasheet][^manual]
 
 The user manual specifies the limits for external speakers: the recommended
 load per amplifier is between 3.2 and 16 ohms, and any speaker combination
-inside that range is acceptable; a 2 ohm load is possible but, the manual says,
-results in increased distortion and loss of output power. Speaker polarity must
+inside that range is acceptable; a 2 ohm load also works, but the manual warns
+that it raises distortion and costs output power. Speaker polarity must
 be kept consistent or sound quality degrades. Loudspeaker cables can be
 extended to 30 m with 0.75 mm² cable or 50 m with 1 or 1.5 mm² cable, and the
-microphone cable to 30 m.[^manual]
+microphone cable to 30 m. Longer runs do not harm the unit; past those lengths the speakers lose
+quality and the microphone line picks up noise and hum. As an example of a valid load, the manual
+gives five 16 Ω speakers on one output, which come to 3.2 Ω. The two speaker outputs must never be
+joined to each other or connected to ground, which the manual warns can badly damage the
+amplifiers.[^manual]
 
 In swimming, the external outputs drive Swiss Timing's
 [in-block lane speakers and mobile loudspeaker sets](../external-speaker/swiss-timing.md),
@@ -201,11 +213,25 @@ The connectors are as follows:[^manual]
 | LINE OUT | XLR 3-pin | External sound system, typical impedance 10 kΩ |
 | CHARGER | DIN 3-pin | 12 V DC battery charger |
 
+The pin assignments show what each cable carries. The E-GUN / MICRO lead combines an RS485 data
+pair, a 12 V DC supply and ground, the flash control pair and a balanced audio pair, with two
+pins unused. On START, one pair takes the ready signal in and the other sends the start pulse
+out. FLASH supplies 12 V DC to an external flash alongside its control pair, and LINE OUT is a
+balanced pair with ground.[^manual]
+
 ## Care and maintenance
 
 The unit is fused by a fast fuse F1 (10 A) and a slow fuse F3 (5 A), and spare
 fuses are supplied. Swiss Timing directs that only the supplied charger, or one
-it has approved, be used, to avoid damaging the battery.[^manual]
+it has approved, be used, to avoid damaging the battery.[^manual] The manual's
+specification table rates that charger at 12 V DC and "2Ah", while its package lists name it
+12 V DC, 2 A; the second reading fits a charger and the first looks like a misprint.[^manual]
+
+The case holds no user-serviceable parts. If it has to be opened, Swiss Timing asks for a
+qualified technician and for the power cable to be unplugged first. The unit should be kept out
+of splashing water, rain and strong sun. Swiss Timing expects the unit to travel in its reusable
+carrying case, including when it is sent back for repair, and reserves the right to refuse
+warranty cover when it was not.[^manual]
 
 ## Specifications
 
@@ -216,7 +242,7 @@ Main unit:
 | Part numbers | 3481.930 (microphone unit), 3481.931 (e-gun) |
 | Dimensions | 395 × 192 × 160 mm |
 | Weight | 5.8 kg |
-| Speaker | Built-in high fidelity loudspeaker and amplifier |
+| Speaker | Built-in loudspeaker and amplifier |
 | Start tone (measured) | Electronic tone setting: 892.5 and 1020 Hz, about 0.15 s |
 | Public address output | Up to 2 x 20 W |
 | External speaker load | 3.2 to 16 Ω recommended; 2 Ω with increased distortion |
@@ -253,8 +279,15 @@ package.[^datasheet][^manual]
 - Wireless Recaller: `3481.705`
 - Headset: `9051.8155`
 - Charger, 12 V DC, 2 A: `3418.753`
-- Transportation case: `9072.6001`
-- OMEGA Flash Start: `3481.951.25`
+- Mains cable for the charger, 2 m: `9051.3569` (Europe and Switzerland), `9051.3570` (UK),
+  `9051.3571` (US) and `9051.3572` (Australia)
+- Wireless Recaller kit items: a five-port USB charger (`9051.6084`) and a 1 m USB-A to micro-USB
+  cable (`9051.1344`), shipped in a transportation case
+- Transportation case: `9072.6001`, packed with the e-gun and Recaller versions and the Wireless
+  Recaller, but not listed in the microphone-unit package
+- OMEGA Flash Start: `3481.951.25`; with extension cable, `3481.951.05`
+- Cable on winder to the timing device, 50 m: `1865.050`
+- Multipurpose tripod, for loads up to 8 kg: `9051.6339`
 - Mobile loudspeaker sets: `3399.933.06` (3 with 6 m cables), `3399.934.06` and `3399.934.03`
   (4), `3399.935.06` and `3399.935.03` (5), `3399.936.03` (6), `3399.938.03` (8) and
   `3399.940.03` (10); the 3 m cable sets end in `.03` and the 6 m sets in `.06`

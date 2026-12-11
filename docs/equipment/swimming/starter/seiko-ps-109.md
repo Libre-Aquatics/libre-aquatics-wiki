@@ -1,6 +1,7 @@
 ---
 title: Seiko PS-109 Electronic Starter
 description: "The Seiko PS-109, a discontinued electronic starter that kept the PS-107's pistol and headset, with a new speaker box and a taller case."
+updated: 2026-12-11
 tags:
   - Equipment
   - Timing
@@ -37,12 +38,25 @@ maintenance:
   - task: Check the batteries, and do not fit cells past their expiry date
     intervals: [before-use]
     cite: [manual]
+  - task: Test the system at the venue for hum, noise or picked-up radio before the event
+    intervals: [before-use]
+    cite: [manual]
   - task: Take the batteries out and store them separately
     intervals: [after-use]
     cite: [manual]
 ---
 <!--
 Maintenance checklist (3 December 2026): PS-109 manual precautions were read.
+
+Review (11 December 2026): the whole of manual R-I3001 (12 pages, Japanese, born-digital
+text) was reread against this page. Added from it: the safety warnings, the ready-lamp
+behaviour, the headset's parts, the connection-and-test sequence, the PS-55 battery lid,
+the troubleshooting table, and a before-use task for the venue test that precaution 5 asks
+for. The table differs from the PS-107 one in two places: it lists reversed cells as a cause
+of a dark ready lamp, and it adds a row for a headset plugged straight into the speaker box.
+The manual's own cross-references to battery fitting read "8.8-1" and "8.8-2" where the
+section is 8-1 and 8-2, a slip carried over from the PS-107 manual. No other document in
+sources/ names the PS-109 (source tracker and a grep of every extraction checked).
 -->
 
 The Seiko PS-109 is a discontinued portable electronic starter made by
@@ -56,9 +70,8 @@ sports equipment rather than swimming-specific. Seiko lists it under multi-timin
 rather than swimming and publishes no governing-body certification for it, where its
 poolside [PS-1200](seiko-ps-1200.md) generator of the same period was listed as
 conforming to FINA rules and certified by the Japan Swimming
-Federation.[^discidx][^ps1200] This article is a starting point; the
-overview of [swim start systems](index.md) covers the shared background that applies to every
-starter.
+Federation.[^discidx][^ps1200] For the shared history of starters and the rules that
+govern them, see the [start-systems overview](index.md).
 
 ## Models and naming
 
@@ -104,11 +117,66 @@ centre position the unit produces an electronic beep with the strobe flash and t
 start signal; at the ON position it produces a simulated pistol shot with the same
 flash and signal.[^manual]
 
+A ready lamp on the pistol lights when the strobe has finished charging. Pulling the
+trigger before then still produces the start sound and the start signal, but the flash
+is weaker than normal. If the lamp is still dark several minutes after power-on, Seiko
+treats that as a possible fault and directs the user to check the cells and the
+cables.[^manual]
+
+The `PS-60` headset has a boom arm that is bent to bring the microphone near the mouth,
+a headband, an ear pad, a clip that keeps the cable from tangling around the body, and a
+pin plug that must be pushed fully home in the pistol's microphone connector. The
+pistol's microphone volume control raises the level when turned to the right.[^manual]
+
 A separate whistle switch on the speaker box sounds a whistle at a fixed, loud level
 that the volume control does not affect, which Seiko warns to bear in mind when
-operating it.[^manual] The manual also warns that the headset microphone must be plugged into
-the pistol and not directly into the speaker box, or no audio will be
-produced.[^manual]
+operating it. The box's horn is to be aimed at the athletes.[^manual] The manual also
+warns that the headset microphone must be plugged into the pistol and not directly into
+the speaker box, or no audio will be produced.[^manual]
+
+### Setup and testing
+
+The connection-and-test sequence is the PS-107's, with the new box. Once cells are in
+the pistol and the `PS-55`, the pistol is joined to the cable with box and the box's
+audio jack to either the AUX or the MIC input of the speaker box, and the small box is
+stuck to the side of the `PS-55` with the hook-and-loop strip there. The headset goes
+into the pistol. With the pistol switched to ON, its ready lamp should light within a
+few seconds; the speaker box is then switched on with its volume at about the midpoint.
+A pull of the trigger should give the flash and the pistol sound, and after the
+pistol's microphone volume is set, the headset's voice should be heard from the speaker
+box. Both volume controls may need resetting for each venue to stop feedback
+howl.[^manual]
+
+### Safety and troubleshooting
+
+The warnings repeat the PS-107's. The pistol's strobe circuit runs at high voltage, so
+the pistol is not to be dismantled or modified, or handled with wet hands, for fear of
+electric shock. The flash is not to be fired close to anyone's eyes, since it can blind
+for a moment, and the whistle is not to be sounded near anyone's ears. The speaker box's
+audio amplifier can pick up noise or radio-frequency interference from the installation
+or the surroundings, heard as hum or a broadcast station, so Seiko asks for a test at the
+venue beforehand and for care over the cabling, with shielded cable as the
+norm.[^manual]
+
+The troubleshooting table pairs each symptom with a cause and a remedy:
+
+| Symptom | Cause | Remedy |
+|---|---|---|
+| Neither sound nor flash at switch-on | Weak pistol cells, or cells fitted the wrong way round | Replace all four pistol cells |
+| Pistol sound but no ready lamp | Weak strobe cells, or cells fitted the wrong way round | Replace all four pistol cells |
+| Distorted or breaking-up sound | A volume control at maximum, or weak speaker-box cells | Turn the volume down, or replace the speaker-box cells |
+| Noise on the sound | Poor connector contact | Reseat each connector |
+| No start signal | Poor connector contact, weak pistol cells, or a faulty cable (long and high in resistance, broken or shorted) | Reseat the connectors, replace the cells, or replace the cable |
+| Headset voice not heard from the speaker box | Headset plugged straight into the speaker box | Plug the headset into the cable with box instead |
+
+The last remedy names the cable with box rather than the pistol, although the
+parts-and-functions page and the connection diagram both put the headset plug into the
+pistol.[^manual]
+
+Seiko disclaims responsibility for damage arising from improper use, from handling
+contrary to the manual, from repair or modification by anyone it has not appointed,
+from a faulty installation, or from fire, natural disaster and other outside
+causes.[^manual]
 
 ## Audio
 
@@ -117,7 +185,7 @@ level of 93 dB at 10 m, with an audio input of -20 dB into 100 kΩ. The pistol t
 microphone input at -50 db, produces the simulated pistol sound at -18 db, and passes
 microphone audio at up to -5 db at full volume.[^manual]
 
-Seiko states that the speaker box can be used on its own, in multiples, or connected to
+Seiko states that the speaker box works alone, in multiples, or connected to
 other equipment, but the manual sets no limit on the number of boxes and gives no
 maximum total cable length; the supplied cable is 5 m. It does treat cable length as a
 fault condition, listing a long, high-resistance cable among the causes of a start
@@ -142,7 +210,15 @@ the same as the duration of the electronic sound.[^manual] This is unchanged fro
 ## Care and maintenance
 
 Seiko asks for the batteries to be checked before each use, since weak cells can stop the starter
-working properly, and for expired cells never to be used. After each use the batteries are taken out and kept apart from the unit, because cells left inside can leak and damage it.[^manual]
+working properly, and for expired cells never to be used. Cells go in according to the polarity
+marks. After each use the batteries are taken out and kept apart from the unit, because cells left
+inside can leak and damage it.[^manual] The venue test described under
+[Safety and troubleshooting](#safety-and-troubleshooting) is also a before-use step.[^manual]
+
+The pistol's battery cover is held by a screw turned towards OPEN to release it and towards
+CLOSE to secure it, and holds four AA cells as two pairs. The `PS-55` lid is released by
+turning its knob to the left and secured by turning it to the right, with eight AA cells
+inside.[^manual]
 
 ## Specifications
 
@@ -188,6 +264,7 @@ Headset microphone (`PS-60`):
 | Type | Condenser microphone |
 | Output impedance | 1.6 kΩ ±30% |
 | Sensitivity | -68 dB ±3 dB |
+| Enclosure | ABS resin, black |
 | Dimensions | 160 W × 170 D × 68 H mm |
 | Weight | Approx. 45 g (including cable) |
 

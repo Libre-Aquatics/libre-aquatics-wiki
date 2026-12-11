@@ -2,6 +2,7 @@
 title: File formats
 seoTitle: Swimming meet file formats
 description: "Interchange formats for swim meet entries and results: SDIF, XSDIF, Lenex and the DSV-Standard, Hy-Tek's HY3, CL2, HYV and EV3, and scoreboard data feeds."
+updated: 2026-12-11
 tags:
   - Software
   - Meet management
@@ -50,6 +51,30 @@ and that Swiss Timing consoles can also send.
 The template and name files of the Colorado Time Systems display programs are described
 under [display software](../display/index.md).
 
+## How the formats differ
+
+A file ending in `.sd3` is an SDIF file: SD3 is the extension the specification assigns,
+not a format of its own.[^spec] The other names that come up beside it, CL2 and HY3, are
+the two results files every Hy-Tek export contains. CL2 is the older and follows SDIF
+closely, reusing its record codes, while HY3 is Hy-Tek's own layout.[^convert][^swimstd]
+The HY3 carries data the CL2 cannot, among them results by division, semi-finals and
+swim-offs.[^exporttm] Meet Manager can convert a CL2 to an `.sd3`; no documented route does
+the same for an HY3.[^convert]
+
+| | SDIF (`.sd3`) | CL2 | HY3 |
+|---|---|---|---|
+| Publisher | USA Swimming | Hy-Tek | Hy-Tek |
+| Published specification | Yes, version 3 (1998) | No | No |
+| Line length | 160 characters plus a line terminator | 160 characters | 130 characters |
+| Per-line checksum | None | Four characters | Two characters |
+| Record codes | Defined by the specification | Borrowed from SDIF | Hy-Tek's own |
+| Route to SDIF | Is SDIF | Converted by Meet Manager | None documented |
+
+The checksums matter most to anyone writing these files rather than reading them. Hy-Tek
+never published either algorithm, and its software will not import an HY3 line whose
+checksum is wrong.[^delano] Volunteers worked out both calculations and posted them in
+2010.[^jwh] An SDIF record has no checksum at all.[^spec]
+
 ## See also
 
 - [Software](../index.md): the programs that read and write these formats
@@ -59,3 +84,12 @@ under [display software](../display/index.md).
   [team management software](../team-management/index.md): the two ends of the exchange
 
 See everything tagged [Software](../../categories.md).
+
+## References
+
+[^spec]: [USA Swimming, Standard Data Interchange Format version 3](https://www.usms.org/admin/sdifv3f.txt) (28 April 1998).
+[^exporttm]: [HY-TEK, Export results for TEAM MANAGER or SWIMS](https://hytek.active.com/user_guides_html/swmm8/exportresultstotm.htm) (Meet Manager 8 user guide).
+[^swimstd]: [Swim Community, Understanding swimming file formats](https://community.swimstandards.com/topic/94/understanding-swimming-file-formats-sdif-sd3-hy3-and-cl2) (community discussion).
+[^convert]: [HY-TEK, Convert a Hy-Tek Export CL2 File to SDIF](https://hytek.active.com/user_guides_html/swmm8/converttosdif.htm) (Meet Manager 8 user guide).
+[^jwh]: [jwh, HY-TEK CL2 and HY3 checksum algorithms](https://rec.sport.swimming.narkive.com/y9WjLwDk/hy-tek-cl2-and-hy3-checksum-algorithms), rec.sport.swimming, 28 October 2010.
+[^delano]: [Troy DeLano and Mike Walsh, Hy-Tek file format documents](https://github.com/jgolliher/hyparse/tree/main/resources) (2012–2013; preserved in the hyparse repository after the original link lapsed).

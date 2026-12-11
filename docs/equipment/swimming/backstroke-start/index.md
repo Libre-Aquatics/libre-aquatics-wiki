@@ -2,7 +2,7 @@
 title: Backstroke start devices
 seoTitle: Backstroke ledges (start wedges)
 description: "Backstroke ledges and wedges: dimensions with a labelled diagram, World Aquatics, USA Swimming, NCAA and NFHS rules, history, Para use, and the devices on sale."
-updated: 2026-11-03
+updated: 2026-12-10
 tags:
   - Equipment
   - Timing
@@ -224,6 +224,32 @@ World Para Swimming permits the ledge on the same specification, with the same
 inspector-of-turns duty and the same foot-placement rule, so Para backstroke races can be
 started from a ledge where the competition provides one.[^wps]
 
+### Approval and compliance
+
+The governing bodies regulate the ledge by specification. None of the rulebooks cited here
+lists approved ledge models. World Aquatics moved its ledge requirements into Part Two,
+Article 15 of the Competition Regulations in force from February 2026, which call for
+ledges that meet the stated dimensions and diagram.[^wacr] Its product approval scheme,
+which issues a homologation mark to each approved product, is written for swimsuits and
+wetsuits.[^wacr] Ahead of swimming at the Olympics and the World Championships, a Technical
+Delegate checks the pool and its technical equipment against Article 15 and approves them.
+Approval at that level therefore belongs to the equipment installed for one competition,
+not to a product.[^wacr]
+
+State associations that adopt the NFHS rule also approve ledges by criteria rather than by
+model. The Massachusetts association's 2025–26 briefing lists its criteria as the rule's
+depth and dimension requirements, identical ledges supplied by the host in every lane,
+and use left to each swimmer.[^miaa]
+
+Statements of approval made by manufacturers are their own claims. Swiss Timing states that
+its OBL2 Pro was approved by FINA in December 2014, and FINIS describes its wedge as
+compliant with FR 2.10, a rule number from an earlier edition of the facilities
+rules.[^obl2ds][^finis] Whether a particular device may be used at a meet depends on
+the specification of the body sanctioning that meet. The main difference between those
+specifications is length: a 60 cm ledge satisfies the current World Aquatics and NCAA
+minimum but falls short of the 65 cm that the 2026 USA Swimming and World Para Swimming
+rules still set.[^wacr][^ncaanews][^usas][^wps]
+
 ## Effect on the start
 
 Independent study has found a measurable effect on start performance. A biomechanical
@@ -315,4 +341,6 @@ care; this page is the shared overview they refer back to.
 [^f1024]: [Colorado Time Systems, Backstroke Start Device User Guide (F1024)](https://coloradotime.com/hubfs/CTS%20Website%20%20Assets/Manuals/Training%20Tools/Tools/Backstroke_Start_Device_Manual_F1024.pdf).
 [^finis]: [FINIS, Backstroke Start Wedge](https://www.finisswim.com/Backstroke-Start-Wedge) (product page, part `1.30.031`).
 [^ctspatent]: [US Patent 10,245,524 B2, Start assist device for swimmers with positioning and removal mechanism](https://patents.google.com/patent/US10245524B2/en) (filed 31 July 2013).
+[^wacr]: [World Aquatics, Competition Regulations](https://resources.fina.org/fina/document/2026/02/18/e6815ecc-06d9-4f0b-98e9-4c441cf5e6a3/2026-02-18_World-Aquatics_CR-Final.pdf), Part One 6.16; Part Two 1.8 and 15.10.1.3.
+[^miaa]: [MIAA, Backstroke Ledges Information and Product Examples 2025-26](https://www.miaa.net/sites/default/files/2025-09/backstroke-ledges-information-an-product-examples.pdf).
 [^sw2018]: [Swimming World, FINIS Creates New Backstroke Start Wedge](https://www.swimmingworldmagazine.com/news/finis-creates-new-backstroke-start-wedge/) (28 March 2018).

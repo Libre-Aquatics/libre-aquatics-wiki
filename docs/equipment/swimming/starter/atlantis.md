@@ -1,7 +1,7 @@
 ---
 title: Superior Swim Timing Atlantis Swimming Starter System
 seoTitle: SST Atlantis Swimming Starter System
-description: "The Superior Swim Timing Atlantis Swimming Starter System, a portable swim start system: product line, hardware, operation, audio, and part numbers."
+description: "The Atlantis is a battery-powered portable swim start system from Superior Swim Timing, with an internal speaker, an LED start strobe and a microphone."
 tags:
   - Equipment
   - Timing
@@ -30,24 +30,34 @@ maintenance:
   needs: "Superior Swim Timing's user manual for the Atlantis starter"
 ---
 
+<!--
+Research note (2026-12-11): looked for an Atlantis user manual, quick-start
+guide or care sheet and found none. Checked: the SST product, pricing, launch
+and news pages; the SST shop index; the SST knowledge base link; and the three
+SST timing software manuals held locally (2019-08, v7.9.4, v2 2026), none of
+which mention the starter. The product page gives no speaker wattage, strobe
+output, power input, charge time, battery chemistry, warranty or care
+interval, so maintenance stays open until SST publishes a manual. The mount
+is called "quick connect" by SwimNerd, "quick disconnect" on the SST pricing
+page and "quick release" in a product-page caption; all three describe one
+accessory. The pricing page and the shop index both listed the base unit at
+1,099 USD on 2026-12-11; prices are left out of the article because they change.
+-->
+
 The Atlantis Swimming Starter System is a portable start system for swimming
-made by [Superior Swim Timing](../../../vendors/superior-swim-timing.md) (SST).
-SST, founded in 2010 by Pete Santilli,
-sells the Atlantis alongside its laptop timing software, SST timer, mobile
-scoreboard, and button and cable lines. SST opened pre-orders in March 2019 and
-introduced the starter on May 8, 2019.[^sst][^announce][^news] It combines an
+made by [Superior Swim Timing](../../../vendors/superior-swim-timing.md) (SST),
+which also sells laptop timing software, a timer, a mobile scoreboard, and
+buttons and cables.[^sst] SST opened pre-orders in March 2019 and
+introduced the starter on May 8, 2019.[^announce][^news] It combines an
 internal speaker, a 360 degree LED start strobe, and a microphone in one
 battery-powered unit, and is sold directly by SST and through
-SwimNerd.[^shop][^swimnerd] SST publishes no wattage or manufacturer
-for the internal speaker. This article is a starting point; the
-overview of [starting systems](index.md) covers the shared background that applies to
-every starter.
+SwimNerd.[^shop][^swimnerd] General background on start systems and the
+governing-body rules they serve is in the [start systems overview](index.md).
 
 ## Naming and product line
 
 The Atlantis is sold in two configurations that differ only in mounting: the
-base unit, and the unit bundled with the quick-connect pole and wall
-mount.[^swimnerd][^pricing] The base package ships with the starter unit and its
+base unit, and the unit bundled with the pole and wall mount.[^swimnerd][^pricing] The base package ships with the starter unit and its
 built-in 360 degree LED strobe, a microphone with a 25 foot cable, and a power
 adapter.[^swimnerd]
 
@@ -55,9 +65,10 @@ adapter.[^swimnerd]
 
 The unit measures 13.5 by 12 by 8 inches and weighs 8.2 lb. It sits on a table,
 mounts on a standard photography tripod, or installs permanently on a pole or
-wall; the pole and wall mount with quick connect, which allows side-to-side and
-up-and-down adjustment, is sold as a variant. The included microphone has a 25
-foot cable, and spare microphones are available.[^atlantis][^swimnerd]
+wall. The pole and wall mount adjusts side to side and up and down, and is sold
+as a variant. Its fitting is a quick connect in SwimNerd's listing and a quick
+disconnect on SST's pricing page.[^swimnerd][^pricing] The included microphone
+has a 25 foot cable, and spare microphones are available.[^atlantis][^swimnerd]
 
 SST rates the battery at three to four days of meet operation per charge, with
 a battery monitor showing the state of charge; the unit runs with or without
@@ -68,14 +79,15 @@ status. The batteries are rechargeable and replaceable.[^atlantis][^swimnerd]
 
 The start strobe is a 360 degree LED unit that SST describes as visible even in
 full sun; an optional external strobe connects with an on/off switch and no
-cable changes.[^atlantis] The start outputs are compatible with Colorado Time
-Systems and Daktronics timing systems, which SST presents as part of a broader
-claim of compatibility with all timing systems, and SST sells starter
-microphones for those two systems as separate products.[^atlantis][^pricing]
+cable changes.[^atlantis] SST says the Atlantis works with all swim timing
+systems and names Colorado Time Systems and Daktronics in particular. It sells
+starter microphones for those two systems as separate
+products.[^atlantis][^pricing]
 
 ## Audio
 
-Beyond the internal speaker, the Atlantis drives a full set of
+SST publishes no wattage or manufacturer for the internal speaker. Besides that
+speaker, the Atlantis drives a full set of
 [SST lane speakers](../external-speaker/sst.md) through SST speaker harnesses,
 sold in six-, eight-, and ten-lane versions.[^atlantis][^pricing]
 
@@ -99,7 +111,7 @@ sold in six-, eight-, and ten-lane versions.[^atlantis][^pricing]
 
 SST lists the following accessories for the Atlantis:
 
-- Pole and wall mount with quick connect.[^pricing][^swimnerd]
+- Pole and wall mount.[^pricing][^swimnerd]
 - Spare microphone (25 foot cable).[^atlantis][^pricing]
 - External strobe.[^atlantis][^pricing]
 - SST Lane Speaker and 6-, 8-, or 10-lane speaker harness.[^pricing]
@@ -116,7 +128,7 @@ SST lists the following accessories for the Atlantis:
 
 ## References
 
-[^sst]: [Superior Swim Timing](https://superiorswimtiming.com/) (company founded 2010 by Pete Santilli; timing software, SST timer, mobile scoreboard, and button and cable lines).
+[^sst]: [Superior Swim Timing](https://superiorswimtiming.com/) (timing software, SST timer, mobile scoreboard, and button and cable lines).
 [^announce]: [Superior Swim Timing, It's finally here: The Atlantis Starter](https://superiorswimtiming.com/its-finally-here-the-atlantis-starter/) (Atlantis introduced May 8, 2019).
 [^news]: [Superior Swim Timing, News & Events](https://superiorswimtiming.com/contact-us/news-events/) (March 20, 2019 pre-order teaser; May 8, 2019 launch).
 [^shop]: [Superior Swim Timing shop, Atlantis Starter Unit](https://shop.superiorswimtiming.com/) (Atlantis sold directly by SST).

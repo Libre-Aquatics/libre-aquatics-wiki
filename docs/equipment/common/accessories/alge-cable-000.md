@@ -14,7 +14,7 @@ infobox:
   - label: Type
     value: 'Two-core cable with banana plugs'
   - label: Used with
-    value: '[SV4](equipment/swimming/accessories/alge-sv4.md), [Comet](equipment/swimming/timers/alge-comet.md)'
+    value: '[SV4](equipment/swimming/accessories/alge-sv4.md), [Comet](equipment/swimming/timers/alge-comet.md), [Timy](equipment/swimming/timers/alge-timy.md)'
 ---
 
 <!--
@@ -33,6 +33,10 @@ Not established: lengths other than -05 (ALGE's suffix gives the length; 5 m inf
 Sources:
   - ALGE-Timing, SV4/SM product page (https://alge-timing.com/en/product/2128/sv4/sm)
   - ALGE-Timing, Comet manual, Version E-2004-05-13 (https://web.archive.org/web/20040715132126/http://www.alge-timing.com/alge/download/manual/comet/comet-be.pdf)
+Second pass (2026-12-11): the Timy General manual E101012 (p. 11, Synchronising), the Timy2
+General manual E130522 and the Timy3 General manual E25-03-10 each say to synchronise a Timy with
+other timing devices over cable 000-xx or 004-xx. Verified in the held extractions. The Timy is
+added to Used with on that basis.
 -->
 
 This article is a stub. `000` is the [ALGE-Timing](../../../vendors/alge-timing.md) two-core cable

@@ -1,6 +1,7 @@
 ---
 title: Colorado Time Systems Dolphin Starter Unit
-description: "The Colorado Time Systems Dolphin Starter Unit is a wireless trigger that starts all of a Dolphin timing system's stopwatches together."
+seoTitle: CTS Dolphin wireless starter
+description: "The CTS Dolphin Starter Unit is the wireless starter for the Dolphin stopwatch system. It starts every watch at once and works alongside a start system."
 tags:
   - Equipment
   - Timing

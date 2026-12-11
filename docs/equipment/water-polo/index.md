@@ -1,7 +1,7 @@
 ---
 title: Water polo equipment
-description: "Water polo equipment: field of play and goal dimensions, game clock and shot clock rules, officials' table duties, and the consoles and shot clocks in use."
-updated: 2026-11-03
+description: "Water polo equipment and rules: goal and pool sizes, how the game clock and shot clock count down, stop and reset, and the consoles and displays that run them."
+updated: 2026-12-11
 tags:
   - Equipment
   - Water polo
@@ -44,22 +44,71 @@ the half-way point, and each excluded players' re-entry area measures 2.0 by 1.0
 
 ## Game clock and shot clock
 
-A match has four periods of eight minutes of actual play. The game clock stops at every
-stoppage and restarts when the ball is back in play, so a period lasts longer than eight
-minutes of elapsed time. The intervals are two minutes after the first and third periods and five
-minutes at half-time.[^wacr]
+A water polo match runs two clocks at once, and both are shown counting down. The game clock
+shows the time left in the period, and the shot clock shows how long the team with the ball has
+left to shoot. World Aquatics does not say which way a clock must run, but the NFHS high school
+rules of 2012-13 required every visible clock to show time remaining, and Swiss Timing's water
+polo console counts down by default.[^wacr][^nfhs][^wpo] A clock that appears to run backward is
+therefore working as intended.
 
-The shot clock limits possession. A team has 28 seconds to shoot, and failing that the other
-team receives an ordinary foul. The clock resets on a change of possession or a shot, and a
-goal returns it to 28 seconds. A team that recovers its own rebound has 18 seconds, as it does
-after some restarts.[^wacr] The time need only be kept with a reliable device, but the rules
-call for one or more clocks that officials and players can see.[^wacr]
+### When the game clock runs
+
+A match has four periods of eight minutes of actual play. In each period the clock starts on the
+first touch of the ball. Any stoppage, such as a foul or a video review, halts it, and it restarts
+only once play resumes: on the release of the ball by whoever takes the throw, or, after a neutral
+throw, on the first touch. A period therefore lasts longer than eight minutes of elapsed time.
+The intervals are two minutes after the first and third periods and five minutes at half-time. Each team has two one-minute timeouts per match, and the
+clock stays stopped while one runs.[^wacr]
+
+The timekeepers announce the start of the match's last minute. A whistle, or another distinct
+sound, marks 45 seconds into a timeout, the end of a timeout and the end of a period, and that
+last signal ends the period at once unless a penalty throw is awarded at the same
+moment.[^wacr]
+
+### When the shot clock resets
+
+The shot clock limits possession. A team has 28 seconds of actual play in which to take a shot.
+If time runs out while it still has the ball, the other team receives an ordinary
+foul.[^wacr] Possession begins as soon as one of its players gains the ball, which covers the first
+possession of a period and every restart, and the shot clock stops with the game clock at each
+stoppage. After an ordinary foul or other stoppage that leaves the same team with the ball, the shot clock carries on from where it
+stopped rather than resetting.[^wacr] The timekeepers set and reset it on the following
+events:[^wacr]
+
+| Event | Shot clock |
+|---|---|
+| The other team gains possession | Reset to 28 s |
+| A goal is scored | Reset to 28 s for the restart |
+| A shot rebounds into play off the goal or a player | Reset and held until a player has the ball: 18 s if the shooting team regains it, 28 s if the other team does |
+| A penalty throw without a change of possession, or a corner throw | 18 s |
+| A free throw after the ball leaves over the side line off a defender's deliberate touch or a goalkeeper's block | 18 s |
+| A restart after an exclusion foul, with the same team in possession | 18 s, or the time left if that was more than 18 s |
+| A restart with a change of possession after a penalty throw, goal throw or neutral throw | 28 s |
+
+The time may be kept with any reliable device, but it has to be shown on one or more clocks that
+the officials and players can see.[^wacr]
+
+### What the displays show at expiry
+
+The rules set the possession times but say little about the displays. On Swiss Timing's
+equipment, the power and horn unit that feeds the shot clocks sounds when the possession time
+reaches zero.[^st2023] The Calypso WPO console lets the operator set the length of that horn
+or turn it off, decide if a zero on the shot clock also halts the game clock, and hide the shot
+clock once the period has less time left than a full possession, since that possession could
+not run its full length. It also shows tenths of a second in the last minute of a
+period and the last 10 seconds of possession.[^wpo]
+
+The 2012-13 NFHS rules, written for a 30-second possession and seven-minute periods, went further
+on the hardware. The game clock's buzzer had to sound different from the shot clock's, the shot
+clocks showed whole seconds only, and at least two were required, with four, one at each corner,
+recommended. The timekeeper also blanked the shot clock when a new possession began with less than
+30 seconds left in the period.[^nfhs]
 
 In practice the [water polo console](console/index.md) runs both clocks, and
 [water polo shot clocks](shot-clock/index.md) at the ends of the pool display them. The
 shot-clock overview covers how the displays are wired, their electrical siting, and the models
-on sale. Older equipment and documents may show 30 and 20 seconds, the possession times of
-their day.[^calypsods]
+on sale. Older equipment and documents may show 30 and 20 seconds, the possession times in
+force when they were made.[^calypsods]
 
 ## Officials' table
 
@@ -110,6 +159,9 @@ See everything tagged [Water polo](../../categories.md).
 
 ## References
 
-[^wacr]: [World Aquatics, Competition Regulations](https://resources.fina.org/fina/document/2026/02/18/e6815ecc-06d9-4f0b-98e9-4c441cf5e6a3/2026-02-18_World-Aquatics_CR-Final.pdf), Part Six, 3, 4, 9 and 21.12.
+[^wacr]: [World Aquatics, Competition Regulations](https://resources.fina.org/fina/document/2026/02/18/e6815ecc-06d9-4f0b-98e9-4c441cf5e6a3/2026-02-18_World-Aquatics_CR-Final.pdf), Part Six, 3, 4, 5, 8, 9 and 21.12.
 [^fr]: [World Aquatics, Facilities Rules 2021–2025](https://resources.fina.org/fina/document/2022/02/08/77c3058d-b549-4543-8524-ad51a857864e/210805-Facilities-Rules_clean.pdf), FR 4.1 and FR 4.3.
 [^calypsods]: [Swiss Timing, Calypso LED Shot Clocks datasheet](https://www.swisstiming.com/fileadmin/Resources/Data/Datasheets/DOCM_WP_CalypsoShotClock_1020_EN.pdf) (Calypso_Shot Clocks/10-2015).
+[^nfhs]: NFHS, Swimming, Diving and Water Polo Rules Book 2012-13, Water Polo Rules 1-2, 9-1 to 9-3 and 11.
+[^wpo]: Swiss Timing, Calypso WPO Console Instructions for Use (3403.504.02, version 2.7, January 2026), shot clock settings.
+[^st2023]: Swiss Timing, WPO Shot Clocks User's Manual (3403.514.02, version 1.1, September 2023).

@@ -1,6 +1,7 @@
 ---
 title: Seiko Electronic Starting System
 description: "The Seiko Electronic Starting System (PS-110J), a portable electronic starter that replaces a blank pistol: models, hardware, audio, and connections."
+updated: 2026-12-11
 tags:
   - Equipment
   - Timing
@@ -37,11 +38,26 @@ maintenance:
     cite: [manual]
     supplies: [aa-batteries]
   - task: Take the cells out and store the system away from water and dust
-    intervals: [end-of-season]
+    intervals: [after-use]
     cite: [manual]
 ---
 <!--
 Maintenance checklist (3 December 2026): PS-110J manual I-7813-3 battery change (4-1), precautions and storage were read.
+
+Review (11 December 2026): manual I-7813-3 and the undated PS-110 manual were both reread in
+full (English halves; the Japanese halves match them section for section), along with the
+PS-110 entry in the Track and Field Systems Catalogue. Added: the safety precautions, the
+connection-and-test and disconnection procedures, the troubleshooting table, the push
+action of the speaker box power switch, the strobe's position at the tip of the pistol (from
+the catalogue), the one-year guarantee, and a section on competition use that answers
+whether the system is used at World Aquatics events. The storage task moved from
+end-of-season to after-use, because section 4-3 ends every disconnection by taking all the
+cells out. Differences between the two manuals: the PS-110 manual has no 4-3 disconnection
+section, and it gives the PS-78 pistol's weight as excluding batteries only, where the
+PS-78J figure excludes batteries and cable. Both manuals defer the pistol's own operation and
+battery fitting to a separate PS-78 or PS-78J instruction manual, which is not held and is
+not in Seiko's download index; it is the document that would complete the pistol section.
+The competition paragraph reuses sources already checked for the PS-1400 article.
 -->
 
 The Seiko Electronic Starting System is a portable electronic starter made by
@@ -56,8 +72,8 @@ it, where its swimming starter, the
 [PS-1400 Electronic Start Sound Generator](seiko-ps-1400.md), is listed as conforming
 to World Aquatics rules and certified by the Japan Swimming
 Federation.[^ipros][^en][^catalogue]
-This article is a starting point; the overview of [swim start systems](index.md) covers the
-shared background that applies to every starter.
+Background that applies to all starters, from the acoustic problem to the governing-body
+rules, is in the [start-systems overview](index.md).
 
 ## Models and naming
 
@@ -111,12 +127,15 @@ The pistol is an aluminium die-cast body measuring 210 W × 145 D × 40 H mm and
 weighing about 410 g without batteries or cable, with a transparent resin section
 over the strobe and a black resin battery holder. It runs on two AA alkaline cells
 and carries the trigger, the microphone jack, a microphone volume control, a ready
-lamp, and the switch that selects between the two start sounds.[^manual]
+lamp, and the switch that selects between the two start sounds.[^manual] Seiko's Track
+and Field catalogue places the strobe in the tip of the pistol.[^rikujyo] The manual
+leaves the pistol's own operation and battery fitting to a separate instruction manual
+packed with it.[^manual]
 
 The speaker box is a moulded ABS enclosure in off-white, 102 W × 216 D × 219 H mm
 and about 1.6 kg without cells, with a horn speaker on the front face that Seiko
 directs be turned towards the athletes. Its top panel carries the volume control, a
-battery-life indicator, the power switch and a whistle switch; the rear carries a
+battery-life indicator, a push-on, push-off power switch and a whistle switch; the rear carries a
 voice switch, an external power input terminal that Seiko states is not used in this
 system, the combined AUX and MIC input, and the battery cover. An M8 socket in the
 base takes a tripod, for which Seiko suggests, for reference, one whose legs describe
@@ -154,7 +173,7 @@ cells cause malfunctions in use.[^manual]
 
 The voice switch carries a timing consequence. Seiko directs that it be left off in
 normal use, noting that switching it on reduces battery consumption but may leave
-the start sound and the strobe flash out of step with each other.[^manual] Timers
+the flash and the tone out of step with each other.[^manual] Timers
 are directed to start from the flash rather than the tone, as the
 [start-systems overview](index.md) describes, so that setting works against the
 reason the strobe is fitted.
@@ -162,20 +181,62 @@ reason the strobe is fitted.
 Seiko also warns against firing the strobe towards anyone's eyes or looking directly
 into it, which it says may cause a momentary loss of vision.[^manual]
 
+### Setup and testing
+
+Everything is connected with the power off. The cable with box plugs into the speaker
+box's AUX or MIC terminal and is stuck to the side of the box with the
+hook-and-loop strip there; the pistol's cable goes into the cable with box, and the
+headset's pin plug into the pistol. The pistol's microphone volume is set to MIN before
+the pistol is switched on, and its ready lamp should light within a few seconds. The
+speaker box's volume is likewise turned fully down before it is switched on. The two
+controls are then raised together until the starter's voice is heard from the box, and
+a pull of the trigger should produce both the flash and the pistol sound.[^manual]
+Seiko gives the reason for starting every control at minimum as the risk of a sudden
+loud burst damaging the hearing of those nearby, and asks for the volume to be set to
+suit each venue, since feedback howl can damage the equipment.[^manual] The
+[PS-107](seiko-ps-107.md) and [PS-109](seiko-ps-109.md) manuals had the speaker box
+switched on at mid-volume instead.
+
+Taking the system down reverses the order: both volume controls to MIN, both units
+off, the cables unplugged, and all the cells removed from the pistol and the speaker
+box.[^manual] The PS-110 manual has no such section; it first appears in the PS-110J
+edition.[^ps110man]
+
+### Safety and troubleshooting
+
+The manual's other precautions are general. If any part gives off smoke or a smell,
+the cable is to be unplugged and the power switched off, and the unit returned to a
+Seiko dealer; the same applies if a pin, wire or other metal object gets into an
+opening. The equipment is not to be opened or modified, not to be operated, switched
+or connected with wet hands, and not to be used with a mobile phone close by, whose
+emissions Seiko says can interfere with it. The power is to be off before cells are
+changed or any cable is plugged or unplugged, the connectors are to be kept out of
+rain and other water, and only the supplied cables are to be used.[^manual]
+
+| Symptom | Cause | Remedy |
+|---|---|---|
+| No strobe flash after switch-on | Pistol cells near exhaustion, or fitted the wrong way round | Replace or refit the cells |
+| Distorted or breaking-up sound | Volume set too high | Turn the volume down |
+| Noise on the sound | Poor connector contact | Reconnect according to the connection diagram |
+| No start signal | Poor connector contact, exhausted pistol cells, or a faulty cable (long and high in resistance, broken or shorted) | Reconnect, replace the cells, or replace the cable |
+| Headset voice not heard from the speaker box | Wrong connections, or the pistol's microphone volume at MIN | Reconnect, or raise the microphone volume |
+
+The table comes from the PS-110J manual; the PS-110 edition carries the same
+rows.[^manual][^ps110man]
+
 ## Audio
 
 The speaker box is rated at 6 W with a maximum of 10 W, and Seiko gives its
-practical sound pressure level as 93 dBV at a distance of 10 m. Its audio input is
+practical sound pressure level as 93 dBV measured 10 m away. Its audio input is
 rated at -20 dBV; the pistol delivers the start sound at -18 dBV and the microphone
 at up to -5 dBV.[^manual] United States resellers quote the same figure as 93 dB at
 30 feet, which is the same measurement in local units.[^reseller]
 
-Up to ten speaker boxes can be connected to one system, chained by 3.5 mm plug
-cables into either the MIC or the AUX connector of the next box. Seiko sets two
-limits on the arrangement: the total cable length from the pistol to the farthest
-speaker box must be 20 m or less, and every connected box must be switched on,
-because leaving one off while the system is in use is not a supported
-configuration.[^manual]
+One system drives at most ten speaker boxes, chained by 3.5 mm plug cables into
+either the MIC or the AUX connector of the next box. Seiko sets two limits on the
+arrangement: measured from the pistol to the farthest box, the cabling must total
+20 m or less, and every connected box must be switched on, since a box left off
+during use is not a supported configuration.[^manual]
 
 Twenty metres of total cable is the practical ceiling on how far this system can
 distribute a start. It is enough to place boxes along a pool deck, but it is not the
@@ -185,8 +246,8 @@ swimming, which the [start-systems overview](index.md) describes.
 ## Connections
 
 The start signal for external timers leaves the `PS-81J` cable with box. Seiko
-specifies it as a Photo-MOS relay output, converted to a low-resistance signal by a
-semiconductor relay and issued in sync with the electronic sound. The output appears
+specifies it as a Photo-MOS relay output: a semiconductor relay presents a
+low-resistance closure, issued in sync with the electronic sound. The output appears
 between pins 1 and 3 of an `MJ-192` connector made by Marushin Electric
 Manufacturing, and the mating cable-side connectors are the `MP-132` or
 `MP-132/8`.[^manual]
@@ -205,11 +266,28 @@ own PS-110J page gives no length, and the earlier `PS-110` was supplied with a 5
 `PS-81`. The manual is the more specific source for the current
 system.[^manual][^ipros][^ps110j][^ps110man]
 
+## Use in competition
+
+The PS-110J carries no governing-body approval. Seiko attaches its World Aquatics
+rule-conformance and Japan Swimming Federation certification lines to the
+[PS-1400](seiko-ps-1400.md) and the rest of its swimming system, not to this
+unit.[^catalogue] Its ten-box, 20 m speaker arrangement also falls short of the
+per-block loudspeakers that World Aquatics requires, as described above.
+
+In Japan, the swimming federation lists Seiko as its official timekeeping
+partner.[^jasf] At the World Aquatics Championships, Seiko timed the swimming in 2001
+in Fukuoka. Touchpad faults recurred during that meet, and the governing body, then
+FINA, went on to contract Swiss Timing for the next three
+championships.[^sw2001][^wp2001] Omega has been an official partner of the body since
+1973.[^omega] The [PS-1400](seiko-ps-1400.md) article
+sets out that record in more detail.
+
 ## Care and maintenance
 
 Seiko asks for fresh cells in the pistol and speaker box at the start of every day's use, and
 for the cells to be removed before the system is put away somewhere free of water and
-dust.[^manual]
+dust. Its disconnection procedure takes all the cells out every time the system is packed
+up, and the power must be off whenever cells are changed.[^manual]
 
 ## Specifications
 
@@ -294,6 +372,12 @@ attested, though no Seiko source connects it to this system.
 Seiko lists the system in Japan at ¥286,000 including tax, ¥260,000 before
 tax.[^ps110j] United States resellers list it at about US$2,595.[^reseller]
 
+The guarantee printed in both manuals runs for one year from purchase and covers
+faults arising in normal use, with the owner paying packing and carriage. It excludes
+misuse, unauthorised repair or modification, damage from dropping after purchase,
+natural disasters and similar outside causes, and wear to the case, and it is valid
+only with the retailer's name and the purchase date entered.[^manual][^ps110man]
+
 ## See also
 
 - [Seiko PS-109 Electronic Starter](seiko-ps-109.md): the previous generation, and
@@ -322,5 +406,9 @@ tax.[^ps110j] United States resellers list it at about US$2,595.[^reseller]
 [^afn]: [AFN Sports, Seiko Track and Field Electronic Starting System](https://www.afnsports.com.my/product/306/SEIKO-TRACK--FIELD-ELECTRONIC-STARTING-SYSTEM.html) (a distributor listing optional SP-1200 loudspeakers).
 [^ps110man]: [Seiko Time Creation, Electronic Starting System PS-110 Operating Manual](https://www.seiko-stc.co.jp/products/uploads/pdf/st_ps-110.pdf) (Japanese and English; no document number printed).
 [^discidx]: [Seiko Time Creation, discontinued multi-timing products](https://www.seiko-stc.co.jp/support/discontinued_product/sports/multitiming/) (manufacturing periods for the PS-105, PS-107, PS-109 and PS-110).
-[^rikujyo]: [Seiko Time Creation, Track and Field Systems Catalogue](https://www.seiko-stc.co.jp/products/uploads/pdf/s_rikujyo_c.pdf), p. 26 (the PS-110 with the PS-78 pistol and PS-56 speaker box).
+[^rikujyo]: [Seiko Time Creation, Track and Field Systems Catalogue](https://www.seiko-stc.co.jp/products/uploads/pdf/s_rikujyo_c.pdf), p. 26 (the PS-110 with the PS-78 pistol, its tip strobe, and the PS-56).
+[^jasf]: [Japan Swimming Federation, スポンサー](https://aquatics.or.jp/sponsor/) (listing Seiko as 公式計時パートナー, official timekeeping partner).
+[^sw2001]: [Swimming World, FINA Knocks USA As "Sore Losers"; Time Runs Out for Seiko](https://www.swimmingworldmagazine.com/news/fina-knocks-usa-as-sore-losers-time-runs-out-for-seiko/) (28 July 2001).
+[^wp2001]: [Wikipedia, Swimming at the 2001 World Aquatics Championships](https://en.wikipedia.org/wiki/Swimming_at_the_2001_World_Aquatics_Championships).
+[^omega]: [World Aquatics, Omega](https://www.worldaquatics.com/partners/omega) ("OMEGA has been an official partner of FINA since 1973").
 [^tr]: [Internet Archive, Seiko PS-1200TR, 18 August 2016 snapshot](http://web.archive.org/web/20160818212734if_/http://www.seiko-sts.co.jp/ch-h/products/sports/track-field-systems/track-field/ps-1200tr.html) (naming the optional SP-1200 loudspeaker).

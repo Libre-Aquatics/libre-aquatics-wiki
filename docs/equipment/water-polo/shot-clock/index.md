@@ -2,6 +2,7 @@
 title: Water polo shot clocks
 seoTitle: Water polo shot clocks and horns
 description: "Water polo shot clocks: the deck displays at each end of the pool that show possession time, the horn units that power them, and models by maker."
+updated: 2026-12-11
 tags:
   - Equipment
   - Timing
@@ -23,6 +24,10 @@ Clock/Shot Clock pages and their CTS sources. The 30 s and 20 s figures in the 2
 Timing datasheets reflect the possession rule of the time, not the current one.
 
 Not covered yet: Daktronics, Seiko and ALGE shot clocks.
+Added 2026-12-11: a Products row for the CTS SC flip-digit clocks (cts-shot-clocks.md), from
+F410 Rev 0595 (held under sources/vendors/colorado-time-systems/pace-clocks/): two flip digits
+per clock, nine or twelve inches; SC-1 and SC-4 on mains, SC-2 and SC-5 on an internal battery;
+a pair cabled to a keyboard console.
 -->
 
 A water polo shot clock is the display that shows how long the team with the ball has left to
@@ -70,8 +75,9 @@ product in full, and this page is the shared overview they refer back to.
 | [Montreal shot clocks](montreal-shot-clocks.md) | Swiss Timing | 40 cm shot-time digits and game clock | Wired, from a battery-backed power and horn unit |
 | [Deck Clock](../../common/pace-clock/deck-clock.md) | Colorado Time Systems | 10 in shot-time and 5 in game-time digits | 2.4 GHz wireless or cable; also a pace clock |
 | [Pace Clock/Shot Clock](../../common/pace-clock/pace-clock-shot-clock.md) | Colorado Time Systems | 10 in digits | Wired or wireless; also a pace clock |
+| [SC shot clocks](cts-shot-clocks.md) | Colorado Time Systems | Two 9 in or 12 in flip-segment digits | Cabled in pairs to a keyboard console; mains (`SC-1`, `SC-4`) or internal battery (`SC-2`, `SC-5`)[^f410] |
 
-The two Colorado Time Systems clocks double as training pace clocks and are filed with the
+The two Colorado Time Systems LED clocks double as training pace clocks and are filed with the
 [pace clocks](../../common/pace-clock/index.md).
 
 ### Related accessories
@@ -96,3 +102,4 @@ Items listed under [water polo cables and accessories](../accessories/index.md):
 [^st2023]: Swiss Timing, WPO Shot Clocks User's Manual (3403.514.02, version 1.1, September 2023).
 [^calypsods]: [Swiss Timing, Calypso LED Shot Clocks datasheet](https://www.swisstiming.com/fileadmin/Resources/Data/Datasheets/DOCM_WP_CalypsoShotClock_1020_EN.pdf) (Calypso_Shot Clocks/10-2015).
 [^deckclock]: [Colorado Time Systems, Deck Clock User Guide (F985 Rev. 202007)](https://coloradotime.com/hubfs/CTS%20Website%20%20Assets/Manuals/Multisport%20Electronic%20Scoreboards/LED%20Scoreboards/Deck_Clock_User_Guide_F985.pdf).
+[^f410]: Colorado Time Systems, Shot Clocks (SC1, 2, 4 & 5) User Guide (F410 Rev 0595).

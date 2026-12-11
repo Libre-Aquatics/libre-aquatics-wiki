@@ -2,7 +2,7 @@
 title: Pushbuttons
 seoTitle: Swim timing backup pushbuttons
 description: "Swim timing backup pushbuttons, or pickles: their role behind the touchpad, how button times resolve a lane's official time, and the CTS and Daktronics models."
-updated: 2026-10-01
+updated: 2026-12-11
 tags:
   - Equipment
   - Timing
@@ -29,6 +29,23 @@ carry one, two, or three buttons, designated A, B, and C, each read independentl
 pad.[^tdp] Because a person reacts to the finish rather than the finish triggering the
 device, a button time carries the timer's reaction delay and is treated as a check on the
 pad, not its equal.[^watiming]
+
+### Buttons as the primary input
+
+A meet with no touchpads can still run on buttons. USA Swimming's 2026 rules accept
+semi-automatic timing as the primary system when each lane has two or three buttons, each
+in the hands of a different timer; with a single button, semi-automatic timing qualifies
+only as a secondary system.[^usas2026] With buttons as the primary system, the button
+times rather than pad times decide the official result.[^usas2026]
+
+Consoles treat the change as a setting. On a Colorado Time Systems System 6, the
+Start/Finish setup has a Near End Primary Finish choice of pads or buttons, and for a
+button finish the first button takes the place a pad would have: the Prime connector on
+the primary harness, or the touchpad jack on an in-deck plate. A second button
+goes in the A connector; the console averages two button times and takes the median of
+three.[^f870] The Gen7 software has the same Primary Finish choice, set separately for
+each end. With buttons chosen, the inputs can be shifted up one place, so the pad input
+reads as button A and one harness carries a two-button finish.[^f1058]
 
 ## How button times resolve
 
@@ -130,3 +147,6 @@ to.
 [^watiming]: [Wikipedia, Aquatic timing system](https://en.wikipedia.org/wiki/Aquatic_timing_system) (touchpads as primary timing with backup buttons and stopwatches).
 [^ctsshop]: [Colorado Time Systems, Backup button (PB-6)](https://shop.coloradotime.com/products/backup-button-pb-6) (the swim timing "pickle").
 [^dakcompat]: [Daktronics, Are Daktronics and Colorado Timing System push buttons cross compatible? (KB DD2017009)](https://www.daktronics.com/en-us/support/kb/DD2017009).
+[^usas2026]: [USA Swimming, 2026 Rules and Regulations](https://www.usaswimming.org/rulebook), 102.23.2–102.23.3 (timing systems and their designation).
+[^f870]: Colorado Time Systems, Swimming 6 for the System 6 Sports Timer Software User Guide (F870 Rev. 20241107), hardware setup and Start/Finish setups.
+[^f1058]: [Colorado Time Systems, Gen7 Legacy Timer User Guide (F1058)](https://coloradotime.com/hubfs/CTS%20Website%20%20Assets/Manuals/Swim%20Timing%20Components/Gen7/Gen7LegacyTimerUserGuide_F1058.pdf), Primary Finish setting.

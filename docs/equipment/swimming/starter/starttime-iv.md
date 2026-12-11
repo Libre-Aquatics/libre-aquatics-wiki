@@ -42,8 +42,8 @@ fidelity loudspeaker and any connected external loudspeakers, an optical flash, 
 start pulse to the timing device.[^datasheet] It manages up to three sports or
 disciplines and is sold in two versions, with a start and microphone unit (article
 3481.900) or with an e-gun trigger (article 3481.901).[^datasheet] It is the predecessor
-of the [StartTime V](starttime-v.md); the later unit's e-gun and microphone unit are not
-compatible with the StartTime IV.[^stv] Swiss Timing no longer publishes the datasheet
+of the [StartTime V](starttime-v.md); the StartTime IV cannot use the later unit's e-gun
+or microphone unit.[^stv] Swiss Timing no longer publishes the datasheet
 for the discontinued device online, so this article cites it by document number rather
 than hosting a copy.[^datasheet] This article covers the StartTime IV specifically; the
 overview of [swim starting systems](index.md) covers the shared background that applies to every
@@ -62,14 +62,16 @@ the live shot rather than the speaker sound.[^core77] The acoustic reasoning, th
 single poolside signal reaches the far lanes later than the near ones, is set out in the
 [start-systems overview](index.md).
 
-Swiss Timing presents the StartTime IV as combining a new design with what it calls the
-latest security and safety standards.[^datasheet] The device was succeeded by the
+Swiss Timing presents the StartTime IV as combining a new design with what it calls "the
+latest security and safety standards".[^datasheet] The device was succeeded by the
 [StartTime V](starttime-v.md) in 2015.[^stv]
 
 ## Design and hardware
 
 The main unit measures 376 by 215 by 205 mm without its connectors, weighs 6.4 kg
-without the charger and microphone, and is protected to IP41. Setup is menu-driven
+without the charger and microphone, and is protected to IP41.[^datasheet] The user's
+manual gives the third dimension as 245 mm rather than 205 mm; neither document says which
+is correct, and this article uses the datasheet figure.[^st4man] Setup is menu-driven
 through a multifunction LCD and a keypad, with presets for up to three sports or
 disciplines, and the unit carries an enhanced internal amplifier and an integrated
 optical flash. Power comes from an integrated 12 volt, 7 Ah lead-acid battery with an
@@ -115,8 +117,8 @@ The StartTime IV contains a high fidelity loudspeaker and an enhanced internal
 amplifier, with a public-address output of up to 2 x 19 W. Optional loudspeakers connect
 to a line out so that the start signal reaches each athlete as closely and
 simultaneously as possible.[^datasheet] In swimming, those outputs drive Swiss Timing's
-[in-block and mobile lane speakers](../external-speaker/swiss-timing.md), positioned so
-that all swimmers hear the start at the same instant.[^datasheet]
+[in-block and mobile lane speakers](../external-speaker/swiss-timing.md), placed so the
+signal reaches every lane at the same instant.[^datasheet]
 
 <!-- TODO: needs source: this page has no Operation section, unlike StartTime III and
      StartTime V. Needs the starting sequence as the unit performs it (the commands,
@@ -130,10 +132,11 @@ A cable on winder (article 1865.050) links the StartTime IV to the timing device
 50 m cable, and a multipurpose tripod (article 9051.6339, rated up to 8 kg) mounts the
 unit on deck.[^datasheet] The e-gun is supplied with a starter headset (article
 3481.981, one ear and a microphone) or a starter telephone (article 3481.982, two ears
-and a microphone).[^datasheet]
+and a microphone).[^datasheet] The separate e-GUN datasheet numbers the one-ear headset
+3431.921 instead; it is not clear which number is current.[^egun]
 
-The OMEGA Flash Start (article 3399.951), a visual start signal for athletes who are
-deaf or hard of hearing, is powered by the StartTime IV and connects with a 25 m
+The OMEGA Flash Start (article 3399.951), a visual start signal for deaf and
+hard-of-hearing swimmers, is powered by the StartTime IV and connects with a 25 m
 cable.[^datasheet] For portable installations, mobile loudspeakers (article 3399.931)
 are placed near each starting block and sold as harnessed sets for two to ten speakers
 (articles 3399.932.06 through 3399.940.03), where the suffix gives the cable length
@@ -168,7 +171,7 @@ Main unit (with microphone unit):
 | Battery | Integrated 12 V, 7 Ah lead-acid; self-discharge 12 months |
 | Battery autonomy | More than 1000 starts before recharge |
 | Battery indicator | 4 levels |
-| Operating temperature | -10 to +55 C |
+| Operating temperature | -10 to +55 C (datasheet; the manual gives -10 to +65 C) |
 | Storage temperature | -20 to +65 C |
 | Relative humidity | 20 to 80%, non-condensing |
 | Protection | IP41 |
@@ -203,6 +206,7 @@ E-gun:
 ## References
 
 [^datasheet]: Swiss Timing, StartTime IV Electronic Starting Device datasheet (document 3481.0511-01).
+[^st4man]: [Swiss Timing, StartTime IV E-Gun User's Manual (3481.501.02)](https://www.swisstiming.com/fileadmin/Resources/Instruction_Manuals/3481.501.02.pdf), section 5.1 Dimensions and weights.
 [^stv]: [Swiss Timing, StartTime V Electronic Starting Device datasheet (10-2015)](https://www.swisstiming.com/fileadmin/Resources/Data/Datasheets/DOCM_MS_StartTimeV_1015_EN.pdf) (the incompatibility of the V's e-gun and microphone unit with the older device; V main-unit and e-gun specifications used for comparison).
 [^egun]: [Swiss Timing, e-GUN Electronic Starting System datasheet (EGUN_3434_1303, 09-2013)](https://www.swisstiming.com/fileadmin/Resources/Data/Datasheets/DOCM_MS_EgunStartingSystem_0913_EN.pdf) (the e-gun as a new-generation flash gun replacing the powder gun and its transducer, debuting at the Vancouver Winter Games and run from the StartTime IV).
 [^core77]: [Core77, Omega's Olympic Electronic Starting Pistol Redesign](https://www.core77.com/posts/23073/omegas-olympic-electronic-starting-pistol-redesign-23073) (the electronic gun debuted at the 2010 Vancouver Olympics, makes no report of its own, and sounds only through speakers wired behind each competitor; the earlier failed attempt to wire a live pistol to loudspeakers).

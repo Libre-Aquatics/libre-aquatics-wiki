@@ -1,6 +1,6 @@
 ---
 title: FINIS Backstroke Start Wedge
-description: "FINIS Backstroke Start Wedge (1.30.031): strap-on design, five height settings, installation, operation, rule compliance, price, care, and specifications."
+description: "The FINIS Backstroke Start Wedge (1.30.031) is a manual backstroke ledge that hangs from a starting block on straps and has five height settings."
 updated: 2026-11-04
 tags:
   - Equipment
@@ -65,9 +65,9 @@ therefore cannot be checked against the World Aquatics minimum, which was 65 cm 
 wedge was introduced and has been 60 cm since 2025.[^fr][^wa2025] An independent reviewer
 in 2018 judged the price (then US$249.99, listed at US$270 as of 2026) high in absolute
 terms but well below other devices.[^wizard] The
-regulatory status of ledges by governing body, the history of the equipment, and the
-foot-placement rule that governs its use are covered in the
-[backstroke start devices overview](index.md).
+regulatory status of ledges by governing body, how approval and compliance work, the
+history of the equipment, and the foot-placement rule that governs its use are covered in
+the [backstroke start devices overview](index.md#approval-and-compliance).
 
 ## Design and components
 

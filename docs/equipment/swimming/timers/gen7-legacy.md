@@ -1,7 +1,7 @@
 ---
 title: Colorado Time Systems Gen7 Legacy Timer
 description: "Colorado Time Systems Gen7 Legacy Timer (GEN7-TMR-L): reuse of existing CTS deck wiring, software, specifications, installation, and the Serial timer compared."
-updated: 2026-11-03
+updated: 2026-12-11
 tags:
   - Equipment
   - Timing
@@ -126,15 +126,37 @@ figure of about eight hours; the appendix rating is the more specific and conser
 the two.[^legacyds]
 
 The rear panel carries the connectors that distinguish this console from the Serial
-model. Alongside the shared ports (power, start system, a Gen7 scoreboard-data output,
-a CTS expansion port, a meet-management USB port, a general USB port, and Ethernet), the
-Legacy timer adds a separate legacy-scoreboard output and four multi-pin lane
-connectors: near-end and far-end connectors for lanes 1–10 and separate near-end and
-far-end connectors for lanes 11 and 12.[^f1058] An in-deck or on-deck system takes its
-near- and far-end cables into whichever of the timer's rear connectors are
-free.[^f1058]
+model: a separate legacy-scoreboard output and eight multi-pin lane connectors in four
+pairs, near-end and far-end for lanes 1–10 and near-end and far-end for lanes 11 and 12,
+alongside the ports both Gen7 consoles share.[^f1058] Each is listed under
+[Connectivity](#connectivity).
 
 ## Connectivity
+
+The table lists the rear-panel connectors as the user guide labels them, with the ratings
+from its specifications.[^f1058]
+
+| Connector | What plugs in | Rating |
+|---|---|---|
+| Start System | The start system, on one `R-SJ-xx` start-signal cable | Start input, 3.3 V at 1.7 mA |
+| Lanes 1–10 Near End; Lanes 11 & 12 Near End (two connectors each) | The near-end cable harness, or the near-end cable of an in-deck system | Timing inputs, 3.6 V at 1.8 mA each |
+| Lanes 1–10 Far End; Lanes 11 & 12 Far End (two connectors each) | The far-end harness, or an in-deck system's far-end cable | Timing inputs, 3.6 V at 1.8 mA each |
+| Legacy Scoreboard | A scoreboard on the older RS-232 link | RS-232, ±12 V, 60 mA maximum |
+| Gen7 Scoreboard Data (two connectors) | A scoreboard on an RS-485 link | RS-485 differential pair, 3 V, 300 mA maximum, each with short-circuit-protected 12 V power at up to 2.5 A |
+| CTS Expansion Port | A PC, by USB B | Bidirectional, powered by the PC |
+| Meet Management USB | The meet-management computer, by USB B | Bidirectional; seen by the computer as a virtual COM port |
+| USB (type A) | A USB device | 5 V, 500 mA |
+| Ethernet | The interface computer, directly or through a network | 1 Gbit, isolated |
+| Power | The `R-920-055` power supply | 12 V, 8 A maximum; also charges the battery |
+
+Lane equipment reaches the timer through the cable harness. The touchpads, buttons and
+relay platforms connect to the harness or deckplates at each lane, and the harness's
+near-end and far-end cables go into whichever of the timer's lane connectors are
+free.[^f1058] The only serial port in the conventional sense is the RS-232 legacy
+scoreboard output; meet-management software reaches the timer over USB as a virtual COM
+port, or by sharing files over a network.[^f1058] The "Serial" in the name of the
+[Gen7 Serial Timer](gen7-serial.md) marks that model's newer connect-hub deck cabling,
+not an RS-232 port.[^blog]
 
 The Legacy timer's lane inputs are the multi-pin connectors used by existing CTS timing
 harnesses, not the keyed connect hubs of the Serial model. The specifications list 98
@@ -261,7 +283,7 @@ for each.[^f1058][^legacyds][^f1034][^serialds][^blog]
 | Part number | `GEN7-TMR` | `GEN7-TMR-L` |
 | Deck cabling | CTS connect-hub bus: keyed, colour-coded, wet-pluggable titanium connect hubs and deckplates | A facility's existing CTS multi-pin lane harnesses and deckplates |
 | Lanes | Up to 20 | Up to 12, in-deck or on-deck |
-| Lane connectors on the timer | One in-deck connection; on-deck near-end and far-end connections | Four multi-pin connectors: near and far end for lanes 1–10, near and far end for lanes 11 and 12 |
+| Lane connectors on the timer | One in-deck connection; on-deck near-end and far-end connections | Eight multi-pin connectors in four pairs: near and far end for lanes 1–10, near and far end for lanes 11 and 12 |
 | Scoreboard outputs | RS-485 (three); built-in wireless scoreboard link | RS-485 (two), RS-232 for a legacy scoreboard; built-in 2.4 GHz wireless |
 | Displays listed by CTS | LED numeric and LED video | LED numeric and LED video |
 | Operator interface | Windows laptop or tablet over Ethernet | Windows laptop or tablet over Ethernet |

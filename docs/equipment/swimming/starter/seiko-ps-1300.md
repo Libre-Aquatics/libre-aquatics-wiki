@@ -37,6 +37,27 @@ infobox:
 maintenance:
   needs: "Seiko's instruction manual for the PS-1300, which is not in Seiko's manual index"
 ---
+<!--
+Review (11 December 2026): no PS-1300 document is held in sources/. The source tracker and a
+grep of every extraction were checked for PS-1300, PS-1300B and PF-125J. The held mentions
+are the PS-110J manual's section 2-1 (the PS-1300B and its PF-125J pistol) and the December
+2025 swimming catalogue, whose PS-1400 entry repeats the figures this page already gives and
+names the PS-1400, not the PS-1300, as the generator mounted on the expansion box. Nothing
+new for this unit was found, so the body is unchanged apart from the overview pointer. The
+document that would fill the gaps is Seiko's PS-1300 (or PS-1300B) instruction manual, which
+is not in Seiko's manual index; an earlier swimming catalogue edition listing the PS-1300
+would also help with dates and with what the B suffix denotes.
+
+Second pass (11 December 2026): two earlier editions of the Japanese swimming catalogue were
+recovered from the Internet Archive's copy of the old seiko-sts.co.jp catalogue page and are now
+held under sources/vendors/seiko/catalogs-brochures/:
+  - October 2012 edition (back cover 2012.10): still lists the PS-1200 on printed p. 8. Verified.
+  - August 2014 edition (back cover 2014.08): lists the PS-1300 on printed p. 8 with the same
+    main-unit and pistol figures as the discontinued-product page, and a star note under the
+    main unit saying it comes with a drip-proof cover (防滴カバー付). Verified by text position.
+Neither edition explains the B suffix or gives connectors, amplifier output or care intervals,
+so the maintenance needs entry stays.
+-->
 
 The PS-1300 is a discontinued electronic starting device for competitive swimming made
 by [Seiko](../../../vendors/seiko.md) Time Creation Inc. of Tokyo. It generated the
@@ -45,9 +66,8 @@ electronically and sent a start signal to the printing timer, and Seiko certifie
 conforming to World Aquatics rules and as Japan Swimming Federation Class AA and Class
 A.[^disc] It replaced the larger [PS-1200](seiko-ps-1200.md) and was in turn replaced
 by the [PS-1400](seiko-ps-1400.md), which repeats every specification Seiko published
-for this unit.[^ps1400] This article is a starting point; the
-overview of [swim start systems](index.md) covers the shared background that applies to every
-starter.
+for this unit.[^ps1400] The [start-systems overview](index.md) explains the shared
+background, including the loudspeaker rules every swimming starter has to meet.
 
 ## Naming and product line
 
@@ -69,7 +89,9 @@ ran alongside this unit.[^disc][^pt7000][^pt8000]
 The dates can still be bracketed from archived copies of Seiko's own product index.
 The PS-1200 was the listed generator in a snapshot of 8 June 2013, and the PS-1300 had
 replaced it by the next surviving snapshot, of 20 October 2014, so the changeover falls
-somewhere in that gap.[^wb2013][^wb2014] At the other end, the PS-1300 was still listed
+somewhere in that gap.[^wb2013][^wb2014] The printed catalogue narrows it slightly: the
+October 2012 edition still shows the PS-1200, and the edition dated August 2014 already
+shows the PS-1300.[^cat2012][^cat2014] At the other end, the PS-1300 was still listed
 as the current generator on 10 February 2026, and by the snapshot of 10 May 2026 the
 PS-1400 had taken its place.[^wb2026a][^wb2026b] On that evidence it had a service life
 of roughly twelve years.
@@ -86,7 +108,8 @@ results.[^onosokki]
 
 The main unit measures 264 W × 203 H × 390 D mm excluding protrusions and weighs about
 14.5 kg. It runs from a small sealed lead-acid battery of DC 12 V and 17 Ah, so it
-needs no mains connection on the deck.[^disc]
+needs no mains connection on the deck.[^disc] The August 2014 catalogue adds that the main
+unit is supplied with a drip-proof cover.[^cat2014]
 
 The starter's pistol is aluminium, 210 W × 40 H × 145 D mm, weighing about 410 g
 without its batteries and cable, and runs on two AA cells.[^disc] Those are the same
@@ -100,7 +123,7 @@ does not give the PS-1300 pistol a part number of its own.
 
 Seiko describes the operating principle in the same sentence it has used for all three
 generations: the unit generates the start signal sound and an alarm sound
-electronically and at the same time sends the start signal to the printing timer;
+electronically and at the same moment passes the start signal on to the printing timer;
 because no propellant is involved there are no misfires and no smoke, unlike a powder
 pistol; and the start sound can be selected from two types.[^disc]
 
@@ -117,7 +140,7 @@ PS-1300. It is absent from an archived copy of Seiko's swimming product index of
 13 August 2022 and present by 22 February 2024, so it arrived near the end of the
 PS-1300's service life rather than at the start of it.[^wb2022][^wb2024] Its product
 page is now written around the PS-1400 and treats this unit as the secondary case,
-noting only that it can also be used with the PS-1300.[^spe]
+noting only that the PS-1300 is compatible as well.[^spe]
 
 Seiko's two sources disagree over which generator the loaded weight refers to. The
 website gives the cart as about 35 kg, or about 50 kg 「PS-1300本体搭載時」, with the
@@ -195,6 +218,8 @@ products, the `SB-5010` scoreboard and the `SB-5020` controller.[^manualidx]
 
 ## References
 
+[^cat2012]: [Seiko, Swimming Systems Catalogue (October 2012 edition)](http://web.archive.org/web/20121114071430/http://www.seiko-sts.co.jp/catalog/pdf/s_swimming_c.pdf), p. 8 (Internet Archive copy).
+[^cat2014]: [Seiko, Swimming Systems Catalogue (August 2014 edition)](http://web.archive.org/web/20170830015614/http://www.seiko-sts.co.jp/catalog/pdf/s_swimming_c.pdf), p. 8 (Internet Archive copy).
 [^disc]: [Seiko Time Creation, PS-1300](https://www.seiko-stc.co.jp/support/discontinued_product/detail/sts_1312.html) (discontinued-product listing, with the specification table and certification lines).
 [^ps1400]: [Seiko Time Creation, 電子式スタート音発生装置 PS-1400](https://www.seiko-stc.co.jp/products/detail/sts_2278.html) (its 電源 row gives DC 12 V with no Ah rating).
 [^catalogue]: [Seiko Time Creation, Swimming Systems Catalogue](https://www.seiko-stc.co.jp/products/uploads/pdf/s_swimming_c.pdf) (December 2025), p. 6 (PS-1400 battery given as DC 12 V 17 Ah).

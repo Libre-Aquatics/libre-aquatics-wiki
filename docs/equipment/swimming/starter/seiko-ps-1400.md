@@ -2,7 +2,7 @@
 title: Seiko PS-1400 Electronic Start Sound Generator
 seoTitle: Seiko PS-1400 Start Sound Generator
 description: "Seiko PS-1400 start sound generator for swimming: specifications, start and alarm tones, speaker expansion, timer connections, and starts for deaf swimmers."
-updated: 2026-10-01
+updated: 2026-12-11
 tags:
   - Equipment
   - Timing
@@ -40,6 +40,21 @@ infobox:
 maintenance:
   needs: "Seiko's instruction manual for the PS-1400, which is not in Seiko's manual index"
 ---
+<!--
+Review (11 December 2026): the December 2025 swimming catalogue (20 pages) was reread in
+full, with pages 3, 4 and 6 rendered from the PDF to look at the photographs and the system
+illustration. Every specification the catalogue gives for the PS-1400, the pistol and the
+expansion box was already on this page. Added from the photographs: the carrying handle,
+the two front drivers, the six round connectors on the rear panel, and the starter box's
+front controls; none of them is labelled in the catalogue, so they are described, not
+named. Added from the system illustration (page 4, zoomed): the starter's equipment drawn
+as pistol, headset, small box and main unit, and the two deck boxes marked S and labelled
+スタートボックス at the head of the two lane-box rows. The small box beside the pistol is
+taken to be the starter box; the S boxes are a different item whose function the
+catalogue does not give. The catalogue gives no care interval;
+the maintenance block keeps its needs entry. The document that would fill the gaps
+(connector functions, amplifier output, care) is the PS-1400 instruction manual.
+-->
 
 The PS-1400 is an electronic starting device for competitive swimming made by
 [Seiko](../../../vendors/seiko.md) Time Creation Inc. of Tokyo. It generates the start
@@ -50,9 +65,8 @@ rather than from a microphone picking up a gunshot.[^jp][^en] Unlike the company
 portable [Electronic Starting System](seiko-electronic-starting-system.md), it is
 sold as swimming equipment and is certified for the sport: Seiko states that it
 conforms to World Aquatics rules and is certified Class AA and Class A by the Japan
-Swimming Federation.[^catalogue][^jp] This article is a starting point; the
-overview of [swim start systems](index.md) covers the shared background that applies to
-every starter.
+Swimming Federation.[^catalogue][^jp] The [start-systems overview](index.md) holds the
+history and governing-body background that this page does not repeat.
 
 ## Naming and product line
 
@@ -83,9 +97,13 @@ block, the backstroke ledge, the lane box, the
 
 ## Design and hardware
 
-The main unit sits on the deck rather than being carried by hand. It measures
+The main unit is a deck-standing case. It measures
 264 W × 203 H × 390 D mm excluding protrusions, weighs about 14.5 kg, and runs from
-a small sealed lead-acid battery of DC 12 V and 17 Ah. The catalogue notes that a
+a small sealed lead-acid battery of DC 12 V and 17 Ah. The catalogue photographs show
+a yellow metal case with a carrying handle on top, two drivers side by side on the
+front face, one of them a horn, and a rear panel with six round multi-pin connectors
+in two rows of three, each row with a rotary control beside it, plus a switch and
+further sockets. The catalogue does not label any of them.[^catalogue] The catalogue notes that a
 splash-proof cover is supplied, a difference from the portable PS-110J, whose manual
 states that neither its pistol nor its speaker box is drip-proof.[^catalogue][^manual]
 
@@ -96,7 +114,9 @@ pistol supplied with the portable system, which it specifies more precisely at 4
 though the company does not give the PS-1400 pistol a part number of its
 own.[^enps110] Seiko places the strobe on top of the pistol, which
 it describes as an easily viewable position.[^en][^catalogue] The starter box measures
-183 W × 62 H × 150 D mm and weighs about 1.3 kg.[^en] Catalogue photographs show the
+183 W × 62 H × 150 D mm and weighs about 1.3 kg.[^en] In the catalogue photograph it
+is a small yellow box whose front panel carries several sockets, rotary controls and a
+switch, again unlabelled.[^catalogue] Catalogue photographs show the
 pistol supplied with a headset microphone on a coiled cable, so the starter's
 commands and the start tone are given through the same equipment.[^catalogue]
 
@@ -116,10 +136,10 @@ The claim that the tone and the timer pulse are simultaneous is the manufacturer
 World Aquatics rules do not put it in those terms; they require that automatic
 officiating equipment be activated by the starter, and that the timer be initiated
 manually by the starter.[^wacr] What the rules do require in the terms that matter
-here is that the starter have a microphone for oral commands, that a pistol, if used,
-be used with a transducer, and that both be connected to loudspeakers at each
-starting block so the commands and the starting signal are heard equally and
-simultaneously by every athlete.[^wacr]
+here concern sound. The starter speaks through a microphone; any pistol must work
+through a transducer; and a loudspeaker at every block carries both the voice and the
+start, so that all athletes hear them at the same instant and at the same
+level.[^wacr]
 
 ## Audio
 
@@ -130,7 +150,7 @@ stainless-steel cabinet with a yellow baked finish measuring 450 W × 740 H × 4
 excluding protrusions, weighing about 35 kg alone and about 50 kg with the generator
 mounted on it. Four speakers are fitted, two to each side, and Seiko states that this
 gives maximum volume over a range of more than 270 degrees. The cabinet doubles as
-the trolley the generator rides on, and Seiko notes it can also be used with the
+the trolley the generator rides on, and Seiko notes that it also works with the
 earlier `PS-1300`.[^spe]
 
 Seiko does not publish an output wattage, a sound pressure level, an impedance, a
@@ -175,7 +195,13 @@ facility.[^catalogue]
 
 Seiko does not publish the connector types or pin assignments for the PS-1400, and
 the catalogue's system illustration is pictorial rather than a labelled block
-diagram, so the wiring is documented only at the level described above.
+diagram, so the wiring is documented only at the level described above. The
+illustration draws the starter's position as the pistol, the headset, a small box and
+the main unit, with one cable from the main unit joining the lines that run along the
+deck to the printing timer. It also shows two grey boxes marked S and labelled
+スタートボックス ("start box"), one at the head of each of two rows of numbered lane
+boxes: one row wired to the touch plates, the other to the backup grip
+switches. The catalogue does not describe what those boxes do.[^catalogue]
 
 ## Starts for deaf and hard-of-hearing swimmers
 
