@@ -16,8 +16,8 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 ---
 
 <div class="search" data-pagefind-ignore>
-  <link rel="prefetch" href={`${base}/pagefind/pagefind-ui.css`} as="style" />
-  <link rel="prefetch" href={`${base}/pagefind/pagefind-ui.js`} as="script" />
+  <link rel="prefetch" href={`${base}/pagefind/pagefind-ui.css`} />
+  <link rel="prefetch" href={`${base}/pagefind/pagefind-ui.js`} />
   <div id="search">
     {/* Pagefind's English label and placeholder, so the swap is invisible. */}
     <form class="search-stub" role="search" action={`${base}/search/`}>

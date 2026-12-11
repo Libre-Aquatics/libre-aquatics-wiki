@@ -128,6 +128,9 @@ const ogImage = new URL(withBase(ogImagePath(ogKey)), Astro.site).href;
       // Apply the saved theme before first paint so there is no flash. With
       // no saved choice, CSS follows prefers-color-scheme on its own.
       (function () {
+        // Marks JS as available so CSS can show JS-only controls from first
+        // paint instead of revealing them later (which shifts the layout).
+        document.documentElement.classList.add('js');
         try {
           var theme = localStorage.getItem('wiki-theme');
           if (theme === 'light' || theme === 'dark') {

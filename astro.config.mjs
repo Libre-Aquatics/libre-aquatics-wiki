@@ -11,6 +11,7 @@ import rehypeAutolinkHeadings from 'rehype-autolink-headings';
 import rehypeExternalLinks from 'rehype-external-links';
 import remarkWikiLinks from './src/plugins/remark-wiki-links.mjs';
 import rehypeMaintenance from './src/plugins/rehype-maintenance.mjs';
+import rehypeHeaderlessTables from './src/plugins/rehype-headerless-tables.mjs';
 import { resolveNoindex } from './src/lib/stub.mjs';
 import { tagSlug } from './src/lib/tags.mjs';
 import { CATEGORY_PAGES, categoryPage } from './src/data/categories.mjs';
@@ -203,6 +204,8 @@ export default defineConfig({
       ],
       rehypePlugins: [
         [rehypeMaintenance, { docsDir: './docs', base: '/', version: MAINTENANCE_VERSION }],
+        // `| | |` spec tables: drop the empty header row, label rows with <th scope="row">.
+        rehypeHeaderlessTables,
         rehypeHeadingIds,
         [
           rehypeAutolinkHeadings,

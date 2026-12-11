@@ -1,10 +1,12 @@
 ---
 // Light/dark toggle. The blocking script in BaseLayout sets the initial
-// data-theme before paint; this button flips and persists it. Hidden until
-// JS enables it, so no-JS users simply follow prefers-color-scheme.
+// data-theme before paint; this button flips and persists it. CSS hides it
+// unless that script has marked <html> with .js, so no-JS users simply follow
+// prefers-color-scheme, and with JS it holds its space from first paint (no
+// layout shift when this module script runs later).
 ---
 
-<button class="theme-toggle" type="button" aria-pressed="false" aria-label="Switch to dark theme" hidden>
+<button class="theme-toggle" type="button" aria-pressed="false" aria-label="Switch to dark theme">
   <span class="theme-toggle__icon" aria-hidden="true"></span>
 </button>
 
@@ -19,7 +21,6 @@
       button.setAttribute('aria-pressed', String(dark));
       button.setAttribute('aria-label', dark ? 'Switch to light theme' : 'Switch to dark theme');
     };
-    button.hidden = false;
     apply();
     button.addEventListener('click', () => {
       const dark =

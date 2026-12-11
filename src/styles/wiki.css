@@ -383,7 +383,7 @@ html { scroll-behavior: smooth; }
      </nav> */
 .site-nav { font-size: 0.875rem; line-height: 1.4; }
 .site-nav ul { list-style: none; margin: 0; padding: 0; }
-.site-nav li { margin: 0.18em 0; }
+.site-nav li { margin: 0.1em 0; }
 /* Rows are block-level so hover and current-page backgrounds fill the rail.
    The 0.8em left padding reserves the same space the chevron occupies on
    group rows, so leaf text and group-title text align at each tier. */
@@ -392,7 +392,9 @@ html { scroll-behavior: smooth; }
   color: var(--wiki-nav-leaf);
   text-decoration: none;
   border-radius: 2px;
-  padding: 0.15em 0.4em 0.15em 0.8em;
+  /* 0.22em vertical padding makes each row at least 24px tall (WCAG 2.5.8
+     target size); the li margin above is trimmed to keep the density. */
+  padding: 0.22em 0.4em 0.22em 0.8em;
   transition: background-color 0.12s, color 0.12s;
 }
 .site-nav a:hover {
@@ -416,11 +418,17 @@ html { scroll-behavior: smooth; }
 .site-nav a[aria-current="page"]:hover { background: var(--wiki-nav-hover); }
 .site-nav summary {
   cursor: pointer;
-  padding: 0.15em 0;
+  padding: 0.22em 0;
   list-style: none;
 }
 .site-nav summary::-webkit-details-marker { display: none; }
-.site-nav summary > a { display: inline; padding: 0.15em 0.3em 0.15em 0.15em; }
+/* The section link inside a group row gets the same 24px-tall hit area; the
+   negative margins keep it from making the row itself taller. */
+.site-nav summary > a {
+  display: inline-block;
+  padding: 0.22em 0.3em 0.22em 0.15em;
+  margin: -0.22em 0;
+}
 .site-nav summary > span { padding-left: 0.15em; }
 /* Solid triangle disclosure marker: points right when closed, rotates to
    point down when open. The transition is neutralised by the reduced-motion
@@ -468,6 +476,12 @@ html { scroll-behavior: smooth; }
   line-height: 1.25;
 }
 .search-page > h1 { margin-bottom: 0.8rem; }
+/* Section trail above the H1; the same data as the BreadcrumbList markup. */
+.wiki-breadcrumbs { font-size: 0.8125rem; color: var(--wiki-muted); margin: 0 0 0.2em; }
+.wiki-breadcrumbs ol { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; }
+.wiki-breadcrumbs li { display: inline-flex; align-items: center; min-height: 24px; }
+.wiki-breadcrumbs li + li::before { content: "\203A"; margin: 0 0.4em; color: var(--wiki-muted); }
+.wiki-breadcrumbs a { text-decoration: underline; }
 /* Wikipedia "From ..." tagline + title underline, under the page H1. */
 .wiki-tagline {
   font-style: italic;
@@ -566,9 +580,10 @@ html { scroll-behavior: smooth; }
   text-align: left;
   vertical-align: top;
 }
-/* Headerless tables (Markdown "| | |" spec tables) emit an empty header row.
-   Hide it only when every header cell is empty, so real headers stay. */
-.wiki-article thead:not(:has(th:not(:empty))) { display: none; }
+/* Headerless Markdown "| | |" spec tables lose their empty header row at build
+   time and label each row with <th scope="row"> (src/plugins/
+   rehype-headerless-tables.mjs); those labels keep the plain cell look. */
+.wiki-article tbody th[scope="row"] { background: none; font-weight: 400; }
 /* Row hover on content tables, so wide spec tables are easier to track. */
 .wiki-article tbody tr:hover { background: var(--wiki-panel); }
 
@@ -1461,7 +1476,7 @@ a.wiki-external::after {
 .wiki-footer__fine { font-size: 0.85rem; color: var(--wiki-muted); line-height: 1.5; }
 .wiki-footer__fine p { margin: 0.25em auto; max-width: 62em; }
 .wiki-footer__repo { margin-top: 0.55em !important; }
-.wiki-footer__repo span { color: var(--wiki-border); margin: 0 0.35em; }
+.wiki-footer__repo span { color: var(--wiki-muted); margin: 0 0.35em; }
 
 /* ---- Theme toggle ------------------------------------------------------------------ */
 button.theme-toggle {
@@ -1475,6 +1490,9 @@ button.theme-toggle {
   cursor: pointer;
   line-height: 1.4;
 }
+/* Shown only when the head script has marked <html class="js">, so it is in
+   place from first paint and never shifts the topbar when its script runs. */
+html:not(.js) button.theme-toggle { display: none; }
 button.theme-toggle:hover { background: var(--wiki-panel); }
 /* Crescent in light mode ("switch to dark"), sun in dark mode. */
 .theme-toggle__icon::before { content: "\263E"; }

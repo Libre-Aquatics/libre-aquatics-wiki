@@ -97,6 +97,10 @@ const {
   ogType = 'article',
 } = Astro.props;
 const tocHeadings = headings.filter((h) => h.depth === 2 || h.depth === 3);
+// The visible trail reuses the BreadcrumbList data, so the two cannot disagree.
+// A trail of only the Main Page (top-level sections) adds nothing and is hidden.
+const crumbs = breadcrumbs ?? [];
+const showCrumbs = crumbs.length > 1;
 ---
 
 <BaseLayout
@@ -137,6 +141,16 @@ const tocHeadings = headings.filter((h) => h.depth === 2 || h.depth === 3);
     </script>
 
     <main id="content" class="article" data-pagefind-body>
+      {showCrumbs && (
+        <nav class="wiki-breadcrumbs" aria-label="Breadcrumb" data-pagefind-ignore>
+          <ol>
+            {crumbs.map((crumb) => (
+              <li><a href={crumb.route}>{crumb.title}</a></li>
+            ))}
+            <li aria-current="page">{title}</li>
+          </ol>
+        </nav>
+      )}
       <h1>{title}</h1>
       <p class="wiki-tagline" data-pagefind-ignore>
         From Libre Aquatics Wiki, the free aquatics reference

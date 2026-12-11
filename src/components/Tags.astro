@@ -13,7 +13,13 @@ const { tags } = Astro.props;
   tags.length > 0 && (
     <p class="wiki-tags" data-pagefind-ignore>
       {tags.map((tag) => (
-        <a class="wiki-tag" href={withBase(`/categories/${tagSlug(tag)}/`)}>{tag}</a>
+        <a
+          class="wiki-tag"
+          href={withBase(`/categories/${tagSlug(tag)}/`)}
+          aria-label={`Category: ${tag}`}
+        >
+          {tag}
+        </a>
       ))}
     </p>
   )

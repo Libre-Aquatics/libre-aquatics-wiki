@@ -74,12 +74,17 @@ export default function remarkWikiLinks({ docsDir, base }) {
     });
 
     // Asset paths: `![alt](/assets/x.jpg)` and the `<img src="/assets/x.jpg">`
-    // inside a raw figure block both become `<base>/assets/x.jpg`.
+    // (and any srcset entries) inside a raw figure block all become
+    // `<base>/assets/x.jpg`.
     visit(tree, 'image', (node) => {
       if (node.url?.startsWith('/assets/')) node.url = `${cleanBase}${node.url}`;
     });
     visit(tree, 'html', (node) => {
       node.value = node.value.replace(/(\ssrc=")\/assets\//g, `$1${cleanBase}/assets/`);
+      // A srcset lists several asset URLs; prefix each one the same way.
+      node.value = node.value.replace(/(\ssrcset=")([^"]*)"/g, (_, attr, list) =>
+        `${attr}${list.replace(/(^|,\s*)\/assets\//g, `$1${cleanBase}/assets/`)}"`,
+      );
     });
 
     // Broken links are only warned about here: an error thrown inside a

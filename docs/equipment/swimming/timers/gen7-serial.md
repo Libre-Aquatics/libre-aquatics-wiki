@@ -55,7 +55,7 @@ Maintenance checklist (3 December 2026): the CTS checklist (September 2024) "Tim
 
 <figure class="wiki-figure">
   <a href="/assets/gen7-serial-timer.webp">
-    <img src="/assets/gen7-serial-timer.webp" fetchpriority="high" width="1200" height="870" alt="A light grey Gen7 timing console seen from the front left: a low wedge-shaped case with a curved top, a narrow slot along the top edge, and a front face carrying a circular vent, two rows of small status lights, the GEN7 TIMER logo and a round power button." />
+    <img src="/assets/gen7-serial-timer.webp" srcset="/assets/gen7-serial-timer-480.webp 480w, /assets/gen7-serial-timer-800.webp 800w, /assets/gen7-serial-timer.webp 1200w" sizes="(max-width: 600px) 100vw, 400px" fetchpriority="high" width="1200" height="870" alt="A light grey Gen7 timing console seen from the front left: a low wedge-shaped case with a curved top, a narrow slot along the top edge, and a front face carrying a circular vent, two rows of small status lights, the GEN7 TIMER logo and a round power button." />
   </a>
   <figcaption>A Gen7 Serial Timer, seen from the front left. Both Gen7 consoles are built in this case, to the same dimensions and weight.</figcaption>
 </figure>
@@ -112,13 +112,13 @@ fault.[^f1034]
 <div class="wiki-figure-row">
 <figure class="wiki-figure">
   <a href="/assets/gen7-serial-timer-front-panel.webp">
-    <img src="/assets/gen7-serial-timer-front-panel.webp" loading="lazy" decoding="async" width="1200" height="404" alt="The front panel of a Gen7 Serial Timer with its indicators dark: a wide, shallow, curved grey face with a circular vent left of center, two rows of five small indicator lights labelled with a lightning bolt, circle, square, diamond and W above and network, display, Wi-Fi, B and T below, the GEN7 TIMER logo at the right, and a round metal power button." />
+    <img src="/assets/gen7-serial-timer-front-panel.webp" srcset="/assets/gen7-serial-timer-front-panel-480.webp 480w, /assets/gen7-serial-timer-front-panel-800.webp 800w, /assets/gen7-serial-timer-front-panel.webp 1200w" sizes="(max-width: 600px) 100vw, 400px" loading="lazy" decoding="async" width="1200" height="404" alt="The front panel of a Gen7 Serial Timer with its indicators dark: a wide, shallow, curved grey face with a circular vent left of center, two rows of five small indicator lights labelled with a lightning bolt, circle, square, diamond and W above and network, display, Wi-Fi, B and T below, the GEN7 TIMER logo at the right, and a round metal power button." />
   </a>
   <figcaption>The front panel with its indicators dark, showing the ten indicator lights and the symbols that label them.</figcaption>
 </figure>
 <figure class="wiki-figure">
   <a href="/assets/gen7-serial-timer-front-panel-lit.webp">
-    <img src="/assets/gen7-serial-timer-front-panel-lit.webp" loading="lazy" decoding="async" width="1200" height="432" alt="The same front panel with a single indicator lit: the leftmost light of the top row, under a lightning-bolt symbol, glows bright blue, while the other nine lenses stay dark and the power button is unlit." />
+    <img src="/assets/gen7-serial-timer-front-panel-lit.webp" srcset="/assets/gen7-serial-timer-front-panel-lit-480.webp 480w, /assets/gen7-serial-timer-front-panel-lit-800.webp 800w, /assets/gen7-serial-timer-front-panel-lit.webp 1200w" sizes="(max-width: 600px) 100vw, 400px" loading="lazy" decoding="async" width="1200" height="432" alt="The same front panel with a single indicator lit: the leftmost light of the top row, under a lightning-bolt symbol, glows bright blue, while the other nine lenses stay dark and the power button is unlit." />
   </a>
   <figcaption>The same panel with the timer switched off and its power supply connected. The one lit indicator is the charging light, under the lightning-bolt symbol, which glows blue while the battery is charging correctly.</figcaption>
 </figure>
@@ -136,7 +136,7 @@ near-end and far-end connections, and power.[^f1034]
 
 <figure class="wiki-figure wiki-figure--panorama">
   <a href="/assets/gen7-serial-timer-rear-panel.webp">
-    <img src="/assets/gen7-serial-timer-rear-panel.webp" loading="lazy" decoding="async" width="1200" height="392" alt="The rear panel of a Gen7 Serial Timer: three round multi-pin sockets and two start jacks along the left, two USB-B sockets, a USB-A socket and an Ethernet socket across the top, a pair of yellow speaker jacks and a harness socket in a box marked IN DECK, two further harness sockets in a box marked ON DECK with NEAR END and FAR END, and a 12 VDC 7 A power inlet at the right." />
+    <img src="/assets/gen7-serial-timer-rear-panel.webp" srcset="/assets/gen7-serial-timer-rear-panel-480.webp 480w, /assets/gen7-serial-timer-rear-panel-800.webp 800w, /assets/gen7-serial-timer-rear-panel.webp 1200w" sizes="(max-width: 600px) 100vw, 520px" loading="lazy" decoding="async" width="1200" height="392" alt="The rear panel of a Gen7 Serial Timer: three round multi-pin sockets and two start jacks along the left, two USB-B sockets, a USB-A socket and an Ethernet socket across the top, a pair of yellow speaker jacks and a harness socket in a box marked IN DECK, two further harness sockets in a box marked ON DECK with NEAR END and FAR END, and a 12 VDC 7 A power inlet at the right." />
   </a>
   <figcaption>The rear panel, with its connectors grouped and labelled on the case: START at the left, the IN DECK block around the speaker jacks, the ON DECK block divided into NEAR END and FAR END, and the 12 VDC inlet at the right.</figcaption>
 </figure>
@@ -334,7 +334,7 @@ on corrosion.[^f1034]
 
 <figure class="wiki-figure">
   <a href="/assets/gen7-serial-timer-underside.webp">
-    <img src="/assets/gen7-serial-timer-underside.webp" loading="lazy" decoding="async" width="1200" height="1027" alt="The underside of a Gen7 Serial Timer: a plain grey panel with a rubber foot at each corner, a sticker reading No serviceable parts inside at the top left, a sticker reading Warranty void if removed at the bottom right, and a central rating label giving the model GEN7-TMR, a 12 VDC 7 A rating, and FCC, UL and CE marks. The serial number and MAC address fields are blank." />
+    <img src="/assets/gen7-serial-timer-underside.webp" srcset="/assets/gen7-serial-timer-underside-480.webp 480w, /assets/gen7-serial-timer-underside-800.webp 800w, /assets/gen7-serial-timer-underside.webp 1200w" sizes="(max-width: 600px) 100vw, 400px" loading="lazy" decoding="async" width="1200" height="1027" alt="The underside of a Gen7 Serial Timer: a plain grey panel with a rubber foot at each corner, a sticker reading No serviceable parts inside at the top left, a sticker reading Warranty void if removed at the bottom right, and a central rating label giving the model GEN7-TMR, a 12 VDC 7 A rating, and FCC, UL and CE marks. The serial number and MAC address fields are blank." />
   </a>
   <figcaption>The underside, with the rating label and the two warranty stickers. The serial number and MAC addresses have been removed from the photograph.</figcaption>
 </figure>

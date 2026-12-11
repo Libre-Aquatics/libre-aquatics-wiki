@@ -8,15 +8,18 @@
 <div class="lightbox" hidden data-lightbox role="dialog" aria-modal="true" aria-label="Enlarged image">
   <button type="button" class="lightbox__close" data-lightbox-close aria-label="Close enlarged image">&times;</button>
   <figure class="lightbox__figure">
-    <img class="lightbox__img" data-lightbox-img src="" alt="" />
     <figcaption class="lightbox__caption" data-lightbox-caption></figcaption>
   </figure>
 </div>
 
 <script>
   const box = document.querySelector<HTMLElement>('[data-lightbox]');
-  const img = document.querySelector<HTMLImageElement>('[data-lightbox-img]');
   const caption = document.querySelector<HTMLElement>('[data-lightbox-caption]');
+  // The enlarged <img> is made here rather than in the markup, because an
+  // <img> with no picture yet would need an empty src, which is invalid HTML.
+  const img = document.createElement('img');
+  img.className = 'lightbox__img';
+  caption?.before(img);
   const closeButton = document.querySelector<HTMLElement>('[data-lightbox-close]');
 
   if (box && img && caption && closeButton) {
@@ -39,7 +42,7 @@
 
     function close() {
       box!.hidden = true;
-      img!.src = '';
+      img!.removeAttribute('src');
       document.body.classList.remove('lightbox-open');
       opener?.focus();
       opener = null;
