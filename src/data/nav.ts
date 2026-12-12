@@ -497,6 +497,7 @@ export const nav: NavNode[] = [
                     children: [
                       { title: 'Omega OIT8 Pushbutton', page: 'equipment/swimming/semi-automatic/pushbutton/oit8.md' },
                       { title: 'OIT3 Pushbutton', page: 'equipment/swimming/semi-automatic/pushbutton/swiss-timing.md' },
+                      { title: 'OIT5 Pushbutton', page: 'equipment/swimming/semi-automatic/pushbutton/oit5.md' },
                     ],
                   },
                 ],
@@ -2189,12 +2190,14 @@ export const nav: NavNode[] = [
         index: 'software/live-results/index.md',
         indexTitle: 'Live Results and Rankings Overview',
         children: [
+          { title: 'MaxPreps', page: 'software/live-results/maxpreps.md' },
           { title: 'Meet Mobile', page: 'software/live-results/meet-mobile.md' },
           { title: 'SplashMe', page: 'software/live-results/splashme.md' },
           { title: 'SST Scoreboard App', page: 'software/live-results/sst-scoreboard-app.md' },
           { title: 'Swimcloud', page: 'software/live-results/swimcloud.md' },
           { title: 'Swimnerd Live', page: 'software/live-results/swimnerd-live.md' },
           { title: 'Swimrankings', page: 'software/live-results/swimrankings.md' },
+          { title: 'USA Swimming SWIMS', page: 'software/live-results/swims.md' },
           { title: 'Time.NET 2 LiveResults', page: 'software/live-results/time-net-2-liveresults.md' },
         ],
       },

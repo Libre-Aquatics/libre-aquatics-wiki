@@ -20,7 +20,13 @@ take an updated schedule; do not reuse a meet folder, as old results can be read
 Swimcloud Scoreboard Adapter connects through a serial-to-USB cable and SST's serial scoreboard
 output. Other articles in the same search cover Daktronics, Colorado 5 or 6, Colorado Gen7 and
 Time Drops. The SST current manual names SwimCloud as a compatible program.
-Unknown: launch date, pricing, platform. The adapter also deserves a page once it has been read.
+Swimcloud's support pages (read 2026-12-12, see swimcloud.md) call it Swimcloud Meet Manager, say
+meets run on it publish to Swimcloud automatically, and name a Swimcloud Pro for Meets tier with
+a live scoreboard; whether that is this product or a paid tier of it is not established.
+Coach quickstart (18571761376019, January 2026) and Free vs. Pro (44662821873683, October
+2025), read 2026-12-12: Swimcloud Meet Manager (SCMM) runs on Windows and Mac, installs on any
+number of devices, and comes with Swimcloud Pro (US$300 a year, as low as US$100 through
+association partnerships). Unknown: launch date. The adapter also deserves a page once it has been read.
 -->
 
 This article is a stub. Swimcloud Meet is the meet-management product from

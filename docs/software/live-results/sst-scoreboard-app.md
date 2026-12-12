@@ -22,6 +22,9 @@ account, or takes a meet code over the internet. The listing says the AppServer 
 SST, Colorado and Daktronics consoles, which is wider than the vendor's own App Server page says.
 Not to be confused with SST Stopwatch, which is a lane timer, or the Mobile Scoreboard, which is a
 web page served by the timing program and needs no app.
+2026-12-12: sst-app-server.md was built out and now carries the fuller description of this
+product, re-read from the App Store listing (1.3.0) and the App Server page; build this page out
+only if new sources appear.
 -->
 
 This article is a stub. The SST Scoreboard App, released in September 2026, is a spectator app from

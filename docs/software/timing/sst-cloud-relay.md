@@ -23,6 +23,9 @@ key. It adds to the local scoreboard and does not replace it.
 The shop feed, read 2026-11-03, lists it at $19.95, published 26 October 2026, against $19.99 on
 the App Server page. App support arrived in SST Scoreboard 1.3.0 on 24 October 2026, which dates the
 launch to about then. All of this is vendor statement. Not mentioned in any manual.
+2026-12-12: sst-app-server.md was built out and now carries the fuller description of this
+product, re-read from the App Store listing (1.3.0) and the App Server page; build this page out
+only if new sources appear.
 -->
 
 This article is a stub. SST Cloud Relay is a subscription add-on to the
