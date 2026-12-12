@@ -269,6 +269,12 @@ export const nav: NavNode[] = [
                 ],
               },
               {
+                title: 'International Sports Timing',
+                children: [
+                  { title: 'IST Touchpad', page: 'equipment/swimming/touchpad/ist-touchpad.md' },
+                ],
+              },
+              {
                 title: 'Seiko',
                 children: [
                   { title: 'AQUA Touch Plate', page: 'equipment/swimming/touchpad/seiko-aqua-touch-plate.md' },
@@ -362,6 +368,12 @@ export const nav: NavNode[] = [
                     title: 'Daktronics',
                     children: [
                       { title: 'Deck Plates', page: 'equipment/swimming/deck-cabling/daktronics-deck-plate.md' },
+                    ],
+                  },
+                  {
+                    title: 'International Sports Timing',
+                    children: [
+                      { title: 'DECKLIGHT', page: 'equipment/swimming/deck-cabling/ist-decklight.md' },
                     ],
                   },
                   {
@@ -826,6 +838,12 @@ export const nav: NavNode[] = [
                 ],
               },
               {
+                title: 'International Sports Timing',
+                children: [
+                  { title: 'Computer Timing Interface', page: 'equipment/swimming/timers/ist-cti.md' },
+                ],
+              },
+              {
                 title: 'Kyrotech',
                 children: [
                   { title: 'Tec-Timer', page: 'equipment/swimming/timers/kyrotech-tec-timer.md' },
@@ -1067,6 +1085,7 @@ export const nav: NavNode[] = [
                       { title: 'M2-Series Microphone', page: 'equipment/swimming/accessories/cts-m2-microphone.md' },
                       { title: 'PC-WMK Wall Mount Kit', page: 'equipment/swimming/accessories/cts-pc-wmk.md' },
                       { title: 'R-015-706 Starter Cable', page: 'equipment/swimming/accessories/cts-r-015-706-cable.md' },
+                      { title: 'R-015-715 Timer Cable', page: 'equipment/swimming/accessories/cts-r-015-715-cable.md' },
                       { title: 'R-015-747 EVI Cable', page: 'equipment/swimming/accessories/cts-r-015-747-cable.md' },
                       { title: 'R-015-752 Y-Splitter', page: 'equipment/swimming/accessories/cts-r-015-752-splitter.md' },
                       { title: 'R-015-755 Speedlight Adapter', page: 'equipment/swimming/accessories/cts-r-015-755-adapter.md' },
@@ -1076,6 +1095,7 @@ export const nav: NavNode[] = [
                       { title: 'R-920-055 Power Supply', page: 'equipment/swimming/accessories/cts-r-920-055-power-supply.md' },
                       { title: 'R-920-059 Power Supply', page: 'equipment/swimming/accessories/cts-r-920-059-power-supply.md' },
                       { title: 'R-920-061 Power Supply', page: 'equipment/swimming/accessories/cts-r-920-061-power-supply.md' },
+                      { title: 'R-LSI Speaker Cable', page: 'equipment/swimming/accessories/cts-r-lsi-speaker-cable.md' },
                       { title: 'SL Speedlight Cable', page: 'equipment/swimming/accessories/cts-sl-speedlight-cable.md' },
                       { title: 'SMK-1 Speaker Mounting Kit', page: 'equipment/swimming/accessories/cts-smk-1.md' },
                       { title: 'START-FPM-2 Flagpole Mount', page: 'equipment/swimming/accessories/cts-start-fpm-2.md' },
@@ -1204,6 +1224,12 @@ export const nav: NavNode[] = [
                 ],
               },
               {
+                title: 'International Sports Timing',
+                children: [
+                  { title: 'SWIMWARE Diving Judges Console', page: 'equipment/diving/ist-diving-judge-console.md' },
+                ],
+              },
+              {
                 title: 'Swiss Timing',
                 children: [
                   { title: 'Omega MTE Keypad', page: 'equipment/diving/omega-mte-keypads.md' },
@@ -1276,6 +1302,12 @@ export const nav: NavNode[] = [
             index: 'equipment/water-polo/shot-clock/index.md',
             indexTitle: 'Water Polo Shot Clocks Overview',
             children: [
+              {
+                title: 'International Sports Timing',
+                children: [
+                  { title: 'SHOTCLOCK', page: 'equipment/water-polo/shot-clock/ist-shotclock.md' },
+                ],
+              },
               {
                 title: 'Swiss Timing',
                 children: [
@@ -1391,6 +1423,12 @@ export const nav: NavNode[] = [
                 ],
               },
               {
+                title: 'International Sports Timing',
+                children: [
+                  { title: 'SWIMWARE Scoreboards', page: 'equipment/common/scoreboard/ist-swimware-scoreboard.md' },
+                ],
+              },
+              {
                 title: 'Kyrotech',
                 children: [
                   { title: 'Databoard', page: 'equipment/common/scoreboard/kyrotech-databoard.md' },
@@ -1476,6 +1514,13 @@ export const nav: NavNode[] = [
                   { title: 'PC-2002', page: 'equipment/common/pace-clock/pc-2002.md' },
                   { title: 'TI-2022', page: 'equipment/common/pace-clock/ti-2022.md' },
                   { title: 'TI-2101', page: 'equipment/common/pace-clock/ti-2101.md' },
+                ],
+              },
+              {
+                title: 'International Sports Timing',
+                children: [
+                  { title: 'SWIMCLOCK', page: 'equipment/common/pace-clock/ist-swimclock.md' },
+                  { title: 'SWIMCOUNT', page: 'equipment/common/pace-clock/ist-swimcount.md' },
                 ],
               },
               {
@@ -1900,6 +1945,7 @@ export const nav: NavNode[] = [
               { title: 'CPS-Schwimm', page: 'software/meet-management/cps-schwimm.md' },
               { title: 'Easy Meet', page: 'software/meet-management/easy-meet.md' },
               { title: 'EasyWk', page: 'software/meet-management/easywk.md' },
+              { title: 'MEETWARE3', page: 'software/meet-management/meetware3.md' },
               { title: 'myIHSAA', page: 'software/meet-management/myihsaa.md' },
               { title: 'LSA SwimMeet and SwimTeam', page: 'software/meet-management/lsa-swimmeet.md' },
               { title: 'Orpheus', page: 'software/meet-management/orpheus.md' },
@@ -1909,6 +1955,7 @@ export const nav: NavNode[] = [
               { title: 'Swimify', page: 'software/meet-management/swimify.md' },
               { title: 'SwimMeet Manager', page: 'software/meet-management/swimmeet-manager.md' },
               { title: 'SwimTopia Meet Maestro', page: 'software/meet-management/meet-maestro.md' },
+              { title: 'SWIMWARE (software)', page: 'software/meet-management/swimware-software.md' },
               { title: 'TeamUnify TouchPad', page: 'software/meet-management/teamunify-touchpad.md' },
               { title: 'WinSwim', page: 'software/meet-management/winswim.md' },
             ],
@@ -2004,8 +2051,10 @@ export const nav: NavNode[] = [
           {
             title: 'Other Programs',
             children: [
+              { title: 'IST Swim Clock App', page: 'software/training/ist-swim-clock-app.md' },
               { title: 'QSTART', page: 'software/training/qstart.md' },
               { title: 'Swim Training', page: 'software/training/powertime-swim-training.md' },
+              { title: 'WORKWARE3', page: 'software/training/workware3.md' },
             ],
           },
         ],
@@ -2066,6 +2115,7 @@ export const nav: NavNode[] = [
               { title: 'dbnetsoft MT1 Exchange', page: 'software/timing/dbnetsoft-mt1-exchange.md' },
               { title: 'dbnetsoft Photofinish.NET', page: 'software/timing/dbnetsoft-photofinish-net.md' },
               { title: 'Microgate HiTiming', page: 'software/timing/microgate-hitiming.md' },
+              { title: 'POLOWARE', page: 'software/timing/poloware.md' },
               { title: 'Thesycon USBIO', page: 'software/timing/thesycon-usbio.md' },
               { title: 'EasyFW', page: 'software/timing/easyfw.md' },
               { title: 'HW VSP3', page: 'software/timing/hw-vsp3.md' },
@@ -2125,6 +2175,7 @@ export const nav: NavNode[] = [
           {
             title: 'Other Programs',
             children: [
+              { title: 'BOARDWARE', page: 'software/display/boardware.md' },
               { title: 'Streamline', page: 'software/display/streamline.md' },
               { title: 'dbnetsoft ScreensPro', page: 'software/display/dbnetsoft-screenspro.md' },
               { title: 'Lynx ResulTV', page: 'software/display/lynx-resultv.md' },

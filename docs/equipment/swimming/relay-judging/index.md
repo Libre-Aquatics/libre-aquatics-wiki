@@ -2,7 +2,7 @@
 title: Relay take-off platforms
 seoTitle: Swimming relay take-off platforms
 description: "Relay take-off platforms for swimming, including the CTS RJP and Daktronics RTOP: how exchanges are judged automatically, the rules, and disputed results."
-updated: 2026-11-04
+updated: 2026-12-12
 tags:
   - Equipment
   - Timing
@@ -89,6 +89,48 @@ for example, assign at least two take-off judges, require judge confirmation of 
 negative reading on non-Omega equipment (below minus 0.03 on Omega equipment), and do
 not charge a violation on a reading of 0.00 or better unless an official observed
 contact with the block.[^uil]
+
+### Relay splits and lead-off times
+
+This section covers the times a relay produces besides the team's final time.
+
+Each leg's split ends at the incoming swimmer's touch on the pad, the same touch against which
+the exchange is judged (see [How automatic relay judging works](#how-automatic-relay-judging-works)).
+Only the first swimmer's leg begins at the official start, so the rulebooks treat it apart
+from the legs that follow. World Aquatics has the 50 m and 100 m splits of every team's first
+swimmer taken, by automatic or semi-automatic equipment or by timekeepers, and printed in the
+official results. A disqualified relay gets no team time or placing, but the legal splits swum
+before the offending swimmer's leg still appear in the results.[^wa-cr26]
+
+Under USA Swimming rules a lead-off leg is an official time when all four relay swimmers are
+eligible, and disqualifying the team afterwards for something the other three did does not
+cancel it.[^usas-rules26] The NFHS gives a high school lead-off swimmer the same credit when the leg itself was legal: the time
+survives a disqualification caused by a later swimmer, though not one for unsporting conduct
+or an entry violation.[^nfhs-rules] The USA Swimming rulebook's summary of how U.S. Masters
+Swimming differs adds conditions tied to the equipment. A masters lead-off split cannot be used
+officially if the relay is disqualified, or if the next swimmer either takes a water start
+under automatic timing or stands on a live touchpad for a deck start. The split has to be
+requested before the event.[^usas-rules26]
+
+### Para-swimming relays
+
+World Para Swimming keeps the World Aquatics arrangement for judging exchanges. Officials check
+whether each outgoing swimmer is still touching the platform at the incoming touch, or the wall
+in the case of a water start. Automatic equipment able to judge
+take-offs is used where it is available and outranks the officials, and the control room
+supervisor checks the exchange report and may confirm an early take-off on overhead
+video.[^wps]
+
+The differences lie in how a swimmer may start. A para swimmer may begin a relay leg in the
+water, and the team is disqualified if that swimmer leaves the starting position before the
+incoming teammate touches. A swimmer making a water start may get into the pool only after the
+previous take-off at that end. Running starts from the deck are not allowed at the exchange, and
+no swimmer may stand behind the block's movable backplate or put a foot on top of it. For
+swimmers with a vision impairment, a tapper may signal the changeover; a second tapper can be
+added, so that one taps the swimmer finishing the leg while the other signals the
+changeover.[^wps] As at World Aquatics, the lead-off swimmers' 50 m and 100 m splits are
+published, and a first swimmer's record stands despite a later disqualification of the team.
+World Para Swimming excludes mixed relays from that record rule.[^wps]
 
 ### What a take-off judge watches
 
@@ -296,6 +338,10 @@ training.[^dc204]
 [^wa-fr]: [World Aquatics, Facilities Rules 2021–2025](https://resources.fina.org/fina/document/2022/02/08/77c3058d-b549-4543-8524-ad51a857864e/210805-Facilities-Rules_clean.pdf), FR 2.3.6.3 (relay take-off judging to 1/100 second; overhead video as a supplement; the manufacturer consulted for the differential).
 [^usaswim]: [USA Swimming, 2025 Rules and Regulations](https://websitedevsa.blob.core.windows.net/sitefinity/docs/default-source/governance/governance-lsc-website/rules_policies/rulebooks/2025-mini-rulebook.pdf), 101.7.4 (pad touch, early take-off), 102.13.6 (take-off judges, dual confirmation, printout) and 102.21 (hand signal).
 [^usas26]: [USA Swimming, 2026 Rules and Regulations](https://www.usaswimming.org/rulebook), 102.10.5 (officials for championships).
+[^wa-cr26]: [World Aquatics, Competition Regulations (Part Two: Swimming Rules)](https://resources.fina.org/fina/document/2026/02/18/e6815ecc-06d9-4f0b-98e9-4c441cf5e6a3/2026-02-18_World-Aquatics_CR-Final.pdf), article 11 (relay splits).
+[^usas-rules26]: [USA Swimming, 2026 Rules and Regulations](https://www.usaswimming.org/rulebook), 102.23 (official times) and the USMS differences summary.
+[^nfhs-rules]: NFHS, 2024-25 Swimming and Diving Rules Book, Rule 8-3-7 (relay lead-off times).
+[^wps]: [World Para Swimming, Rules and Regulations (February 2026)](https://www.paralympic.org/swimming/rules), 10.2.2.8, 10.2.3.4–5, 10.11, 10.18.10 and 11.7.
 [^usasit]: [USA Swimming, Situations and Resolutions: Stroke and Turn](https://www.usaswimming.org/docs/default-source/new-officials-documents/officials-continuing-education-resources/situations-and-resolutions-stroke-and-turn.pdf) (version 03/07/2025), 139, 143–148.
 [^usaguide]: [USA Swimming Officials Committee, Guide to Officiating, Chapter 5](https://www.ddst.org/ddst/UserFiles/File/Officials/stmanual.pdf) (rev. October 2006; third-party copy).
 [^rto]: [Relay Take-Off Judge Standard Instruction](https://www.gomotionapp.com/reclmslwa/UserFiles/File/League%20Documents/Meetings/2019%20Meetings/relay-take-off-judges_090496.pdf) (2019; league-hosted copy).

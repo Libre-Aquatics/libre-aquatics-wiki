@@ -56,16 +56,28 @@ What the sources say (read 2026-12-11):
 Its place in swimming on this wiki is indirect: as a track timing system whose start and data
 cables appear in Daktronics and CTS swimming documentation.
 
+Earlier address (checked 2026-12-12): the ReacTime operator's manual, v1.20 (copyright 1992-2001;
+see equipment/swimming/starter/lynx-reactime.md), gives Lynx at Woburn, Massachusetts, and so do
+the Internet Archive's captures of finishlynx.com from December 1996 to January 1998. A contact
+page captured in May 2009 already gives 179 Ward Hill Avenue, Haverhill, and a 2013 location page
+the same. The 1999-2008 captures are framed pages with no address in them, so the move falls
+between 2001 and May 2009 and cannot be dated more closely from these sources.
+
 Not established: the founding company name and other founders; employee count.
 
 Sources:
   - Lynx System Developers, About us, https://www.finishlynx.com/about-us/. Verified.
   - Lynx System Developers, Lynx merges with Nevco (5 January 2022),
     https://www.finishlynx.com/lynx-merges-with-nevco/. Verified.
+  - Internet Archive, finishlynx.com home page, 21 December 1996,
+    https://web.archive.org/web/19961221180155/http://www.finishlynx.com/ (Woburn). Verified.
+  - Internet Archive, finishlynx.com contact page, 18 May 2009,
+    https://web.archive.org/web/20090518022058/http://finishlynx.com/allsports/contact_packages_new.htm
+    (Haverhill). Verified.
 -->
 
-This article is a stub. Lynx System Developers is a Haverhill, Massachusetts company, founded in
-1992 and bought by [Nevco](nevco.md) in 2022, that makes the FinishLynx photo-finish cameras and
+This article is a stub. Lynx System Developers is a Haverhill, Massachusetts company (earlier in
+Woburn), founded in 1992 and bought by [Nevco](nevco.md) in 2022, that makes the FinishLynx photo-finish cameras and
 timing software used mainly in track and field, which Daktronics and CTS swimming equipment can
 also connect to.
 

@@ -1,7 +1,7 @@
 ---
 title: Colorado Time Systems Gen7 Serial Timer
 description: "The CTS Gen7 Serial Timer: connect-hub cabling, specifications, laptop setup and software updates, and how the console compares with the Gen7 Legacy timer."
-updated: 2026-11-03
+updated: 2026-12-12
 tags:
   - Equipment
   - Timing
@@ -127,10 +127,8 @@ fault.[^f1034]
 The timer runs from a 12 VDC supply or an internal 7.2 V, 10,000 mAh
 nickel-metal-hydride battery. CTS rates that battery for up to about six hours of
 normal use on a small (roughly ten-node) in-deck system or cable harnesses, dropping
-to about three hours on a large (roughly sixty-node) system.[^f1034] The rear panel carries
-connectors for scoreboard data, a CTS expansion port, meet-management, USB,
-Ethernet, the start system and its speaker, an in-deck connection, separate on-deck
-near-end and far-end connections, and power.[^f1034]
+to about three hours on a large (roughly sixty-node) system.[^f1034] The rear-panel
+connectors are listed under [Connectivity](#connectivity).
 
 ## Connectivity
 
@@ -140,6 +138,30 @@ near-end and far-end connections, and power.[^f1034]
   </a>
   <figcaption>The rear panel, with its connectors grouped and labelled on the case: START at the left, the IN DECK block around the speaker jacks, the ON DECK block divided into NEAR END and FAR END, and the 12 VDC inlet at the right.</figcaption>
 </figure>
+
+The table gives each rear-panel connector under the name the user guide uses for it, reading
+across the top row and then the bottom, with ratings taken from the guide's
+specifications appendix.[^f1034]
+
+| Connector | What plugs in | Rating |
+|---|---|---|
+| Gen7 Scoreboard Data (three, marked with a green circle, a blue square and a black diamond) | Scoreboards on wired data links; the timer's settings assign a pool to the blue and black outputs | RS-485 differential pair, 3 V, 300 mA maximum, each with short-circuit-protected 12 V power at up to 2.5 A |
+| CTS Expansion Port | A PC, by USB B | Bidirectional, powered by the PC |
+| Meet Management | The meet-management computer, by USB B | Bidirectional, powered by the PC |
+| USB (type A) | A USB device | Bidirectional, 5 V, 500 mA |
+| Ethernet | The interface computer, directly or through a network | 1 Gbit maximum, isolated |
+| Start (two jacks) | The start system's start signal, on an [`R-INF-SJxx`](../accessories/cts-r-inf-sj-start-jumper-cable.md) start jumper | Start input, 3.3 V at 1.7 mA |
+| Speaker (two yellow jacks in the IN DECK block) | The start system's speaker audio, by [`R-LSI-xx`](../accessories/cts-r-lsi-speaker-cable.md) | For CTS start systems and speakers only |
+| In Deck | An in-deck system, through one [`R-015-715-xx`](../accessories/cts-r-015-715-cable.md) cable to a timer node | 12 V at up to 2.5 A, short-circuit protected |
+| On Deck Near End; On Deck Far End | A serial cable harness for each end of the pool | 12 V at 200 mA for both together, short-circuit protected |
+| Power (12 VDC, 7 A) | An [`R-920-05x`](../accessories/cts-r-920-055-power-supply.md) supply | 12 V, 7 A maximum; also charges the battery |
+
+The Serial timer has no RS-232 output. All three wired scoreboard sockets are RS-485, where the
+[Gen7 Legacy Timer](gen7-legacy.md#connectivity) keeps an RS-232 socket for older
+scoreboards.[^f1034][^f1058] A meet-management program that expects a serial port reaches the
+timer through the Meet Management USB socket, which the computer treats as a virtual serial
+port (see [Meet-management software](#meet-management-software)). The word Serial in the model
+name refers to the serial cable harnesses and the connect-hub bus.[^blog]
 
 The Serial timer uses CTS's connect-hub cabling. Connect hubs for
 the timer, start system, scoreboard, and bulkhead are uniquely keyed and

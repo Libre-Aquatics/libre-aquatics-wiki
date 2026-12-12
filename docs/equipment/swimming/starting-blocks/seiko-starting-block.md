@@ -11,13 +11,13 @@ infobox:
   - label: Manufacturer
     value: '[Seiko](vendors/seiko.md)'
   - label: Part number
-    value: '`SB-200SL`, `SB-100S` (earlier models, 2006)'
+    value: '`SB-400` (Seiko English page), cart `SB-460`; `SB-200SL`, `SB-100S` (earlier models, 2006)'
   - label: Type
     value: Starting platform with back plate
   - label: Dimensions
     value: '500 × 750 mm top; 440 mm high'
   - label: Weight
-    value: About 42 kg
+    value: 'About 42 kg (about 43 kg on Seiko''s English page)'
   - label: Accessories
     value: '[block cart](equipment/swimming/accessories/seiko-starting-block-cart.md), [SB-10 anchor](equipment/swimming/starting-blocks/seiko-sb-10-anchor.md), [SPS start speakers](equipment/swimming/external-speaker/seiko-sps.md)'
   - label: Manual
@@ -89,7 +89,10 @@ given as depth) or 445 mm maximum (2006 Japanese catalogue); weight 27 kg (Engli
 (Japanese). The axis labels in the English catalogue look swapped. Seiko's English product page
 (https://www.seiko-stc.co.jp/e/products/detail/sts_1394.html) names the current block SB-400 and
 its cart SB-460; it gives 670 mm above the water and about 43 kg, against 740 mm and 42 kg in the
-Japanese catalogue and the 2013 instructions. Not yet reflected in the infobox.
+Japanese catalogue and the 2013 instructions. Rechecked 2026-12-12 (page live, same figures:
+SB-400, cart SB-460, 500 x 750 mm, 670 mm above the water, about 43 kg); now in the infobox, with
+both weights shown. The English page gives no back-plate detail, so whether SB-400 is the
+back-plate block's own number is still inferred.
 
 Discrepancy on the current block: height above water 730 mm in the 2009 advertisement, 740 mm
 in the 2013 instructions and the current catalogue. Both are with the block on an end wall; only
@@ -118,7 +121,9 @@ Sources:
 This article is a stub. The Seiko starting block is a stainless steel platform with a yellow
 non-slip top, 500 × 750 mm at 10°, and a back plate that slides between five positions, sold by
 [Seiko](../../../vendors/seiko.md) with or without a built-in relay take-off sensor and descended
-from the 2006 `SB-200SL` and `SB-100S`; Seiko introduced the back-plate top in 2009.
+from the 2006 `SB-200SL` and `SB-100S`; Seiko introduced the back-plate top in 2009, and its
+English page lists the current block as the `SB-400`, at 670 mm above the water rather than the
+740 mm of its Japanese catalogue.
 
 See the [starting blocks overview](index.md) for the shared background that applies to every
 starting block.

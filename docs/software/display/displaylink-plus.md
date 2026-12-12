@@ -1,7 +1,7 @@
 ---
 title: DisplayLink Plus
 description: "DisplayLink Plus, the CTS scoreboard software: templates, water polo and diving setup, transparent overlays, and its link to CTS consoles."
-updated: 2026-11-03
+updated: 2026-12-12
 tags:
   - Software
   - Scoring
@@ -42,6 +42,13 @@ tags:
   from screenshots of an unactivated copy on 2026-11-03. The Activate button on the prompt
   probably leads to the second window, but that is not confirmed. What Output Count means is
   unknown and still needs checking.
+
+  Trial length and watermark (added 2026-12-12): the trial lasts 30 days, and while it runs the
+  program puts a watermark on what the board shows. This is first-hand observation of the
+  program, not from a CTS document; CTS's download page, datasheet, support pages, the
+  DisplayLink 3.7 manual and the held DL+ help were all checked and none mentions a trial. The
+  trial applies to the program as a whole, whatever sport module is in use. Not established:
+  whether the watermark covers every layer and output, and what happens when the 30 days end.
 
   Still open: whether GameLink shipped as its own SKU; what the Lite build omits beyond
   the video-board requirement; whether AquaLink 1.6/1.7 ran on anything but 3.6/3.7.
@@ -346,7 +353,9 @@ build, DisplayLink Plus Lite, bundled with the AquaSync installer.[^aquasync][^a
 ### Activation and license files
 
 An unactivated copy shows a Product Not Activated prompt, which offers Continue Trial, Activate
-and Exit, so the program can run as a trial before it is licensed.[^licwin]
+and Exit, so the program can run as a trial before it is licensed.[^licwin] The trial lasts
+30 days and covers the whole program rather than any one sport module. While it runs, the
+program places a watermark over what it sends to the board.
 
 <figure class="wiki-figure">
   <a href="/assets/displaylink-plus-not-activated.webp">

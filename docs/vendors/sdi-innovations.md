@@ -8,7 +8,7 @@ tags:
 infoboxTitle: SDI Innovations
 infobox:
   - label: Founded
-    value: '1985'
+    value: '1985 (1986 in a 2012 WBAA report)'
   - label: Headquarters
     value: 'Lafayette, Indiana, United States'
   - label: Industry
@@ -45,6 +45,11 @@ What the sources say (read 2026-12-11):
     Action Agendas of Colorado; a 2017 Eventlink newsletter inviting conference visitors to the
     Datebooks booth. Inferred.
 
+  - WBAA, Lafayette-based company acquires competitor (2 February 2012), read 2026-12-12: School
+    Datebooks, of Lafayette, buys The Student Planner of Denver; 65 full-time staff; gives the
+    founding year as 1986, a year later than the company's own "since 1985". Verified. Neither
+    source explains the difference; the infobox shows both.
+
 Not established: founders (one search summary credits Sharon Powers with starting School
 Datebooks; not opened, and a private individual, so not used in the body); date of the rename;
 date Eventlink joined (an Eventlink release reportedly says 2017; noted on vendors/eventlink.md
@@ -55,12 +60,14 @@ Sources:
   - Inside Indiana Business, SDI Innovations acquires Washington company (14 January 2020),
     https://www.insideindianabusiness.com/articles/sdi-innovations-acquires-washington-company.
     Verified.
+  - WBAA, Lafayette-based company acquires competitor (2 February 2012),
+    https://www.wbaa.org/post/lafayette-based-company-acquires-competitor. Verified.
   - IHSAA, IHSAA partners with Eventlink as official ticketing provider,
     https://www.ihsaa.org/sites/default/files/documents/072723.EventLink.pdf. Verified.
 -->
 
 This article is a stub. SDI Innovations, formerly School Datebooks, is a Lafayette, Indiana maker
-of student planners, folders and school signage, founded in 1985, and the parent company of the
+of student planners, folders and school signage, founded in 1985 by its own account (1986 in a 2012 local news report), and the parent company of the
 school athletics platform [Eventlink](eventlink.md).
 
 See the [vendors](index.md) register for the companies this wiki covers.

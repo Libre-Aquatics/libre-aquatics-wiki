@@ -83,6 +83,22 @@ full-frame type rather than the AQUA type. This article therefore treats the Jap
 product page and the December 2025 catalogue as current and does not apply the
 `TP-3000` number to this plate; Seiko does not publish a statement connecting the two.
 
+## Earlier model
+
+Seiko's Japanese swimming catalogues from about 2006 to August 2014 list a larger plate in
+this position. The 2006 edition calls it the FINA type and the 2012 and 2014 editions the
+FINA-rule type. Like the AQUA type it has a high-impact resin face with a 10 mm sensing
+surface and holds Japan Swimming Federation Class AA and Class A certification, but it
+measures 2,450 W × 1,000 H × 77.5 D mm at most and weighs about 26 kg. Its storage cart
+held six plates and measured 2,550 × 1,469 × 600 mm.[^catja2006][^cat2014] Seiko's
+English catalogue of 2006 gives this plate a model number, `TP-2450SL`, with a depth of
+79 mm rather than 77.5 mm, and lists `TF-10`, `TF-20` and `TF-30` storage
+carts.[^caten]
+
+Against that plate, the AQUA type in the December 2025 catalogue is 50 mm narrower,
+100 mm shorter and about 4 kg lighter.[^catalogue] The catalogues held do not show when
+the change was made, only that it came after August 2014.
+
 ## Design and construction
 
 Seiko gives the surface panel material as a high-impact resin board and the plate's
@@ -261,6 +277,8 @@ Those rows are omitted here rather than estimated.
   printing timer.
 - `LB-10M` lane box and `GS-72` grip switches (5.5 m cable), the backup grip switch
   system, supplied to order.
+- `TP-2450SL`, the FINA-type plate of 2006 to 2014 that the AQUA type replaced (see
+  [Earlier model](#earlier-model)).
 - `TP-3000`, the model number Seiko's older English pages give for a 2420 mm framed
   touch pad, with a `TF-40` storage cart. Seiko does not state how it relates to the
   AQUA type.
@@ -302,3 +320,6 @@ Those rows are omitted here rather than estimated.
 [^sw2001]: [Swimming World, FINA Knocks USA As "Sore Losers"; Time Runs Out for Seiko](https://www.swimmingworldmagazine.com/news/fina-knocks-usa-as-sore-losers-time-runs-out-for-seiko/) (28 July 2001).
 [^sw2001b]: [Swimming World, Swimming World Proposes Test of Seiko Touch Pads](https://www.swimmingworldmagazine.com/news/swimming-world-proposes-test-of-seiko-touch-pads/) (30 July 2001).
 [^wp2001]: [Wikipedia, Swimming at the 2001 World Aquatics Championships](https://en.wikipedia.org/wiki/Swimming_at_the_2001_World_Aquatics_Championships).
+[^catja2006]: Seiko, SEIKO Swimming Systems Catalogue (Japanese, undated edition of about 2006), p. 8.
+[^cat2014]: [Seiko, Swimming Systems Catalogue (August 2014 edition)](http://web.archive.org/web/20170830015614/http://www.seiko-sts.co.jp/catalog/pdf/s_swimming_c.pdf), p. 8 (Internet Archive copy).
+[^caten]: Seiko, SEIKO Sports Timing Systems Comprehensive Catalogue (English, 2006), p. 22.

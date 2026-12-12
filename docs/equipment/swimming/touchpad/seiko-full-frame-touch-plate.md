@@ -82,6 +82,22 @@ still power the lane box from a
 Japanese product page and the December 2025 catalogue as current and does not apply the
 `TP-3019` number to this plate, because Seiko publishes no statement connecting the two.
 
+## Earlier models
+
+The Japanese catalogues from about 2006 to August 2014 list two full-frame plates, not one.
+Both have a 10 mm sensing surface, carry Japan Swimming Federation Class A certification
+only, and stand 1,000 mm high, 100 mm more than the current plate. The 1,900 mm type
+measures 1,900 W × 1,000 H × 15 D mm and weighs about 16 kg, and a 2,400 mm type measures
+2,400 W × 1,000 H × 15 D mm and weighs about 23 kg. One ten-plate cart design serves both,
+in a 2,080 mm wide version of about 125 kg and a 2,650 mm wide version of about
+175 kg.[^catja2006][^cat2014] Seiko's English catalogue of 2006 names the two
+`TP-1900SL` and `TP-2400SL`, noting only that they are available alongside its FINA-rule
+plate, and gives no figures for them.[^caten]
+
+The December 2025 catalogue lists the 1,900 mm plate alone, now 900 mm high and about
+15 kg, with a single cart.[^catalogue] The 2,400 mm full-frame plate does not appear in
+it; the catalogues held do not show when either change was made.
+
 ## Design and construction
 
 Seiko gives the surface panel material as a high-impact resin board, the same material
@@ -195,6 +211,8 @@ Those rows are omitted here rather than estimated.
 - Touch plate storage cart for the full-frame type, ten plates, also unnumbered.
 - Lane box, one per lane, carrying the plate's signal and the starting block's to the
   printing timer.
+- `TP-1900SL` and `TP-2400SL`, the 1,000 mm high full-frame plates of 2006 to 2014 (see
+  [Earlier models](#earlier-models)).
 - `TP-3019`, the model number Seiko's older English pages give for a 1980 mm framed
   touch pad, with a `TF-40` storage cart. Seiko does not state how it relates to this
   plate.
@@ -228,3 +246,6 @@ Those rows are omitted here rather than estimated.
 [^pt9000]: [Seiko Time Creation, 競泳用自動審判計時装置 PT-9000](https://www.seiko-stc.co.jp/products/detail/sts_2275.html).
 [^manualidx]: [Seiko Time Creation, manual index](https://www.seiko-stc.co.jp/download/manual/json/index.json) (the data behind the 取扱説明書 download page; its swimming category holds only SB-5010 and SB-5020).
 [^frules]: [World Aquatics, Facilities Rules 2021–2025](https://resources.fina.org/fina/document/2022/02/08/77c3058d-b549-4543-8524-ad51a857864e/210805-Facilities-Rules_clean.pdf), FR 2.3 Automatic Officiating Equipment for Swimming (touch panels: FR 2.3.4).
+[^catja2006]: Seiko, SEIKO Swimming Systems Catalogue (Japanese, undated edition of about 2006), p. 8.
+[^cat2014]: [Seiko, Swimming Systems Catalogue (August 2014 edition)](http://web.archive.org/web/20170830015614/http://www.seiko-sts.co.jp/catalog/pdf/s_swimming_c.pdf), p. 8 (Internet Archive copy).
+[^caten]: Seiko, SEIKO Sports Timing Systems Comprehensive Catalogue (English, 2006), p. 22.
