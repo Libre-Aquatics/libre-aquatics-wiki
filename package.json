@@ -17,6 +17,7 @@
     "@astrojs/react": "^7.1.10",
     "@astrojs/sitemap": "^3.7.7",
     "@cantoo/pdf-lib": "2.11.1",
+    "@libre-aquatics/style": "~0.1.0",
     "@myriaddreamin/typst-ts-web-compiler": "0.7.0",
     "@myriaddreamin/typst.ts": "0.7.0",
     "astro": "^7.5.0",
