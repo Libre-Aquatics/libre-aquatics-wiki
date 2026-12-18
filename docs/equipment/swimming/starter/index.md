@@ -2,7 +2,7 @@
 title: Start systems
 seoTitle: Swimming start systems
 description: "Swimming start systems: the start tone (beep or horn) and strobe that begin a race, the speaker behind each block, the rules, start-tone recordings, and models."
-updated: 2026-11-03
+updated: 2026-12-18
 tags:
   - Equipment
   - Timing
@@ -19,6 +19,16 @@ system so the race clock begins with the signal. Officials and watch timers are
 directed to start from the strobe flash rather than the horn, because the speed of
 sound makes a tone-based watch start late, and the strobe gives a fair start to
 athletes who are deaf or hard of hearing.
+
+## Names
+
+The rulebooks describe the equipment instead of naming a product. World Aquatics lists it
+under starting devices: a microphone for the starter's commands, wired together with any
+pistol transducer to a loudspeaker at each block.[^wacr] USA Swimming's preferred starting
+device is a loudspeaker start system, paired with an electronic strobe that every manual
+timer can see.[^usasrules] Manufacturers use their own names. Colorado Time Systems sells
+start systems, Daktronics the Horn Start, Seiko the Electronic Starting System, and Swiss
+Timing its StartTime units.[^f849][^dak][^seikops110][^st5]
 
 ## History and the acoustic problem
 
@@ -398,6 +408,7 @@ speakers, [external speakers](../external-speaker/index.md):
 [^seikocat]: [Seiko Time Creation, Swimming Systems Catalogue](https://www.seiko-stc.co.jp/products/uploads/pdf/s_swimming_c.pdf) (December 2025), p. 6.
 [^seikops110]: [Seiko Time Creation, Electronic Starting System PS-110J Operating Manual](https://www.seiko-stc.co.jp/products/uploads/pdf/st_ps-110j.pdf) (document I-7813-3).
 [^wacr]: [World Aquatics, Competition Regulations (Part Two: Swimming Rules)](https://resources.fina.org/fina/document/2026/02/18/e6815ecc-06d9-4f0b-98e9-4c441cf5e6a3/2026-02-18_World-Aquatics_CR-Final.pdf), articles 4.3, 4.4, and 15.16.3 (starting devices).
+[^usasrules]: [USA Swimming, 2026 Rules and Regulations](https://www.usaswimming.org/docs/default-source/governance/governance-lsc-website/rules_policies/rulebooks/2026-mini-rulebook.pdf), 101.1.1 and 103.18.
 [^swisstiming]: [Swiss Timing, Swimming](https://www.swisstiming.com/sports/swimming/).
 [^omegahist]: [Monochrome Watches, Omega's Gold Medal Olympic Timekeeping Equipment](https://monochrome-watches.com/omegas-gold-medal-olympic-timekeeping-equipment/) (on the loudspeaker placed behind each starting block to equalise the start signal).
 [^seiko]: [Google Patents, EP0557888B1, Timing system for swimming race](https://patents.google.com/patent/EP0557888B1/en) (Seiko Instruments; start-signal detection with a visual display for deaf swimmers; priority 1992).

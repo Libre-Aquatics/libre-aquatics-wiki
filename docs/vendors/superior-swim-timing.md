@@ -1,7 +1,8 @@
 ---
 title: Superior Swim Timing
+seoTitle: Superior Swim Timing (SST) timing systems
 description: "Superior Swim Timing software and hardware: the laptop-based SST timing software, the USB SST timer, the Atlantis starter, lane speakers, and company history."
-updated: 2026-11-03
+updated: 2026-12-18
 tags:
   - Equipment
   - Reference
@@ -54,7 +55,11 @@ itself Florida based.[^about2014]
 - The [SST timing software](../software/timing/sst-timing-software.md), a laptop-based
   system that supports up to ten lanes and interfaces with meet-management software
   such as Hy-Tek's Meet Manager, using the SST timer as its USB hardware
-  interface.[^sst][^zoominfo]
+  interface.[^sst][^zoominfo] The times are measured in that box, which has its own timing
+  chip, so the speed of the laptop does not affect them.[^timer] Each lane can take a
+  touchpad, up to three buttons, or both.[^software] Meet Manager links to it through
+  Hy-Tek's paid Timing Console Interface add-on, either by a shared folder of schedule and
+  result files or with SST posing as a Colorado console.[^manual]
 - The [SST timer](../equipment/swimming/timers/sst-timer.md), the external timing box that connects the timing hardware to the
   laptop software over USB.[^sst]
 - The [Atlantis Swimming Starter System](../equipment/swimming/starter/atlantis.md),
@@ -105,4 +110,7 @@ including the 2016 South American Masters Championship in Uruguay.[^news]
 [^home2012]: [Superior Swim Timing, Home](https://web.archive.org/web/20120520053951/http://www.superiorswimtiming.com/) (archived May 2012).
 [^company2013]: [Superior Swim Timing, Company Information](https://web.archive.org/web/20131208201843/http://superiorswimtiming.com/company-information.html) (archived December 2013).
 [^about2014]: [Superior Swim Timing, About Us](https://web.archive.org/web/20141201202639/http://www.superiorswimtiming.com/SwimFast/contact-us/) (archived December 2014).
+[^timer]: [Superior Swim Timing, SST Timer](https://superiorswimtiming.com/pad-interface/).
+[^software]: [Superior Swim Timing, Timing Software](https://superiorswimtiming.com/timing-software/).
+[^manual]: [Superior Swim Timing, SST Operation Manual](https://superiorswimtiming.com/wp-content/uploads/2026/09/SUPERIOR-SWIM-TIMING-v2.pdf) (current edition, undated).
 [^swimnerd]: [SwimNerd, Atlantis Swimming Starter System](https://swimpractice.com/products/atlantis-starter-system) (SST products sold through the SwimNerd store).

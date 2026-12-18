@@ -1,5 +1,6 @@
 ---
 title: SST timing software
+seoTitle: Superior Swim Timing (SST) software
 description: >-
   SST is laptop timing software from Superior Swim Timing that works with a USB timing box
   in place of a dedicated swim timing console.

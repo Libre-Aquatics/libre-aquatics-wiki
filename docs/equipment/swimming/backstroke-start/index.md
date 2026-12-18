@@ -2,7 +2,7 @@
 title: Backstroke start devices
 seoTitle: Backstroke ledges (start wedges)
 description: "Backstroke ledges and wedges: dimensions with a labelled diagram, World Aquatics, USA Swimming, NCAA and NFHS rules, history, Para use, and the devices on sale."
-updated: 2026-12-10
+updated: 2026-12-18
 tags:
   - Equipment
   - Timing
@@ -193,8 +193,8 @@ articles.[^ctspatent][^sw2018]
 ## Governing-body requirements
 
 The World Aquatics backstroke rule was updated to cover the ledge start. SW 6.1 requires a
-swimmer starting from a ledge to keep at least one toe of either foot against the end wall
-or the touchpad face, and forbids curling the toes over the pad's top edge.[^warules] When a
+swimmer starting from a ledge to keep each foot against the end wall or the touchpad face
+through at least one toe, and forbids curling the toes over the pad's top edge.[^warules] When a
 ledge is in use, the inspector of turns at the starting end of each lane puts it in place,
 sets it at 0, and takes it out again.[^warules]
 
@@ -223,6 +223,23 @@ organization for that competition.
 World Para Swimming permits the ledge on the same specification, with the same
 inspector-of-turns duty and the same foot-placement rule, so Para backstroke races can be
 started from a ledge where the competition provides one.[^wps]
+
+### Judging the start
+
+USA Swimming's January 2025 stroke briefing for officials sets out how the foot rule is
+applied. With a ledge in place, each foot keeps at least one toe against the wall, and the
+rules on the gutter and on full-length wall pads still govern where the feet may go.[^usasbrief]
+Not every toe has to touch: the national officials committee's situation guidance accepts a
+start in which one toe from each foot is on the wall or the pad face.[^usassr]
+
+The 2026 rulebook changed who acts on a faulty starting position. Rule 101.1.2E as printed
+through 2025 made the position the starter's responsibility, and once the race was allowed to
+go ahead the swimmer could not be disqualified for it. The March 2025 situation guidance
+applies that rule to toes curled over the top of the pad.[^usas2025][^usassr] The 2026
+version disqualifies a swimmer whose position is illegal when the signal sounds, and gives
+enforcement to the starter or the stroke and turn judges.[^usas] The situation guidance has
+not been revised since that change. A fault after the signal, such as pushing off from the
+gutter, is for the stroke and turn judge to call.[^usassr]
 
 ### Approval and compliance
 
@@ -330,7 +347,10 @@ care; this page is the shared overview they refer back to.
 [^fr]: [World Aquatics, Facilities Rules 2021–2025](https://resources.fina.org/fina/document/2022/02/08/77c3058d-b549-4543-8524-ad51a857864e/210805-Facilities-Rules_clean.pdf), FR 2.1.11 and FR 2.2.11 (backstroke ledge dimensions and diagram).
 [^wa2025]: [World Aquatics, World Aquatics updates Competition Regulations](https://www.worldaquatics.com/news/4186172/world-aquatics-updates-competition-regulations-2025) (15 December 2024; minimum ledge length changed from 65 cm to 60 cm).
 [^obl2]: [de Jesus et al., Backstroke start performance: the impact of using the Omega OBL2 backstroke ledge](https://www.researchgate.net/publication/320213917_Backstroke_start_performance_the_impact_of_using_the_Omega_OBL2_backstroke_ledge) (independent biomechanical study of a backstroke ledge).
-[^usas]: [USA Swimming, 2026 Rules and Regulations](https://www.usaswimming.org/rulebook), 101.4.1 (start), 103.2.2–103.2.3 (depth) and 103.15 (backstroke ledge).
+[^usas]: [USA Swimming, 2026 Rules and Regulations](https://www.usaswimming.org/rulebook), 101.1.2E, 101.4.1 (start), 103.2.2–103.2.3 (depth), 103.15 (ledge).
+[^usas2025]: [USA Swimming, 2025 Rules and Regulations](https://www.usaswimming.org/docs/default-source/governance/governance-lsc-website/rules_policies/rulebooks/2025-mini-rulebook.pdf), 101.1.2E.
+[^usasbrief]: [USA Swimming, Stroke Briefing](https://www.usaswimming.org/docs/default-source/officialsdocuments/officials-training-resources/clinic-resources/officials-briefing.pdf) (January 2025), backstroke start.
+[^usassr]: [USA Swimming, Situations and Resolutions: Stroke and Turn](https://www.usaswimming.org/docs/default-source/officialsdocuments/officials-training-resources/situations-and-resolutions/situations-and-resolutions-stroke-and-turn.pdf) (7 March 2025), 61, 63, 84.
 [^ncaarules]: [NCAA, Swimming and Diving Rules Book 2025–26 and 2026–27](https://ncaaorg.s3.amazonaws.com/championships/sports/swimdive/rules/PRXSW_RulesBook.pdf), Rule 2-2-1a (backstroke start).
 [^ncaanews]: [NCAA, Rule on adjustable backstroke ledges approved in men's and women's swimming](https://www.ncaa.org/news/rule-on-adjustable-backstroke-ledges-approved-in-mens-and-womens-swimming/) (30 July 2026).
 [^wps]: [World Para Swimming, Rules and Regulations](https://www.paralympic.org/sites/default/files/2026-01/2025_12_06_World%20Para%20Swimming%20Rules%20and%20Regulations%201%20February%202026%20-FINAL%20_0.pdf) (February 2026), 10.2.7.5, 11.3.1 and facilities 1.2.7.11.

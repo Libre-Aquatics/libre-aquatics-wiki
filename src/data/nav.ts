@@ -683,6 +683,8 @@ export const nav: NavNode[] = [
                       { title: 'Dual-Post Anchor', page: 'equipment/swimming/starting-blocks/spectrum-dual-post-anchor.md' },
                       { title: 'Square Single-Post Anchor', page: 'equipment/swimming/starting-blocks/spectrum-square-single-post-anchor.md' },
                       { title: 'Expansion Post Anchoring System', page: 'equipment/swimming/starting-blocks/spectrum-expansion-post-anchor.md' },
+                      { title: 'Bulkhead Anchor', page: 'equipment/swimming/starting-blocks/spectrum-bulkhead-anchor.md' },
+                      { title: 'Anchor Set Tool', page: 'equipment/swimming/starting-blocks/spectrum-anchor-set-tool.md' },
                     ],
                   },
                 ],
@@ -2029,6 +2031,7 @@ export const nav: NavNode[] = [
             title: 'Other Programs',
             children: [
               { title: 'EasyClub', page: 'software/team-management/easyclub.md' },
+              { title: 'Splash Entry Editor', page: 'software/team-management/splash-entry-editor.md' },
               { title: 'Splash Team Manager', page: 'software/team-management/splash-team-manager.md' },
               { title: 'SwimTopia', page: 'software/team-management/swimtopia.md' },
               { title: 'TeamUnify', page: 'software/team-management/teamunify.md' },
@@ -2165,6 +2168,8 @@ export const nav: NavNode[] = [
               { title: 'All Sport Pro', page: 'software/display/all-sport-pro.md' },
               { title: 'Venus', page: 'software/display/venus.md' },
               { title: 'Daktronics Content Server', page: 'software/display/daktronics-content-server.md' },
+              { title: 'SwimDive Request II', page: 'software/display/swimdive-request-ii.md' },
+              { title: 'Timer Interface 2000', page: 'software/display/timer-interface-2000.md' },
             ],
           },
           {
@@ -2213,6 +2218,7 @@ export const nav: NavNode[] = [
               { title: 'XSDIF', page: 'software/file-formats/xsdif.md' },
               { title: 'Lenex', page: 'software/file-formats/lenex.md' },
               { title: 'DSV-Standard', page: 'software/file-formats/dsv-standard.md' },
+              { title: 'W.A.S.', page: 'software/file-formats/was.md' },
             ],
           },
           {
@@ -2242,6 +2248,7 @@ export const nav: NavNode[] = [
         children: [
           { title: 'libreDSV6.reader', page: 'software/data-tools/libredsv6-reader.md' },
           { title: 'SDIFCheck', page: 'software/data-tools/sdifcheck.md' },
+          { title: 'Splash Result Viewer', page: 'software/data-tools/splash-result-viewer.md' },
           { title: 'swimlib', page: 'software/data-tools/swimlib.md' },
         ],
       },

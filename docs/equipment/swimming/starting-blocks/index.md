@@ -501,7 +501,7 @@ OSB11 and OSB14 blocks and the OSB12 top share.
 | [Paragon Paraflyte anchor](paragon-paraflyte-anchor.md) | Paragon Aquatics | Single leg | Bolted, tools needed | `22201`, `22501` |
 | [Paragon Competitor Dual-Wedge anchor](paragon-competitor-anchor.md) | Paragon Aquatics | Two legs | By hand, no tools | `23103DW`, `23140DW` |
 | [S.R. Smith RockSolid anchor](srsmith-rocksolid-anchor.md) | S.R. Smith | Single or dual post | Bolt-tightened wedge | `27-107`, `27-108` |
-| [Spectrum single-post anchor](spectrum-single-post-anchor.md) | Spectrum Aquatics | Single post | By hand, pin and slot | `21700` |
+| [Spectrum single-post anchor](spectrum-single-post-anchor.md) | Spectrum Aquatics | Single post | By hand, pin and slot | `21700`, `21700-02` |
 | [Spectrum dual-post anchor](spectrum-dual-post-anchor.md) | Spectrum Aquatics | Dual post | Sleeves, lids | `24070`, `24071` |
 | [Spectrum square single-post anchor](spectrum-square-single-post-anchor.md) | Spectrum Aquatics | Square single post | Not documented here | `193401` |
 | [Spectrum Expansion Post Anchoring System](spectrum-expansion-post-anchor.md) | Spectrum Aquatics | Dual round post, square single post | Wedges spread the post in the anchor; bolt | Not sold separately |
