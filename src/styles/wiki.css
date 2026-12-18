@@ -97,8 +97,25 @@
 }
 
 /* ---- Base --------------------------------------------------------------- */
-* { box-sizing: border-box; }
-html { -webkit-text-size-adjust: 100%; }
+/* Box sizing, text-size-adjust and the bare element defaults come from the
+   shared @libre-aquatics/style base.css (imported before this file). */
+/* The wiki's text was laid out on the browser's own spacing and heading
+   styles, so put those back where the shared defaults differ. Zero
+   specificity, so every wiki class rule below still wins. */
+:where(h1, h2, h3, h4, h5, h6) {
+  margin: revert; padding: revert; border: revert;
+  font-family: revert; font-size: revert; font-weight: revert; line-height: revert;
+}
+:where(p, ul, ol, dl, blockquote, pre, table, figure) { margin: revert; }
+/* Each wiki button has its own class rule; keep the shared button sizing and
+   weight from adding to them. */
+:where(button) {
+  display: revert; align-items: revert; justify-content: revert; gap: revert;
+  min-height: revert; font-weight: revert;
+}
+/* The same for labels and form fields in the wiki's tools. */
+:where(label) { font-weight: revert; }
+:where(input, select, textarea) { min-height: revert; padding: revert; font: revert; }
 body {
   margin: 0;
   font-family: var(--wiki-sans);
@@ -1755,14 +1772,32 @@ button.theme-toggle:focus-visible,
 }
 
 /* ---- Print --------------------------------------------------------------------------------- */
+/* The shared @libre-aquatics/style print.css (imported after this file in
+   BaseLayout.astro) sets black on white, print type sizes, repeating table
+   headers, and hides every button and <nav>. These rules cover what it can't
+   know about: the wiki's own chrome and the main-page layout. */
 @media print {
-  .topbar, .nav-panel, .rail-right, .wiki-footer,
-  .wiki-pagenav, .back-top, .page-actions, .search, .theme-toggle,
-  .mp-search, .mp-tags, .maint, .maint-bar { display: none !important; }
+  .topbar, .nav-panel, .wiki-footer,
+  .page-actions, .search, .mp-search, .maint, .maint-bar { display: none !important; }
   .mp-columns, .mp-portals { display: block; }
   .mp-box { break-inside: avoid; margin-bottom: 1em; }
   .layout { display: block; padding: 0; }
   .article { max-width: none; }
+  /* The infobox prints under the title, before the article text. The rail
+     follows the article in the HTML, so on pages with an infobox the article's
+     own children and the rail share one column, with the rail ordered between
+     the page header and the text. The Contents box in the rail is a <nav>,
+     which print.css hides. */
+  .layout:has(> .rail-right .infobox) {
+    display: flex; flex-direction: column; align-items: stretch; gap: 0;
+  }
+  .layout:has(> .rail-right .infobox) > .article { display: contents; }
+  .article > * { order: 2; }
+  .article > h1, .article > .wiki-tagline, .article > .wiki-pagemeta { order: 0; }
+  .rail-right { order: 1; }
+  .rail-right:not(:has(.infobox)) { display: none; }
+  .infobox { break-inside: avoid; max-width: 34em; margin: 0.6em 0 1.2em; }
+  .infobox img { max-height: 6cm; width: auto; }
 }
 
 /* ---- Responsive ------------------------------------------------------------------------------ */

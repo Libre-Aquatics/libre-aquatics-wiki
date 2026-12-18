@@ -27,6 +27,7 @@ import { getCollection } from 'astro:content';
 import { OGImageRoute } from 'astro-og-canvas';
 import { imageSize } from '../../lib/imageSize';
 import { idToSlug } from '../../lib/routes';
+import { dark, rgb } from '../../lib/colors.mjs';
 import { PAGE_META, leadImage, summarize } from '../../lib/seo';
 import { tagSlug } from '../../lib/tags.mjs';
 import { categoryPage } from '../../data/categories.mjs';
@@ -84,14 +85,10 @@ export const { getStaticPaths, GET } = await OGImageRoute({
     title: page.title,
     description: page.description,
     padding: 60,
-    // Dark --wiki-bg (#1b1c1d) into its --wiki-titlebar, which is the accent at
-    // 18% over that background and resolves to #1f293c.
-    bgGradient: [
-      [27, 28, 29],
-      [31, 41, 60],
-    ],
-    // Dark --wiki-accent (#6699ff), matching the article page's accent rule.
-    border: { color: [102, 153, 255], width: 24, side: 'inline-start' },
+    // Dark theme colours from the shared tokens: the page background into the
+    // title-bar colour, with the accent as the left rule.
+    bgGradient: [rgb(dark.bg), rgb(dark.titlebar)],
+    border: { color: rgb(dark.accent), width: 24, side: 'inline-start' },
     ...(page.image
       ? { logo: { path: `./public${page.image}`, size: [insetWidth(page.image)] } }
       : {}),
@@ -102,17 +99,17 @@ export const { getStaticPaths, GET } = await OGImageRoute({
       './src/fonts/NotoSans-Bold.ttf',
     ],
     font: {
-      // Headings on the site are serif; dark --wiki-fg is #e8e8e8.
+      // Headings on the site are serif, in the dark text colour.
       title: {
-        color: [232, 232, 232],
+        color: rgb(dark.fg),
         size: 62,
         weight: 'Bold',
         lineHeight: 1.2,
         families: ['Noto Serif'],
       },
-      // Body copy is the sans stack; dark --wiki-muted is #b0b0b0.
+      // Body copy is the sans stack, in the dark muted colour.
       description: {
-        color: [176, 176, 176],
+        color: rgb(dark.muted),
         size: 29,
         lineHeight: 1.4,
         families: ['Noto Sans'],

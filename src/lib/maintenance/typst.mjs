@@ -4,6 +4,7 @@ import { createTypstCompiler } from '@myriaddreamin/typst.ts/compiler';
 import { renderSVG } from 'uqr';
 import { addFormFields } from './forms.mjs';
 import { disableDefaultFontAssets, loadFonts } from '@myriaddreamin/typst.ts/options.init';
+import { light } from '../colors.mjs';
 
 /**
  * @param {{ wasm: BufferSource, fonts: Uint8Array[], template: string, logo: string }} files
@@ -20,6 +21,7 @@ export async function createPdfCompiler({ wasm, fonts, template, logo }) {
   return async (model) => {
     const inputs = {
       model: JSON.stringify(model),
+      colors: JSON.stringify(light),
       logo,
       qr: renderSVG(model.qr.url, { ecc: 'L', border: 2 }),
     };

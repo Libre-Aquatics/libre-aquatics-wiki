@@ -4,12 +4,14 @@
 // reader typed is ever parsed as Typst markup.
 #let m = json(bytes(sys.inputs.at("model")))
 
-#let fg = rgb("#202122")
-#let muted = rgb("#595959")
-#let border = rgb("#a2a9b1")
-#let panel = rgb("#f8f9fa")
-#let titlebar = rgb("#eaf3ff")
-#let link-blue = rgb("#3366cc")
+// Light colours from the shared @libre-aquatics/style tokens, passed in by typst.mjs.
+#let colors = json(bytes(sys.inputs.at("colors")))
+#let fg = rgb(colors.fg)
+#let muted = rgb(colors.muted)
+#let border = rgb(colors.border)
+#let panel = rgb(colors.panel)
+#let titlebar = rgb(colors.titlebar)
+#let link-blue = rgb(colors.link)
 
 #let logo(height) = image(
   bytes(sys.inputs.at("logo")),

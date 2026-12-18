@@ -2,11 +2,14 @@
 // Site chrome shared by every page: head, theme bootstrapping, topbar with
 // search and theme toggle, footer, and the back-to-top button.
 import '@libre-aquatics/style/tokens.css';
+import '@libre-aquatics/style/base.css';
 import '../styles/wiki.css';
+import '@libre-aquatics/style/print.css';
 import Search from '../components/Search.astro';
 import ThemeToggle from '../components/ThemeToggle.astro';
 import Footer from '../components/Footer.astro';
 import { withBase } from '../lib/routes';
+import { dark, light } from '../lib/colors.mjs';
 import StructuredData from '../components/StructuredData.astro';
 import { SITE_NAME, SITE_DESCRIPTION, FEED_PATH, ogImagePath } from '../lib/seo';
 
@@ -87,8 +90,8 @@ const ogImage = new URL(withBase(ogImagePath(ogKey)), Astro.site).href;
     <link rel="icon" href={withBase('/favicon.ico')} sizes="32x32" />
     <link rel="icon" href={withBase('/assets/logo.svg')} type="image/svg+xml" />
     <link rel="apple-touch-icon" href={withBase('/apple-touch-icon.png')} />
-    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
-    <meta name="theme-color" content="#1b1c1d" media="(prefers-color-scheme: dark)" />
+    <meta name="theme-color" content={light.bg} media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content={dark.bg} media="(prefers-color-scheme: dark)" />
 
     <meta property="og:type" content={ogType} />
     <meta property="og:site_name" content={SITE_NAME} />

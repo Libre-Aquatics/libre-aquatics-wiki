@@ -1,5 +1,8 @@
 // The checklist as a self-contained LaTeX document. Written for pdfLaTeX, XeLaTeX
 // or LuaLaTeX; every package is in a standard TeX Live.
+
+import { latexHex, light } from '../colors.mjs';
+
 const SPECIAL = {
   '\\': '\\textbackslash{}',
   '{': '\\{',
@@ -156,11 +159,11 @@ function page(model, body) {
 \\usepackage{fancyhdr}
 \\usepackage{qrcode}
 \\usepackage[hidelinks]{hyperref}
-\\definecolor{border}{HTML}{A2A9B1}
-\\definecolor{panel}{HTML}{F8F9FA}
-\\definecolor{titlebar}{HTML}{EAF3FF}
+\\definecolor{border}{HTML}{${latexHex(light.border)}}
+\\definecolor{panel}{HTML}{${latexHex(light.panel)}}
+\\definecolor{titlebar}{HTML}{${latexHex(light.titlebar)}}
 \\definecolor{logo}{HTML}{3F51B5}
-\\definecolor{muted}{HTML}{595959}
+\\definecolor{muted}{HTML}{${latexHex(light.muted)}}
 \\arrayrulecolor{border}
 \\renewcommand{\\familydefault}{\\sfdefault}
 \\titleformat*{\\section}{\\rmfamily\\Large}
