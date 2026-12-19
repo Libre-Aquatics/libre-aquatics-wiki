@@ -276,6 +276,12 @@ export const nav: NavNode[] = [
                 ],
               },
               {
+                title: 'Kyrotech',
+                children: [
+                  { title: 'Kyrotech Touchpads', page: 'equipment/swimming/touchpad/kyrotech-touchpads.md' },
+                ],
+              },
+              {
                 title: 'Seiko',
                 children: [
                   { title: 'AQUA Touch Plate', page: 'equipment/swimming/touchpad/seiko-aqua-touch-plate.md' },

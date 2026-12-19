@@ -1,6 +1,7 @@
 ---
 title: Kyrotech AutoCoach
-description: "The Kyrotech AutoCoach was a microprocessor-controlled digital pace clock made by Kyrotech Industries of Northbrook, Illinois, advertised 1982–1986."
+description: "The Kyrotech AutoCoach was a programmable digital pace clock for swim training, first advertised in 1982 and still on sale from the maker in 2015."
+updated: 2026-12-19
 tags:
   - Equipment
   - Timing
@@ -16,7 +17,7 @@ infobox:
   - label: Introduced
     value: '1982'
   - label: Status
-    value: 'Discontinued; last advertised 1986, last listed 1991'
+    value: 'Last seen on sale in 2015'
 maintenance:
   needs: "A Kyrotech AutoCoach owner's manual"
 ---
@@ -46,8 +47,8 @@ Swimming World advertisements (page images checked for September 1982, July 1986
     March 1983 to November 1984 almost every month, and once more in July 1986. Same figures,
     reworded; drawing shows a segmented four-digit display with the control box on top.
   - From December 1984 Kyrotech ran rotating line ads with a footer naming AUTO COACH, HAL,
-    TEC-TIMER, TEC-START, DATABOARD, TOUCHPADS and MEET RECORD BOARD. HAL is never explained in
-    any held issue. AutoCoach got its own line ad once, May 1986 ("More effective workouts with
+    TEC-TIMER, TEC-START, DATABOARD, TOUCHPADS and MEET RECORD BOARD. HAL was introduced in the
+    September 1984 ad (p. 99) for bright sunlight; the archived website shows what it was (below). AutoCoach got its own line ad once, May 1986 ("More effective workouts with
     Auto Coach"): menu-programmed, incandescent 6 in digits readable except in direct sun,
     multiple send-off capability available, users' own favourite workouts can be added to the
     built-in memory, 120 V AC.
@@ -80,6 +81,19 @@ September 1992 Kyrotech ad lists only TecTimer-system products. Kyrotech remains
 guides to 1997 (Swimming Technique April 1997, area code 847) but no later AutoCoach mention was
 found.
 
+Archived website, kyrotech.com, read 2026-12-19 in the Internet Archive:
+  - Home page, April 2002: Kyrotech Timers, Inc., Sacramento, California. First offered 1983, by its
+    account, against the September 1982 advertisement. Twelve keys; sets can be looped, reviewed and
+    changed; a running program can be checked without stopping it; indoor and outdoor models.
+  - Product page, December 2001: Standard model, four 6 in digits of 20 lamps each, $1,095; HAL
+    model, four 6 in yellow flip-segment digits, $1,195; external horn $85. Both 100-set memory,
+    volatile; ten operating modes; splits under a minute to 0.1 s; also pitched at weight rooms and
+    water polo. Photographs match: lamps on the Standard, 23:48 in solid segments on the HAL.
+  - Order form, May 2006: one AutoCoach at $1,195, external speaker $125.
+  - Product page, February 2015: $1,395, speaker $125, two-year warranty; mechanical flip digits are now
+    the standard display and the lamp model is commented out of the page source. D x W x H given as
+    5-1/2 x 27 x 8-1/2, no unit printed, taken as inches. No later capture was read.
+
 Kyroscope question: Taroda Industries (Chicago) sold the Kyroscope programmable pace clock
 (Model 2001/2001A) until at least April 1982; Kyrotech's first AutoCoach ad is September 1982.
 Same city region, similar name, similar repeat capacity (1-99 repeats, 99:59). But Taroda's
@@ -94,7 +108,7 @@ still to check, along with Illinois corporation records.
 The AutoCoach was a programmable digital pace clock made by [Kyrotech](../../../vendors/kyrotech.md)
 of Northbrook, Illinois. A microprocessor ran the clock, and a coach set it up from a small
 pushbutton panel to run a whole workout of timed repeats. Kyrotech advertised it in Swimming
-World from September 1982 to July 1986, and it was still listed in 1991.[^kt8209][^kt8607][^sw9108]
+World from September 1982 to July 1986 and was still selling it in 2015.[^kt8209][^kt8607][^ktlate]
 
 ## Role in training
 
@@ -121,7 +135,9 @@ Kyrotech's 1982 drawing shows a four-digit display made of round lamps, with the
 below it. Later advertisements show segment-style digits.[^kt8209][^kt8303] A 1984 photograph
 shows a handled control box, with its keypad and a printed program chart, sitting on top of a long
 four-digit display.[^sc8404] Two display types were offered: a high-ambient-light version and one
-using ordinary bright bulbs.[^sc8404] The 1986 advertisement gives incandescent digits 6 in high,
+using ordinary bright bulbs.[^sc8404] Kyrotech introduced a model called HAL for bright sunlight in
+September 1984.[^kt8409] Its website later showed the two side by side. The HAL had yellow digits made of
+flipping mechanical segments, and the Standard model formed each digit from 20 lamps.[^ktprod] The 1986 advertisement gives incandescent digits 6 in high,
 readable in anything short of direct sunlight, and mains power at 120 V AC.[^kt8605]
 
 The clock signalled changes in the program with three horn tones at two loudness levels, and an
@@ -135,8 +151,8 @@ November 1984. A first version ran until February 1983, and a reworded one follo
 line, each featuring one product above a footer that listed the AutoCoach, the
 [Tec-Timer](../../swimming/timers/kyrotech-tec-timer.md) printing meet timer, the
 [Tec-Start](../../swimming/starter/kyrotech-tec-start.md) start system, the
-[Databoard](../scoreboard/kyrotech-databoard.md) display, touchpads, a meet-record board and an
-unexplained "HAL".[^kt8412][^kt8506] The AutoCoach was featured in that series in May 1986, and
+[Databoard](../scoreboard/kyrotech-databoard.md) display, touchpads, a meet-record board and the
+HAL version of the clock.[^kt8412][^kt8506] The AutoCoach was featured in that series in May 1986, and
 the older AutoCoach advertisement ran once more in July 1986, the last found.[^kt8605][^kt8607]
 
 In Canada [The Woodchester Company](../../../vendors/woodchester-company.md) of Mississauga,
@@ -145,8 +161,13 @@ address carried a Kyrotech programmable pace clock until at least June 1985.[^sc
 
 The August 1991 Swimming World computer survey still carries an AutoCoach entry from Kyrotech,
 describing a pushbutton-operated training clock with a 100-set capacity.[^sw9108] Kyrotech's
-September 1992 advertisement lists only its meet-timing products, and no later mention of the
-AutoCoach was found.[^sw9209]
+September 1992 advertisement lists only its meet-timing products.[^sw9209]
+
+The clock stayed on sale after that. In December 2001 the website of Kyrotech Timers, Inc. of Sacramento,
+California, listed the Standard model at $1,095, the HAL at $1,195 and an external horn at
+$85.[^ktprod] An order form from May 2006 offers the AutoCoach at $1,195.[^ktform] By February 2015
+it cost $1,395, and the mechanical digits had become the standard display.[^ktlate] The website dates
+the clock to 1983, a year after the first advertisement.[^kthome][^kt8209]
 
 ## Reception
 
@@ -181,10 +202,11 @@ Figures are from Kyrotech's advertisements, except where noted.
 | Interval range | To 99:59 |
 | Time step | 1 s standard; 0.01 s to 1 h available |
 | Interval types | Incremented, decremented and rest intervals, in any combination |
-| Display | 4 digits; incandescent, 6 in (1986); high-ambient-light or standard-bulb versions (1984) |
+| Display | 4 digits, 6 in; lamps (Standard) or yellow flip segments (HAL)[^ktprod] |
 | Signals | 3 horn tones at 2 levels; external horn available[^sc8404] |
 | Splits | Lap and cumulative[^sc8404] |
 | Options | Factory-installed drill programs; multiple send-offs (1986) |
+| Dimensions | 8 1/2 × 27 × 5 1/2 in, height × width × depth (2015)[^ktlate] |
 | Power | 120 V AC |
 
 ## See also
@@ -207,4 +229,9 @@ Figures are from Kyrotech's advertisements, except where noted.
 [^sc8410]: Sharper Aquatic Image, product list advertisement, Swim News, October 1984.
 [^bird87]: Charles E. Bird, "NISCA News", Swimming World, March 1987.
 [^sw9108]: Swimming World, August 1991, computer products survey, AutoCoach entry.
+[^kt8409]: Kyrotech Industries, AutoCoach and HAL advertisement, Swimming World, September 1984, p. 99.
+[^ktprod]: [Kyrotech Timers, AutoCoach product page](https://web.archive.org/web/20011201202928/http://kyrotech.com:80/product.html) (archived December 2001).
+[^ktform]: [Kyrotech Timers, order form](https://web.archive.org/web/20060513200344/http://www.kyrotech.com/form.html) (archived May 2006).
+[^ktlate]: [Kyrotech Timers, product page](https://web.archive.org/web/20150216143116/http://www.kyrotech.com/product.html) (archived February 2015).
+[^kthome]: [Kyrotech Timers, home page](https://web.archive.org/web/20020408145005/http://www.kyrotech.com:80/index.html) (archived April 2002).
 [^sw9209]: Kyrotech, advertisement, Swimming World and Junior Swimmer, September 1992, p. 28.

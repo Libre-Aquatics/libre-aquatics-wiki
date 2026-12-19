@@ -43,7 +43,7 @@ their equipment.
 | [Daktronics](daktronics.md) | Brookings, South Dakota, United States | OmniSport timing consoles, T-7000 touchpads, the HS-200 Horn Start, RTOP relay platforms, lane speakers, and scoreboards |
 | [Incomar](incomar.md) | Utica, Michigan, United States | The Splash I pacing system of 1980, and a console Hy-Tek supported in 1988 |
 | [International Sports Timing (IST)](international-sports-timing.md) | Grand Rapids, Michigan, United States | The SWIMSTART start system and an under-block speaker system |
-| [Kyrotech](kyrotech.md) | Northbrook, Illinois, United States | The Tec-Timer printing meet timer, advertised in the press between 1984 and 1993, and the AutoCoach pace clock, advertised 1982–1986 |
+| [Kyrotech](kyrotech.md) | Northbrook, Illinois, later Sacramento, California, United States | The Tec-Timer printing meet timer, the Tec-Start start system, the Databoard display and the AutoCoach pace clock, sold from 1982 until at least 2015 |
 | [Macsha](macsha.md) | Not established | The Macsha Swim touchpad and lane-unit system |
 | [Microgate](microgate.md) | Bolzano, Italy | REI2 and ReiPro timers and LinkPod lane modules; the owner of ALGE-Timing |
 | [Microplus](microplus.md) | Marene, Italy | No equipment; data processing at the 2014 European swimming championships |

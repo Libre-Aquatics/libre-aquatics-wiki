@@ -46,6 +46,8 @@ Hy-Tek: one of five consoles Meet Manager connected to in 1988 (see software/mee
 the Meet Manager 8 user guide still lists a "Kyrotech Tech Timer", without event download
 (hytek.active.com/user_guides_html/swmm8/timingconsoleinterface.htm, checked September 2026).
 Spelling varies: Tec-Timer, TecTimer, Tech Timer.
+Kyrotech Timers, Inc. of Sacramento still took Tec Timers for repair, at Ingleside, Illinois, in April 2002
+(archived contact page, cited on vendors/kyrotech.md).
 Not found: manual, model numbers, prices, introduction date beyond the 1992 claim, end of sales.
 -->
 
