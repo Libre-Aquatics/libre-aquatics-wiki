@@ -15,8 +15,8 @@ The smaller items used with water polo consoles and shot clocks.
 
 ## How the items connect
 
-A swim timer running a water polo program has one scoreboard output, which the
-scoreboard and the shot clocks have to share. On a Colorado Time Systems System 6, a Y-adaptor divides that
+A swim timer running a water polo program has one scoreboard output, shared
+between the scoreboard and any shot clocks. On a Colorado Time Systems System 6, a Y-adaptor divides that
 output, and data cables then link the shot clocks to one another. A separate game horn joins the
 same wiring. It is cabled to the scoreboard if it hangs there, or to the shot clocks if it stands on
 the deck.[^f872]

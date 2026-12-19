@@ -244,6 +244,7 @@ export const nav: NavNode[] = [
               {
                 title: 'ALGE-Timing',
                 children: [
+                  { title: 'CM30/100 Touchpad', page: 'equipment/swimming/touchpad/alge-cm30-100.md' },
                   { title: 'TP Touchpads', page: 'equipment/swimming/touchpad/alge-tp-touchpads.md' },
                 ],
               },
@@ -2083,6 +2084,7 @@ export const nav: NavNode[] = [
               { title: 'Com to File', page: 'software/timing/alge-com-to-file.md' },
               { title: 'Install Manager', page: 'software/timing/alge-install-manager.md' },
               { title: 'Excel Writer', page: 'software/timing/alge-excel-writer.md' },
+              { title: 'Start Clock', page: 'software/timing/alge-start-clock.md' },
               { title: 'Time.NET Connector', page: 'software/timing/alge-time-net-connector.md' },
               { title: 'ALGE-Timy-USB.NET', page: 'software/timing/alge-timy-usb-net.md' },
               { title: 'Timy USB for Linux', page: 'software/timing/alge-timy-usb-linux.md' },
