@@ -1348,6 +1348,13 @@ export const nav: NavNode[] = [
             indexTitle: 'Water Polo Cables and Accessories Overview',
             children: [
               {
+                title: 'Colorado Time Systems',
+                children: [
+                  { title: '015-383 Y-Adaptor', page: 'equipment/water-polo/accessories/cts-015-383-y-adaptor.md' },
+                  { title: 'WP-RS2R Water Polo Interface Box', page: 'equipment/water-polo/accessories/cts-wp-rs2r.md' },
+                ],
+              },
+              {
                 title: 'Swiss Timing',
                 children: [
                   { title: 'Calypso Team-Name Module (3400.740)', page: 'equipment/water-polo/accessories/calypso-team-name-module.md' },
@@ -2115,6 +2122,7 @@ export const nav: NavNode[] = [
             title: 'Other Programs',
             children: [
               { title: 'com0com', page: 'software/timing/com0com.md' },
+              { title: 'CTS System 6 Water Polo', page: 'software/timing/cts-system-6-water-polo.md' },
               { title: 'dbnetsoft IDCamPro', page: 'software/timing/dbnetsoft-idcampro.md' },
               { title: 'dbnetsoft MT1 Exchange', page: 'software/timing/dbnetsoft-mt1-exchange.md' },
               { title: 'dbnetsoft Photofinish.NET', page: 'software/timing/dbnetsoft-photofinish-net.md' },
