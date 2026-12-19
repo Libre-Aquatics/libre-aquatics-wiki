@@ -15,10 +15,19 @@ while a race is being timed. Most timing consoles are dedicated hardware, covere
 
 - Programs that put the console on a laptop, with a small box taking the signals from the
   deck.
+- Programs that are the operator's screen and controls for a timer that keeps its own time.
 - Race programs that run alongside a console or a hand-held timer.
 - Services and utilities that link a timing program to a meet computer.
 
 ## Articles
+
+### Colorado Time Systems
+
+- [Gen7 Swimming](gen7-swimming.md): the Windows program that operates the
+  [Gen7 Serial](../../equipment/swimming/timers/gen7-serial.md) and
+  [Gen7 Legacy](../../equipment/swimming/timers/gen7-legacy.md) timers, which keep the time
+  themselves and can finish a race without it.
+- [Gen7 NetworkConfig](gen7-networkconfig.md): sets the network address of a Gen7 timer over USB.
 
 ### Superior Swim Timing
 
