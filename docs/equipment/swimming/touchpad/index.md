@@ -299,6 +299,7 @@ name and the model number.[^ocp5ds][^ocp5man]
 | [Multizone pads](multizone.md) | None published | Not published | Not published | Announced 2008; no evidence of production |
 | [TP touchpads](alge-tp-touchpads.md) | ALGE-Timing `TP2400C`, `TP2300C`, `TP1890C`, `TP914C` | Perforated PVC slats in a stainless steel case; four tape switches | Banana plugs to an SWT3 terminal | Named by 1997; current |
 | [T-7000 series touchpad](t-7000.md) | Daktronics `T-7060`–`T-7096`, `FT-7150`–`FT-7240T` | Non-slip textured stainless steel; three conductive plates | Dual banana plug; OmniSport 2000 | Documented; also listed under Daktronics' discontinued-product resources |
+| [Kyroscope touch pads](kyroscope-touch-pads.md) | None published | Not published | Plug-in; Kyroscope timers | Advertised from 1971 |
 | [Kyrotech touchpads](kyrotech-touchpads.md) | None published | Not published | Not published; used with the Tec-Timer | Listed 1984–1997 |
 | [Seiko AQUA touch plate](seiko-aqua-touch-plate.md) | None published in Japanese; `TP-3000` on Seiko's older English pages; predecessor `TP-2450SL` (2006–2014) | High-impact resin panel, 2,400 mm wide | Lane box per lane, then the `PT-9000` printing timer | Current |
 | [Omega OCP5 touchpad](ocp5.md) | Swiss Timing `2924.000`–`2924.005` | Interlinked PVC slats on a stainless steel frame, four sizes | Dual banana plug to a Quantum harness module | Named by 1976; current |

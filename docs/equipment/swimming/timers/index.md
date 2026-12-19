@@ -138,8 +138,13 @@ Timers from other makers:
 
 | Product | Part number | Deck cabling | Lanes | Status |
 |---|---|---|---|---|
-| [Kyroscope](kyroscope.md) | Not published | Not documented here | 4, 6 or 8 | Sold from 1969; last advertised 1982 |
+| [Kyroscope](kyroscope.md) | Not published | [Touch pads](../touchpad/kyroscope-touch-pads.md) or push buttons | 4, 6 or 8 | Advertised 1969–1976 |
+| [Kyrosplit](kyrosplit.md) | Not published | Touch pads | Up to 8 | Advertised 1976–1979 |
+| [Kyroprinter](kyroprinter.md) | Not published | Touch pads | Not documented here | Advertised 1976–1980 |
+| [Kyroscope Mark II](kyroscope-mark-ii.md) | Not published | Not documented here | 4, 6, 8 or 10 | Advertised 1980–1982 |
 | [Tec-Timer](kyrotech-tec-timer.md) | Not published | Not documented here | 10 | Dates not established |
+| [Data-Time](data-time.md) | Not published | Touch pads | 8 (MPT) | Advertised 1970–1975 |
+| [Avionic timing system](avionic-timing-system.md) | Not published | Not documented here | Not documented here | Sold in the 1960s |
 | [ZES99](zes99.md) | Not published | Not documented here | Not documented here | Maker not established |
 
 Each article covers one console in full (its specifications, connections, and

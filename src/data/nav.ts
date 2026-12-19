@@ -294,6 +294,12 @@ export const nav: NavNode[] = [
                   { title: 'OCP5 Touchpad', page: 'equipment/swimming/touchpad/ocp5.md' },
                 ],
               },
+              {
+                title: 'Taroda Industries',
+                children: [
+                  { title: 'Kyroscope Touch Pads', page: 'equipment/swimming/touchpad/kyroscope-touch-pads.md' },
+                ],
+              },
             ],
           },
           {
@@ -883,6 +889,21 @@ export const nav: NavNode[] = [
                 title: 'Taroda Industries',
                 children: [
                   { title: 'Kyroscope', page: 'equipment/swimming/timers/kyroscope.md' },
+                  { title: 'Kyroscope Mark II', page: 'equipment/swimming/timers/kyroscope-mark-ii.md' },
+                  { title: 'Kyrosplit', page: 'equipment/swimming/timers/kyrosplit.md' },
+                  { title: 'Kyroprinter', page: 'equipment/swimming/timers/kyroprinter.md' },
+                ],
+              },
+              {
+                title: 'Data-Time',
+                children: [
+                  { title: 'Data-Time', page: 'equipment/swimming/timers/data-time.md' },
+                ],
+              },
+              {
+                title: 'Swim Training Supply',
+                children: [
+                  { title: 'Avionic Timing System', page: 'equipment/swimming/timers/avionic-timing-system.md' },
                 ],
               },
               {
@@ -1450,6 +1471,12 @@ export const nav: NavNode[] = [
                 title: 'Kyrotech',
                 children: [
                   { title: 'Databoard', page: 'equipment/common/scoreboard/kyrotech-databoard.md' },
+                ],
+              },
+              {
+                title: 'Taroda Industries',
+                children: [
+                  { title: 'Kyroscope Digital Scoreboard', page: 'equipment/common/scoreboard/kyroscope-digital-scoreboard.md' },
                 ],
               },
               {

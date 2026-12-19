@@ -18,9 +18,9 @@ From sources/periodicals/ (Swimming World unless marked):
   Stark's of Chagrin Falls, Ohio, represented Kyroscope in 1970.
 - Self-descriptions: "the Kyroscope people"; claimed to be the biggest maker of athletic timing
   computers anywhere (1976-1978 ads, vendor claim); "ten years as leader in electronic timing" (1980-1982).
-- Products: Kyroscope timing and place-judging console (1969), touch pads, lap count and split
-  timer and scoreboard (1974), printing timer (1976), programmable digital pace clock (1975;
-  Model 2001 and 2001A), Kyroscope Mark II printing timer and AH-1200 horn start (1980).
+- Products: Kyroscope timing and place-judging console (1969), touch pads (1971; a lane touch switch in
+  1969), lap count and split timer and scoreboards (1973), Kyrosplit and Kyroprinter (1976),
+  programmable digital pace clock (dealer ad 1974; Model 2001 and 2001A), Kyroscope Mark II printing timer and AH-1200 horn start (1980).
 - Last advertisement seen: April 1982. Kyrotech Industries (Northbrook, Illinois) begins
   advertising a programmable pace clock in September 1982; a link is possible but unconfirmed.
 - Trademark KYROSCOPE, owner Taroda Industries, Inc., filed 1969, registered 1971, expired 1992
@@ -36,5 +36,9 @@ This article is a stub. Taroda Industries was a Chicago maker of electronic athl
 equipment that sold the [Kyroscope](../equipment/swimming/timers/kyroscope.md) meet timer from 1969
 and the [Kyroscope pace clock](../equipment/common/pace-clock/kyroscope-pace-clock.md) from 1974,
 and advertised until 1982.
+
+Its other timers were the [Kyrosplit](../equipment/swimming/timers/kyrosplit.md),
+[Kyroprinter](../equipment/swimming/timers/kyroprinter.md) and
+[Kyroscope Mark II](../equipment/swimming/timers/kyroscope-mark-ii.md).
 
 See the [vendors](index.md) register for the companies this wiki covers.
