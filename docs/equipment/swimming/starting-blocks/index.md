@@ -486,6 +486,7 @@ overview they refer back to.
 | [Spectrum Growler](spectrum-growler.md) | Spectrum Aquatics | None | Not documented here | Listed in the brochure |
 | [Spectrum Grizzly](spectrum-grizzly.md) | Spectrum Aquatics | None | Not documented here | Listed in the brochure |
 | [Spectrum Quicksilver](spectrum-quicksilver.md) | Spectrum Aquatics | None | Not documented here | 2026 catalogue; not rule-compliant, per Spectrum |
+| [Seiko starting block](seiko-starting-block.md) | Seiko | Five positions; none on the 2006 `SB-200SL` | Built-in relay sensor, or none | Current |
 | [Swiss Timing OSB9](osb9.md) | Swiss Timing (Omega) | None | Relay contact | Discontinued by 2015 |
 | [Swiss Timing OSB11](osb11.md) | Swiss Timing (Omega) | Adjustable footrest | Optional RBD contact, in-block speaker | Current |
 | [Swiss Timing OSB14](osb14.md) | Swiss Timing (Omega) | Adjustable footrest | Optional RBD contact, in-block speaker | Current |
@@ -501,6 +502,7 @@ OSB11 and OSB14 blocks and the OSB12 top share.
 | [Paragon Paraflyte anchor](paragon-paraflyte-anchor.md) | Paragon Aquatics | Single leg | Bolted, tools needed | `22201`, `22501` |
 | [Paragon Competitor Dual-Wedge anchor](paragon-competitor-anchor.md) | Paragon Aquatics | Two legs | By hand, no tools | `23103DW`, `23140DW` |
 | [S.R. Smith RockSolid anchor](srsmith-rocksolid-anchor.md) | S.R. Smith | Single or dual post | Bolt-tightened wedge | `27-107`, `27-108` |
+| [Seiko SB-10 anchor](seiko-sb-10-anchor.md) | Seiko | `SB-200SL`, `SB-100S` | Frame set into the end wall, four threaded posts | `SB-10` |
 | [Spectrum single-post anchor](spectrum-single-post-anchor.md) | Spectrum Aquatics | Single post | By hand, pin and slot | `21700`, `21700-02` |
 | [Spectrum dual-post anchor](spectrum-dual-post-anchor.md) | Spectrum Aquatics | Dual post | Sleeves, lids | `24070`, `24071` |
 | [Spectrum square single-post anchor](spectrum-square-single-post-anchor.md) | Spectrum Aquatics | Square single post | Not documented here | `193401` |

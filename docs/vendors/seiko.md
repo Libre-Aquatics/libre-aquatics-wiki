@@ -109,7 +109,7 @@ whose earlier generations are the
 [swimming touchpads](../equipment/swimming/touchpad/index.md)), the
 [AQUA type](../equipment/swimming/touchpad/seiko-aqua-touch-plate.md) and the narrower
 [full-frame type](../equipment/swimming/touchpad/seiko-full-frame-touch-plate.md).
-Timers and scoreboards are added as those pages are written.
+The [starting block](../equipment/swimming/starting-blocks/seiko-starting-block.md) has its own article.
 
 ## In swim timing
 

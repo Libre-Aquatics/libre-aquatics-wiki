@@ -17,9 +17,9 @@ infobox:
   - label: Capacity
     value: Four blocks
   - label: Dimensions
-    value: 1,730 × 985.5 × 640 mm (w/h/d) current; 1,450 × 757 × 650 mm (2006)
+    value: 1,730 × 976 × 650 mm (w/h/d) current catalogue; 1,450 × 757 × 650 mm (2006)
   - label: Weight
-    value: About 55 kg empty (current); about 35 kg (2006)
+    value: About 65 kg empty (current catalogue); about 35 kg (2006)
   - label: Used with
     value: '[Seiko starting block](equipment/swimming/starting-blocks/seiko-starting-block.md)'
 ---
@@ -57,6 +57,10 @@ What the sources say:
     SB-460" beside the SB-400 block. Verified as page text; whether SB-460 is the same cart as
     the Japanese one is inferred from the matching role.
 
+  - The catalogue now at the same Seiko address (read 2026-12-19, file dated 20 November 2026, back
+    cover still 2025.12), p. 5: 12 mm plywood, 1,730 x 976 x 650 mm, about 65 kg. Product page sts_1258
+    still gave 5 mm plywood, 985.5 x 640 mm and 55 kg on the same day. Verified; the catalogue is the
+    later document, so the infobox follows it.
 Discrepancy: the cart changed size between the 2008-09 and 2012-10 catalogues (1,450 to 1,730 mm
 wide, 35 to 55 kg), matching the change to the longer back-plate block in 2009 (inferred cause).
 The 2006 colour is orange in the English photograph; current carts are yellow.
