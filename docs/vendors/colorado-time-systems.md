@@ -17,7 +17,7 @@ infobox:
   - label: Headquarters
     value: 'Loveland, Colorado, U.S.'
   - label: Parent
-    value: PlayCore (EverActive Brands)
+    value: '[PlayCore](vendors/playcore.md) (EverActive Brands)'
   - label: Industry
     value: 'Sports timing, scoring & displays'
   - label: Key products
@@ -49,7 +49,7 @@ started Colorado Memory Systems as a division of CTS to sell computer data-stora
 products; that business became independent in May 1990 and was acquired by
 Hewlett-Packard in September 1992.[^wiki-cts][^cms]
 
-CTS was later acquired by PlayCore, a Chattanooga, Tennessee recreation company,
+CTS was later acquired by [PlayCore](playcore.md), a Chattanooga, Tennessee recreation company,
 and became part of its EverActive Brands group. Sources give slightly different
 dates: several industry and trade reports place the deal in 2012 (reported that
 July, and effective around October), while Wikipedia dates it to July 2011.[^wiki-cts][^aquaticsintl][^pehub]

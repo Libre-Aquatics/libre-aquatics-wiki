@@ -154,6 +154,8 @@ These companies owned [Paragon Aquatics](paragon-aquatics.md) at different times
 | [KDI Corporation](kdi-corporation.md) | Cincinnati, Ohio, United States | No equipment of its own; owner of Paragon, traded as KDI Paragon, from about 1970 |
 | [Pentair](pentair.md) | Not established | No timing equipment; owner of Paragon Aquatics since 1999 |
 
+[PlayCore](playcore.md), of Chattanooga, Tennessee, owns [Colorado Time Systems](colorado-time-systems.md) and [Spectrum Aquatics](spectrum-aquatics.md).
+
 ### Federations
 
 The DSV publishes the [DSV-Standard](../software/file-formats/dsv-standard.md), which was written in

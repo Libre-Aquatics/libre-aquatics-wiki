@@ -2392,6 +2392,7 @@ export const nav: NavNode[] = [
           { title: 'General Aquatics', page: 'vendors/general-aquatics.md' },
           { title: 'KDI Corporation', page: 'vendors/kdi-corporation.md' },
           { title: 'Pentair', page: 'vendors/pentair.md' },
+          { title: 'PlayCore', page: 'vendors/playcore.md' },
         ],
       },
       {
