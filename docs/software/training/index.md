@@ -16,10 +16,25 @@ and keeping training records.
 - Deck recording, the programs that time swims or save results during practice.
 - Training records kept for one swimmer.
 
+## How the programs are used
+
+A workout is a list of sets, each with a number of repeats, a distance and an interval. A workout
+program adds these up as the coach writes them, so the length and total distance of the session are
+known before practice. Some programs also assign each set an energy level or estimate a training pace
+for each swimmer.
+
+The finished workout can be printed, or sent to a clock or scoreboard that counts the intervals. The
+links are specific to the maker: Workout Manager supports certain Colorado Time Systems and Daktronics
+equipment, while WORKWARE3 works with International Sports Timing displays. The procedure on
+the clock is covered in the [pace clock](../../equipment/common/pace-clock/index.md) articles.
+
+Deck programs work in the other direction. They record times as swimmers finish, and some pass them to a
+team management program.
+
 ## Articles
 
-- [Hy-Tek Workout Manager](hy-tek-workout-manager.md): builds interval sessions for a pace
-  clock or console; announced in 1989, now an option of
+- [Hy-Tek Workout Manager](hy-tek-workout-manager.md): writes workouts, estimates training paces and
+  sends sessions to a pace clock or console; introduced in 1990, now an option of
   [Team Manager](../team-management/hy-tek-team-manager.md).
 - [Hy-Tek Pro SWIMMER](hy-tek-pro-swimmer.md): a Palm OS program for hand times, splits and
   stroke rates on deck; no longer sold.
@@ -29,6 +44,10 @@ and keeping training records.
   [QuickStart](../../equipment/common/pace-clock/quickstart.md) training display.
 - [Swim Training](powertime-swim-training.md): a Swiss Timing program that times practice
   swims on the [PowerTime II](../../equipment/swimming/timers/powertime-ii.md).
+- [WORKWARE3](workware3.md): International Sports Timing software that sends sets to its scoreboards
+  or its clock app.
+- [IST Swim Clock App](ist-swim-clock-app.md): a phone app that controls International Sports
+  Timing clocks.
 
 ## See also
 

@@ -108,8 +108,8 @@ Still open. What the SASC9 is; it is named twice in F901 and nowhere else in the
 corpus, and has its own stub recording that. Whether the controller's protocol is
 documented anywhere, since F901 defers entirely to Hy-Tek's own guide. What the 3009
 scoreboard is, named in F819 beside the 4009 and uncovered here. Whether a UPC-C can drive
-the current 2.4 GHz wireless clocks, which F901 predates. Whether Workout Manager is still
-sold and still able to target it.
+the current 2.4 GHz wireless clocks, which F901 predates. Workout Manager was still
+sold in December 2026; whether the current release can target it is unconfirmed.
 Maintenance checklist (3 December 2026): the F901 guides and the controller program sheet were read; no care task. So maintenance: none.
 -->
 
