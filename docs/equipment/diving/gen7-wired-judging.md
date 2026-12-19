@@ -215,24 +215,13 @@ number.[^f1022][^gen7ds][^product]
 
 ### Gen7 Diving software
 
-Gen7 Diving organises a competition as meets, events and divers. Each event takes its degrees of
-difficulty either from the NFHS table or from the World Aquatics formula. CTS lists NCAA, USA
-Diving, World Aquatics and high school rule sets.[^f1022][^gen7ds] Per event the operator sets the dive count,
-the panel size and the number of cast-out marks. A combined event runs several
-event types, such as girls and boys, at the same time.[^f1022] The dive order can follow entry
-order or meet-management order, be random, or follow the previous round's finish, forward or
-reversed.[^f1022] The running screen shows the points each diver needs to overtake the top three
-places. It also gives an average time per dive over the last ten dives and an estimated
-finishing time.[^f1022]
-
-Gen7 Diving exchanges data with a meet-management computer over a serial link. CTS names
+[Gen7 Diving](../../software/diving-artistic-swimming/gen7-diving.md) is the program that runs the
+terminals and scores the event. It holds the dive lists, applies the degree of difficulty and
+exchanges data with meet-management programs over a serial link. CTS names
 [DiveMeets](../../software/diving-artistic-swimming/divemeets.md), [ieDive](../../software/diving-artistic-swimming/iedive.md) and
-[OmadaTrak](../../software/diving-artistic-swimming/omadatrak.md) as compatible programs.[^gen7ds][^f1022] Entries are
-imported before an event. Each dive's marks go back once every judge has scored or, in Hold
-mode, once the operator sends them.[^f1022] Names can be exported as an XML file for
-[DisplayLink Plus](../../software/display/displaylink-plus.md) or as CSV, with a variant for the Indiana
-high school association's reporting system, [myIHSAA](../../software/meet-management/myihsaa.md).[^f1022] The manual's troubleshooting table notes
-that the software refuses events of more than eight divers when no hub is connected.[^f1022]
+[OmadaTrak](../../software/diving-artistic-swimming/omadatrak.md) as compatible.[^gen7ds][^f1022] The manual's
+troubleshooting table indicates that the software refuses events of more than eight divers when no hub is
+connected.[^f1022] The software article covers meets, entries, scoring and version history.
 
 ## Connections
 

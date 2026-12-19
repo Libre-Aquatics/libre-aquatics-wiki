@@ -2008,6 +2008,7 @@ export const nav: NavNode[] = [
           {
             title: 'Other Programs',
             children: [
+              { title: 'Dive Live', page: 'software/diving-artistic-swimming/dive-live.md' },
               { title: 'DiveMeets', page: 'software/diving-artistic-swimming/divemeets.md' },
               { title: 'eDive', page: 'software/diving-artistic-swimming/edive.md' },
               { title: 'Gen7 Artistic Swimming', page: 'software/diving-artistic-swimming/gen7-artistic-swimming.md' },

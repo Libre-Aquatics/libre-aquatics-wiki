@@ -52,10 +52,14 @@ under its own name, and two that [Swiss Timing](../../vendors/swiss-timing.md) s
 
 ### Other programs
 
+- [Gen7 Diving](gen7-diving.md): the Colorado Time Systems program that scores diving with Gen7
+  wired judging terminals.
 - [SynchroMM](synchromm.md) and [Gen7 Artistic Swimming](gen7-artistic-swimming.md): Colorado
   Time Systems programs for artistic swimming.
 - [DiveMeets](divemeets.md): a diving entry and results website with a desktop program for
   running the meet.
+- [Dive Live](dive-live.md): a diving meet service with phone apps that can send events to Gen7
+  Diving.
 - [eDive](edive.md): a diving meet program from CleanEntries.
 - [ieDive](iedive.md) and [OmadaTrak](omadatrak.md): diving meet programs that Colorado Time
   Systems lists as compatible with its Gen7 Diving software.
