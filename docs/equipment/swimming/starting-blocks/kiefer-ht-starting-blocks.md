@@ -34,8 +34,14 @@ Sources and what each supports:
   CTS goods; product titles not reached. Kiefer-branded block pages found by name only: Kiefer
   Elite Startblock (single-post collection; image file 500395ht), Kiefer Freestyle Startblock
   (image file 500380), Kiefer Evolution Starting Block (404).
-Not verified: what HT stands for; which Kiefer blocks (Elite, Freestyle, Evolution) carry HT tops
-(the Elite image name ends in ht, a hint only); who builds them for Kiefer; dimensions.
+- Kiefer shop, Kiefer Starting Blocks collection, read 2026-12-19
+  (https://kiefer.com/collections/kiefer-facility-on-deck-starting-blocks-kiefer-starting-blocks):
+  five models with HT SKUs: Riptide 500365HT, Freestyle 500380HT, Elite 500395HT, Evolution 502360HT,
+  Evolution Shift 502368HT. Verified.
+- Kiefer Freestyle listing, read the same day (https://kiefer.com/products/kiefer-freestyle-startblock):
+  grab rail and foot chock optional, chock in 5 positions over 12.5 in; made to order for a deck 0–15 in
+  above the water; takes CTS and Daktronics relay platforms. Verified.
+Not verified: what HT stands for (the SKU suffix is on all five blocks); who builds them for Kiefer; dimensions.
 -->
 
 This article is a stub. HT is the designation [Kiefer](../../../vendors/kiefer.md) uses for the tops of its own custom-built

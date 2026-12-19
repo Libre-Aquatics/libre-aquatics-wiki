@@ -65,7 +65,7 @@ equipment rather than timing systems.
 
 | Vendor | Headquarters | Equipment documented here |
 |---|---|---|
-| [Adolph Kiefer & Associates](kiefer.md) | Zion, Illinois, United States | Competitor pace clocks; Omega's exclusive US timing agent from 1988; HT starting blocks |
+| [Adolph Kiefer & Associates](kiefer.md) | Bloomington, Illinois, United States | HT starting blocks and pace clocks; Omega's exclusive US timing agent by 1988 |
 | [Counsilman Company](counsilman-company.md) | Bloomington, Indiana, United States | The Counsilman Pace Clock, advertised earlier by James Counsilman; stroke films and isokinetic exercisers |
 | [FINIS](finis.md) | Livermore, California, United States | The Backstroke Start Wedge |
 | [Myrtha Pools](myrtha-pools.md) | Castiglione delle Stiviere, Italy | No timing equipment; modular stainless steel pools and the Track Start starting blocks |

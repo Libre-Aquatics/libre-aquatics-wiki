@@ -39,7 +39,9 @@ Sources and what each supports:
   CTS goods; product titles not reached. Kiefer-branded block pages found by name only: Kiefer
   Elite Startblock (single-post collection; image file 500395ht), Kiefer Freestyle Startblock
   (image file 500380), Kiefer Evolution Starting Block (404).
-Not verified: number of positions; whether it fits non-Kiefer tops; maker.
+- Kiefer Freestyle listing, read 2026-12-19 (https://kiefer.com/products/kiefer-freestyle-startblock):
+  the optional chock has 5 positions over a span of 12.5 in on that block. Verified.
+Not verified: positions on the other blocks; whether it fits non-Kiefer tops; maker.
 -->
 
 This article is a stub. The HT foot chock (`369000HT`) is a removable 24 × 8 in track start

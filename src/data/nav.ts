@@ -1536,6 +1536,12 @@ export const nav: NavNode[] = [
                 ],
               },
               {
+                title: 'Kiefer',
+                children: [
+                  { title: 'Kiefer Pace Clocks', page: 'equipment/common/pace-clock/kiefer-pace-clocks.md' },
+                ],
+              },
+              {
                 title: 'Kiefer McNeil',
                 children: [
                   { title: 'Competitor Pace Clocks', page: 'equipment/common/pace-clock/kiefer-competitor-pace-clock.md' },
@@ -2305,6 +2311,7 @@ export const nav: NavNode[] = [
           { title: 'Take Your Mark', page: 'vendors/take-your-mark.md' },
           { title: 'Taroda Industries', page: 'vendors/taroda-industries.md' },
           { title: 'Time Drops', page: 'vendors/time-drops.md' },
+          { title: 'United Sports Services', page: 'vendors/united-sports-services.md' },
           { title: 'Wylas Timing', page: 'vendors/wylas-timing.md' },
         ],
       },
@@ -2312,8 +2319,11 @@ export const nav: NavNode[] = [
         title: 'Pool and Training Equipment',
         children: [
           { title: 'Adolph Kiefer & Associates', page: 'vendors/kiefer.md' },
+          { title: 'Competitor Swim Products', page: 'vendors/competitor-swim-products.md' },
           { title: 'Counsilman Company', page: 'vendors/counsilman-company.md' },
           { title: 'FINIS', page: 'vendors/finis.md' },
+          { title: 'The Lifeguard Store', page: 'vendors/lifeguard-store.md' },
+          { title: 'Malmsten', page: 'vendors/malmsten.md' },
           { title: 'Myrtha Pools', page: 'vendors/myrtha-pools.md' },
           { title: 'Paragon Aquatics', page: 'vendors/paragon-aquatics.md' },
           { title: 'S.R. Smith', page: 'vendors/s-r-smith.md' },
