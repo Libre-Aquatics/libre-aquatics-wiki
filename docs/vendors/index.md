@@ -154,7 +154,7 @@ These companies owned [Paragon Aquatics](paragon-aquatics.md) at different times
 | [KDI Corporation](kdi-corporation.md) | Cincinnati, Ohio, United States | No equipment of its own; owner of Paragon, traded as KDI Paragon, from about 1970 |
 | [Pentair](pentair.md) | Not established | No timing equipment; owner of Paragon Aquatics since 1999 |
 
-[PlayCore](playcore.md), of Chattanooga, Tennessee, owns [Colorado Time Systems](colorado-time-systems.md) and [Spectrum Aquatics](spectrum-aquatics.md).
+[PlayCore](playcore.md), of Chattanooga, Tennessee, owns [Colorado Time Systems](colorado-time-systems.md) and [Spectrum Aquatics](spectrum-aquatics.md). [Fluidra](fluidra.md), of Spain, owns [S.R. Smith](s-r-smith.md), which bought [Stark Bulkheads](stark-bulkheads.md) in 2021.
 
 ### Federations
 

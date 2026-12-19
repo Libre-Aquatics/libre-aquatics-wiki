@@ -2316,6 +2316,7 @@ export const nav: NavNode[] = [
           { title: 'Paragon Aquatics', page: 'vendors/paragon-aquatics.md' },
           { title: 'S.R. Smith', page: 'vendors/s-r-smith.md' },
           { title: 'Spectrum Aquatics', page: 'vendors/spectrum-aquatics.md' },
+          { title: 'Stark Bulkheads', page: 'vendors/stark-bulkheads.md' },
         ],
       },
       {
@@ -2390,6 +2391,7 @@ export const nav: NavNode[] = [
           { title: 'Action Agendas', page: 'vendors/action-agendas.md' },
           { title: 'Ag Printers', page: 'vendors/ag-printers.md' },
           { title: 'Premier Agendas', page: 'vendors/premier-agendas.md' },
+          { title: 'Fluidra', page: 'vendors/fluidra.md' },
           { title: 'General Aquatics', page: 'vendors/general-aquatics.md' },
           { title: 'KDI Corporation', page: 'vendors/kdi-corporation.md' },
           { title: 'Pentair', page: 'vendors/pentair.md' },
