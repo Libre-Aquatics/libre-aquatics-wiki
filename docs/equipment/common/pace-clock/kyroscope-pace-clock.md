@@ -73,7 +73,8 @@ September 1982 (Northbrook, Illinois), described as the latest of a long line of
 digital pace clocks. The timing and the name suggest a successor, but no source says so. Kept
 out of the body except as a pointer in See also.
 
-No patent for Taroda or Kyroscope was found on Google Patents (Mark II ads say "patent
+No patent for a Kyroscope clock was found on Google Patents; for the Baran touchpad patent see
+vendors/taroda-industries.md (Mark II ads say "patent
 pending"). Still to research: Taroda's founders (H. R. Weiss is the 1981 contact) and the
 company's end.
 -->

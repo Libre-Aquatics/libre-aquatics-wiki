@@ -25,6 +25,10 @@ From sources/periodicals/ (Swimming World unless marked):
   advertising a programmable pace clock in September 1982; a link is possible but unconfirmed.
 - Trademark KYROSCOPE, owner Taroda Industries, Inc., filed 1969, registered 1971, expired 1992
   (search summary of Justia, not read).
+- Patents: US 3,559,757 (1971, car theft device, assigned to Taroda; Hans R. Weiss and Joseph G. Baran of
+  Northbrook). Baran also holds US 3,590,181, Lane switch for swimming timers (filed February 1970, issued
+  June 1971, no assignee), six months after Taroda's first ads for automatic lane switches; a link to the
+  Kyroscope pads is likely but not stated. https://patents.google.com/patent/US3590181A/en
 Not found: founders, founding date beyond the 1969 product launch, and when the company closed.
 -->
 

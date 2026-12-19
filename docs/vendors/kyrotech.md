@@ -15,7 +15,7 @@ infobox:
   - label: Industry
     value: Athletic timing equipment
   - label: Key products
-    value: '[Tec-Timer](equipment/swimming/timers/kyrotech-tec-timer.md), [Tec-Start](equipment/swimming/starter/kyrotech-tec-start.md), [Databoard](equipment/common/scoreboard/kyrotech-databoard.md), [AutoCoach](equipment/common/pace-clock/kyrotech-autocoach.md)'
+    value: '[Tec-Timer](equipment/swimming/timers/kyrotech-tec-timer.md), [Tec-Start](equipment/swimming/starter/kyrotech-tec-start.md), [Databoard](equipment/common/scoreboard/kyrotech-databoard.md), [touchpads](equipment/swimming/touchpad/kyrotech-touchpads.md), [AutoCoach](equipment/common/pace-clock/kyrotech-autocoach.md)'
   - label: Status
     value: Traced 1982–2015
 ---
@@ -58,7 +58,8 @@ under the company and product names checked. The Kyroscope trademark trail point
 Taroda, serial 72344155, but the full record pages were inaccessible. US3559757 was
 verified. It names Hans R. Weiss and Joseph G. Baran of Northbrook for a Taroda
 automotive patent. The patent supplies no connection between Joseph and Mark and
-says nothing about a transfer of timing equipment.
+says nothing about a transfer of timing equipment. Joseph G. Baran of Northbrook also holds US 3,590,181
+(filed 1970, issued 1971), a swimming touchpad, read in full; details are on the Kyrotech touchpads page.
 
 Equipment. September 1982 starts the confirmed AutoCoach advertisements. A September
 1984 ad overlays an introduction for HAL on a photo of the clock, mentioning use in
@@ -130,8 +131,10 @@ related, and what became of the business after 2015, are not documented.[^site19
 [Kyroscope pace clock](../equipment/common/pace-clock/kyroscope-pace-clock.md) in April
 1982, five months before the AutoCoach ad. Kyrotech said the AutoCoach followed earlier
 programmable clocks and gave no model names. A Taroda patent for an automotive device
-names Joseph G. Baran of Northbrook as a co-inventor. No source connects
-that patent, or a transfer of the Kyroscope line or name, with Kyrotech.[^taroda][^first][^patent]
+names Joseph G. Baran of Northbrook as a co-inventor, and the same name and town appear on a 1971 patent for a
+[swimming touchpad](../equipment/swimming/touchpad/kyrotech-touchpads.md). The surname matches Kyrotech's
+contact, but no source states a connection between the two companies or a transfer of the Kyroscope
+line.[^taroda][^first][^patent][^lanepatent][^contact]
 
 ## Products
 
@@ -161,8 +164,8 @@ ten years.[^timer][^system] The
 line's advertising by December 1984 and was featured in June 1985. It showed timing
 and lane information on one line. Kyrotech also offered team score displays and a
 meet-record board. The company listed
-[touchpads](../equipment/swimming/touchpad/kyrotech-touchpads.md) in 1984 and offered rebuildable pads
-by 1992.[^start][^board][^system]
+[touchpads](../equipment/swimming/touchpad/kyrotech-touchpads.md) in 1984, offered rebuildable pads
+by 1992, and was listed as a touchpad manufacturer in 1997.[^start][^board][^system][^padguide]
 
 ## In swim timing
 
@@ -205,6 +208,8 @@ to the Tec-Timer.[^manual][^overview]
 [^late]: [Kyrotech Timers, product page](https://web.archive.org/web/20150216143116/http://www.kyrotech.com/product.html) (archived February 2015).
 [^taroda]: Taroda Industries, Kyroscope advertisement, Swimming World, April 1982, PDF p. 44 (unnumbered).
 [^patent]: [US Patent 3,559,757, Automobile theft prevention device](https://patentimages.storage.googleapis.com/10/0b/96/37b985e1c417e5/US3559757.pdf#page=1), p. 1.
+[^lanepatent]: [US Patent 3,590,181, Lane switch for swimming timers](https://patents.google.com/patent/US3590181A/en) (issued 1971).
+[^padguide]: Swimming World, buyer's guide, March 1997, p. 18 of the guide, Touch Pads.
 [^lateclock]: Kyrotech Industries, AutoCoach advertisement, Swimming World, July 1986, p. 37.
 [^clocklist]: Swimming World, computer survey, August 1991, p. 34, AutoCoach entry.
 [^bird]: Charles E. Bird, NISCA News, Swimming World, March 1987, pp. 57–58.

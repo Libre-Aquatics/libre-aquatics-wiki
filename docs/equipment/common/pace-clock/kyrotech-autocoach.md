@@ -99,7 +99,8 @@ Kyroscope question: Taroda Industries (Chicago) sold the Kyroscope programmable 
 Same city region, similar name, similar repeat capacity (1-99 repeats, 99:59). But Taroda's
 last Kyroscope mention after April 1982 is a January 1983 classified for a used timing system;
 no source names a sale, a successor or shared people. Taroda's patents (Google Patents, read
-2026-11-17) name Hans R. Weiss; Kyrotech's contact in 1986-1988 listings is Mark Baran. No
+2026-11-17) name Hans R. Weiss, one of them with Joseph G. Baran of Northbrook, who also patented a
+swimming touchpad (US 3,590,181, 1971); Kyrotech's contact in 1986-1988 listings is Mark Baran. No
 patent assigned to Kyrotech exists in Google Patents. Trademark records for AUTOCOACH,
 KYROTECH and TEC-TIMER could not be searched (Justia and USPTO search blocked automated access);
 still to check, along with Illinois corporation records.
@@ -188,8 +189,9 @@ earlier programmable digital clock with a similar repeat capacity (1–99 repeat
 to 99:59). Taroda's last Kyroscope advertisement found is from April 1982, and Kyrotech's first
 AutoCoach advertisement is from September 1982. Kyrotech presented the AutoCoach as the newest of
 many programmable digital pace clocks already in use, without naming the earlier ones.[^kt8209] The similar names, the Chicago-area
-locations and the timing suggest a connection, but no source found names one: no sale, successor
-or shared person is recorded.
+locations and the timing suggest a connection, but no source found names one: no sale or successor
+is recorded. A [Baran of Northbrook](../../swimming/touchpad/kyrotech-touchpads.md#the-baran-patent) was a
+co-inventor on a Taroda patent, and a Mark Baran was later Kyrotech's contact.
 
 ## Specifications
 
