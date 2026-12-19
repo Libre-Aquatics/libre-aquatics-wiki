@@ -55,10 +55,15 @@ page, while a dealer search summary gives 8 for the ReiPro. Not this product's f
 changes the total line count.
 
 Not established: part numbers of the 3- and 8-input pods; introduction date; how the 80-line limit
-divides between pod sizes; whether the current microgate.it site still sells the wired pods (no
-product page found there on 2026-12-11).
+divides between pod sizes; and why
+Microgate's swimming page gives a maximum of 64 connections where the ReiPro page gives 80.
+
+Update 2026-12-19: Microgate's Systems for Swimming page still offers the wired pod (8 opto-isolated
+inputs) and a LinkPod Radio with 12 ports, GPS and Bluetooth, which reaches the timer through HiLink.
+The swimming field page puts one pod per 4 lanes, or per 2 lanes with start sensors. Verified.
 
 Sources:
+  - Microgate, Systems for Swimming, https://microgate.it/en/products/systems-for-swimming/. Verified.
   - Microgate, LinkPod accessory page,
     https://timing.microgate.it/en/products/accessories/linkpod (Internet Archive, 19 January
     2026). Verified.

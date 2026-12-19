@@ -63,6 +63,9 @@ What the sources say:
   - The old timing site also listed "Kit Racetime2 SF" and "Kit Racetime2 Light Radio" packages.
     Index only; not opened.
 
+  - FIS homologated timing equipment, web list read 2026-12-19: RACETIME2, MGA.002T.11, next review
+    2028, so it is still homologated. Verified.
+
 Not established: introduction date (the ".97" suffix in the FIS number may point to 1997, but the
 REI shares it, so this is a guess); whether it is still sold (it is not on the current
 microgate.it product list); successor (the RTPro is the obvious candidate; inferred).
@@ -79,7 +82,7 @@ Sources:
 
 This article is a stub. The Racetime2 is a hand-held [Microgate](../../../vendors/microgate.md)
 printing chronometer with a 1/28,800 s resolution and a [LinkGate](../accessories/microgate-linkgate.md)
-radio input, formerly on the FIS homologation list and approved by the FEI, and listed by Microgate for skiing,
+radio input, on the FIS homologation list and approved by the FEI, and listed by Microgate for skiing,
 cycling, athletics, show jumping and other sports but not for swimming.
 
 See the [timers overview](index.md) for the shared background that applies to every timer.

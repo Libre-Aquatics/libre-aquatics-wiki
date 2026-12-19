@@ -2130,6 +2130,7 @@ export const nav: NavNode[] = [
               { title: 'dbnetsoft MT1 Exchange', page: 'software/timing/dbnetsoft-mt1-exchange.md' },
               { title: 'dbnetsoft Photofinish.NET', page: 'software/timing/dbnetsoft-photofinish-net.md' },
               { title: 'Microgate HiTiming', page: 'software/timing/microgate-hitiming.md' },
+              { title: 'Microgate MiSpeaker', page: 'software/timing/microgate-mispeaker.md' },
               { title: 'POLOWARE', page: 'software/timing/poloware.md' },
               { title: 'Thesycon USBIO', page: 'software/timing/thesycon-usbio.md' },
               { title: 'EasyFW', page: 'software/timing/easyfw.md' },

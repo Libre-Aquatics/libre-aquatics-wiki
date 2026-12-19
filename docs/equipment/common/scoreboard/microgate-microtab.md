@@ -2,10 +2,11 @@
 title: Microgate MicroTab display boards
 description: >-
   MicroTab and MicroTab Light are portable Microgate LED display boards driven by Microgate
-  chronometers or a PC, listed for athletics, skiing, cycling and motor sport.
+  chronometers or a PC, listed for swimming, athletics, skiing and other sports.
 tags:
   - Equipment
   - Scoring
+  - Swimming
 infoboxTitle: MicroTab
 infobox:
   - label: Manufacturer
@@ -31,10 +32,10 @@ Merge: MicroTab and MicroTab Light share this page as two sizes of one board lin
 the radio, Ethernet and second serial port. MicroGraph (graphic board), LapCounter, Big LapCounter
 and Double Face are separate products on the same Microgate page and are not covered here.
 
-No swimming source. Application fields listed for the MicroTab: track and field, alpine and Nordic
-skiing, snowboard, cycling, motor sport. Microgate's old "Solutions for Swimming" page (Internet
-Archive, 17 May 2026) says its LED display boards connect to its systems for swim timing, but
-names no model. So a swimming use of the MicroTab is possible but unconfirmed. Inferred.
+Swimming use (checked 2026-12-19). The current MicroTab product page includes swimming and diving in
+its sports, and the REI2 Swimming Program manual (v1.07.9, pp. 44-50, Internet Archive) has settings
+for one, two or four MicroTab boards. The older timing site listed only track and field, skiing,
+snowboard, cycling and motor sport.
 
 What the sources say:
   - Microgate timing site, MicroTab page (Internet Archive copy, 12 June 2026). Verified:
@@ -62,10 +63,11 @@ What the sources say:
   - Search summary only: a UK dealer (hssports.co.uk) adds that the board can show wind-gauge
     readings from a FinishLynx results network. Inferred.
 
-Not established: introduction date; character height; whether either board is still sold (neither
-appears on the current microgate.it product list, which shows only the MicroGraph).
+Not established: introduction date; character height; which pool installations use it. Both boards are on the
+current microgate.it catalogue (2026-12-19).
 
 Sources:
+  - Microgate, Microtab product page, https://microgate.it/en/products/microtab/. Verified.
   - Microgate, MicroTab page,
     https://timing.microgate.it/en/products/displayboards/led-displayboards/microtab (Internet
     Archive). Verified.
@@ -82,7 +84,7 @@ This article is a stub. MicroTab (a 96 × 16 LED board) and the smaller MicroTab
 portable [Microgate](../../../vendors/microgate.md) LED display boards fed by Microgate
 chronometers such as the [REI2](../../swimming/timers/microgate-rei2.md), by a PC, or over the
 [LinkGate](../../swimming/accessories/microgate-linkgate.md) radio, and are listed by Microgate for
-athletics, skiing, cycling and motor sport.
+swimming, athletics, skiing, cycling and other sports.
 
 See the [scoreboards overview](index.md) for the shared background that applies to every
 scoreboard.
