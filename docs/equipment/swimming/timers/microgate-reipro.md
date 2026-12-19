@@ -51,8 +51,15 @@ What the sources say (read 2026-12-11):
   - ALGE Time.NET 2 and Excel Writer change logs, March 2024: the REI2 protocol, which covers
     the ReiPro, is supported. Verified.
 
-Not established: introduction date; dimensions and weight (not on the product page); part
-number (MG-REI301K is a reseller's kit code); details of the swimming program.
+Update 2026-12-19:
+  - Archived Microgate ReiPro page (timing.microgate.it, 1 December 2020): on sale by then; 2.2 kg;
+    Microgate says Rei3 would have been a possible name and that the design started afresh while
+    staying familiar to REI2 users. This supports the REI2 as its predecessor. Verified.
+  - ReiPro manual, rev. 2026-12-15 (manuals.microgate.it/_pdf/reipro/en.pdf), sections 5.8, 7.3 and
+    7.4: swimming modes, LinkPod lane tables, and protocols fully compatible with the REI2. Verified.
+
+Not established: introduction date; dimensions (not on the product page); part
+number (MG-REI301K is a reseller's kit code).
 
 Sources:
   - Microgate, ReiPro product page, https://microgate.it/en/products/rei-pro/. Verified.

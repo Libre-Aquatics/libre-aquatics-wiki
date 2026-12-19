@@ -62,7 +62,16 @@ Update 2026-12-19: Microgate's Systems for Swimming page still offers the wired 
 inputs) and a LinkPod Radio with 12 ports, GPS and Bluetooth, which reaches the timer through HiLink.
 The swimming field page puts one pod per 4 lanes, or per 2 lanes with start sensors. Verified.
 
+REI2 manuals read in full, 2026-12-19 (R2U_2_1095_001_E, v1.09.5, pp 57-58; R2U_N_1079_003_E, pp 67-68).
+Verified: at most 10 pods, each with 8 inputs in that manual, numbered by a setting on the pod; each input
+set to normally open or closed; RS-485; the farthest pod about 1000 m from the chronometer, against
+the several hundred metres of the accessory page; three twisted pairs in the cable, type CAB092;
+every event sent with its time, even with all 80 closing at once, within 150 ms. Chlorine is a hazard to them, so the manual
+asks for a fresh-water wash and a dry after each pool session, cables included. Ten lanes need 2 pods for buttons only, 3 for pads at one
+end, 6 for both ends and 10 with start sensors. This confirms the RS-485 link inferred above.
+
 Sources:
+  - Microgate, REI2 manuals, https://support.microgate.it/products/REI2. Verified.
   - Microgate, Systems for Swimming, https://microgate.it/en/products/systems-for-swimming/. Verified.
   - Microgate, LinkPod accessory page,
     https://timing.microgate.it/en/products/accessories/linkpod (Internet Archive, 19 January

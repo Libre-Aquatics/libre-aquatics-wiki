@@ -29,7 +29,7 @@ created 2026-12-11. Named without a page in the research comment on
 equipment/swimming/timers/microgate-rei2.md (REI2 drives Microtab display boards).
 
 Merge: MicroTab and MicroTab Light share this page as two sizes of one board line; the Light drops
-the radio, Ethernet and second serial port. MicroGraph (graphic board), LapCounter, Big LapCounter
+the radio, Ethernet and second serial port. MicroGraph (graphic board) has its own stub. LapCounter, Big LapCounter
 and Double Face are separate products on the same Microgate page and are not covered here.
 
 Swimming use (checked 2026-12-19). The current MicroTab product page includes swimming and diving in

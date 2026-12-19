@@ -1392,6 +1392,7 @@ export const nav: NavNode[] = [
                 title: 'Microgate',
                 children: [
                   { title: 'MicroTab Display Boards', page: 'equipment/common/scoreboard/microgate-microtab.md' },
+                  { title: 'MicroGraph Display Board', page: 'equipment/common/scoreboard/microgate-micrograph.md' },
                 ],
               },
               {
