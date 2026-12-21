@@ -1,12 +1,13 @@
 name: Dependabot auto-merge
 
 # Dependabot pull requests that are patch or minor updates merge themselves once
-# the CI build passes; major updates always wait for a human. pull_request_target
-# is required because a pull_request run on a Dependabot branch gets a read-only
-# GITHUB_TOKEN. Nothing from the pull request head is checked out or executed
-# here, which is what makes that trigger safe in this workflow.
+# the CI build passes; major updates always wait for a human. This uses the plain
+# pull_request trigger: a Dependabot run gets a read-only GITHUB_TOKEN by default,
+# and the permissions block below raises it to what the merge step needs. GitHub
+# restricts pull_request_target on public repositories by default, which is why
+# that trigger is not used here.
 
-on: pull_request_target
+on: pull_request
 
 permissions:
   contents: write
@@ -14,7 +15,7 @@ permissions:
 
 jobs:
   auto-merge:
-    if: github.actor == 'dependabot[bot]'
+    if: github.event.pull_request.user.login == 'dependabot[bot]'
     runs-on: ubuntu-latest
     steps:
       - name: Fetch update metadata
