@@ -68,7 +68,9 @@ belongs to the electronic pad rather than to touch boards as such.
 
 An American patent of 1971, filed by Joseph G. Baran of Northbrook, Illinois, describes a pad made of
 narrow sprung panels with a switch behind each. It was meant to stay in the water for a whole race; by its account,
-earlier pads had to be moved aside until the last length.[^baran]
+earlier pads had to be moved aside until the last length.[^baran] Another, filed in 1972 for the
+[Data-Time pad](data-time-touch-pads.md), uses three steel plates with drainage gaps between them, so that water runs
+out as the pad is lifted from the pool.[^hunt]
 
 By letting the swimmer's own touch stop the clock, the panels made the finish self-timed
 to a hundredth of a second and removed reliance on human timekeepers.[^waomega] Colorado
@@ -299,6 +301,7 @@ name and the model number.[^ocp5ds][^ocp5man]
 | [Multizone pads](multizone.md) | None published | Not published | Not published | Announced 2008; no evidence of production |
 | [TP touchpads](alge-tp-touchpads.md) | ALGE-Timing `TP2400C`, `TP2300C`, `TP1890C`, `TP914C` | Perforated PVC slats in a stainless steel case; four tape switches | Banana plugs to an SWT3 terminal | Named by 1997; current |
 | [T-7000 series touchpad](t-7000.md) | Daktronics `T-7060`–`T-7096`, `FT-7150`–`FT-7240T` | Non-slip textured stainless steel; three conductive plates | Dual banana plug; OmniSport 2000 | Documented; also listed under Daktronics' discontinued-product resources |
+| [Data-Time touch pads](data-time-touch-pads.md) | None published | Stainless steel; three conductive plates | Not published; Data-Time timers | Advertised 1970–1988 |
 | [Kyroscope touch pads](kyroscope-touch-pads.md) | None published | Not published | Plug-in; Kyroscope timers | Advertised from 1971 |
 | [Kyrotech touchpads](kyrotech-touchpads.md) | None published | Not published | Not published; used with the Tec-Timer | Listed 1984–1997 |
 | [Seiko AQUA touch plate](seiko-aqua-touch-plate.md) | None published in Japanese; `TP-3000` on Seiko's older English pages; predecessor `TP-2450SL` (2006–2014) | High-impact resin panel, 2,400 mm wide | Lane box per lane, then the `PT-9000` printing timer | Current |
@@ -350,6 +353,7 @@ Seiko plates; this page is the shared overview they refer back to.
 [^rome60]: [Rome Organising Committee, Official Report of the 1960 Olympic Games, v.1](https://digital.la84.org/digital/collection/p17103coll8/id/19376/) (LA84 Foundation; thirty timekeepers, three buttons per lane, hand timing alongside).
 [^tokyo64]: [Tokyo Organising Committee, Official Report of the 1964 Olympic Games, v.1](https://digital.la84.org/digital/collection/p17103coll8/id/27446/), p. 177 (LA84 Foundation; touch board adopted as the official timer).
 [^baran]: [US Patent 3,590,181, Lane switch for swimming timers](https://patents.google.com/patent/US3590181A/en) (Joseph G. Baran; filed 1970, issued 1971).
+[^hunt]: [US Patent 3,784,768, Submersible touch-operated signaler](https://patents.google.com/patent/US3784768A/en) (Theodore R. Hunt; filed 1972, issued 1974).
 [^munich72]: [Munich Organising Committee, Official Report of the 1972 Olympic Games, v.1](https://digital.la84.org/digital/collection/p17103coll8/id/24816/) (LA84 Foundation; contact mats first used in Tokyo 1964, electronic rather than pneumatic).
 [^seiko]: [Google Patents, EP0557888B1, Timing system for swimming race](https://patents.google.com/patent/EP0557888B1/en) (Seiko Instruments; touchpad sensing that distinguishes a swimmer's touch from accidental water contact; priority 1992).
 [^seikopad]: [Google Patents, JPH08257196A, 競泳用タッチ板](https://patents.google.com/patent/JPH08257196A/en) (Seiko Instruments; inventor Michio Tomita; a panel switch under a fine mesh; filed 1995, lapsed 2012).

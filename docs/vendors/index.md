@@ -37,10 +37,12 @@ their equipment.
 | Vendor | Headquarters | Equipment documented here |
 |---|---|---|
 | [ALGE-Timing](alge-timing.md) | Lustenau, Austria | The TM-SWIM timing console, SWIM 2000 and Timy timers, start units, touchpads, starting platforms and display boards |
+| [American Sign and Indicator](american-sign-and-indicator.md) | Spokane, Washington, United States | Scoreboards sold with the Data-Time swim timers from 1970 to 1973 |
 | [BestBet](bestbet.md) | Not established | A timing console documented only by comparison with the Colorado Time Systems 4 |
 | [Chronomix](chronomix.md) | Sunnyvale, California, United States | A battery-powered eight-lane printing swim timer from 1977 and the nine-lane `CC721` from 1980 |
 | [Colorado Time Systems (CTS)](colorado-time-systems.md) | Loveland, Colorado, United States | Timing consoles (System 5, System 6, Gen7), the Championship and Infinity start systems, AquaGrip touchpads, lane speakers, relay-judging platforms, and the DisplayLink display software |
 | [Daktronics](daktronics.md) | Brookings, South Dakota, United States | OmniSport timing consoles, T-7000 touchpads, the HS-200 Horn Start, RTOP relay platforms, lane speakers, and scoreboards |
+| [Ideal Aerosmith](ideal-aerosmith.md) | Cheyenne, Wyoming, later Grand Forks, North Dakota, United States | The Data-Time swim timing system from 1973 |
 | [Incomar](incomar.md) | Utica, Michigan, United States | The Splash I pacing system of 1980, and a console Hy-Tek supported in 1988 |
 | [International Sports Timing (IST)](international-sports-timing.md) | Grand Rapids, Michigan, United States | The SWIMSTART start system and an under-block speaker system |
 | [Kyrotech](kyrotech.md) | Northbrook, Illinois, later Sacramento, California, United States | The Tec-Timer printing meet timer, the Tec-Start start system, the Databoard display and the AutoCoach pace clock, sold from 1982 until at least 2015 |

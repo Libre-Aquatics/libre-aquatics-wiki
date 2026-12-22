@@ -270,6 +270,12 @@ export const nav: NavNode[] = [
                 ],
               },
               {
+                title: 'Data-Time',
+                children: [
+                  { title: 'Data-Time Touch Pads', page: 'equipment/swimming/touchpad/data-time-touch-pads.md' },
+                ],
+              },
+              {
                 title: 'International Sports Timing',
                 children: [
                   { title: 'IST Touchpad', page: 'equipment/swimming/touchpad/ist-touchpad.md' },
@@ -558,6 +564,12 @@ export const nav: NavNode[] = [
                 title: 'Daktronics',
                 children: [
                   { title: 'RTOP', page: 'equipment/swimming/relay-judging/daktronics.md' },
+                ],
+              },
+              {
+                title: 'Data-Time',
+                children: [
+                  { title: 'Data-Time Relay Take-Off Pads', page: 'equipment/swimming/relay-judging/data-time-relay-takeoff-pads.md' },
                 ],
               },
               {
@@ -851,6 +863,7 @@ export const nav: NavNode[] = [
                   { title: 'OmniSport 2000', page: 'equipment/swimming/timers/omnisport-2000.md' },
                   { title: 'OmniSport 6000', page: 'equipment/swimming/timers/omnisport-6000.md' },
                   { title: 'OmniSport 1000', page: 'equipment/swimming/timers/omnisport-1000.md' },
+                  { title: 'Swimmaster 100', page: 'equipment/swimming/timers/daktronics-swimmaster-100.md' },
                 ],
               },
               {
@@ -1462,6 +1475,12 @@ export const nav: NavNode[] = [
                 ],
               },
               {
+                title: 'American Sign and Indicator',
+                children: [
+                  { title: 'Data-Time Scoreboards', page: 'equipment/common/scoreboard/data-time-scoreboards.md' },
+                ],
+              },
+              {
                 title: 'International Sports Timing',
                 children: [
                   { title: 'SWIMWARE Scoreboards', page: 'equipment/common/scoreboard/ist-swimware-scoreboard.md' },
@@ -2000,6 +2019,7 @@ export const nav: NavNode[] = [
               { title: 'myIHSAA', page: 'software/meet-management/myihsaa.md' },
               { title: 'LSA SwimMeet and SwimTeam', page: 'software/meet-management/lsa-swimmeet.md' },
               { title: 'Orpheus', page: 'software/meet-management/orpheus.md' },
+              { title: 'Speed-Seed', page: 'software/meet-management/speed-seed.md' },
               { title: 'Splash Meet Manager', page: 'software/meet-management/splash-meet-manager.md' },
               { title: 'SPORTSYSTEMS', page: 'software/meet-management/sportsystems.md' },
               { title: 'Swimcloud Meet', page: 'software/meet-management/swimcloud-meet.md' },
@@ -2324,10 +2344,12 @@ export const nav: NavNode[] = [
         title: 'Timing and Scoring Manufacturers',
         children: [
           { title: 'ALGE-Timing', page: 'vendors/alge-timing.md' },
+          { title: 'American Sign and Indicator', page: 'vendors/american-sign-and-indicator.md' },
           { title: 'BestBet', page: 'vendors/bestbet.md' },
           { title: 'Chronomix', page: 'vendors/chronomix.md' },
           { title: 'Colorado Time Systems', page: 'vendors/colorado-time-systems.md' },
           { title: 'Daktronics', page: 'vendors/daktronics.md' },
+          { title: 'Ideal Aerosmith', page: 'vendors/ideal-aerosmith.md' },
           { title: 'Incomar', page: 'vendors/incomar.md' },
           { title: 'International Sports Timing', page: 'vendors/international-sports-timing.md' },
           { title: 'Kyrotech', page: 'vendors/kyrotech.md' },

@@ -143,7 +143,8 @@ Timers from other makers:
 | [Kyroprinter](kyroprinter.md) | Not published | Touch pads | Not documented here | Advertised 1976–1980 |
 | [Kyroscope Mark II](kyroscope-mark-ii.md) | Not published | Not documented here | 4, 6, 8 or 10 | Advertised 1980–1982 |
 | [Tec-Timer](kyrotech-tec-timer.md) | Not published | Not documented here | 10 | Dates not established |
-| [Data-Time](data-time.md) | Not published | Touch pads | 8 (MPT) | Advertised 1970–1975 |
+| [Data-Time](data-time.md) | Not published | [Touch pads](../touchpad/data-time-touch-pads.md) or push buttons | 6 or 8 | Advertised 1970–1975 |
+| [Daktronics Swimmaster 100](daktronics-swimmaster-100.md) | Not published | Touchpads | Up to 9 | Advertised 1981–1984 |
 | [Avionic timing system](avionic-timing-system.md) | Not published | Not documented here | Not documented here | Sold in the 1960s |
 | [ZES99](zes99.md) | Not published | Not documented here | Not documented here | Maker not established |
 

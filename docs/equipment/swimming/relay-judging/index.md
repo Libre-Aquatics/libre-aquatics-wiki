@@ -307,6 +307,7 @@ at the international meets it times.[^dak-compat][^swimswam]
 | [ALGE-Timing R1](alge-r1.md) | ALGE-Timing | False start detector; sensing not described | Drawn 1994; discontinued |
 | [Colorado Time Systems RJP](cts.md) | Colorado Time Systems | Mechanical, top and leading edge | Current |
 | [Daktronics RTOP](daktronics.md) | Daktronics | Capacitive | Current |
+| [Data-Time relay take-off pads](data-time-relay-takeoff-pads.md) | Data Time, Inc.; Ideal Aerosmith | Not described | Advertised 1970–1974; discontinued |
 | Omega relay take-off platform | Swiss Timing | Integrated with Omega starting blocks | Current |
 | [Omega OSB6](osb6.md) | Omega Electronics | Force-operated contact in the block top | Introduced 1984; discontinued |
 | [Omega OSB-3](osb-3.md) | Omega Electronics | Block top that moves under the swimmer's push | Used 1982; discontinued |

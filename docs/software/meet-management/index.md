@@ -63,6 +63,7 @@ from a
 - [Easy Meet](easy-meet.md), from EasyWare, and
   [Championship Meet Management](championship-meet-management.md), from Championship
   Technologies: rivals and predecessors that the swimming press names.
+- [Speed-Seed](speed-seed.md): a mainframe program that printed heat sheets at the 1971 AAU nationals.
 - [LSA SwimMeet and SwimTeam](lsa-swimmeet.md): IBM PC programs advertised from 1985.
 - [SwimMeet Manager](swimmeet-manager.md): from Hy-Point Software, advertised in 2000 and
   2001.
