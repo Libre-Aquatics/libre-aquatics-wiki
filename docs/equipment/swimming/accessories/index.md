@@ -141,6 +141,14 @@ scoreboards, pace clocks or more than one discipline are under
 | [TN-SWIM](alge-tn-swim.md) | ALGE-Timing | Transport box for the TM-SWIM system |
 | [CADDY BSA](alge-caddy-bsa.md) | ALGE-Timing | Wheeled stand for [BSA](../backstroke-start/alge-bsa.md) backstroke start aids |
 | [CADDY X](alge-caddy-x.md) | ALGE-Timing | Trolley that holds up to 12 TP touchpads |
+| [Finish pad storage cart](sts-finish-pad-storage-cart.md) | Swim Training Supply | Cart of the 1960s for the pads of the [Michigan system](../timers/avionic-timing-system.md) |
+
+### Training devices
+
+| Item | Manufacturer or seller | Use |
+|---|---|---|
+| [Swim-Pacer](sts-swim-pacer.md) | Swim Training Supply | Towed a balloon along the lane for a swimmer to follow, from 1961 |
+| [Swimulator](sts-swimulator.md) | Swim Training Supply | Exercise machine for training out of the water, from 1961 |
 
 ## See also
 

@@ -916,7 +916,8 @@ export const nav: NavNode[] = [
               {
                 title: 'Swim Training Supply',
                 children: [
-                  { title: 'Avionic Timing System', page: 'equipment/swimming/timers/avionic-timing-system.md' },
+                  { title: 'Michigan Judging and Timing System', page: 'equipment/swimming/timers/avionic-timing-system.md' },
+                  { title: 'Judge-Aid', page: 'equipment/swimming/timers/sts-judge-aid.md' },
                 ],
               },
               {
@@ -1235,6 +1236,24 @@ export const nav: NavNode[] = [
                       { title: 'Starting Block Cart', page: 'equipment/swimming/accessories/seiko-starting-block-cart.md' },
                       { title: 'Backstroke Ledge Cart', page: 'equipment/swimming/accessories/seiko-backstroke-ledge-cart.md' },
                       { title: 'Touch Plate Storage Cart', page: 'equipment/swimming/accessories/seiko-touch-plate-storage-cart.md' },
+                    ],
+                  },
+                  {
+                    title: 'Swim Training Supply',
+                    children: [
+                      { title: 'Finish Pad Storage Cart', page: 'equipment/swimming/accessories/sts-finish-pad-storage-cart.md' },
+                    ],
+                  },
+                ],
+              },
+              {
+                title: 'Training Devices',
+                children: [
+                  {
+                    title: 'Swim Training Supply',
+                    children: [
+                      { title: 'Swim-Pacer', page: 'equipment/swimming/accessories/sts-swim-pacer.md' },
+                      { title: 'Swimulator', page: 'equipment/swimming/accessories/sts-swimulator.md' },
                     ],
                   },
                 ],
@@ -2362,6 +2381,7 @@ export const nav: NavNode[] = [
           { title: 'Sportronic', page: 'vendors/sportronic.md' },
           { title: 'Stramatel', page: 'vendors/stramatel.md' },
           { title: 'Superior Swim Timing', page: 'vendors/superior-swim-timing.md' },
+          { title: 'Swim Training Supply', page: 'vendors/swim-training-supply.md' },
           { title: 'Swiss Timing', page: 'vendors/swiss-timing.md' },
           { title: 'Take Your Mark', page: 'vendors/take-your-mark.md' },
           { title: 'Taroda Industries', page: 'vendors/taroda-industries.md' },

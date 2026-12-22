@@ -206,7 +206,7 @@ the shared overview they refer back to.
 | [Pace Clock/Shot Clock](pace-clock-shot-clock.md) | Colorado Time Systems | 10 in LED pace and shot clocks, wired `PC-` and 900 MHz `PCW-`, Standard, Portable and Pro | Current[^f904] |
 | [SASC9](sasc9.md) | Colorado Time Systems | 9 in LED pace clock and water polo shot clock, two or four digits | Listed by CTS 2002–2004 |
 | [Counsilman Pace Clock](counsilman-pace-clock.md) | James Counsilman | Electric sweep-hand clock sold by mail, and the battery Porta-Pace | Advertised 1964–1971[^couns64] |
-| [STS giant pace clock](sts-giant-pace-clock.md) | Swim Training Supply | Large wall or floor clock | Advertised 1962–1967[^sts64] |
+| [STS giant pace clock](sts-giant-pace-clock.md) | [Swim Training Supply](../../../vendors/swim-training-supply.md) | 42 in wall or floor clock | Advertised 1962–1977[^sts64][^sts77] |
 | [Kyroscope pace clock](kyroscope-pace-clock.md) | Taroda Industries | Programmable digital pace clock | Advertised 1974–1982[^kyroscope74][^taroda82] |
 | [Recreonics pace clock](recreonics-pace-clock.md) | Recreonics | 40 in sweep-hand clock with interval tone | Advertised 1977[^recreonics77] |
 | [Maric Paceclox](maric-paceclox.md) | Maric | Battery and mains sweep-hand clocks | Advertised 1978[^maric78] |
@@ -265,6 +265,7 @@ Items listed under [common cables and accessories](../accessories/index.md):
 [^asca64]: Mike Milliman, "Counsilman, Daland & Haines: a study in methods", Swimming World, March 1964.
 [^sts62]: Swim Training Supply, advertisement, Swimming World, September 1962.
 [^sts64]: Swim Training Supply, advertisements, Swimming World, January 1964 to 1967.
+[^sts77]: Swim Training Supply, advertisement, Swimming World, March 1977, PDF p. 47.
 [^pacing62]: Swimming World, November 1962, article on pacing devices (dial and digital pacing clocks).
 [^couns64]: James Counsilman, "The New Counsilman Pace Clock", advertisement, Swimming World, October 1964.
 [^couns65]: James Counsilman, advertisement, Swimming World, November 1965.

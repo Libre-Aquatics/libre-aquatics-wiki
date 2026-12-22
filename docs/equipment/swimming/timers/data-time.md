@@ -201,7 +201,7 @@ saying which timer served ten.[^ad7403]
 ## See also
 
 - [Kyroscope](kyroscope.md): a rival portable timer, sold over the same years
-- [Avionic timing system](avionic-timing-system.md): the earlier system that drove sweep-hand clocks
+- [University of Michigan system](avionic-timing-system.md): the earlier American system, with sweep-hand clocks
 - [Relay take-off platforms](../relay-judging/index.md): how relay exchanges are judged
 - [Timers](index.md): the timing console overview
 - [Equipment](../../index.md): the equipment reference

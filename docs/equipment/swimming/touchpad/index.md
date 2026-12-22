@@ -54,6 +54,10 @@ contested, which is the argument for letting the swimmer's own touch stop the cl
 button arrangement Rome used is covered on the
 [semi-automatic timing overview](../semi-automatic/index.md).
 
+In the United States, William C. Parkinson and Gus Stager of the University of Michigan tried an oil-filled rubber pad at
+a high school meet in March 1961. It hung from the starting block and was lowered for the finish. It was sold from the
+mid-1960s as part of the [Michigan judging and timing system](../timers/avionic-timing-system.md).[^um62]
+
 Touch boards reached the Games within four years. The official report of the 1964 Tokyo
 Games records a fully automatic finish-order apparatus, triggered from the starter's
 pistol and reading the finish from a then-new touch board, which the Games made their
@@ -353,6 +357,7 @@ Seiko plates; this page is the shared overview they refer back to.
 [^rome60]: [Rome Organising Committee, Official Report of the 1960 Olympic Games, v.1](https://digital.la84.org/digital/collection/p17103coll8/id/19376/) (LA84 Foundation; thirty timekeepers, three buttons per lane, hand timing alongside).
 [^tokyo64]: [Tokyo Organising Committee, Official Report of the 1964 Olympic Games, v.1](https://digital.la84.org/digital/collection/p17103coll8/id/27446/), p. 177 (LA84 Foundation; touch board adopted as the official timer).
 [^baran]: [US Patent 3,590,181, Lane switch for swimming timers](https://patents.google.com/patent/US3590181A/en) (Joseph G. Baran; filed 1970, issued 1971).
+[^um62]: W. C. Parkinson and A. P. Stager, "Automatic Judging & Timing", Swimming World, January 1962, pp. 6–7, 23.
 [^hunt]: [US Patent 3,784,768, Submersible touch-operated signaler](https://patents.google.com/patent/US3784768A/en) (Theodore R. Hunt; filed 1972, issued 1974).
 [^munich72]: [Munich Organising Committee, Official Report of the 1972 Olympic Games, v.1](https://digital.la84.org/digital/collection/p17103coll8/id/24816/) (LA84 Foundation; contact mats first used in Tokyo 1964, electronic rather than pneumatic).
 [^seiko]: [Google Patents, EP0557888B1, Timing system for swimming race](https://patents.google.com/patent/EP0557888B1/en) (Seiko Instruments; touchpad sensing that distinguishes a swimmer's touch from accidental water contact; priority 1992).

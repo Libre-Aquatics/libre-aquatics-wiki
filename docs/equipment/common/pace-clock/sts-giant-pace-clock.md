@@ -9,11 +9,11 @@ tags:
 infoboxTitle: Swim Training Supply giant pace clock
 infobox:
   - label: Manufacturer
-    value: 'Swim Training Supply (Avionic Products Engineering Corp.)'
+    value: '[Swim Training Supply](vendors/swim-training-supply.md)'
   - label: Type
     value: 'Large training clock'
   - label: Status
-    value: 'Advertised 1962–1967'
+    value: 'Advertised 1962–1977'
 ---
 
 <!--
@@ -32,12 +32,13 @@ Swimming World (sources/periodicals/swimming-world/):
     Princeton installation, one of two wall clocks, one at each end; floor-mounted clocks
     also offered. From 196403: "Giant Pace Clocks". Company: Swim Training Supply, Division
     of Avionic Products Engineering Corp., 72 Eyland Avenue, Succasunna, New Jersey.
-  - Last advertisement found: 1967.
-No dimensions, prices or model numbers seen. Still to research: all of those, and the
-Michigan timing device.
+  - November 1971 (PDF p. 37) to March 1977 (PDF p. 47): sold as the Giant Pacing Clock from Denville, New Jersey, with a 42 in
+    white face, black numerals 3 in high, a red seconds hand and a 110 V, 60 Hz motor, for floor or wall. An earlier
+    pass had 1967 as the last advertisement.
+No prices or model numbers seen. The Michigan system has its own page (equipment/swimming/timers/avionic-timing-system.md).
 -->
 
-This article is a stub. Swim Training Supply (STS), a division of Avionic Products Engineering Corp. of Succasunna, New Jersey, advertised giant pace clocks for wall or floor mounting from 1962 to 1967, including a pair installed at Princeton.
+This article is a stub. [Swim Training Supply](../../../vendors/swim-training-supply.md) (STS) of New Jersey advertised giant pace clocks for wall or floor mounting from 1962 to 1977, including a pair installed at Princeton. The face was 42 in across.
 
 See the overview of [pace clocks](index.md) for the history and shared background that apply to
 every pace clock.

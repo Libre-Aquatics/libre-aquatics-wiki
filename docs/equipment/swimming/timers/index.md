@@ -145,7 +145,8 @@ Timers from other makers:
 | [Tec-Timer](kyrotech-tec-timer.md) | Not published | Not documented here | 10 | Dates not established |
 | [Data-Time](data-time.md) | Not published | [Touch pads](../touchpad/data-time-touch-pads.md) or push buttons | 6 or 8 | Advertised 1970–1975 |
 | [Daktronics Swimmaster 100](daktronics-swimmaster-100.md) | Not published | Touchpads | Up to 9 | Advertised 1981–1984 |
-| [Avionic timing system](avionic-timing-system.md) | Not published | Not documented here | Not documented here | Sold in the 1960s |
+| [University of Michigan Automatic Judging and Timing System](avionic-timing-system.md) | Models `AJ`, `AJT1`, `AJT` | Finish pads hinged to the starting blocks | 6 at Michigan | Tried 1961; advertised 1964–1969 |
+| [STS Judge-Aid](sts-judge-aid.md) | Not published | Not documented here | Not documented here | Advertised 1971–1975 |
 | [ZES99](zes99.md) | Not published | Not documented here | Not documented here | Maker not established |
 
 Each article covers one console in full (its specifications, connections, and

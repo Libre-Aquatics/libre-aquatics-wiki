@@ -54,6 +54,7 @@ their equipment.
 | [Sportronic](sportronic.md) | Germany | A swimming timing system with an STM-11 control unit, and transponder lap counting |
 | [Stramatel](stramatel.md) | Le Cellier, France | The Aquasport V swim timer, Aquaswim software and Aquatouch touchpads |
 | [Superior Swim Timing (SST)](superior-swim-timing.md) | United States | Laptop-based timing software, the Atlantis start system, and lane speakers and harnesses |
+| [Swim Training Supply](swim-training-supply.md) | Succasunna, later Denville, New Jersey, United States | The University of Michigan Automatic Judging and Timing System, the Judge-Aid and the STS giant pace clock, 1961–1977 |
 | [Swiss Timing](swiss-timing.md) | Corgémont, Switzerland | Quantum Aquatics, ARES 21 and OSM timing consoles, StartTime starting devices, in-block loudspeakers, the OBL2 Pro backstroke ledge and Calypso scoreboards, sold under the Omega brand |
 | [Take Your Mark](take-your-mark.md) | Not established | A timing console reached by shared file rather than by cable |
 | [Taroda Industries](taroda-industries.md) | Chicago, Illinois, United States | The Kyroscope meet timer from 1969, the Kyroscope pace clock and the AH-1200 horn start |
