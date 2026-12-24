@@ -27,6 +27,10 @@ equipment/swimming/starting-blocks/spectrum-xcellerator.md.
   listing on that page may be a shared accessory list (inferred).
 - The Grizzly product pages (read 2026-12-24) list all three as well, and 26270 and 26271 match that block's top and step
   sizes. Verified.
+- The Growler product page (read 2026-12-24) lists all three; 42052 matches its top and 26271 its step. Verified.
+- The Cougar product pages (read 2026-12-24) list all three; 42052 matches its top and 26271 its side step. Verified.
+- The Bighorn product pages (read 2026-12-24) list all three as well; 26270 matches its top, 26271 does not match its
+  20 in step. Verified.
 Not established: material, which blocks each one really fits.
 
 Sources:

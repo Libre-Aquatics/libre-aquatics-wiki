@@ -1271,6 +1271,8 @@ export const nav: NavNode[] = [
                       { title: '1710181 Attachment Loop', page: 'equipment/swimming/accessories/spectrum-1710181-attachment-loop.md' },
                       { title: 'Replacement Footboards', page: 'equipment/swimming/accessories/spectrum-replacement-footboards.md' },
                       { title: 'Spring Plungers', page: 'equipment/swimming/accessories/spectrum-spring-plungers.md' },
+                      { title: 'Anchor Cap and Removal Key', page: 'equipment/swimming/accessories/spectrum-anchor-cap-and-key.md' },
+                      { title: 'Stanchion Anchor', page: 'equipment/swimming/accessories/spectrum-stanchion-anchor.md' },
                       { title: 'Starting Block Tube Caps', page: 'equipment/swimming/accessories/spectrum-tube-caps.md' },
                     ],
                   },

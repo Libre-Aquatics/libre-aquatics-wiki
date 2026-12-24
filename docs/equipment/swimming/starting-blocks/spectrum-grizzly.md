@@ -69,6 +69,10 @@ Sprint with Rapid Lock. Only the first five entries were archived, so the Grizzl
 
 In March 2005 the shop sold the single-post anchor as the Grizzly Anchor, 21700, at $167.13.
 
+The dealer Kiefer still puts the Bighorn in a PowerStart Series (read 2026-12-24), so the name covered at least two
+blocks. Shop prices for 21655 and 21656 were $1,265.70 and $1,311.22 in August
+2004, and $1,531.00 and $1,586.05 in February 2006.
+
 Not established: first year sold; weight; what else carried the PowerStart name; whether 21656 is still a separate
 number; independent accounts of the block in use. Kiefer, Poolweb and SwimOutlet refused automated reading.
 -->
@@ -82,12 +86,12 @@ at the side (`21654`) or at the rear (`21655`).[^cat2026]
 
 The Grizzly dates from April 2003 or earlier. That month Spectrum advertised it as the PowerStart Grizzly in
 Swimming Technique, with a stainless steel frame, polyethylene top and step, and a bronze anchor.[^ad2003] The
-PowerStart name does not appear on later product pages, although a 2010 installation guide still calls
+PowerStart name does not appear on Spectrum's later product pages, although a 2010 installation guide still calls
 the anchor's lid the "power start" lid.[^guide2010]
 
 By October 2006 Spectrum's online shop sold a version with a coloured top under a separate number, `21656`, for
-US$1,675. The page called the Grizzly its most popular platform.[^web2006] In 2011 Spectrum placed it in its StartLine
-series, and said that a side step was now available.[^web2011] A drawing of the side-step version
+US$1,675. The page called the Grizzly its most popular platform.[^web2006] The shop had placed the block in its
+StartLine series by August 2004.[^web2004] In 2011 Spectrum said that a side step was now available.[^web2011] A drawing of the side-step version
 had been made by November 2007.[^side2007]
 
 Both versions remain in the August 2026 catalogue.[^cat2026]
@@ -252,6 +256,7 @@ Sources: the drawings, written specification, measuring guide and manual.[^side2
 [^web2020r]: [Spectrum Products, Grizzly Rear Step Starting Platform](https://web.archive.org/web/20200812131345/https://www.spectrumproducts.com/grizzly-rear-step-starting-platform-single-post-21655/) (archived 12 August 2020).
 [^web2011]: [Spectrum Aquatics, Starting Platforms](https://web.archive.org/web/20110708064842/http://www.spectrumproducts.com/index.php/ares/Starting-Platforms/ID/a41c467e/fuseaction/products.list.htm) (archived 8 July 2011).
 [^web2006]: [Spectrum Aquatics, Competition Equipment](https://web.archive.org/web/20061027194731/http://www.spectrumaquatics.com:80/category.cfm?category=142) (archived 27 October 2006).
+[^web2004]: [Spectrum Pool Products, Starting Platforms](https://web.archive.org/web/20040810105833/http://www.spectrumproducts.com:80/category.cfm?category=137&Parent=132) (shop page, archived 10 August 2004).
 [^ad2003]: [Swimming Technique, April–June 2003](https://www.swimmingworldmagazine.com/issues/2003/swimming-technique-april-june-2003-issue), Spectrum advertisement, p. 16.
 [^careweb]: [Spectrum Aquatics, Starting Platforms: Maintenance and Care](https://spectrumproducts.com/starting-platforms-maintenance-and-care) (web page, 2023).
 [^wa-fr]: [World Aquatics, Facilities Rules 2021–2025](https://resources.fina.org/fina/document/2022/02/08/77c3058d-b549-4543-8524-ad51a857864e/210805-Facilities-Rules_clean.pdf), FR 2.1.4, 2.1.8, 2.1.9 and 2.2.4.

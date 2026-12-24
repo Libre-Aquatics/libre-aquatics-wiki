@@ -151,7 +151,7 @@ centre of the anchor. The ranges differ from one document to the next.
 | [Record Breaker](spectrum-record-breaker.md), single post | Owner's manual 57283, 2017 | 18–35 in; 30 in recommended[^om57283] |
 | [Dash](spectrum-dash.md), single post | Owner's manual, 2026 | 18–35 in; 30 in recommended[^omdash] |
 | [Grizzly](spectrum-grizzly.md) | 2026 catalogue | 18–30 in (rear step 24–30 in) in the text; the drawing reads 24–36 in[^cat2026] |
-| [Growler](spectrum-growler.md) | 2026 catalogue | 18–36 in (rear step 30–36 in)[^cat2026] |
+| [Growler](spectrum-growler.md) | 2026 catalogue | 18–36 in (rear step 30–36 in) in the text; both drawings read 18–36 in[^cat2026] |
 | [Quicksilver](spectrum-quicksilver.md) | 2026 catalogue | 12–24 in; 20 in suggested[^cat2026] |
 
 The anchor manual itself recommends 30 in for most single-post blocks and asks installers to

@@ -14,7 +14,7 @@ infobox:
   - label: Type
     value: 'Starting block spare parts'
   - label: Used with
-    value: '[Xcellerator](equipment/swimming/starting-blocks/spectrum-xcellerator.md)'
+    value: '[Xcellerator](equipment/swimming/starting-blocks/spectrum-xcellerator.md), [Bighorn](equipment/swimming/starting-blocks/spectrum-bighorn.md), [Cougar](equipment/swimming/starting-blocks/spectrum-cougar.md), [Growler](equipment/swimming/starting-blocks/spectrum-growler.md)'
 ---
 
 <!--
@@ -23,6 +23,8 @@ equipment/swimming/starting-blocks/spectrum-xcellerator.md.
 
 - 30000 is for the backstroke bar, a 1.5 in tube with a 0.083 in wall; 20046 is for the wedge adjustment
   rail, a 1 in tube with a 0.120 in wall. Verified.
+- The Growler product page (read 2026-12-24) lists both.
+- The Bighorn and Cougar product pages (read 2026-12-24) list both too. Verified as listed.
 Not established: material, how the caps are fixed.
 
 Sources:

@@ -26,6 +26,9 @@ equipment/swimming/starting-blocks/spectrum-xcellerator.md.
   Breaker page. Verified.
 - They are probably the retention pins that hold the wedge, which the Xcellerator manuals say to replace
   when the wedge will not move or stay put (inferred; no source uses both names).
+- The Cougar product pages and the Growler product page carry the same shared list. Verified as listed.
+- The Bighorn product pages (read 2026-12-24) list all three too, in an accessory list shared with other blocks. The
+  Bighorn has no wedge, so the listing does not show that they fit it (inferred). Verified as listed.
 Not established: which size fits which production period, kit contents, thread.
 
 Sources:

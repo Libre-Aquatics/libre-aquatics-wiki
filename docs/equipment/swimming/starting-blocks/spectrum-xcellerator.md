@@ -268,13 +268,14 @@ Sources: the two drawings, the two manuals and the sell sheet.[^specsp][^specdp]
 
 ## Part numbers and accessories
 
-The accessory and spare part numbers are those on the single-post product page.[^product]
+Unless noted, the accessory and spare part numbers are those on the single-post product page.[^product]
 
 | Part | Description |
 |---|---|
 | `57282`, `133171` | Xcellerator, single post and dual post |
 | [`21700-02`](spectrum-single-post-anchor.md), `21702-04`, `21705` | Single-post anchor, its cap and its alignment tool |
 | [`193401`](spectrum-square-single-post-anchor.md) | Square single-post anchor |
+| [`24070-00`, `24071-00`](spectrum-dual-post-anchor.md), [`24061-00`](../accessories/spectrum-anchor-cap-and-key.md) | Dual-post anchors, 6 in and 10 in, and their cap[^product-dp] |
 | [`35033`](spectrum-anchor-set-tool.md) | Anchor set tool |
 | [`1710083`](../backstroke-start/spectrum.md) | Stationary Backstroke Start Wedge |
 | [`21400`, `153174`](spectrum-starting-block-covers.md) | Soft cover and hard cover |
@@ -308,6 +309,7 @@ The accessory and spare part numbers are those on the single-post product page.[
 [^product]: [Spectrum Aquatics, Single Post Xcellerator Starting Block](https://spectrumproducts.com/products/single-post-xcellerator-starting-block) (product page, December 2026).
 [^faq]: [Spectrum Aquatics, Discontinuing the Xcellerator and Record Breaker](https://spectrumproducts.com/news/faqs-discontinuing-the-xcellerator-and-record-breaker) (October 2026).
 [^retire]: [Spectrum Aquatics, Why Spectrum Aquatics Is Retiring Xcellerator & Record Breaker](https://spectrumproducts.com/news/why-spectrum-aquatics-is-retiring-xcellerator-record-breaker) (October 2026).
+[^product-dp]: [Spectrum Aquatics, Dual Post Xcellerator Starting Block](https://spectrumproducts.com/products/dual-post-xellerator-starting-block) (product page, December 2026).
 [^cat2026]: [Spectrum Aquatics, Commercial Stainless Steel Starting Blocks](https://spectrumproducts.com/hubfs/Brochures/Starting%20Blocks%20with%20Dash_2026.pdf) (catalogue, August 2026).
 [^mark]: [USPTO, Xcellerator, registration 4617638](https://tsdr.uspto.gov/statusview/sn86230933) (trademark record).
 [^sw2011]: Swimming World, July 2011, Xcellerator advertisement beside p. 12.

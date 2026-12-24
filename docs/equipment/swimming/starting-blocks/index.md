@@ -481,9 +481,9 @@ overview they refer back to.
 | [Spectrum Xcellerator](spectrum-xcellerator.md) | Spectrum Aquatics | Footrest, 12 positions | Timing top sold separately (dual post) | First used July 2010, per its trademark; to be retired 31 December 2026 |
 | [Spectrum Record Breaker](spectrum-record-breaker.md) | Spectrum Aquatics | Optional; pre-drilled for a track wedge | Timing top sold separately | Drawn by 2010; to be retired 31 December 2026 |
 | [Spectrum Dash](spectrum-dash.md) | Spectrum Aquatics | Optional; upgrade kit adds the Sprint wedge | Timing top sold separately (dual post) | Introduced August 2026 |
-| [Spectrum Bighorn](spectrum-bighorn.md) | Spectrum Aquatics | None | Not documented here | Listed in the brochure |
-| [Spectrum Cougar](spectrum-cougar.md) | Spectrum Aquatics | Not documented here | Not documented here | Listed in the brochure |
-| [Spectrum Growler](spectrum-growler.md) | Spectrum Aquatics | None | Not documented here | Listed in the brochure |
+| [Spectrum Bighorn](spectrum-bighorn.md) | Spectrum Aquatics | None; Sprint top fits with an adapter | Timing top sold separately (standard version) | Sold by 2004; current |
+| [Spectrum Cougar](spectrum-cougar.md) | Spectrum Aquatics | None; Sprint top fits with an adapter | Timing top sold separately (rear step) | Sold by 2004; current |
+| [Spectrum Growler](spectrum-growler.md) | Spectrum Aquatics | None; Sprint top fits with an adapter | Not documented here | Sold by 2006; current |
 | [Spectrum Grizzly](spectrum-grizzly.md) | Spectrum Aquatics | Pre-drilled for a track wedge | None documented by Spectrum | Advertised by 2003; current |
 | [Spectrum Quicksilver](spectrum-quicksilver.md) | Spectrum Aquatics | Pre-drilled for a track wedge | None documented by Spectrum | Drawn by 2010; current; not rule-compliant, per Spectrum |
 | [Seiko starting block](seiko-starting-block.md) | Seiko | Five positions; none on the 2006 `SB-200SL` | Built-in relay sensor, or none | Current |
@@ -504,7 +504,7 @@ OSB11 and OSB14 blocks and the OSB12 top share.
 | [S.R. Smith RockSolid anchor](srsmith-rocksolid-anchor.md) | S.R. Smith | Single or dual post | Bolt-tightened wedge | `27-107`, `27-108` |
 | [Seiko SB-10 anchor](seiko-sb-10-anchor.md) | Seiko | `SB-200SL`, `SB-100S` | Frame set into the end wall, four threaded posts | `SB-10` |
 | [Spectrum single-post anchor](spectrum-single-post-anchor.md) | Spectrum Aquatics | Single post | By hand, pin and slot | `21700`, `21700-02` |
-| [Spectrum dual-post anchor](spectrum-dual-post-anchor.md) | Spectrum Aquatics | Dual post | Sleeves, lids | `24070`, `24071` |
+| [Spectrum dual-post anchor](spectrum-dual-post-anchor.md) | Spectrum Aquatics | Dual post | Two sleeves with caps; blocks may add an expansion lock | `24070`, `24071` |
 | [Spectrum square single-post anchor](spectrum-square-single-post-anchor.md) | Spectrum Aquatics | Square single post | Not documented here | `193401` |
 | [Spectrum Expansion Post Anchoring System](spectrum-expansion-post-anchor.md) | Spectrum Aquatics | Dual round post, square single post | Wedges spread the post in the anchor; bolt | Not sold separately |
 

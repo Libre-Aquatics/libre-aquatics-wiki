@@ -129,6 +129,10 @@ The lock is documented on these Spectrum blocks:
   [Dash](spectrum-dash.md).[^spec133171][^spec57741][^omsprint][^omdashdp]
 - The square single-post Sprint and Dash.[^specsqsprint][^specsqdash]
 
+A June 2023 drawing of the rear-step [Cougar](spectrum-cougar.md), another dual-post block, shows the lock and labels
+it an expansion dual post assembly.[^speccougar] The drawings of the dual-post [Bighorn](spectrum-bighorn.md) from the
+same month show slotted posts and windows but do not name the lock.[^specbighorn]
+
 Round single-post blocks do not use it. They have a pin that drops into slots in the
 [single-post anchor](spectrum-single-post-anchor.md).[^omdash]
 
@@ -209,3 +213,5 @@ Sources: the patent and the owner's manuals.[^patent][^omxcel][^omdash]
 [^wyoming]: [Spectrum Aquatics, University of Wyoming](https://spectrumproducts.com/news/university-of-wyoming-laramie-wy) (August 2026).
 [^retrofit]: [Spectrum Aquatics, Retrofit with Spectrum](https://spectrumproducts.com/news/retrofit-with-spectrum) (October 2025).
 [^retro]: [Spectrum Aquatics, Retrofitting Existing Swimming Starting Blocks](https://spectrumproducts.com/news/retrofitting-existing-swimming-starting-blocks) (July 2026).
+[^speccougar]: [Spectrum Aquatics, Cougar Rear Step DP engineering data, 21145](https://spectrumproducts.com/hubfs/PDF,%20CAD,%20SPECs,%20Drawings%20by%20Product/Starting%20Platforms/Cougar/SPEC%20-%20STARTING%20PLATFORMS%20-%20COUGAR%20REAR%20DP%20-%20REAR%20-%2021145-00.pdf) (June 2023).
+[^specbighorn]: [Spectrum Aquatics, Bighorn DP engineering data, 21095](https://spectrumproducts.com/hubfs/PDF,%20CAD,%20SPECs,%20Drawings%20by%20Product/Starting%20Platforms/Bighorn/SPEC%20-%20STARTING%20PLATFORMS%20-%20BIGHORN-%2021095.pdf) (rev. A, June 2023).
