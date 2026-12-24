@@ -47,7 +47,7 @@ switches that test off for [CL2](../file-formats/cl2.md).[^swimlib]
 ## See also
 
 - [File formats](../file-formats/index.md): the formats these tools read
-- [Tools](../../tools/index.md): the file reader hosted on this site
+- [Tools](../../tools/index.md): the file readers hosted on this site
 - [Software](../index.md): the other programs the wiki covers
 
 See everything tagged [Software](../../categories.md).

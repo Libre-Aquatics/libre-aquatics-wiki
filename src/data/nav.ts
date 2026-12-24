@@ -2123,6 +2123,7 @@ export const nav: NavNode[] = [
             title: 'Hy-Tek and The Active Network',
             children: [
               { title: 'Hy-Tek Meet Manager', page: 'software/meet-management/hy-tek-meet-manager.md' },
+              { title: 'Hy-Tek Track & Field Meet Manager', page: 'software/meet-management/hy-tek-track-meet-manager.md' },
               { title: 'Hy-Tek The Interface', page: 'software/meet-management/the-interface.md' },
               { title: 'Computerized Swim League', page: 'software/meet-management/computerized-swim-league.md' },
               { title: 'ACTIVEWorks Swim Manager', page: 'software/meet-management/activeworks-swim-manager.md' },
@@ -2241,6 +2242,7 @@ export const nav: NavNode[] = [
               { title: 'EasyClub', page: 'software/team-management/easyclub.md' },
               { title: 'Splash Entry Editor', page: 'software/team-management/splash-entry-editor.md' },
               { title: 'Splash Team Manager', page: 'software/team-management/splash-team-manager.md' },
+              { title: 'Lane4 HQ', page: 'software/team-management/lane4-hq.md' },
               { title: 'SwimTopia', page: 'software/team-management/swimtopia.md' },
               { title: 'TeamUnify', page: 'software/team-management/teamunify.md' },
             ],
@@ -2438,6 +2440,7 @@ export const nav: NavNode[] = [
             title: 'Hy-Tek',
             children: [
               { title: 'HY3', page: 'software/file-formats/hy3.md' },
+              { title: 'TCL', page: 'software/file-formats/tcl.md' },
               { title: 'CL2', page: 'software/file-formats/cl2.md' },
               { title: 'HYV', page: 'software/file-formats/hyv.md' },
               { title: 'EV3', page: 'software/file-formats/ev3.md' },
@@ -2463,6 +2466,11 @@ export const nav: NavNode[] = [
           { title: 'SDIFCheck', page: 'software/data-tools/sdifcheck.md' },
           { title: 'Splash Result Viewer', page: 'software/data-tools/splash-result-viewer.md' },
           { title: 'swimlib', page: 'software/data-tools/swimlib.md' },
+          { title: 'flipturn', page: 'software/data-tools/flipturn.md' },
+          { title: 'hyparse', page: 'software/data-tools/hyparse.md' },
+          { title: 'hytek-parser', page: 'software/data-tools/hytek-parser.md' },
+          { title: 'SwimmeR', page: 'software/data-tools/swimmer-r.md' },
+          { title: 'tunas', page: 'software/data-tools/tunas.md' },
         ],
       },
     ],
@@ -2474,6 +2482,12 @@ export const nav: NavNode[] = [
     children: [
       { title: 'Maintenance Checklists', page: 'tools/maintenance-checklists.md' },
       { title: 'SDIF File Reader', page: 'tools/sdif-reader.md' },
+      { title: 'CL2 File Reader', page: 'tools/cl2-reader.md' },
+      { title: 'HY3 File Reader', page: 'tools/hy3-reader.md' },
+      { title: 'EV3 File Reader', page: 'tools/ev3-reader.md' },
+      { title: 'HYV File Reader', page: 'tools/hyv-reader.md' },
+      { title: 'REC File Reader', page: 'tools/rec-reader.md' },
+      { title: 'STD File Reader', page: 'tools/std-reader.md' },
     ],
   },
   {

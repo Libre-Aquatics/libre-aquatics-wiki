@@ -128,7 +128,7 @@ function EventSection({ ev, startOpen }: { ev: any; startOpen: boolean }) {
   );
 }
 
-const COURSE_KEY: Record<string, string> = { Finals: 'finalsCourse', Prelims: 'prelimCourse', 'Swim-off': 'swimOffCourse' };
+const COURSE_KEY: Record<string, string> = { Finals: 'finalsCourse', Prelims: 'prelimCourse', 'Swim-off': 'swimOffCourse', Semifinals: 'swimOffCourse' };
 
 function EntryRow({ row, round, relay }: { row: any; round?: string; relay: boolean }) {
   const e = row.entry;
@@ -154,6 +154,7 @@ function EntryRow({ row, round, relay }: { row: any; round?: string; relay: bool
               {time.score != null && <span className="sdif-muted"> pts</span>}{' '}
               {course && <abbr title={courseName(course)}>{courseShort(course)}</abbr>}
               {otherRound && <span className="sdif-muted"> ({otherRound.toLowerCase()})</span>}
+              {time.status === 'DQ' && <DqNote entry={e} round={round ?? e.result?.round} swum={time.swum} />}
             </>
           ) : (
             ''
@@ -176,6 +177,19 @@ function EntryRow({ row, round, relay }: { row: any; round?: string; relay: bool
         </tr>
       )}
     </>
+  );
+}
+
+/** The written reason and the time swum for a DQ, where the file carries them (HY3). */
+function DqNote({ entry, round, swum }: { entry: any; round?: string; swum?: any }) {
+  const code = { Prelims: 'P', Finals: 'F', 'Swim-off': 'S', Semifinals: 'S' }[round ?? ''] ?? null;
+  const reason = entry.dq?.find((d: any) => !d.detail && (!code || d.round === code));
+  if (!reason && !swum) return null;
+  return (
+    <span className="sdif-muted">
+      {' '}
+      ({[reason && `${reason.code} ${reason.text}`.trim(), swum && `swam ${t(swum)}`].filter(Boolean).join('; ')})
+    </span>
   );
 }
 
@@ -228,7 +242,7 @@ const courseName = (c: string) =>
 
 /* ---------- Records ---------- */
 
-export function RecordsView({ records, focusLine }: { records: any[]; focusLine: number | null }) {
+export function RecordsView({ records, focusLine, unit = 'Line' }: { records: any[]; focusLine: number | null; unit?: 'Line' | 'Block' }) {
   const codes = useMemo(() => [...new Set(records.map((r) => r.code))].sort(), [records]);
   const [code, setCode] = useState('');
   const list = code ? records.filter((r) => r.code === code) : records;
@@ -278,9 +292,9 @@ export function RecordsView({ records, focusLine }: { records: any[]; focusLine:
         {slice.map((r) => (
           <li key={r.line} ref={r.line === focusLine ? focusRef : undefined} className={r.line === focusLine ? 'is-focus' : ''}>
             <button type="button" className="sdif-record-head" aria-expanded={open === r.line} onClick={() => setOpen(open === r.line ? null : r.line)}>
-              <span className="sdif-muted">Line {r.line}</span> <code>{r.code}</code> {r.known ? r.name : 'Unknown record type'}
+              <span className="sdif-muted">{unit} {r.line}</span> <code>{r.code}</code> {r.known ? r.name : 'Unknown record type'}
             </button>
-            <pre className="sdif-raw" aria-label={`Raw text of line ${r.line}`}>{r.raw}</pre>
+            <pre className="sdif-raw" aria-label={`Raw text of ${unit.toLowerCase()} ${r.line}`}>{r.raw}</pre>
             {open === r.line && r.known && (
               <div className="sdif-scroll">
                 <table className="sdif-fields">
@@ -296,10 +310,13 @@ export function RecordsView({ records, focusLine }: { records: any[]; focusLine:
                     {r.fields.map((f: any) => (
                       <tr key={f.key}>
                         <td>
-                          {f.start}/{f.len}
+                          {f.index ? `Field ${f.index}` : `${f.start}/${f.len}`}
                           {f.mand && <span className="sdif-muted"> {f.mand}</span>}
                         </td>
-                        <td>{f.label}</td>
+                        <td>
+                          {f.label}
+                          {f.note && <span className="sdif-muted"> ({f.note})</span>}
+                        </td>
                         <td>
                           <code className="sdif-rawcell">{f.raw.replace(/ /g, '·')}</code>
                         </td>
@@ -322,6 +339,7 @@ function meaning(f: any) {
   const v = f.value;
   if (v == null) return <span className="sdif-muted">blank</span>;
   if (typeof v === 'object' && v.invalid) return <span className="sdif-bad">not a valid {f.type.toLowerCase()}</span>;
+  if (f.kind === 'AGE' && f.meaning) return f.meaning;
   if (f.type === 'CODE' && f.table) return f.meaning ?? <span className="sdif-bad">not in the code table</span>;
   if (typeof v === 'boolean') return v ? 'Yes' : 'No';
   return t(v);
@@ -343,9 +361,9 @@ function Pager({ page, pages, setPage }: { page: number; pages: number; setPage:
 
 /* ---------- Validation ---------- */
 
-export function ValidationView({ report, onShowRecord }: { report: any; onShowRecord: (line: number) => void }) {
+export function ValidationView({ report, onShowRecord, unit = 'line' }: { report: any; onShowRecord: (line: number) => void; unit?: 'line' | 'block' }) {
   const { findings, summary } = report;
-  if (!findings.length) return <p>No problems found. The file follows the SDIF v3 rules this reader checks.</p>;
+  if (!findings.length) return <p>No problems found in what this reader checks.</p>;
   return (
     <div>
       <p>
@@ -358,7 +376,7 @@ export function ValidationView({ report, onShowRecord }: { report: any; onShowRe
             <span className="sdif-level">{f.level}</span>{' '}
             {f.line > 0 ? (
               <button type="button" className="sdif-link-button" onClick={() => onShowRecord(f.line)}>
-                line {f.line}
+                {unit} {f.line}
               </button>
             ) : (
               <span className="sdif-muted">whole file</span>
@@ -373,37 +391,42 @@ export function ValidationView({ report, onShowRecord }: { report: any; onShowRe
 
 /* ---------- Export ---------- */
 
+export function downloadCsv(csv: string, fileName: string) {
+  // Byte-order mark so spreadsheet programs read accented names correctly.
+  const blob = new Blob(['﻿', csv], { type: 'text/csv;charset=utf-8' });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url;
+  a.download = fileName;
+  document.body.append(a);
+  a.click();
+  a.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 0);
+}
+
 export function ExportView({ model, baseName }: { model: any; baseName: string }) {
-  const download = (csv: string, suffix: string) => {
-    // Byte-order mark so spreadsheet programs read accented names correctly.
-    const blob = new Blob(['﻿', csv], { type: 'text/csv;charset=utf-8' });
-    const url = URL.createObjectURL(blob);
-    const a = document.createElement('a');
-    a.href = url;
-    a.download = `${baseName || 'sdif'}-${suffix}.csv`;
-    document.body.append(a);
-    a.click();
-    a.remove();
-    setTimeout(() => URL.revokeObjectURL(url), 0);
-  };
+  // Each parser says how many swims, relays and split records it found; SDIF and CL2
+  // count by record code.
+  const n = model.exportCounts ?? { individual: model.counts.D0 ?? 0, relay: model.counts.E0 ?? 0, splits: model.counts.G0 ?? 0 };
+  const download = (csv: string, suffix: string) => downloadCsv(csv, `${baseName || 'sdif'}-${suffix}.csv`);
   return (
     <div>
       <p>The CSV files are built in your browser from the file you opened.</p>
       <ul className="sdif-exports">
         <li>
-          <button type="button" onClick={() => download(individualCsv(model), 'individual')} disabled={!model.counts.D0}>
+          <button type="button" onClick={() => download(individualCsv(model), 'individual')} disabled={!n.individual}>
             Individual results
           </button>{' '}
-          <span className="sdif-muted">one row per swim ({model.counts.D0 ?? 0})</span>
+          <span className="sdif-muted">one row per swim ({n.individual})</span>
         </li>
         <li>
-          <button type="button" onClick={() => download(relayCsv(model), 'relays')} disabled={!model.counts.E0}>
+          <button type="button" onClick={() => download(relayCsv(model), 'relays')} disabled={!n.relay}>
             Relay results
           </button>{' '}
-          <span className="sdif-muted">one row per relay, with its legs ({model.counts.E0 ?? 0})</span>
+          <span className="sdif-muted">one row per relay, with its legs ({n.relay})</span>
         </li>
         <li>
-          <button type="button" onClick={() => download(splitsCsv(model), 'splits')} disabled={!model.counts.G0}>
+          <button type="button" onClick={() => download(splitsCsv(model), 'splits')} disabled={!n.splits}>
             Splits
           </button>{' '}
           <span className="sdif-muted">one row per split distance</span>

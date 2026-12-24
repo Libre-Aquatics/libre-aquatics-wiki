@@ -97,6 +97,39 @@ Gaps that remain, all real:
     hytek-parser carries a bug-fix comment about having previously read the team LSC code
     from the wrong columns and corrupting a fifth of the values.
 
+Update, 23 October 2026, from building the HY3 file reader (docs/tools/hy3-reader.md, whose
+notes give the detail). Real HY3 files from private downloads, from the test data of
+hyparse, hytek-parser, tunas and lane4, and from Meet Manager zips on a club's results page
+(sources/samples/hy3/SOURCES.md) were read field by field and each swim matched to the same
+swim in the CL2 from the same export. Results:
+  - The checksum holds on every unedited line, from Meet Manager 3.0Dq (2010) to 8.0Fh, and
+    on Team Manager 2.1 and 8.0 entry and roster files.
+  - E2 now has a confirmed layout (tunas' offsets): round 3, time 4-11, course 12, status
+    13, DQ code 14-15, heat 21-23, lane 24-26, place 30-33, three watch times ending at
+    44, 52 and 60, pad time ending 73, a heat-adjustment watch time ending 82, reaction 83-87, date 88-95. The gap
+    noted above ("everything known about it comes from parser source") is closed for the
+    fields that matter.
+  - H2 is the infraction code and detail text that follow an H1. In this corpus H2 follows
+    only relay results, where H1 names the relay infraction (stroke infraction by swimmer
+    #N) and H2 names the stroke fault itself; its code is repeated in F2 columns 64-65
+    (corrected later the same day from "E2 61-62", which no file bears out). B3 is still
+    unseen in any file.
+  - Later the same day: E2/F2 columns 34-36 are the place after a prelim tie was broken,
+    0 for the swimmer who kept the tied place; E1 column 96 is the event type, swim-off (S),
+    time trial (T), para (D) or open water (O), checked against a demo export.
+    E1/F1 column 32 is the event's status (1 round 1 seeded, A round 1 done, 2 round 2 seeded,
+    B round 2 done, C round 3 done, S scored; U in an Advancers export; 3 round 3 seeded); E2 round S is a semifinal, not a
+    swim-off. Both settled by demo exports made one setting at a time. Detail in docs/tools/hy3-reader.md.
+  - Readings settled by the CL2: status R and F both no-show; S only on prelim swims with a
+    time (scratched from finals, as the 2012 notes say; tunas' "exhibition" is wrong); E1
+    column 84 X is exhibition (as hytek-parser says); F3's twelfth slot character is the
+    round, not sex (tunas right, the 2012 notes wrong); hytek-parser's watch-time offsets
+    are late.
+  - HY3 times have no hour limit; the paired CL2 drops the hour on open-water swims, which
+    the body now says, citing the reader page because the files themselves are not public.
+  - A swimmer in two rounds has two E1 records, finals first.
+
+
 December 2026 pass. Hy-Tek does name the format in public: Meet Manager 4.0Eg (2 July 2013) fixes relay
 names missing from an HY3 export, Team Manager 7.0Bb (20 June 2012) strips line breaks from names on
 export, and 8.0Fa (6 January 2021) concerns an HY3 import for British Columbia's summer league.
@@ -110,11 +143,10 @@ gives E2 a full table, the A1 file-type codes and the H2 record, and leaves the 
 the letter at E2 column 96 unsolved. That project counts columns from 1; this page counts from 0.
 enagon-athletics/flipturn (TypeScript, created September 2026) reads HY3 but not its G1 splits, and
 does not write HY3. A search summary said it did; its own table says no. Neither library is named in
-the body, in line with how the page treats the other parsers. None of the tunas field claims was
-tested against files for this pass.
+the body at the time. The tunas field claims were tested separately, in the October update above and
+on tunas.md. The page now names both, and flipturn has its own stub.
 
-Still to research: the CL2 checksum against a real CL2 file, which could not be done here
-because no public CL2 sample was found; and what the ten unidentified fields in an HYV event line
+Still to research: what the ten unidentified fields in an HYV event line
 carry.
 -->
 
@@ -142,13 +174,14 @@ part is Hy-Tek's own.[^delano][^parser]
 | Code | Carries |
 |---|---|
 | `A1` | One per file: what kind of export it is, the software and version that wrote it, the date, and who the copy is licensed to |
-| `B1`, `B2` | The meet: name, facility, start, end and age-up dates, course, elevation |
-| `C1` | A team: code, full and short names, and its regional body |
-| `D1` | A swimmer: names, registration identifier, date of birth, age |
-| `E1`, `E2` | An individual entry and its result |
-| `F1`, `F2`, `F3` | A relay entry, its result, and the swimmers who made up the team |
+| `B1`, `B2` | The meet: name, facility, start, end and age-up dates, course, elevation, and how it was set up in Meet Manager (its class, ID format, division scoring and dual-meet style) or in Team Manager (its meet type and full course code) |
+| `C1` | A team: code, full and short names, its regional body, two coaches (the primary head coaches for men and for women from Meet Manager, the first two on the list from Team Manager), and its status, division and region from Meet Manager or its team type from Team Manager |
+| `C4`, `C6`, `C7` | Team staff, outside results files. Team Manager writes the coaches after the first two four to a `C4`. Both programs write each coach as a `C6` (name, title, phones, email, and in Meet Manager whether they are a head coach and whom they coach), and Meet Manager's athlete and team export adds a `C7` (up to four certifications with expiry dates) |
+| `D1` | A swimmer: names, registration identifier, competitor number, date of birth, age, status, citizenship and, in a meet set up for the British Columbia summer league, the swimmer's division |
+| `E1`, `E2` | An individual entry and its result; the entry also carries the event's type, rounds and division, marks bonus and alternate entries, can hold the place from a qualifying meet, and in Team Manager files marks an entry time typed in by hand |
+| `F1`, `F2`, `F3` | A relay entry, its result, and the swimmers who made up the team; the entry carries a relay age and gender where the meet asks for them |
 | `G1` | Splits |
-| `H1` | A disqualification |
+| `H1`, `H2` | A disqualification: its code and written reason, then any further detail |
 
 ## Two records read
 
@@ -186,7 +219,7 @@ D1F    7Wren                Marguerite          Daisy               A082692MARAW
 | 48–67 | Preferred name | `Daisy` |
 | 68 | Middle initial | `A` |
 | 69–82 | Registration identifier | `082692MARAWREN` |
-| 83–87 | Team's own swimmer number | `7` |
+| 83–87 | Competitor number | `7` |
 | 88–95 | Date of birth | `08261992` |
 | 96–98 | Age | `33` |
 | 128–129 | Checksum | `35` |
@@ -269,11 +302,12 @@ metadata still records who wrote them and when.[^resources]
 
 ## Reading and writing
 
-The best-known libraries read HY3 and stop there. One Python parser
-declines to validate checksums at all, raising an error that says the feature is not
-implemented; a second Python project and an R package also read
-only.[^parser][^hyparse][^swimmer] Two libraries that appeared in 2026, one in Python and one in
-TypeScript, read HY3 without writing it.[^tunas][^flipturn]
+The best-known libraries read HY3 and stop there. [hytek-parser](../data-tools/hytek-parser.md), a Python
+parser, declines to validate checksums at all, raising an error that says the feature is not
+implemented; [hyparse](../data-tools/hyparse.md), a second Python project, and [SwimmeR](../data-tools/swimmer-r.md), an
+R package, also read only.[^parser][^hyparse][^swimmer] Two libraries that appeared in 2026,
+[tunas](../data-tools/tunas.md) in Python and [flipturn](../data-tools/flipturn.md) in TypeScript, read HY3 without writing
+it.[^tunas][^flipturn]
 
 Writing is possible and has been done. Walsh's plugin exported rosters and meet entries
 that Hy-Tek's Team Manager imported, and a TypeScript library now computes checksums as
@@ -284,21 +318,126 @@ work on records the meet program required and on making the meet dates agree.[^f
 So the common belief that Hy-Tek files cannot be generated outside Hy-Tek is wrong, though
 it is easy to see where it comes from: the three best-known tools are all read-only.
 
+## Compared with the CL2 beside it
+
+Most exports carry an HY3 and a [CL2](cl2.md) of the same meet, which makes it possible to
+check one against the other. Matched swim by swim, the two agree on times, places, heats,
+lanes, swim dates and splits.[^tunasref] The HY3 holds more:
+
+- the time a disqualified swimmer swam, where the CL2 records only the disqualification, the
+  written reason for it, and the number of the official who made the call
+- the touchpad time and up to three backup times behind each result, any watch time typed
+  in to correct a heat, and reaction times
+- the points each swim scored, which the CL2 splits across two fields
+- the seed as entered and the same seed recalculated for the meet's own course
+- a split at the finish, and a placeholder for each split the timing system missed
+- times of an hour or more
+- semifinal times, which the CL2 in a default export leaves out
+- each event's type (standard, time trial, swim-off, multi-class or open water)
+- a place an official set by judge's decision (also how a tie in the prelims is broken)
+  beside the place the times gave, where the CL2 keeps only the judge's place, and likewise
+  a heat place set that way
+- which entries were bonus entries or alternates, and any special indicator typed against
+  an entry
+- the place a swimmer or relay earned at the qualifying meet, in some championship files
+- the meet's class and division set-up, each event's division, and each team's division and
+  region
+- each swimmer's competitor number
+
+Times of an hour or more matter for open-water meets. HY3 writes a time as a number of seconds,
+which has no upper limit. The CL2 time field has room only for minutes, seconds and
+hundredths, so a swim of 1:09:35.19 appears in the CL2 as 9:35.19. The
+[HY3 file reader](../../tools/hy3-reader.md) was checked against such a pair.
+
 ## Gaps
 
 The format is not fully known even now. One record type is named in the community
-documentation with no field layout ever published; another appears in a parser's source and
-in no written description at all. The individual result record, which carries the times in
-a results file, has no field table in the main community document.[^delano][^parser]
-
-A field reference published in 2026 with one of the newer Python libraries fills part of that gap. It
-gives a table for the result record, covering heat, lane, place, watch times and swim date, and grades
-each field by how well it is confirmed. It still lists a one-letter code in that record, and several
-coach and team records, as unsolved.[^tunasref]
+documentation with no field layout ever published. The individual result record, which
+carries the times in a results file, has no field table in the main community document.
+A field reference published in 2026 with tunas supplies one, covering heat, lane, place, watch
+times and swim date, and grades each field by how well it is confirmed. Its offsets for those
+fields have since been checked against the CL2 written beside each HY3.[^delano][^tunasref] A few
+columns in otherwise well-understood records are known only by the names Hy-Tek's programs give
+them, and no export has yet shown how a real meet fills them.
 
 Offsets also disagree between implementations, with real consequences: one parser carries a
 note about having previously read a team's regional code from the wrong columns, corrupting
-about a fifth of the values before the error was found.[^parser]
+about a fifth of the values before the error was found.[^parser] The readers also disagree
+on what some codes mean. Matching against the CL2 settles several of those questions: which
+status letters mean a no-show, which mark a swimmer scratched from a later round, and which
+columns hold an exhibition mark and a relay swimmer's round. The
+[HY3 file reader](../../tools/hy3-reader.md) page sets out each one. The comparison also showed
+that a field the 2012 notes describe as a second seed time holds the points a swim scored.
+
+Exports made in Meet Manager with known settings answer questions the files alone cannot.
+Each test changed one setting in a demo meet and compared the export with the one before.
+A column the readers had treated as a flag for inactive swimmers turned out to hold the
+swimmer's status: para, rookie, foreign or exhibition. A column described as the swimmer's
+sex in the entry record is the event's sex, which is X for a mixed event whoever swims it.
+
+The same method corrected several readings that had been passed from one reader to the
+next. The round letter S, read as a swim-off, marks a semifinal; a swim-off is an event of
+its own, with its own event-type mark. A column read as a time-standard class gives the
+event's rounds (timed finals, prelims and finals, or prelims, semifinals and finals) until
+the event is scored, and then changes to S. Two meet-record columns read as a masters flag
+and a meet type hold the meet's division scoring and its class, in the numbering Meet
+Manager uses on its set-up screen. In the relay entry, what was read as the swimmers' sex
+is the relay's gender followed by the event's.[^mmsetup][^mmrelay] A result column read as
+the place after a tie-break holds the place an official sets in Meet Manager's Judges
+Decision / Tie Breaker window, which a swim-off result fills the same way. A column near the
+end of the result holds a heat place set in the same window, which Meet Manager offers only
+for an event of more than one heat, and a column the
+2012 notes call a second seed time holds the points set in the same window, which override
+the scored points beside them. A swimmer-record
+field read as the team's own number for the swimmer is the competitor number.[^mmjd][^mmathlete]
+
+Settings Meet Manager keeps but does not export were found the same way. An entry's event
+age, pads at both ends, a team's exclusion from team scoring, a swimmer's second club, home
+town and anonymity on live results, and the flags for record-breaking swims and time
+standards change nothing in either file.[^mmentries][^mmathlete] Grouping events into sessions does
+change one thing: it gives every result a swim date.
+
+Championship files answered a question no single file could. In some high school region and
+state meets the entry records carry a small number that no earlier source describes. Compared with
+the results of the district or region meet held shortly before, it is the place the swimmer or
+relay took there.
+
+More real files tested the layouts further. A relay age of 109 and a meet fee of 125.00
+showed that both fields are a column wider than first read, and a fee of $6.15 showed that
+the CL2 beside it writes entry fees in cents.
+
+A small number on some results, long unexplained, is the official who made a
+disqualification call: Meet Manager lets an operator pick the official from a list kept
+for the meet, and the export writes that official's number, or 0 where none was
+picked.[^mmofficials] A second infraction code has its own column in the result. Meet
+Manager asks for one after a relay code that names the swimmer at fault, and the code then
+appears both in the result and in a further disqualification record. It also asks after
+the UK-ASA code for an incorrect medley relay order, which that code set files under
+individual medley, so Meet Manager offers it in an individual medley event. An individual
+result then carries the second code in that column alone. A column Hy-Tek names the finals
+points place, filled only in Meet Manager's merge export, turned out not to hold a place at all: it reads 999 on a swim that
+kept its result but was barred from scoring, by the meet's limit on scorers per team or by
+a rule that only swims meeting the qualifying time score, and 0 on every other
+swim.[^mmscoring] A few columns never vary in any file seen. Hy-Tek's own names for
+them, such as a swimmer's division number and a check that a masters registration was
+verified, are known but not yet confirmed by an export. A flag set on a
+handful of no-shows that kept their lanes is the scratch flag: it reads `Y` on an entry
+whose scratch box is ticked, which shows in an entries export because a results export
+leaves out a scratched entry that has no result. In Meet Manager files the team record
+names the primary head coaches for men and for women, and Meet Manager's athlete and team
+export writes every coach as two records of a kind no earlier source describes, one with
+the coach's contact details and role and one with their certifications.
+
+Team Manager writes a few columns Meet Manager leaves blank, and an entries export made in
+Team Manager with known settings settled them. The meet record carries the first two
+letters of a multi-course code such as LSY beside the single course letter, and the
+team's address record the third letter of a three-letter state such as NSW. The team
+record holds the team type (age group, high school and so on) and the first two coaches,
+and a separate staff record the next four. The same export confirmed the order of the
+three meet dates. A further set of entries exports showed what the `C` on Team Manager
+entries means: it marks an entry time typed into Custom Time, and it is dropped with the
+time when the export is set to leave entry times out. In the same column Meet Manager writes
+the event's division code.
 
 ## Conversion
 
@@ -310,9 +449,12 @@ conversion from HY3.
 ## See also
 
 - [CL2](cl2.md): the older Hy-Tek format shipped in the same export
+- [TCL](tcl.md): the track and field format, with the same record names on a different layout
 - [HYV](hyv.md) and [EV3](ev3.md): the event-list exports, shipped as a pair
 - [SDIF](sdif.md): the published standard, and the format Hy-Tek will convert to
+- [HY3 file reader](../../tools/hy3-reader.md): opens an HY3 in the browser and checks every checksum
 - [swimlib](../data-tools/swimlib.md): a current library that reads and writes this format
+- [hytek-parser](../data-tools/hytek-parser.md), [hyparse](../data-tools/hyparse.md), [tunas](../data-tools/tunas.md), [SwimmeR](../data-tools/swimmer-r.md) and [flipturn](../data-tools/flipturn.md): libraries that read it
 - [Meet Manager](../meet-management/hy-tek-meet-manager.md) and [Team Manager](../team-management/hy-tek-team-manager.md): the
   programs that write it
 - [Software](../index.md): the software reference
@@ -337,4 +479,11 @@ conversion from HY3.
 [^forum]: [sdif-forum](https://groups.google.com/g/sdif-forum) (the Google group founded in 2010 to pool format knowledge).
 [^exporttm]: [HY-TEK, Export results for TEAM MANAGER or SWIMS](https://hytek.active.com/user_guides_html/swmm8/exportresultstotm.htm) (Meet Manager 8 user guide; the CL2 and HY3 pair and the Team Manager 4.0G cutover).
 [^eventtm]: [HY-TEK, Export events for TEAM MANAGER](https://hytek.active.com/user_guides_html/swmm8/exporteventfortm.htm) (Meet Manager 8 user guide; HYV and EV3 paired, and what EV3 adds).
+[^mmsetup]: [HY-TEK, Meet Set-up](https://hytek.active.com/user_guides_html/swmm8/meetsetup.htm) (Meet Manager 8 user guide; class, ID format, meet type and style).
+[^mmrelay]: [HY-TEK, Add a Relay](https://hytek.active.com/user_guides_html/swmm8/addrelay.htm) (Meet Manager 8 user guide; relay age and relay gender).
+[^mmofficials]: [HY-TEK, Officials](https://hytek.active.com/user_guides_html/swmm8/officials.htm) (Meet Manager 8 user guide; picking the official who made a DQ call).
+[^mmscoring]: [HY-TEK, Scoring/Awards](https://hytek.active.com/user_guides_html/swmm8/scoringawards.htm) (Meet Manager 8 user guide; scorer limits, qualifying times).
+[^mmjd]: [HY-TEK, JD Ctrl-J Selection](https://hytek.active.com/user_guides_html/swmm8/jdctrl-jselection.htm) (Meet Manager 8 user guide; judge's decision places).
+[^mmathlete]: [HY-TEK, Add or Edit Athletes](https://hytek.active.com/user_guides_html/swmm8/addathlete.htm) (Meet Manager 8 user guide; competitor number, 2nd club, anonymity).
+[^mmentries]: [HY-TEK, Add or Edit Entries](https://hytek.active.com/user_guides_html/swmm8/addoreditentries.htm) (Meet Manager 8 user guide; bonus, special indicators, event age).
 [^convert]: [HY-TEK, Convert a Hy-Tek Export CL2 File to SDIF](https://hytek.active.com/user_guides_html/swmm8/converttosdif.htm) (Meet Manager 8 user guide).

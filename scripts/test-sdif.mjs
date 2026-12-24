@@ -375,3 +375,20 @@ test('relay splits are matched to the swimmer who swam them', async () => {
     assert.deepEqual(alternates, ['Alt, E']);
   }
 });
+
+test('a relay leg named "* NO SWIMMER NAME *" with no sex is a note, not a blank required field', () => {
+  const lines = [
+    rec('A0', { org: '1', fileCode: '02', contactName: 'X', contactPhone: '1', created: '01012026' }),
+    rec('B1', { org: '1', name: 'M', start: '01022026', end: '01032026' }),
+    rec('C1', { org: '1', teamCode: 'XXTEAM', name: 'Team' }),
+    rec('E0', {
+      org: '1', relayLetter: 'A', teamCode: 'XXTEAM', legCount: 4, eventSex: 'F', distance: 200, stroke: '6',
+      eventAge: 'UNOV', swimDate: '01022026', finalsTime: '1:40.00', finalsCourse: 'Y',
+    }),
+    rec('F0', { org: '1', teamCode: 'XXTEAM', relayLetter: 'A', name: '* NO SWIMMER NAME *', finalsLeg: '4' }),
+    rec('Z0', { org: '1', fileCode: '02' }),
+  ];
+  const { findings } = validateSdif(parseSdif(lines.join('\r\n')));
+  assert.ok(!findings.some((f) => f.level === 'error' && /"Sex"/.test(f.message)), JSON.stringify(findings));
+  assert.ok(findings.some((f) => f.level === 'info' && /NO SWIMMER NAME/.test(f.message)));
+});

@@ -1,5 +1,6 @@
 // Record layouts from the SDIF v3 specification (United States Swimming, 28 April 1998).
-// Each field: [start, length, key, label, type, codeTable, mandatory].
+// Each field: [start, length, key, label, type, codeTable, mandatory, note]; the note is
+// optional and used by the CL2 layouts to mark columns SDIF does not define.
 // start is 1-based, as in the specification. Types: CONST, CODE, ALPHA, NAME, DATE,
 // TIME, INT, DEC, PHONE, USPS, USSNUM, LOGICAL. mandatory is 'M1', 'M2' or ''.
 // Gaps between fields are the specification's "future use" space.

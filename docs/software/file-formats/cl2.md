@@ -79,6 +79,32 @@ CL2 carries the same per-line checksum that makes HY3 hard to write, which is li
 the shared heritage but is nowhere stated in what was read; when Meet Manager began shipping
 HY3 beside it; whether Hy-Tek has ever announced a date for dropping CL2; and which
 third-party converters exist and whether any are maintained.
+
+Update, 23 October 2026, from building the CL2 file reader (docs/tools/cl2-reader.md). Real
+CL2 files were found after all: two open-source projects publish them as test data (lane4-hq,
+packages/swim-formats/fixtures, nine files: Meet Manager 1.4Qe of 2005 and 8.0Fd results,
+Team Manager 2.1L and 8.0D entries and rosters; tunas, tests/data, two Meet Manager 8.0Ca
+results files), clubs post Meet Manager export zips on their results pages, and further
+files were downloaded from Swimcloud and exported from Meet Manager 8.0. Run over all of
+them, the published algorithm reproduced the checksum on every line except the A0 lines of
+the lane4 fixtures, whose author replaced the contact details. So the arithmetic is now
+confirmed on real output, from more than one program. lane4's notes add that the sum is of
+CP-1252 bytes, not Unicode code points; the files tested contain only ñ outside ASCII, which
+is the same either way, so that detail rests on lane4's statement.
+
+The prefix question is settled by the same files. Results files (A0 file code 02) carry "NN"
+on D0 and " N" on every other record; entry and roster files (Team Manager, file code 20)
+carry " N" on every record, D0 included; the 2005 Meet Manager file has "YN" on two of its D0
+lines. That matches the later poster's correction of jwh's rule. The Y is a separate flag
+for a finals place set by a judge's decision, settled by a Meet Manager demo export and a
+2024 results file with its HY3 (see the CL2 file reader's notes).
+
+Also from those files: CL2 writes into SDIF's future-use columns (LSC at 4-5, class year at
+8-9 on D0 and F0, a file label at A0 14-43, a format tag at A0 150-153: MM40 results, TM41
+entries, TM43 rosters, which lane4 also documents), and some columns whose meaning no source
+gives; see the reader page's notes. Swimcloud writes CL2 (A0 contact swimcloud.com, LLC,
+version "0.1 Alpha"), but those files are not public, so the body does not say so with a
+citation; the swimcloud.md page records it.
 -->
 
 CL2 is the older of the two file formats Hy-Tek ships in an export from
@@ -108,6 +134,40 @@ relationship can be put.[^swimlib]
 The checksum is a different calculation from HY3's, published in the same 2010 post that
 cracked that one.[^jwh]
 
+## Kinds of file
+
+Meet Manager writes CL2 results, with times, places, relays and splits. Team Manager writes
+two other kinds: meet entries, with seed times and relay line-ups, and a roster it labels
+"Swimmers Only", which lists swimmers with no events. Results use SDIF's file type for meet
+results; entries and rosters use the type SDIF reserves for vendor-defined files. Each kind
+is labelled in the file's opening record, which also ends with a short tag naming the form
+of the export.[^lane4][^sdifspec]
+
+CL2 also writes into columns SDIF sets aside for future use. Among them are the LSC of each
+team and swimmer and, for college and high school meets, each swimmer's class year. After
+the SDIF fields of each swim and relay come the place within the heat, the entry fee, the
+stroke as a number and the hundredths of the points, which SDIF's own points field has no
+room for, and the meet record ends with the meet's fee. No published source describes these;
+their meanings were found by comparing CL2 files with the [HY3](hy3.md) files written beside
+them, where the same values sit in fields that are better understood. Swim and relay
+records also carry a flag that Meet Manager sets when a judge's decision has fixed the
+finals place. Team Manager entry files add four disability flags for each swimmer, set in
+its athlete registration window, and the event number on each relay swimmer's record. A
+relay category column goes by Hy-Tek's own name for the field, which no export has
+confirmed yet. The [CL2 file reader](../../tools/cl2-reader.md) decodes the known columns and
+marks those as unconfirmed.
+
+Some of a meet's set-up reaches the CL2 only indirectly. Test exports from Meet Manager show
+the organization code that opens the meet, team and swim records following the meet's
+settings: SDIF's high-school code for a high-school meet, its masters code for a masters
+meet, and its FINA code when the meet uses US Masters or other identifiers. A swim-off
+event's time goes in SDIF's swim-off time field rather than the finals field. A place an
+official sets by judge's decision is written as the swim's place, and points set the same
+way as its points, so the place and points the results gave survive only in the
+[HY3](hy3.md). A heat place set by judge's decision likewise replaces the heat place. Other details the HY3 records, among them bonus
+and alternate entries, an event's type and division, a team's region and a swimmer's
+competitor number, have no place in the CL2.
+
 ## Older, but not retired
 
 Hy-Tek's own user guide is what establishes the order of the two formats. Describing the
@@ -120,7 +180,9 @@ CL2 is the file Team Manager releases before 4.0G will use and the HY3 the one 4
 later will take, and that the HY3 carries things the CL2 cannot, among them results by
 division, semi-finals and swim-offs.[^exporttm] One filter on the export screen gives the
 asymmetry away: an option to export semi-final results only applies to the CL2, because the
-HY3 always carries every round regardless.[^exporttm]
+HY3 always carries every round regardless.[^exporttm] A test export bears this out: an
+event swum as prelims, semifinals and finals left Meet Manager with all three rounds in the
+HY3 and only the prelim and final times in the CL2.
 
 ## A record read
 
@@ -157,17 +219,18 @@ gives 413; adding 211 gives 624; the last two digits written backwards give `42`
 two-character prefix, a space and an `N` for any record not beginning `D0`, completes
 `" N42"`.[^jwh]
 
-That is a weaker result than the one on the [HY3](hy3.md) page and the difference is worth
-stating. The HY3 algorithm was run against 4,617 lines of real Meet Manager output and
-reproduced every checksum. This one has been checked only against the worked example its
-own author supplied, because no CL2 file could be found in public to test it on. The
-arithmetic is internally consistent; whether Hy-Tek's software actually computes it this way
-remains unconfirmed here.
+The algorithm also holds on real files. Two open-source projects that read CL2 publish real
+Meet Manager and Team Manager files as test data, and the published calculation reproduces
+the checksum on every line of them that has not been edited.[^lane4][^tunas] The same is
+true of results files that clubs post for download. The characters are summed as
+Windows-1252 bytes, which only matters for names with accented letters.[^lane4]
 
-One known gap in the published rule: a later poster reported that the `NN` prefix applies to
-`D0` records only in results files, that entry files use the space-and-`N` form throughout,
-and that some results files carry `YN` instead. So the prefix rule as published is known to
-be incomplete.[^jwh]
+The prefix rule as first published was incomplete, as a later poster pointed out.[^jwh] The
+same files show the full pattern. In results files the individual swim records carry `NN`
+and every other record a space and `N`. Entry and roster files use the space and `N` on
+every record.[^lane4] A few swim records carry `YN`. On a swim record the first character
+is a flag: Meet Manager writes `Y` there when a judge's decision has set the swim's finals
+place. Relay records carry the same flag in a column of their own.
 
 ## Conversion to SDIF
 
@@ -180,11 +243,21 @@ of the two it serves is worth noticing. It converts the older CL2. Nothing read 
 documents the same conversion from the newer HY3, so the format with a way out is the one
 Hy-Tek itself calls old.
 
+A conversion made with the Meet Manager 8.0Gh evaluation edition shows what crosses that
+bridge. The SDIF fields come through unchanged. Everything CL2 adds is blanked: the
+checksums, the heat places, fees and points hundredths, and the judge's decision flags.
+The event numbers are blanked too, although SDIF has fields for them. Split records with
+no times are left out, but the closing summary still counts them, so the converted file
+disagrees with itself, and a strict reader will report the mismatch.
+
 ## See also
 
 - [HY3](hy3.md): the newer Hy-Tek format shipped in the same export
 - [SDIF](sdif.md): the published standard the conversion targets
-- [SDIF file reader](../../tools/sdif-reader.md): opens a CL2 in the browser and tests its checksums
+- [CL2 file reader](../../tools/cl2-reader.md): opens a CL2 in the browser, decodes its extra columns and checks every checksum
+- [SDIF file reader](../../tools/sdif-reader.md): reads a CL2 as SDIF
+- [tunas](../data-tools/tunas.md) and [Lane4 HQ](../team-management/lane4-hq.md): open-source software that reads CL2 and publishes real files as test data
+- [Swimcloud](../live-results/swimcloud.md): a results site that accepts CL2 files
 - [swimlib](../data-tools/swimlib.md): the library that reads this format as relaxed SDIF
 - [Commlink](commlink.md): the diskette-era predecessor of the same exchange
 - [Meet Manager](../meet-management/hy-tek-meet-manager.md) and [Team Manager](../team-management/hy-tek-team-manager.md): the
@@ -197,5 +270,7 @@ Hy-Tek itself calls old.
 [^sdifspec]: [USA Swimming, Swimming Data Interchange Format version 3](https://www.usms.org/admin/sdifv3f.txt) (28 April 1998), DATE fields as MMDDYYYY.
 [^swimlib]: [dmanusrex, swimlib](https://github.com/dmanusrex/swimlib) (reads CL2 through a relaxed SDIF parser).
 [^swimstd]: [Swim Community, Understanding swimming file formats](https://community.swimstandards.com/topic/94/understanding-swimming-file-formats-sdif-sd3-hy3-and-cl2) (community discussion; roster and entry content, proprietary status).
+[^lane4]: [Lane4 HQ, CL2 / SDIF meet entries](https://github.com/JamesSingleton/lane4-hq/blob/main/docs/formats/cl2.md) (format notes; test files in packages/swim-formats/fixtures).
+[^tunas]: [tunas, The .cl2 / SDIF v3 file format](https://github.com/ajoe2/tunas/blob/main/docs/formats/cl2_format.md) (field reference; test files in tests/data).
 [^exporttm]: [HY-TEK, Export results for TEAM MANAGER or SWIMS](https://hytek.active.com/user_guides_html/swmm8/exportresultstotm.htm) (Meet Manager 8 user guide; the CL2 and HY3 pair and the Team Manager 4.0G cutover).
 [^convert]: [HY-TEK, Convert a Hy-Tek Export CL2 File to SDIF](https://hytek.active.com/user_guides_html/swmm8/converttosdif.htm) (Meet Manager 8 user guide).

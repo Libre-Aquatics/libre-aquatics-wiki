@@ -296,6 +296,11 @@ then reports and labels.[^guide] Hy-Tek calls the Run screen the operations cent
 shows the event list, a heat at a time, and the results, backup and reaction-time columns
 as they fill.[^run]
 
+Times can be corrected from the same screen. Its Calc button opens a time adjustment window
+for a bad touch in one lane, or for a timer that started late across a heat, where the
+operator types in watch times.[^heatmal] The original pad time is kept, and the
+[HY3](../file-formats/hy3.md) export records it beside any watch time typed.
+
 It does no timing of its own. The console on the deck measures
 the race; Meet Manager tells the console which race is being swum and takes back the numbers.
 The division shows in the Daktronics interface, where event orders travel from the program
@@ -461,9 +466,13 @@ SDIF-compatible format or in Hy-Tek's Commlink.[^sw9805]
 
 Hy-Tek's own file formats outlasted Commlink and are what an operator meets today.
 [HY3](../file-formats/hy3.md) carries entries and results, [CL2](../file-formats/cl2.md) is the older format still shipped
-beside it, and [HYV](../file-formats/hyv.md) is the event export. None has a published specification, and
+beside it, and [EV3](../file-formats/ev3.md) and [HYV](../file-formats/hyv.md) are the event exports. None has a published specification, and
 each line of an HY3 ends with a checksum the company does not document, which is why the
 programs that read these files were built by inspection and generally will not write them.
+The HY3 also records more of how a meet was set up than the CL2 does, such as each event's
+type and rounds and the meet's division scoring, which the
+[HY3 file reader](../../tools/hy3-reader.md) decodes. The event exports open in the
+[EV3](../../tools/ev3-reader.md) and [HYV](../../tools/hyv-reader.md) file readers.
 Meet Manager itself will convert a CL2 to SDIF, which is the one sanctioned route from
 Hy-Tek's formats to the open one.[^convert] Those extensions appear nowhere in the source
 collection held for this wiki, so their pages rest on external sources.
@@ -610,6 +619,7 @@ documentation has outlived the hardware vendor's.
 ## See also
 
 - [Hy-Tek Team Manager](../team-management/hy-tek-team-manager.md): the club-side counterpart
+- [Track & Field Meet Manager](hy-tek-track-meet-manager.md): the sibling program for track and field
 - [Hy-Tek Workout Manager](../training/hy-tek-workout-manager.md): the training-side program
 - [Commlink](../file-formats/commlink.md): Hy-Tek's own data-exchange product
 - [HY3](../file-formats/hy3.md) and [CL2](../file-formats/cl2.md): the file formats it writes today
@@ -635,6 +645,7 @@ documentation has outlived the hardware vendor's.
 [^consoles]: [HY-TEK, Timing console interface](https://hytek.active.com/user_guides_html/swmm8/timingconsoleinterface.htm) (the supported consoles and what each can do).
 [^guide]: [HY-TEK, MEET MANAGER 8.0 for Swimming user guide](https://hytek.active.com/user_guides_html/swmm8/hmcontent.htm) (contents; the program's menu structure).
 [^run]: [HY-TEK, Run the meet](https://hytek.active.com/user_guides_html/swmm8/runthemeet.htm).
+[^heatmal]: [HY-TEK, Heat Malfunction](https://hytek.active.com/user_guides_html/swmm8/heatmalfunction.htm).
 [^seeding]: [HY-TEK, Seeding basics and tips](https://hytek.active.com/user_guides_html/swmm8/seedingbasicsandtips.htm).
 [^basicseed]: [HY-TEK, Basic seeding settings](https://hytek.active.com/user_guides_html/swmm8/basicseedingsettings.htm) (how many heats to circle seed; the 2013 FINA rule).
 [^lanepref]: [HY-TEK, Standard lane preferences](https://hytek.active.com/user_guides_html/swmm8/standardlanepreferences.htm) (editable lane order; the ten-lane Australian case).

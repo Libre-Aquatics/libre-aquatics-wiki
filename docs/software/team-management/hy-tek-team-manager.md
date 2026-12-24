@@ -276,7 +276,10 @@ files describing the same entries: an [HY3](../file-formats/hy3.md) and a [CL2](
 both so that whatever program the meet host uses can read one of them. Its own current
 programs read the HY3, which carries more,
 including pre-assigned heats and lanes and longer names, while most other meet software
-reads the CL2.[^exportent] A team whose meet host wants the published standard can convert
+reads the CL2.[^exportent] In the HY3, an entry whose time was typed into Custom Time is
+marked with a `C`; the CL2 has no such mark. The export can be set to leave entry times out,
+but only the HY3 drops them; the CL2 keeps them (see the
+[HY3 file reader](../../tools/hy3-reader.md)). A team whose meet host wants the published standard can convert
 an exported CL2 to an [SDIF](../file-formats/sdif.md) file, with Hy-Tek's warning that SDIF was designed
 for USA Swimming meets and drops fields its own formats keep.[^sdifconv]
 

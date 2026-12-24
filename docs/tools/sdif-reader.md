@@ -28,13 +28,27 @@ affects reading.
 
 The CL2 checksum test uses the algorithm and worked example on cl2.md; the digits are
 checked, the prefix is not, because the published prefix rule is known to be incomplete.
+
+First real .sd3 (25 October 2026): Meet Manager 8.0Gh's File, Export, Convert a Hy-Tek
+Export CL2 File to SDIF, run on a results CL2 exported from a demo meet (two teams, eight
+individual swims, four relays, one relay DQ, judge's decision places, an exhibition swim).
+Both are held at sources/samples/sdif/demo/ (the source CL2 with a .txt suffix so the corpus
+validator reads it only once). The reader parses it with no errors, puts the relays under
+the right teams and finds three events. Against its CL2, the conversion keeps the SDIF
+fields and blanks everything else: the checksums, the file label and format tag, the heat
+place, fee, stroke number, points hundredths and judge's decision flags, and the event
+numbers in D0 73-76 and E0 27-30. It drops the 16 G0 records, all empty splits for unnamed
+relay legs, but leaves the Z0 count of 16 G records, so the reader's warning that the file
+has none is correct. It writes ZZ as the LSC in the relay records' team code (ZZA) while
+the C1 team codes stay A and B, and appends -USS to the A0 contact name.
 -->
 
 The SDIF file reader opens a file in the [SDIF](../software/file-formats/sdif.md) swimming data format and shows what
 it holds: the meet, its teams, every individual and relay result with splits, each record
 decoded field by field, a check against the version 3 specification, and CSV exports of the
 results.[^spec] It also reads Hy-Tek [CL2](../software/file-formats/cl2.md) files, which use the same record
-layout.
+layout; the [CL2 file reader](cl2-reader.md) reads them in more detail, including the columns
+CL2 adds and the full checksum.
 
 The file is read inside your browser. It is not uploaded, sent anywhere or saved, and closing
 the page discards it. That is deliberate: SDIF files contain swimmers' names, birth
@@ -70,6 +84,9 @@ The reader has four views:
   notes. Each finding links to the record it concerns.
 - Export writes the individual results, relay results and splits as CSV files for a
   spreadsheet.
+
+A CL2 opened here that holds something new to the readers brings up a note asking for an email,
+as described on the [CL2 file reader](cl2-reader.md) page.
 
 ## What it checks
 
@@ -109,7 +126,9 @@ use. That is reported once per file as a note.
 
 In the same way, a relay swimmer's prelim and swim-off leg fields are left blank by meets
 that had no prelims or swim-offs. Only a swimmer with no leg order for any round is
-reported.
+reported. A relay leg written with the placeholder name `* NO SWIMMER NAME *` and no sex,
+which is how SwimCloud writes a leg nobody named, is counted in a single note rather than
+reported as blank required fields.
 
 For a CL2 file the reader also tests each record's checksum against the algorithm
 published for that format, as described on the [CL2](../software/file-formats/cl2.md) page. Only the two checksum
@@ -122,12 +141,16 @@ The reader follows version 3 of the specification, dated 28 April 1998, which is
 version files still declare.[^spec] It reads files and does not write or repair them. Code
 tables are the specification's own, so country and LSC codes added after 1998 show as not
 in the table. The [HY3](../software/file-formats/hy3.md) format and the XML forms ([XSDIF](../software/file-formats/xsdif.md),
-[Lenex](../software/file-formats/lenex.md)) are different formats and are not read here.
+[Lenex](../software/file-formats/lenex.md)) are different formats and are not read here; the
+[HY3 file reader](hy3-reader.md) reads HY3. Hy-Tek's event lists have the
+[EV3](ev3-reader.md) and [HYV](hyv-reader.md) file readers, and its record and time standards files the
+[REC](rec-reader.md) and [STD](std-reader.md) file readers.
 
 ## See also
 
 - [SDIF](../software/file-formats/sdif.md): the format, its records and its history
 - [CL2](../software/file-formats/cl2.md): Hy-Tek's near-SDIF export, which this reader also opens
+- [CL2 file reader](cl2-reader.md) and [HY3 file reader](hy3-reader.md): the readers built for Hy-Tek's two results formats
 - [SDIFCheck](../software/data-tools/sdifcheck.md) and [swimlib](../software/data-tools/swimlib.md): other software that reads and validates SDIF
 - [Tools](index.md): the tools overview
 - [Software](../software/index.md): the software reference

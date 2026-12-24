@@ -2,16 +2,18 @@
 // error = the file breaks a rule a reader relies on; warning = a value outside the spec
 // that readers usually tolerate; info = worth knowing, not a fault.
 import { RECORDS, RECORD_LENGTH } from './records.mjs';
+import { cp1252Byte } from './input.mjs';
 
 /**
  * Checksum digits of a Hy-Tek CL2 record, per the algorithm published in 2010 and
- * written up on the wiki's CL2 page: sum the character codes of columns 1-156, divide by
- * 19 discarding the remainder, add 211, and write the last two digits in reverse.
- * Only the two digits are checked; the published rule for the prefix is incomplete.
+ * written up on the wiki's CL2 page: sum the Windows-1252 byte values of columns 1-156,
+ * divide by 19 discarding the remainder, add 211, and write the last two digits in
+ * reverse. The CL2 reader also checks the two-character prefix (src/lib/cl2/).
  */
 export function cl2ChecksumDigits(raw) {
   let sum = 0;
-  for (let i = 0; i < 156; i++) sum += (raw.charCodeAt(i) || 32);
+  const chars = [...raw.padEnd(156, ' ')].slice(0, 156);
+  for (const ch of chars) sum += cp1252Byte(ch);
   const n = String(Math.floor(sum / 19) + 211).padStart(2, '0').slice(-2);
   return n[1] + n[0];
 }
@@ -21,6 +23,9 @@ export function looksLikeCl2(records) {
   const tagged = records.filter((r) => /^[ A-Z]{2}\d{2}$/.test(r.raw.slice(156, 160)));
   return records.length > 0 && tagged.length / records.length > 0.8;
 }
+
+// Team Manager rosters leave a swim's event fields blank, which SDIF calls an error.
+const CL2_HINT = ' The CL2 file reader decodes the columns CL2 adds and reads Team Manager rosters, whose swimmer lines carry no event.';
 
 const finding = (level, line, code, message, field) => ({ level, line, code, field: field ?? null, message });
 
@@ -50,6 +55,10 @@ export function validateSdif({ records, model }) {
   const blankM2 = new Map();
   const unknownCodes = new Map();
   const blankM1 = new Map();
+  // Relay legs written with the placeholder name "* NO SWIMMER NAME *" and no sex, as
+  // SwimCloud writes a leg nobody named. (Hy-Tek uses the same placeholder only on split
+  // records.) Reported once as information rather than as blank required fields.
+  let unnamedLegs = 0;
 
   for (const rec of records) {
     if (!rec.known) {
@@ -64,6 +73,8 @@ export function validateSdif({ records, model }) {
     if (rec.code === 'D0' || rec.code === 'E0') lastSwimLine = rec.line;
     if (rec.code === 'G0' && !lastSwimLine) out.push(finding('warning', rec.line, 'G0', 'Splits with no swim (D0 or E0) before them.'));
 
+    const unnamedLeg = rec.code === 'F0' && /NO SWIMMER NAME/i.test(String(rec.values.name ?? ''));
+    if (unnamedLeg) unnamedLegs++;
     for (const f of rec.fields) {
       const blank = f.raw.trim() === '';
       // Relay leg order: a meet without prelims or swim-offs leaves those legs blank, so
@@ -71,6 +82,8 @@ export function validateSdif({ records, model }) {
       const isLeg = rec.code === 'F0' && ['prelimLeg', 'swimOffLeg', 'finalsLeg'].includes(f.key);
       if (isLeg) {
         /* handled below */
+      } else if (f.mand === 'M1' && blank && unnamedLeg) {
+        /* reported once below as an unnamed leg */
       } else if (f.mand === 'M1' && blank) {
         const k = `${rec.code}|${f.key}`;
         const m1 = blankM1.get(k) ?? { rec, f, n: 0 };
@@ -121,6 +134,9 @@ export function validateSdif({ records, model }) {
     }
   }
 
+  if (unnamedLegs) {
+    out.push(finding('info', 1, 'F0', `${unnamedLegs} relay leg(s) are written with the placeholder name "* NO SWIMMER NAME *", for a leg nobody named.`));
+  }
   for (const { rec, f, n } of blankM1.values()) {
     const where = n > 1 ? ` in ${n} ${rec.code} records; the first is on line ${rec.line}` : '';
     out.push(finding('error', rec.line, rec.code, `Required field "${f.label}" (${f.start}/${f.len}) is blank${where}.`, f.key));
@@ -152,8 +168,8 @@ export function validateSdif({ records, model }) {
         bad[0]?.line ?? 0,
         '',
         bad.length
-          ? `This looks like a Hy-Tek CL2 file. ${bad.length} of ${records.length} records fail the published CL2 checksum (columns 159-160); the first is shown.`
-          : `This looks like a Hy-Tek CL2 file. Every record passes the published CL2 checksum (columns 159-160).`,
+          ? `This looks like a Hy-Tek CL2 file. ${bad.length} of ${records.length} records fail the published CL2 checksum (columns 159-160); the first is shown.${CL2_HINT}`
+          : `This looks like a Hy-Tek CL2 file. Every record passes the published CL2 checksum (columns 159-160).${CL2_HINT}`,
       ),
     );
   }
@@ -291,7 +307,8 @@ function consistencyChecks(records, model) {
   return out;
 }
 
-function done(findings) {
+/** Count findings by level and sort them errors first, then by line. */
+export function done(findings) {
   const summary = { error: 0, warning: 0, info: 0 };
   for (const f of findings) summary[f.level]++;
   const order = { error: 0, warning: 1, info: 2 };

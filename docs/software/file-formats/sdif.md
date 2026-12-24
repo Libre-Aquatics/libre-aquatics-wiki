@@ -348,14 +348,22 @@ D01        Wren, Marguerite D          082692MARAWRAUSA0826199222FF 5001  9 UNOV
 | 81/8 | Date of swim | `02142026` |
 | 89/8 | Seed time | `4:38.67` |
 | 98/8 | Prelim time | `4:36.99` |
+| 107/8 | Swim-off time | blank |
 | 116/8 | Final time | `4:34.12` |
 | 125/2, 127/2 | Prelim heat and lane | `3`, `5` |
 | 133/3, 136/3 | Prelim and final place | `1`, `1` |
 | 139/4 | Points | `20.0` |
 
-Each of the three time fields is followed by a one-character course code, mandatory
+Each of the four time fields is followed by a one-character course code, mandatory
 whenever the time before it is filled, which is how a file can carry a yards seed time
 against a metres final without ambiguity.[^spec]
+
+Those four are the only times a swim record can hold. The round codes are P for prelims, F
+for finals and S for swim-offs, and the specification has no field or code for a
+semifinal; a second swim-off needs a second record.[^spec] An event swum as prelims,
+semifinals and finals therefore does not fit. Hy-Tek's [CL2](cl2.md), which follows this
+layout, leaves the semifinal out unless asked to export it, while its [HY3](hy3.md) keeps
+all three rounds.
 
 Splits for that swim ride in a separate `G0` record, cumulative in this case, with ten time
 fields and the split distance stated once:

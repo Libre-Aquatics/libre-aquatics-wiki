@@ -26,13 +26,29 @@ export function parseTime(raw) {
   return { text: formatSeconds(seconds), seconds };
 }
 
-/** Format seconds as m:ss.hh (or ss.hh under a minute). */
+/**
+ * Parse a time written as total seconds (Hy-Tek HY3: "114.87" for 1:54.87). Blank and
+ * 0.00, which HY3 writes for no time, come back as null.
+ */
+export function parseSeconds(raw) {
+  const s = raw.trim();
+  if (!s) return null;
+  // Team Manager writes a bare 0 for no time.
+  if (!/^\d+(\.\d{1,2})?$/.test(s)) return { text: s, invalid: true };
+  const seconds = Number(s);
+  if (seconds === 0) return null;
+  return { text: formatSeconds(seconds), seconds };
+}
+
+/** Format seconds as m:ss.hh (or ss.hh under a minute), and h:mm:ss.hh from an hour. */
 export function formatSeconds(seconds) {
   const hundredths = Math.round(seconds * 100);
-  const m = Math.floor(hundredths / 6000);
-  const rest = hundredths - m * 6000;
-  const ss = String(Math.floor(rest / 100)).padStart(m ? 2 : 1, '0');
+  const h = Math.floor(hundredths / 360000);
+  const m = Math.floor((hundredths - h * 360000) / 6000);
+  const rest = hundredths - h * 360000 - m * 6000;
+  const ss = String(Math.floor(rest / 100)).padStart(m || h ? 2 : 1, '0');
   const hh = String(rest % 100).padStart(2, '0');
+  if (h) return `${h}:${String(m).padStart(2, '0')}:${ss}.${hh}`;
   return m ? `${m}:${ss}.${hh}` : `${ss}.${hh}`;
 }
 
@@ -57,12 +73,17 @@ function decodeField(type, table, raw) {
   switch (type) {
     case 'TIME':
       return parseTime(raw);
+    case 'SECONDS':
+      return parseSeconds(raw);
     case 'DATE':
       return parseDate(raw);
     case 'INT':
       return trimmed === '' ? null : /^\d+$/.test(trimmed) ? Number(trimmed) : { text: trimmed, invalid: true };
     case 'DEC':
       return trimmed === '' ? null : /^(\d+\.?\d*|\.\d+)$/.test(trimmed) ? Number(trimmed) : { text: trimmed, invalid: true };
+    // Signed decimal, for HY3 judge's decision points, where -1 stands for zero points.
+    case 'SDEC':
+      return trimmed === '' ? null : /^-?(\d+\.?\d*|\.\d+)$/.test(trimmed) ? Number(trimmed) : { text: trimmed, invalid: true };
     case 'LOGICAL':
       return trimmed === 'T' ? true : trimmed === 'F' ? false : null;
     case 'CODE':
@@ -90,17 +111,17 @@ export function splitRecords(text) {
  * Each field carries its layout, the raw slice, the decoded value and, for CODE fields,
  * the meaning from the code table (undefined when the value is not in the table).
  */
-export function decodeRecord(rec) {
-  const layout = RECORDS[rec.code];
+export function decodeRecord(rec, layouts = RECORDS) {
+  const layout = layouts[rec.code];
   if (!layout) return { ...rec, known: false, fields: [], values: {} };
   const padded = rec.raw.padEnd(RECORD_LENGTH, ' ');
   const values = {};
-  const fields = layout.fields.map(([start, len, key, label, type, table, mand]) => {
+  const fields = layout.fields.map(([start, len, key, label, type, table, mand, note]) => {
     const raw = padded.slice(start - 1, start - 1 + len);
     const value = decodeField(type, table, raw);
     const meaning = table && typeof value === 'string' ? lookup(table, table === 'COLOR' ? raw : value) : undefined;
     values[key] = value;
-    return { start, len, key, label, type, table: table || null, mand: mand || '', raw, value, meaning };
+    return { start, len, key, label, type, table: table || null, mand: mand || '', note: note || '', raw, value, meaning };
   });
   // Meet programs carry diving in SDIF with stroke code H and the score in the time
   // fields. Mark those values as scores rather than malformed times.
@@ -147,14 +168,16 @@ function eventOf(v, decoded) {
 /**
  * Parse a whole SDIF file.
  * @param {ArrayBuffer|Uint8Array|string} input
- * @param {{fileName?: string}} [opts]
+ * @param {{fileName?: string, layouts?: typeof RECORDS}} [opts] layouts replaces the
+ *   SDIF record layouts, as the CL2 reader does with its own (src/lib/cl2/records.mjs).
  */
 export function parseSdif(input, opts = {}) {
+  const layouts = opts.layouts ?? RECORDS;
   const decoded = decodeText(input);
   const split = toLines(decoded.text);
   const records = split.lines
     .map((line, i) => ({ line: i + 1, raw: line, length: line.length, code: line.slice(0, 2) }))
-    .map(decodeRecord);
+    .map((rec) => decodeRecord(rec, layouts));
   const model = {
     fileName: opts.fileName ?? '',
     input: { encoding: decoded.encoding, bom: decoded.bom, unbroken: split.unbroken },
@@ -320,9 +343,10 @@ function placeOf(p) {
 
 /**
  * Rounds for one event. Each round lists {entry, time, place} using that round's own
- * time and place fields. A timed-finals event (no prelim times) is a single round.
+ * time and place fields. A timed-finals event (no prelim times) is a single round. The
+ * middle round is a swim-off in SDIF and a semifinal in HY3; `middle` names it.
  */
-export function buildRounds(entries) {
+export function buildRounds(entries, middle = 'Swim-off') {
   const pick = (timeKey, placeKey) =>
     entries
       .filter((e) => e[timeKey])
@@ -339,12 +363,9 @@ export function buildRounds(entries) {
   }
   const rounds = [];
   const finals = pick('finals', 'finalsPlace');
-  const swimOff = entries
-    .filter((e) => e.swimOff)
-    .map((e) => ({ entry: e, time: e.swimOff, place: null }))
-    .sort((a, b) => (a.time?.seconds ?? Infinity) - (b.time?.seconds ?? Infinity));
+  const swimOff = pick('swimOff', 'swimOffPlace');
   if (finals.length) rounds.push({ round: 'Finals', rows: finals });
-  if (swimOff.length) rounds.push({ round: 'Swim-off', rows: swimOff });
+  if (swimOff.length) rounds.push({ round: middle, rows: swimOff });
   rounds.push({ round: 'Prelims', rows: prelims });
   return rounds;
 }
@@ -372,7 +393,7 @@ export function splitTable(entry, round) {
   if (!entry.splits.length || !entry.splitInfo) return [];
   // G0 records say which round they belong to (P, F or S). When a round is asked for,
   // keep that round's splits; records with no round code apply to any round.
-  const code = { Prelims: 'P', Finals: 'F', 'Swim-off': 'S' }[round] ?? null;
+  const code = { Prelims: 'P', Finals: 'F', 'Swim-off': 'S', Semifinals: 'S' }[round] ?? null;
   const tagged = code && entry.splits.some((s) => s.round === code);
   const chosen = tagged ? entry.splits.filter((s) => s.round === code) : code && entry.splits.some((s) => s.round) ? [] : entry.splits;
   const step = entry.splitInfo.distance ?? 0;
@@ -426,7 +447,7 @@ const legNumber = (leg, key) => {
  * @returns {{legs: {order: number, name: string, legTime: number|null, splits: any[]}[], alternates: string[]}}
  */
 export function relayLegs(entry, round) {
-  const key = round === 'Prelims' ? 'prelimLeg' : round === 'Swim-off' ? 'swimOffLeg' : 'finalsLeg';
+  const key = round === 'Prelims' ? 'prelimLeg' : round === 'Swim-off' || round === 'Semifinals' ? 'swimOffLeg' : 'finalsLeg';
   const orderOf = (l) => legNumber(l, key) ?? (round ? null : legNumber(l, 'prelimLeg'));
   const swimmers = entry.legs.filter((l) => orderOf(l) != null).sort((a, b) => orderOf(a) - orderOf(b));
   const alternates = entry.legs.filter((l) => orderOf(l) == null).map((l) => l.name);

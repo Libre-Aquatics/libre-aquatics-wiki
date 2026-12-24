@@ -237,7 +237,7 @@ Lenex; what the pre-2025 Swimify event files were.
 
 Lenex is an XML-based format for exchanging swimming data between programs: meet
 invitations, entries, start lists, results, record lists and time standards. It was created
-by Christian Kaufmann of Switzerland, who still maintains it, and it has been in use since
+by Christian Kaufmann of Switzerland, who still maintains it, and dates from
 1999.[^doc][^wiki] The current version is 3.0, introduced in November 2008. The Swimrankings
 wiki, which Kaufmann runs, describes it as the recommended format for European Aquatics
 rankings and lists more than twenty national federations that use it as their main
@@ -460,8 +460,8 @@ recognize.
 
 ## Adoption
 
-The Swimrankings wiki names European Aquatics and 22 national bodies that use Lenex as their
-main format for results, records, rankings and entries. They include the federations of
+The Swimrankings wiki names European Aquatics and 22 national bodies for which Lenex is the
+main way of exchanging entries, results, records and rankings. They include the federations of
 Austria, Belgium, Denmark, Finland, Iceland, the Netherlands, Poland, Portugal, Spain, Sweden,
 Switzerland and Turkey.[^wiki] The one Canadian entry is the Quebec federation, not Swimming
 Canada. Germany does not appear, although the documentation defines German extensions. The

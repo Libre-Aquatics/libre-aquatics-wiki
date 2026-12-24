@@ -1003,6 +1003,19 @@ html { scroll-behavior: smooth; }
 .sdif-status { min-height: 1.4em; margin: 0.5em 0; color: var(--wiki-muted); }
 .sdif-status.is-error { padding-left: 0.6em; border-left: 6px solid #d33; color: var(--wiki-fg); }
 .sdif-zip-files { margin: 0 0 1em; }
+/* ClueNotice.tsx: asks for an email when a file holds something new to the reader. */
+.sdif-clue {
+  margin: 0.8em 0 1em;
+  padding: 0.7em 1em;
+  border: 1px solid var(--wiki-border);
+  border-left: 6px solid var(--wiki-accent);
+  border-radius: 4px;
+  background: var(--wiki-panel);
+}
+.sdif-clue p { margin: 0.4em 0; }
+.sdif-clue__title { font-weight: 600; }
+.sdif-clue ul { margin: 0.4em 0; }
+.sdif-clue__actions { display: flex; flex-wrap: wrap; gap: 0.3em 1.4em; }
 .sdif-round { margin: 0.8em 0 0.2em; font-size: 1em; }
 .sdif-summary {
   display: grid;

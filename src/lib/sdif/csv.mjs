@@ -11,7 +11,7 @@ export function csvCell(value) {
 
 const row = (cells) => cells.map(csvCell).join(',');
 const t = (v) => (v == null ? '' : typeof v === 'object' ? v.text : v);
-const COURSE_KEY = { Finals: 'finalsCourse', Prelims: 'prelimCourse', 'Swim-off': 'swimOffCourse' };
+const COURSE_KEY = { Finals: 'finalsCourse', Prelims: 'prelimCourse', 'Swim-off': 'swimOffCourse', Semifinals: 'swimOffCourse' };
 
 function events(model) {
   return [...model.events.values()].sort((a, b) => (Number(a.number) || 0) - (Number(b.number) || 0));

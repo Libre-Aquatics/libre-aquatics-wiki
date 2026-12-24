@@ -130,6 +130,14 @@ and a second founder; not confirmed by a primary source. A 2023 accelerator list
 
 Still to research: legal entity, headquarters, when the Swimcloud name replaced
 CollegeSwimming.com exactly. swimcloud.com/pricing/ returned 403 on 2026-12-12.
+
+From building the CL2 file reader, October 2026 (observed in files, not citable): CL2 files
+downloaded from Swimcloud name swimcloud.com, LLC as contact, Hy-Tek, Ltd as software and "0.1
+Alpha" as version, with file label "cl2"; every line passes the CL2 checksum. The CL2 reader
+identifies Swimcloud as the writer from the contact field. One of them writes relay legs nobody
+named as F0 records with the placeholder name "* NO SWIMMER NAME *" and the sex left blank. Hy-Tek
+uses the same placeholder text, but only on split (G0) records, and fills the sex. The SDIF and CL2
+readers report Swimcloud's form as a single note rather than as blank required fields.
 -->
 
 Swimcloud is a swimming results and rankings website. Teams, coaches and meet officials send it

@@ -38,6 +38,13 @@ wiki is to cover the ground: tdsmith/sdif, a Python library from 2023 under Apac
 working from the same 1998 document, and the older reverse-engineering work by Michael
 Walsh and Troy DeLano that the HY3 page already cites.
 
+Its HY3 notes, checked 23 October 2026 against Meet Manager 8.0Gh exports made one setting
+at a time: it reads D1 status * as inactive, where Hy-Tek's own help and the exports give
+foreign; and with hytek-parser it reads B2 95-96 as a masters flag, which is the meet's
+division scoring choice (the class, including masters, is at 97-98). Its reading of the
+touchpad time at E2 66-73 was confirmed by a Meet Manager 8.0Gh export on 3 November 2026;
+its reading of the C2 registering body was not tested in that pass.
+
 Still to research: licence, release history, who dmanusrex is, whether the library is used
 by anything else, and what its STD/ST2 and REC support covers, since those two formats are
 not yet described anywhere on this wiki.

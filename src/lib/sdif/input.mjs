@@ -7,7 +7,7 @@ const u8 = (input) => (input instanceof Uint8Array ? input : new Uint8Array(inpu
 
 /**
  * Work out what a file is before trying to read it as SDIF.
- * @returns {{kind: 'zip'|'pdf'|'utf16'|'hy3'|'sdif'|'empty'|'unknown', message?: string}}
+ * @returns {{kind: 'zip'|'pdf'|'rec'|'std'|'masters'|'utf16'|'hy3'|'ev3'|'hyv'|'track'|'sdif'|'html'|'empty'|'unknown', message?: string}}
  */
 export function sniff(input) {
   const b = u8(input);
@@ -15,6 +15,13 @@ export function sniff(input) {
   if (b[0] === 0x50 && b[1] === 0x4b && b[2] === 0x03 && b[3] === 0x04) return { kind: 'zip' };
   if (b[0] === 0x25 && b[1] === 0x50 && b[2] === 0x44 && b[3] === 0x46) {
     return { kind: 'pdf', message: 'This is a PDF, not an SDIF file. Meet programs export SDIF results as .sd3 or .cl2 files, usually inside a .zip.' };
+  }
+  // Hy-Tek's binary files: a mark, a count and a date, in a first block of at least 120 bytes.
+  const mark = /^(REC|STD)[ \d]{4}\d{6}/.exec(new TextDecoder('windows-1252').decode(b.subarray(0, 13)));
+  if (mark && b.length >= 120) {
+    return mark[1] === 'REC'
+      ? { kind: 'rec', message: 'This is a Hy-Tek record file, which lists the holders of swimming records. Open it in the REC file reader.' }
+      : { kind: 'std', message: 'This is a Hy-Tek time standards file. Open it in the STD file reader.' };
   }
   // UTF-16: a byte-order mark, or a NUL in every other byte of the first few hundred.
   const bom16 = (b[0] === 0xff && b[1] === 0xfe) || (b[0] === 0xfe && b[1] === 0xff);
@@ -28,6 +35,12 @@ export function sniff(input) {
         'This file was saved as UTF-16 ("Unicode" in Excel and Notepad). SDIF is plain one-byte text, and meet programs reject this encoding. Save it again as plain text (ANSI or UTF-8) and reopen it.',
     };
   }
+  const start = new TextDecoder('windows-1252').decode(b.subarray(0, 4000));
+  if (/^(WOMEN|MEN|MIXED) *,\d{2,3}[-+]/i.test(start)) {
+    return { kind: 'masters', message: 'This is a masters record file, which is comma-separated text. A spreadsheet program can open it; no reader here does.' };
+  }
+  const events = sniffEvents(start);
+  if (events) return events;
   // Line-length census over the first lines: SDIF and CL2 are 160 wide, HY3 is 130.
   const head = new TextDecoder('windows-1252').decode(b.subarray(0, 8000));
   const lines = head.split(/\r\n|\n|\r/).slice(0, 40).filter((l) => l.length > 0);
@@ -53,6 +66,29 @@ export function sniff(input) {
     return { kind: 'unknown', message: 'This looks like a binary file, not an SDIF text file.' };
   }
   return { kind: 'sdif' };
+}
+
+/**
+ * Recognise Hy-Tek's event-list files by their first line, which is semicolon-delimited: 11
+ * fields in an HYV, 24 to 35 ending in *> in an EV3. Hy-Tek's track and field program writes
+ * a line like an EV3's with a different set of fields, and quotes around its text.
+ */
+function sniffEvents(head) {
+  const line = head.replace(/^\s+/, '').split(/[\r\n]/)[0];
+  const cells = line.split(';');
+  if (cells.length < 9) return null;
+  const date = (s) => /^\s*(\d{1,2}\/\d{1,2}\/\d{4})?\s*$/.test(s ?? '');
+  const ended = /\*>\s*$/.test(line);
+  if (cells.length >= 20 && date(cells[2]) && date(cells[3]) && date(cells[4]) && /[^\s\d]/.test(cells[9] ?? '')) {
+    return { kind: 'ev3', message: 'This is a Hy-Tek EV3 file, which lists the events of a meet and has no results. Open it in the EV3 file reader.' };
+  }
+  if (!ended && cells.length <= 14 && date(cells[1]) && date(cells[2]) && date(cells[3])) {
+    return { kind: 'hyv', message: 'This is a Hy-Tek HYV file, which lists the events of a meet and has no results. Open it in the HYV file reader.' };
+  }
+  if (ended && line.startsWith('"')) {
+    return { kind: 'track', message: "This looks like an event file from Hy-Tek's track and field program, which is laid out differently from a swimming EV3. No reader here opens it." };
+  }
+  return null;
 }
 
 /**
@@ -86,6 +122,22 @@ export function decodeText(input) {
     return { text: new TextDecoder('utf-8').decode(b), encoding: 'utf-8', bom };
   }
   return { text: new TextDecoder('windows-1252').decode(b), encoding: 'windows-1252', bom };
+}
+
+// Windows-1252 places these characters in 0x80-0x9F; every other character below U+0100
+// keeps its own code as its byte value.
+const CP1252_HIGH = '€\u0081‚ƒ„…†‡ˆ‰Š‹Œ\u008dŽ\u008f\u0090‘’“”•–—˜™š›œ\u009džŸ';
+
+/**
+ * The Windows-1252 byte value of one character, as a Hy-Tek program would have written
+ * it. Characters with no Windows-1252 byte count as the sum of their UTF-8 bytes.
+ */
+export function cp1252Byte(ch) {
+  const code = ch.codePointAt(0) ?? 32;
+  const high = CP1252_HIGH.indexOf(ch);
+  if (high >= 0) return 0x80 + high;
+  if (code < 0x100) return code;
+  return [...new TextEncoder().encode(ch)].reduce((a, b) => a + b, 0);
 }
 
 /**
@@ -173,21 +225,22 @@ const SDIF_EXT = /\.(sd3|cl2|sdif|sdi)$/i;
 /**
  * Open a zip and return the SDIF-family files in it. Zips inside the zip (a batch of
  * Meet Manager exports zipped together) are opened one level deep. Each file carries
- * the archive bytes it lives in, for readZipFile.
+ * the archive bytes it lives in, for readZipFile. `ext` picks the files to return; the
+ * HY3 reader passes its own pattern.
  * @returns {Promise<{files: {name: string, entry: any, container: Uint8Array}[], skipped: string[]}>}
  */
-export async function sdifFilesInZip(input, depth = 0) {
+export async function sdifFilesInZip(input, depth = 0, ext = SDIF_EXT) {
   const b = u8(input);
   const entries = zipEntries(b).filter((e) => !e.name.endsWith('/'));
   const files = [];
   const skipped = [];
   for (const entry of entries) {
     const base = entry.name.split('/').pop();
-    if (SDIF_EXT.test(entry.name)) files.push({ name: base, entry, container: b });
+    if (ext.test(entry.name)) files.push({ name: base, entry, container: b });
     else if (/\.zip$/i.test(entry.name) && depth === 0 && !entry.encrypted) {
       try {
         const inner = await zipRead(b, entry);
-        const nested = await sdifFilesInZip(inner, 1);
+        const nested = await sdifFilesInZip(inner, 1, ext);
         files.push(...nested.files.map((f) => ({ ...f, name: `${base} › ${f.name}` })));
         skipped.push(...nested.skipped.map((s) => `${base} › ${s}`));
       } catch {

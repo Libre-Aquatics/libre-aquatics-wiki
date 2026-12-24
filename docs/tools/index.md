@@ -2,8 +2,8 @@
 title: Tools
 seoTitle: Free aquatics tools in the browser
 description: >-
-  Free tools that run in the browser: an SDIF and CL2 file reader, and printable
-  maintenance checklists for timing equipment.
+  Free tools that run in the browser: readers for SDIF, CL2, HY3, EV3, HYV, REC and STD
+  swimming files, and printable maintenance checklists for equipment.
 tags:
   - Software
   - Equipment
@@ -25,8 +25,10 @@ care routine, to a file or a list the reader supplies.
 Each tool has its own page explaining what it does and where its limits are, with links back
 to the articles it draws on.
 
-The tools need JavaScript and no account. The file reader accepts a results file from any program
-that writes SDIF, and comes with an invented sample meet for trying it out. The checklist tool
+The tools need JavaScript and no account. The SDIF reader accepts a results file from any program
+that writes that format, the CL2 and HY3 readers cover Hy-Tek's own two results formats, and the EV3
+and HYV readers cover its event lists. The REC and STD readers open its record and time standards files.
+Each comes with an invented sample file for trying it out. The checklist tool
 covers only products whose sources state how often a task is due, so equipment without a sourced
 interval is missing from its list. It saves each checklist as a PDF that can be filled in on
 screen, or as LaTeX source for a facility that wants to add its own tasks.
@@ -39,6 +41,21 @@ screen, or as LaTeX source for a facility that wants to add its own tasks.
   [CL2](../software/file-formats/cl2.md) results file, or the `.zip` that Meet Manager exports, and shows
   the meet results, every record field by field, a check against the version 3
   specification, and CSV exports
+- [CL2 file reader](cl2-reader.md): opens a Hy-Tek [CL2](../software/file-formats/cl2.md) results,
+  entries or roster file, decodes the columns CL2 adds to SDIF, names the program that
+  wrote it, and checks every line's checksum
+- [HY3 file reader](hy3-reader.md): opens a Hy-Tek [HY3](../software/file-formats/hy3.md) results,
+  entries or roster file, shows its results with the written reasons for disqualifications,
+  every record field by field, and checks every line's checksum
+- [EV3 file reader](ev3-reader.md): opens the [EV3](../software/file-formats/ev3.md) event list Meet Manager
+  exports for Team Manager, shows its sessions, events, fees and qualifying times, and tests its check
+  code
+- [HYV file reader](hyv-reader.md): opens the older [HYV](../software/file-formats/hyv.md) event list in any of
+  its three layouts, and names the course of each qualifying time
+- [REC file reader](rec-reader.md): opens a Hy-Tek [REC](../software/file-formats/rec.md) record file, whose times
+  are stored in binary, and lists the records by age group with their holders and dates
+- [STD file reader](std-reader.md): opens a Hy-Tek [STD](../software/file-formats/std.md) or ST2 time standards
+  file as a table for each course, and points out times that look misplaced
 
 ## See also
 

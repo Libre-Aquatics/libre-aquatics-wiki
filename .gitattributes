@@ -1,3 +1,9 @@
-# SDIF files are fixed-width records ending CR LF; keep them byte-for-byte.
+# Meet files are checksummed records ending CR LF; keep them byte-for-byte.
 *.sd3 binary
 *.cl2 binary
+*.hy3 binary
+*.ev3 binary
+*.hyv binary
+# Binary record and time standards files.
+*.rec binary
+*.std binary

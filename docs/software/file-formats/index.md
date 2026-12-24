@@ -79,7 +79,9 @@ checksum is wrong.[^delano] Volunteers worked out both calculations and posted t
 
 - [Software](../index.md): the programs that read and write these formats
 - [Data tools](../data-tools/index.md): libraries, validators and converters
-- [SDIF file reader](../../tools/sdif-reader.md): opens an SDIF file in the browser
+- [SDIF](../../tools/sdif-reader.md), [CL2](../../tools/cl2-reader.md),
+  [HY3](../../tools/hy3-reader.md), [EV3](../../tools/ev3-reader.md) and
+  [HYV](../../tools/hyv-reader.md) file readers: open each kind of file in the browser
 - [Meet management software](../meet-management/index.md) and
   [team management software](../team-management/index.md): the two ends of the exchange
 
