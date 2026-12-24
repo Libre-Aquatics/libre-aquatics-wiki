@@ -294,7 +294,7 @@ meet product, for live results instead.[^live]
 [^export]: [Swimcloud, Export a result file to Hy-Tek or MaxPreps](https://support.swimcloud.com/hc/en-us/articles/24113885302035-Export-a-result-file-to-Hy-Tek-or-MaxPreps) (support article).
 [^live]: [Swimcloud, Live Results](https://support.swimcloud.com/hc/en-us/articles/33274641724563-Live-Results) (support article, September 2024).
 [^what]: [Swimcloud, What is SwimCloud?](https://web.archive.org/web/20230609154346/https://support.swimcloud.com/hc/en-us/articles/115004669773-What-is-SwimCloud-) (support article, 2022; Internet Archive copy).
-[^cscaa]: [CSCAA, Earhart Selected to Lead CSCAA](https://www.cscaa.org/news/20181023/earhart-selected-to-lead-cscaa) (23 October 2018).
+[^cscaa]: [CSCAA, Earhart Selected to Lead CSCAA](https://web.archive.org/web/20191111200459/http://www.cscaa.org/news/20181023/earhart-selected-to-lead-cscaa) (23 October 2018; archived).
 [^iacs]: [Internet Archive, CollegeSwimming.com, 1 January 2010 snapshot](https://web.archive.org/web/20100102034013/http://collegeswimming.com/) (copyright 2002–2009).
 [^iasc]: [Internet Archive, swimcloud.com, 12 January 2016 snapshot](https://web.archive.org/web/20160112024257/http://swimcloud.com/) (domain offered for sale).
 [^mm]: [HY-TEK, Export Results to Swimcloud](https://hytek.active.com/user_guides_html/swmm7/export-results-to-swimcloud.htm) (Meet Manager 7 user guide).

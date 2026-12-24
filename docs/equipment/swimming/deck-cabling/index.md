@@ -512,7 +512,7 @@ Items listed under [swimming cables and accessories](../accessories/index.md):
 [^harness]: [Swiss Timing, Quantum Mobile Harness User's Manual (3480.500.02, v1.1, August 2019)](https://web.archive.org/web/20230315150623/https://www.swisstiming.com/fileadmin/Resources/Instruction_Manuals/3480.500.02.pdf).
 [^programmer]: [Swiss Timing, Programmer AQ User's Manual (3480.501.02, v1.1, January 2019)](https://web.archive.org/web/20230315150625/https://www.swisstiming.com/fileadmin/Resources/Instruction_Manuals/3480.501.02.pdf).
 [^odb10]: [Swiss Timing, ODB10-SW User's Manual (3494.501.02, v1.7, December 2018)](https://web.archive.org/web/20230315150617/https://www.swisstiming.com/fileadmin/Resources/Instruction_Manuals/3494.501.02.pdf).
-[^sw]: [Swiss Timing, Quantum-Swimming User's Manual (3480.509.02, v1.4, October 2019)](https://www.swisstiming.com/fileadmin/Resources/Instruction_Manuals/3480.509.02.pdf).
+[^sw]: [Swiss Timing, Quantum-Swimming User's Manual (3480.509.02, v1.4, October 2019)](https://www.swisstiming.com/pdfs/3480.509.02.pdf).
 [^ssih]: [US Patent 4,156,870, Sports timing system](https://patents.google.com/patent/US4156870A/en) (SSIH Management Services; filed 1977, granted 1979).
 [^rhac]: [Richmond Hill Aquatic Club, Timing system physical setup at Richvale](https://www.gomotionapp.com/canrhac/UserFiles/Image/QuickUpload/timing-system-physical-setup-at-richvale_095620.docx) (2025).
 [^frules]: [World Aquatics, Facilities Rules 2021–2025](https://resources.fina.org/fina/document/2022/02/08/77c3058d-b549-4543-8524-ad51a857864e/210805-Facilities-Rules_clean.pdf), FR 2.3.2.2 and FR 2.3.4.1.

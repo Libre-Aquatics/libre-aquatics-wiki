@@ -23,7 +23,7 @@ infobox:
   - label: Status
     value: Sold by CTS as of 2026
   - label: Source
-    value: '[CTS shop, CH41-8](https://shop.coloradotime.com/products/8-lane-touchpad-and-pushbutton-primary-cable-harness-ch41-8)'
+    value: '[CTS, Cable Harnesses (CH-xx)](https://coloradotime.com/products/cable-harnesses-ch-xx)'
 maintenance:
   - task: Look for corrosion on the prongs and sockets, and clean or replace any connector that shows it
     intervals: [before-use, start-of-season, end-of-season]
@@ -83,6 +83,8 @@ CH41 family (all held under sources/vendors/colorado-time-systems/):
   primary (touchpad and pushbutton); CH41-6-3/-8-3/-10-3 pushbutton backup; no 12-lane backup in
   any edition; CHE-41P-50M extension for primary only and CHE-41-50M for primary and backup.
   2011 and 2015 add that the harnesses need no extra environmental protection.
+- CTS shop, re-read 2026-12-24: one listing now covers the new primary harnesses, $1,200 to
+  $1,795, with no price per size read; backup harnesses are listed too. Earlier reading below.
 - CTS shop, 2026-10-19: CH41-6 $1,200, CH41-8 $1,350, CH41-10 $1,550 (sold out); listings dated
   June 2016; CH41-12 and the backup harnesses not listed. Also CHI-25-CPUA timer to wallplate
   $275 (belongs to the wall plate page).
@@ -195,9 +197,9 @@ This section lists the CH41 versions and the consoles that take them.
 | Extension, primary and backup | Not stated | None | `CHE-41-50M`[^cat08][^cat15] |
 
 The list is the same in CTS's 2008, 2011 and 2015 catalogues. None of them offers a 12-lane
-backup harness.[^cat08][^cat11][^cat15] As of 2026 the CTS online shop lists the 6-, 8- and
-10-lane primary harnesses at $1,200, $1,350 and $1,550, with the 10-lane one sold out. It does
-not list the 12-lane or backup versions.[^shop] A dealer lists 50 m and 75 ft extensions for the
+backup harness.[^cat08][^cat11][^cat15] In December 2026 the CTS online shop listed new
+primary harnesses from $1,200 to $1,795, and the 6-, 8- and 10-lane backup harnesses at $1,015,
+$1,099 and $1,205. All were out of stock.[^shop] A dealer lists 50 m and 75 ft extensions for the
 primary harness alone and in a Y form for both harnesses.[^jit] No source gives the length of a
 harness or the spacing of its pods.
 
@@ -340,7 +342,7 @@ This section lists the numbers in CTS's catalogues and shop.
 [^cat08]: Colorado Time Systems, Making Time Count (2008 catalogue), cable harnesses and accessories.
 [^cat11]: Colorado Time Systems, Complete Timing, Scoring, Training and Display Solutions (2011), cable harnesses.
 [^cat15]: Colorado Time Systems, Complete Timing, Scoring, Training and Display Solutions (2015), in- and on-deck solutions.
-[^shop]: [Colorado Time Systems, 8-lane touchpad and pushbutton primary cable harness (CH41-8)](https://shop.coloradotime.com/products/8-lane-touchpad-and-pushbutton-primary-cable-harness-ch41-8), with related listings.
+[^shop]: [Colorado Time Systems shop, On-Deck Cable Harnesses](https://shop.coloradotime.com/collections/on-deck-cable-harnesses) (December 2026).
 [^jit]: [Just In Timing, Primary Cable Harness](https://justintiming.com/product/touchpad-cable-harness-primary/) (CH41 compatibility and extensions).
 [^arch]: Colorado Time Systems, Architectural Guidelines: A Guide for Designing Competitive Aquatic Facilities (System 6 edition), site worksheet.
 [^f506]: [Colorado Time Systems, Swimming 5 for the System 5 Sports Timer user guide (F506, Rev. 0698)](https://coloradotime.com/hubfs/CTS%20Website%20%20Assets/Manuals/Swim%20Timing%20Components/System5/System5swim-man.pdf).

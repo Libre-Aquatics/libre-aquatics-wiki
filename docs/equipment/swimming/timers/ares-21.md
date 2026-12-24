@@ -476,7 +476,7 @@ Sources: Swiss Timing datasheets.[^ds][^dsuk]
 [^relay]: [Swiss Timing, Relay break detection in swimming](https://aquaticsgb.com/documents/350/Swiss_Timing_Relay_Break_Detection_Communication.pdf) (official communication 307.225, October 2001).
 [^st2]: Swiss Timing, StartTime II User's Manual (document 3399.502.02, Version 2.1, July 2007).
 [^st3]: Swiss Timing, StartTime III User's Manual (document 3399.504.02).
-[^st4]: [Swiss Timing, StartTime IV E-Gun User's Manual (3481.501.02)](https://www.swisstiming.com/fileadmin/Resources/Instruction_Manuals/3481.501.02.pdf).
+[^st4]: Swiss Timing, StartTime IV E-Gun User's Manual (3481.501.02).
 [^calypso]: Swiss Timing, Calypso 8-digit LED Scoreboard User's Manual (3403.500, version 2.2, August 2016).
 [^sw]: Swiss Timing, Quantum-Swimming User's Manual (3480.509.02, version 1.4, October 2019).
 [^dak]: Daktronics, SW-2000 Series 10" Numeric Digit Display Manual (ED-12156, Rev 14, May 2015).

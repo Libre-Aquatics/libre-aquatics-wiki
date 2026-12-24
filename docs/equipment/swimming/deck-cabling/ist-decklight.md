@@ -39,6 +39,8 @@ Patent: US 7,372,014 B1, Corrosion-proof pool deck connector system, inventors M
   exposed at the pool side.
 History: DECKLIGHT appears in the istime.com menu in the June 2012 capture; the June 2008 capture
   does not mention it. First sale date not established.
+User list dated July 2009, https://web.archive.org/web/20110605120341/http://www.istime.com/istdnn/Products/DECKLIGHT/References.aspx (verified): on trial at Allegan and West Ottawa high
+  schools, Michigan; Sun Prairie, Wisconsin, added February 2010.
 Not established: how the touchpad side is powered (the button charges by induction), lane limits,
   compatibility with other makers' consoles.
 Sources:

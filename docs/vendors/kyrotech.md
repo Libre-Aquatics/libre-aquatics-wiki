@@ -55,9 +55,10 @@ is Baran, the surname in the 1986-1988 directories. A December 2003 page image c
 877-794-6637 number, which ties Hy-Tek's contact note to this company. The February
 2015 captures still sell the AutoCoach; captures indexed for 2013 were not read. The California filing and the officers were not found. Google Patents yielded no matching Kyrotech equipment patent
 under the company and product names checked. The Kyroscope trademark trail points to
-Taroda, serial 72344155, but the full record pages were inaccessible. US3559757 was
-verified. It names Hans R. Weiss and Joseph G. Baran of Northbrook for a Taroda
-automotive patent. The patent supplies no connection between Joseph and Mark and
+Taroda, serial 72344155; the USPTO record, read 2026-12-23, still shows Taroda as owner (its assignment list was not opened). US3559757 was
+verified. It names Hans R. Weiss of Niles and Joseph G. Baran of Northbrook for a Taroda
+automotive patent. Illinois's 1974 corporation list (read 2026-12-23) has Joseph G. Baran as Taroda's
+secretary; see vendors/taroda-industries.md. The patent supplies no connection between Joseph and Mark and
 says nothing about a transfer of timing equipment. Joseph G. Baran of Northbrook also holds US 3,590,181
 (filed 1970, issued 1971), a swimming touchpad, read in full; details are on the Kyrotech touchpads page.
 
@@ -133,8 +134,8 @@ related, and what became of the business after 2015, are not documented.[^site19
 programmable clocks and gave no model names. A Taroda patent for an automotive device
 names Joseph G. Baran of Northbrook as a co-inventor, and the same name and town appear on a 1971 patent for a
 [swimming touchpad](../equipment/swimming/touchpad/kyrotech-touchpads.md). The surname matches Kyrotech's
-contact, but no source states a connection between the two companies or a transfer of the Kyroscope
-line.[^taroda][^first][^patent][^lanepatent][^contact]
+contact, and the State of Illinois listed Joseph G. Baran as Taroda's secretary in 1974. No source states a connection between the two companies or a transfer of the Kyroscope
+line.[^taroda][^first][^patent][^lanepatent][^contact][^corplist]
 
 ## Products
 
@@ -209,6 +210,7 @@ to the Tec-Timer.[^manual][^overview]
 [^taroda]: Taroda Industries, Kyroscope advertisement, Swimming World, April 1982, PDF p. 44 (unnumbered).
 [^patent]: [US Patent 3,559,757, Automobile theft prevention device](https://patentimages.storage.googleapis.com/10/0b/96/37b985e1c417e5/US3559757.pdf#page=1), p. 1.
 [^lanepatent]: [US Patent 3,590,181, Lane switch for swimming timers](https://patents.google.com/patent/US3590181A/en) (issued 1971).
+[^corplist]: [Illinois Secretary of State, Certified List of Domestic and Foreign Corporations, 1974](https://archive.org/details/certifiedlistofd1974unse).
 [^padguide]: Swimming World, buyer's guide, March 1997, p. 18 of the guide, Touch Pads.
 [^lateclock]: Kyrotech Industries, AutoCoach advertisement, Swimming World, July 1986, p. 37.
 [^clocklist]: Swimming World, computer survey, August 1991, p. 34, AutoCoach entry.

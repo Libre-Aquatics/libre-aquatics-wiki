@@ -184,13 +184,13 @@ Swiss Timing does not publish the button's size, weight, switch rating or water 
 
 ## References
 
-[^ptds]: [Swiss Timing, PowerTime II Timing Device datasheet (3434.525.02 B)](https://www.swisstiming.com/fileadmin/Resources/Data/Datasheets/DOCM_MS_PowerTimeII_0913_EN.pdf).
-[^general]: [Swiss Timing, PowerTime II General User's Manual (3462.501.02)](https://www.swisstiming.com/fileadmin/Resources/Instruction_Manuals/3462.501.02_PowerTime2_General.pdf), sections 3.1 and 7.
+[^ptds]: [Swiss Timing, PowerTime II Timing Device datasheet (3434.525.02 B)](https://www.swisstiming.com/pdfs/DOCM_MS_PowerTimeII_0913_EN.pdf).
+[^general]: [Swiss Timing, PowerTime II General User's Manual (3462.501.02)](https://www.swisstiming.com/pdfs/3462.501.02.pdf), sections 3.1 and 7.
 [^xc]: [Swiss Timing, Timing & Scoring System datasheet (12-2015)](https://web.archive.org/web/20231106040624/https://www.swisstiming.com/fileadmin/Resources/Data/Datasheets/DOCM_BT_CC_Timing-Scoring_1215_EN.pdf).
-[^ds2013]: [Swiss Timing, Aquatics Harness Swimming Pool datasheet (HARNESS_3480_1303)](https://www.swisstiming.com/fileadmin/Resources/Data/Datasheets/DOCM_AQ_HarnessSwimmingPool_0913_EN.pdf).
+[^ds2013]: [Swiss Timing, Aquatics Harness Swimming Pool datasheet (HARNESS_3480_1303)](https://www.swisstiming.com/pdfs/DOCM_AQ_HarnessSwimmingPool_0913_EN.pdf).
 [^harness]: [Swiss Timing, Quantum Mobile Harness User's Manual (3480.500.02, v1.1, August 2019)](https://web.archive.org/web/20230315150623/https://www.swisstiming.com/fileadmin/Resources/Instruction_Manuals/3480.500.02.pdf).
-[^sw]: [Swiss Timing, Quantum-Swimming User's Manual (3480.509.02, v1.4, October 2019)](https://www.swisstiming.com/fileadmin/Resources/Instruction_Manuals/3480.509.02.pdf), sections 5.2.2 and 8.1.5.
-[^odb10]: [Swiss Timing, ODB10-SW User's Manual (3494.501.02, v1.7, December 2018)](https://www.swisstiming.com/fileadmin/Resources/Instruction_Manuals/3494.501.02_AQU_ODB10_User_Manual.pdf), section 5.2.1.
+[^sw]: [Swiss Timing, Quantum-Swimming User's Manual (3480.509.02, v1.4, October 2019)](https://www.swisstiming.com/pdfs/3480.509.02.pdf), sections 5.2.2 and 8.1.5.
+[^odb10]: [Swiss Timing, ODB10-SW User's Manual (3494.501.02, v1.7, December 2018)](https://www.swisstiming.com/pdfs/3494.501.02.pdf), section 5.2.1.
 [^concept]: [Swiss Timing, Swimming Concept: Quantum / OSB with footrest (0017.509.02, v4.9, January 2017)](https://web.archive.org/web/20230315150625/https://www.swisstiming.com/fileadmin/Resources/Instruction_Manuals/0017.509.02.pdf).
 [^top8old]: [Omega Electronics, User Manual TOP-8 (3361-511-02, version 2.0)](https://manualzilla.com/doc/5821748/user-manual-top-8) (ManualZilla copy).
 [^avk5]: [AVK Group, Button judge-timekeeper OIT5](https://www.avkgroup.at/catalog/3498.701/) (distributor listing).

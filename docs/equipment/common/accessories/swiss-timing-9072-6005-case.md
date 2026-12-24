@@ -46,7 +46,7 @@ Not established: maker, dimensions, material, weight, inner layout, whether stil
 Sources:
   - Swiss Timing, Aquatics Harness Swimming Pool datasheet, HARNESS_3480_1303 (held, filed under
     timers-consoles/;
-    https://www.swisstiming.com/fileadmin/Resources/Data/Datasheets/DOCM_AQ_HarnessSwimmingPool_0913_EN.pdf).
+    https://www.swisstiming.com/pdfs/DOCM_AQ_HarnessSwimmingPool_0913_EN.pdf).
     Verified.
   - Swiss Timing, Quantum Mobile Harness User's Manual, 3480.500.02 (held). Checked; no case.
 -->

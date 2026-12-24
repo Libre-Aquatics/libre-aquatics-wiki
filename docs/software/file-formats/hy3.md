@@ -1,7 +1,9 @@
 ---
 title: HY3 file format
+seoTitle: HY3 file format (Hy-Tek swim results)
 schemaType: none
-description: "HY3 is Hy-Tek's proprietary fixed-width text format for swimming entries and results, never documented by the company but reverse-engineered in 2010."
+description: "HY3 is the file Hy-Tek Meet Manager and Team Manager use to exchange swim meet entries and results. Hy-Tek never published it; volunteers decoded it."
+updated: 2026-12-24
 tags:
   - Software
   - Meet management
@@ -95,16 +97,34 @@ Gaps that remain, all real:
     hytek-parser carries a bug-fix comment about having previously read the team LSC code
     from the wrong columns and corrupting a fifth of the values.
 
+December 2026 pass. Hy-Tek does name the format in public: Meet Manager 4.0Eg (2 July 2013) fixes relay
+names missing from an HY3 export, Team Manager 7.0Bb (20 June 2012) strips line breaks from names on
+export, and 8.0Fa (6 January 2021) concerns an HY3 import for British Columbia's summer league.
+None of these describes the layout, and no Hy-Tek specification or comment on the volunteers' work
+was found.
+
+New public work, read on GitHub. ajoe2/tunas (Python, created May 2026) carries a field reference,
+docs/formats/hy3_format.md, which marks each field confirmed, inferred or unknown and says it rests on
+public results from Pacific Swimming and Michigan Swimming plus entry files from other regions. It
+gives E2 a full table, the A1 file-type codes and the H2 record, and leaves the C4 to C8 records and
+the letter at E2 column 96 unsolved. That project counts columns from 1; this page counts from 0.
+enagon-athletics/flipturn (TypeScript, created September 2026) reads HY3 but not its G1 splits, and
+does not write HY3. A search summary said it did; its own table says no. Neither library is named in
+the body, in line with how the page treats the other parsers. None of the tunas field claims was
+tested against files for this pass.
+
 Still to research: the CL2 checksum against a real CL2 file, which could not be done here
-because no public CL2 sample was found; whether Hy-Tek has ever acknowledged the format
-publicly; and what the ten unidentified fields in an HYV event line carry.
+because no public CL2 sample was found; and what the ten unidentified fields in an HYV event line
+carry.
 -->
 
 HY3 is the file format Hy-Tek's [Meet Manager](../meet-management/hy-tek-meet-manager.md) and
 [Team Manager](../team-management/hy-tek-team-manager.md) use to move swimming entries and results between
-themselves and to hand them to other software. Hy-Tek has never published a specification
+themselves and to hand them to other software. A club sends its entries to a meet as an HY3 file,
+and the meet host sends the results back as another. Hy-Tek has never published a specification
 for it. What is known about it was worked out by swimming volunteers between 2010 and 2013
-and has been public ever since.
+and has been public ever since. Hy-Tek's release notes mention HY3 imports and exports by name but
+do not describe the layout.[^mm4notes][^tm7notes]
 
 ## Form
 
@@ -252,7 +272,8 @@ metadata still records who wrote them and when.[^resources]
 The best-known libraries read HY3 and stop there. One Python parser
 declines to validate checksums at all, raising an error that says the feature is not
 implemented; a second Python project and an R package also read
-only.[^parser][^hyparse][^swimmer]
+only.[^parser][^hyparse][^swimmer] Two libraries that appeared in 2026, one in Python and one in
+TypeScript, read HY3 without writing it.[^tunas][^flipturn]
 
 Writing is possible and has been done. Walsh's plugin exported rosters and meet entries
 that Hy-Tek's Team Manager imported, and a TypeScript library now computes checksums as
@@ -268,8 +289,12 @@ it is easy to see where it comes from: the three best-known tools are all read-o
 The format is not fully known even now. One record type is named in the community
 documentation with no field layout ever published; another appears in a parser's source and
 in no written description at all. The individual result record, which carries the times in
-a results file, has no field table in the main community document, so everything known
-about it comes from reading code.[^delano][^parser]
+a results file, has no field table in the main community document.[^delano][^parser]
+
+A field reference published in 2026 with one of the newer Python libraries fills part of that gap. It
+gives a table for the result record, covering heat, lane, place, watch times and swim date, and grades
+each field by how well it is confirmed. It still lists a one-letter code in that record, and several
+coach and team records, as unsolved.[^tunasref]
 
 Offsets also disagree between implementations, with real consequences: one parser carries a
 note about having previously read a team's regional code from the wrong columns, corrupting
@@ -302,6 +327,11 @@ conversion from HY3.
 [^hyparse]: [jgolliher, hyparse](https://github.com/jgolliher/hyparse) (Python reader, and the source of the sample exports examined here).
 [^sdif]: [USA Swimming, Swimming Data Interchange Format version 3](https://www.usms.org/admin/sdifv3f.txt) (28 April 1998), USSNUM field construction.
 [^swimmer]: [SwimmeR, hy3_parse](https://rdrr.io/cran/SwimmeR/man/hy3_parse.html) (R package reading HY3 results).
+[^tunas]: [ajoe2, tunas](https://github.com/ajoe2/tunas) (Python; created May 2026).
+[^tunasref]: [ajoe2, The Hy-Tek .hy3 file format](https://github.com/ajoe2/tunas/blob/main/docs/formats/hy3_format.md) (field reference).
+[^flipturn]: [enagon-athletics, flipturn](https://github.com/enagon-athletics/flipturn) (TypeScript; created September 2026).
+[^mm4notes]: [HY-TEK, MEET MANAGER 4.0 release notes](https://hytek.active.com/swim/mm/MM4ReleaseNotes/currentupdates.htm) (4.0Eg, July 2013).
+[^tm7notes]: [HY-TEK, TEAM MANAGER 7.0 release notes](https://hytek.active.com/swim/tmII/TM7ReleaseNotes/current_update.htm) (7.0Bb, June 2012).
 [^walsh]: [Michael Walsh, wp-SwimTeam](https://github.com/wp-plugins/wp-swimteam) (PHP; exports rosters and meet entries as HY3, and implements the checksum).
 [^swimlib]: [dmanusrex, swimlib](https://github.com/dmanusrex/swimlib) (TypeScript; reads and writes HY3, created September 2026).
 [^forum]: [sdif-forum](https://groups.google.com/g/sdif-forum) (the Google group founded in 2010 to pool format knowledge).

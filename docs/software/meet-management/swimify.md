@@ -42,6 +42,12 @@ Sources: wiki.swimrankings.net/index.php/swimrankings:Lenex; support.swimify.com
 
 Still to research: the company, its launch date, the live-results side of the product,
 and which federations actually mandate it.
+
+Added 2026-12-22:
+swimify.com has now been read directly. The federation list above is confirmed as the vendor's own claim. The site also
+names a timing bridge for Quantum/Ares, Colorado and ALGE; Lenex and Hy-Tek import and export; para classes with three
+points systems; separate coach, referee, announcer and live-timing programs; and Sport In The Box for TV and scoreboard
+graphics. It claims 10 countries and 600 clubs. The company's legal name and base are still not found.
 -->
 
 This article is a stub. Swimify Meet Manager, formerly WinGrodan, is meet-management software

@@ -51,7 +51,7 @@ Not established: maker, height range, mounting thread, weight, folded length.
 Sources:
   - Swiss Timing, StartTime IV datasheet, 3481.0511-01 (held). Verified.
   - Swiss Timing, StartTime V Electronic Starting Device datasheet, 10-2015 (held;
-    https://www.swisstiming.com/fileadmin/Resources/Data/Datasheets/DOCM_MS_StartTimeV_1015_EN.pdf).
+    https://www.swisstiming.com/pdfs/DOCM_MS_StartTimeV_1015_EN.pdf).
     Verified.
   - Swiss Timing, StartTime V User's Manual, 3481.560.02, Version 1.2, March 2018 (held). Checked;
     no tripod.

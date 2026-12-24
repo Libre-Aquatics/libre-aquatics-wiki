@@ -51,6 +51,12 @@ Update 2026-12-09 (4009 pass): the warranty in the SS2 start system guide (F503 
 4009SB-MS scoreboards, CH41-xx harnesses and SS-xx start systems, under two years' cover. The
 4000A is presumably this console or a revision of it; not confirmed.
 
+Update 2026-12-22: the magazines of 1989 to 1993 advertise a Swimming IV with matching features and do not advertise a System 4000. It may be
+the same hardware; see the notes in swim-iv.md. A Hy-Tek notice in Swimming World, August 1991 (PDF p. 37), does list a Colorado 4000.
+
+Later on 2026-12-22: the evidence that the two are one generation is set out in swim-iv.md. EasyWk lists a serial link to a System 4000A, and
+the Gen7 guide F1034 says the near-end and far-end connectors match those of the System 4000. The Hy-Tek CTS 4 help page probably covers it too.
+
 Still to research: part numbers, the sport programs sold on cards, lane capacity, what the
 meet management computer was, dates of manufacture, the scoreboard interface (the mini
 scoreboard guide F927 warns that consoles older than the System 6 must be set to
@@ -61,7 +67,8 @@ thing to ask for.
 
 This article is a stub. The System 4000 is the Colorado Time Systems sports timing console
 of the late 1980s, the generation before the [System 5](system-5.md), which took its
-sport-specific programs on cards inserted at the rear panel.
+sport-specific programs on cards inserted at the rear panel. It is probably the console advertised
+from 1989 as the [Swim IV](swim-iv.md#relationship-to-the-system-4000).
 
 See the overview of [swim timing consoles](index.md) for the shared background that applies to every CTS
 timing console.

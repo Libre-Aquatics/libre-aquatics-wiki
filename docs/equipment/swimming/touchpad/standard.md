@@ -29,7 +29,7 @@ infobox:
   - label: Manual
     value: CTS F147
     href: >-
-      https://spanish.coloradotime.com/manuals/touchpad-man.pdf
+      https://coloradotime.com/hubfs/CTS%20Website%20%20Assets/Manuals/Swim%20Timing%20Components/Touchpads/Touchpad_Manual_F147.pdf
 maintenance:
   - task: Look for corrosion on the plug, and clean or replace it if there is any
     intervals: [before-use, start-of-season, end-of-season]
@@ -244,7 +244,7 @@ AquaGrip version of the same size, with the `G` added, wherever one exists.[^dat
 
 ## References
 
-[^f147]: [Colorado Time Systems, Standard and AquaGrip Touchpads User Guide (F147)](https://spanish.coloradotime.com/manuals/touchpad-man.pdf) (Rev. 202604).
+[^f147]: [Colorado Time Systems, Standard and AquaGrip Touchpads User Guide (F147)](https://coloradotime.com/hubfs/CTS%20Website%20%20Assets/Manuals/Swim%20Timing%20Components/Touchpads/Touchpad_Manual_F147.pdf) (Rev. 202604).
 [^f147old]: Colorado Time Systems, Touchpads User Guide (F147, Rev. 201407, July 2014), the earlier edition of the same manual.
 [^standard]: [Colorado Time Systems, Standard Touchpads](https://coloradotime.com/products/standard-touchpads) (marked discontinued).
 [^legacy]: [Colorado Time Systems, Standard Touchpads](https://www.coloradotime.com/standard-championship-touchpads/) (older product page; full size, part-number and weight table).

@@ -29,11 +29,12 @@ equipment/swimming/timers/data-time.md.
 - Later ads: December 1982, July, August, September and December 1983, January 1984 (PDF p. 69). Swimming Technique, November
   1981 to May 1984. Read as text only.
 - The OmniSport 1000 is the Daktronics console in November 1986 and November 1988 ads. That it replaced this timer is inferred.
+- Swimming Technique, May 1981, PDF p. 27: earliest ad found (added 2026-12-22).
 Not found: manual, price, resolution (a rival's October 1981 table gives Daktronics timers 0.01 s only).
 -->
 
 This article is a stub. The Swimmaster 100 was a [Daktronics](../../../vendors/daktronics.md) printing swim timer for up
-to nine lanes, advertised from September 1981 to 1984. Its front panel carried the logo of the older
+to nine lanes, advertised from May 1981 to 1984. Its front panel carried the logo of the older
 [Data-Time](data-time.md) system beside that of Daktronics.
 
 See the [timers overview](index.md) for the shared background that applies to every timing console.

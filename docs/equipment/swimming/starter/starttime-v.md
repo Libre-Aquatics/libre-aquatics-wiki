@@ -31,7 +31,7 @@ infobox:
   - label: Manual
     value: Swiss Timing 3481.560.02
     href: >-
-      https://www.swisstiming.com/fileadmin/Resources/Instruction_Manuals/3481.560.02_STV_Egun_User_Manual.pdf
+      https://www.swisstiming.com/pdfs/3481.560.02.pdf
 maintenance: none
 ---
 
@@ -305,8 +305,8 @@ package.[^datasheet][^manual]
 ## References
 
 [^tones]: [Libre Aquatics Wiki, Start systems: start tones](index.md#start-tones) (recordings measured for the wiki, 2026).
-[^datasheet]: [Swiss Timing, StartTime V Electronic Starting Device datasheet (10-2015)](https://www.swisstiming.com/fileadmin/Resources/Data/Datasheets/DOCM_MS_StartTimeV_1015_EN.pdf).
-[^manual]: [Swiss Timing, StartTime V User's Manual (3481.560.02, Version 1.2, March 2018)](https://www.swisstiming.com/fileadmin/Resources/Instruction_Manuals/3481.560.02_STV_Egun_User_Manual.pdf).
-[^egunds]: [Swiss Timing, e-GUN Electronic Starting System datasheet (EGUN_3434_1303, 09-2013)](https://www.swisstiming.com/fileadmin/Resources/Data/Datasheets/DOCM_MS_EgunStartingSystem_0913_EN.pdf) (the e-gun as a new-generation flash gun replacing the powder gun and its transducer, debuting at the Vancouver Winter Games and run from the earlier StartTime IV).
+[^datasheet]: [Swiss Timing, StartTime V Electronic Starting Device datasheet (10-2015)](https://www.swisstiming.com/pdfs/DOCM_MS_StartTimeV_1015_EN.pdf).
+[^manual]: [Swiss Timing, StartTime V User's Manual (3481.560.02, Version 1.2, March 2018)](https://www.swisstiming.com/pdfs/3481.560.02.pdf).
+[^egunds]: [Swiss Timing, e-GUN Electronic Starting System datasheet (EGUN_3434_1303, 09-2013)](https://www.swisstiming.com/pdfs/DOCM_MS_EgunStartingSystem_0913_EN.pdf) (the e-gun as a new-generation flash gun replacing the powder gun and its transducer, debuting at the Vancouver Winter Games and run from the earlier StartTime IV).
 [^core77]: [Core77, Omega's Olympic Electronic Starting Pistol Redesign](https://www.core77.com/posts/23073/omegas-olympic-electronic-starting-pistol-redesign-23073) (the electronic gun debuted at the 2010 Vancouver Olympics, makes no report of its own, and sounds only through speakers wired behind each competitor).
 [^swisswatches]: [Swisswatches Magazine, To a Millionth of a Second: How Omega's Timekeeping Lab Revolutionised Olympic Timing](https://swisswatches-magazine.com/omegas-timekeeping-lab/) (the electronic starting pistol replaced the traditional revolver at the 2010 Vancouver Winter Olympics, first for short track and speed skating, with loudspeakers behind each starting block so all competitors hear the start simultaneously).

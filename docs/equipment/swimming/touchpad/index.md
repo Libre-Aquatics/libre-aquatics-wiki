@@ -345,9 +345,9 @@ Seiko plates; this page is the shared overview they refer back to.
 
 [^algecat]: [ALGE-Timing, Aquatic Sports](https://alge-timing.com/downloads/leaflets/Swimming_KE.pdf) (catalogue, June 2026), pp. 8–9.
 [^ocp5man]: Swiss Timing, Touchpad OCP5 User's Manual (2924.510.02, version 3.1, February 2015).
-[^ocp5ds]: [Swiss Timing, Omega OCP5 Touchpad datasheet](https://www.swisstiming.com/fileadmin/Resources/Data/Datasheets/DOCM_AQ_OCP5Touchpad_1015_EN.pdf) (10-2015).
+[^ocp5ds]: [Swiss Timing, Omega OCP5 Touchpad datasheet](https://www.swisstiming.com/pdfs/DOCM_AQ_OCP5Touchpad_1015_EN.pdf) (10-2015).
 [^frules]: [World Aquatics, Facilities Rules 2021–2025](https://resources.fina.org/fina/document/2022/02/08/77c3058d-b549-4543-8524-ad51a857864e/210805-Facilities-Rules_clean.pdf), FR 2.1.1–2.1.2 and FR 2.2.1 (length), FR 2.3 (touch panels: FR 2.3.4; backup: FR 2.3.5).
-[^f147]: [Colorado Time Systems, Standard and AquaGrip Touchpads User Guide (F147)](https://spanish.coloradotime.com/manuals/touchpad-man.pdf).
+[^f147]: [Colorado Time Systems, Standard and AquaGrip Touchpads User Guide (F147)](https://coloradotime.com/hubfs/CTS%20Website%20%20Assets/Manuals/Swim%20Timing%20Components/Touchpads/Touchpad_Manual_F147.pdf).
 [^datasheet]: [Colorado Time Systems, AquaGrip Touchpads datasheet](https://coloradotime.com/products/aquagrip-touchpads).
 [^aquagrip]: [Colorado Time Systems, AquaGrip Touchpads](https://coloradotime.com/products/aquagrip-touchpads).
 [^standard]: [Colorado Time Systems, Standard Touchpads](https://coloradotime.com/products/standard-touchpads).

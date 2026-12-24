@@ -1,6 +1,8 @@
 ---
 title: The Active Network
-description: "The Active Network, an American event registration software company, listed here because it has owned Hy-Tek Sports Software since 2008."
+seoTitle: Active Network, owner of Hy-Tek software
+description: "The Active Network is an American event registration software company that has owned Hy-Tek Sports Software since 2008 and publishes the Meet Mobile app."
+updated: 2026-12-24
 sameAs:
   - https://en.wikipedia.org/wiki/Active_Network,_LLC
   - https://www.wikidata.org/wiki/Q18204835
@@ -44,8 +46,7 @@ of customers in over 100 countries. Different measures, and both are the company
 
 Structure. Active's own pages describe divisions including ActiveEndurance for race
 management and ActiveSports for league and team software, with the Hy-Tek branded products
-owned, copyrighted and supported by Active. Active also owns Meet Mobile, acquired
-separately.
+owned, copyrighted and supported by Active.
 
 Absent from the magazines entirely. A corpus-wide search of Swimming World, Swimming
 Technique and SwimNews for Active Network, activenetwork and active.com returns only
@@ -53,9 +54,20 @@ unrelated event-registration and camp-booking links. Neither the acquisition nor
 is reported in the swimming press held here.
 
 Still to research: Active's own corporate history, ownership changes and current parent,
-which are outside this wiki's scope but bear on whether the Hy-Tek line has a future; when
-Meet Mobile was acquired and from whom; and whether Active has released any new swimming
-product since 2008 as opposed to maintaining what it bought.
+which are outside this wiki's scope but bear on whether the Hy-Tek line has a future.
+
+Added 2026-12-24. Correction: this page and the Meet Mobile stub said Active had acquired Meet
+Mobile. No source supports that. Active's About Us timeline records the app as a 2012 launch,
+and its blog post announces the launch in the company's own name, just before the swimming
+trials in Omaha; the page now shows a January 2020 date but its text and links are from 2012.
+Who wrote the app is still not stated anywhere read.
+Verified: About Us timeline (Hy-Tek 2008, Meet Mobile 2012, Swim Manager 2014, Global Payments
+2017; it names no founding year); Global Payments release of 6 September 2017 (communities and
+sports divisions, bought from Vista Equity Partners); Swimming World, 23 December 2014
+(subscription prices). Active's swim page lists Hy-Tek, Swim Manager and Meet Mobile.
+From Wikipedia only, so not used in the body: founding in 1998 or 1999, the 2011 share listing,
+the 2013 sale to Vista for $1.05 billion. Bloomberg reported in November 2024 that Global
+Payments was weighing a sale of Active; no sale was found by December 2026.
 -->
 
 The Active Network is an American software company in event registration and participation
@@ -70,8 +82,23 @@ performance software, administrative tracking, a web-based Team Manager Online a
 for Palm OS handhelds among what changed hands.[^active08] Active describes the Hy-Tek
 branded products as owned, copyrighted and supported by it.[^hytekabout]
 
-It also owns [Meet Mobile](../software/live-results/meet-mobile.md), the live-results application that
-publishes what Meet Manager scores, which it acquired separately.[^meetmobile]
+## Swimming products since 2008
+
+Active launched [Meet Mobile](../software/live-results/meet-mobile.md), a phone application that
+publishes what Meet Manager scores, in June 2012.[^meetmobile][^about] In December 2014 it announced
+version 2.0, which put meet results behind a subscription of $1.99 a month or $5.99 a year. Meet hosts could still
+post live results from Meet Manager to their own websites without a charge from
+Active.[^swmeetmobile]
+
+[ACTIVEWorks Swim Manager](../software/meet-management/activeworks-swim-manager.md), a web product
+for club administration, followed in 2014.[^about] Active's page for swim programs now offers three
+products: Hy-Tek, Swim Manager and Meet Mobile.[^swim]
+
+## Ownership
+
+Global Payments, a payment processing company, bought Active's communities and sports divisions
+from Vista Equity Partners in September 2017.[^gp] Neither the announcement nor Active's own
+timeline says what the sale meant for the Hy-Tek programs.[^gp][^about]
 
 Active makes no aquatics equipment and is not otherwise covered here.
 
@@ -87,3 +114,7 @@ Active makes no aquatics equipment and is not otherwise covered here.
 [^active08]: [The Active Network, Acquisition of HY-TEK Sports Software Businesses](https://info.activenetwork.com/news-and-events/active-press-releases/archive/the-active-network-establishes-leadership-position-in-swimming-and-track-and-field-markets-with-acquisition-of-hy-tek-sports-software-business) (8 July 2008).
 [^hytekabout]: [HY-TEK Sports Software, About Us](https://hytek.active.com/about-us.html).
 [^meetmobile]: [The Active Network, Meet Mobile swim app](https://www.activenetwork.com/blog/meet-mobile-swim-app-launches).
+[^about]: [The Active Network, About Us](https://www.activenetwork.com/about-us) (company timeline).
+[^swmeetmobile]: [Swimming World, New Paid Features in Meet Mobile](https://www.swimmingworldmagazine.com/news/active-com-explains-new-features-meet-mobile-subscription-model-moves-forward/) (23 December 2014).
+[^swim]: [The Active Network, For Swim Programs](https://www.activenetwork.com/swim) (as of December 2026).
+[^gp]: [Global Payments, Completes Acquisition of ACTIVE Network](https://investors.globalpayments.com/news-events/press-releases/detail/111/global-payments-completes-acquisition-of-active-network) (6 September 2017).

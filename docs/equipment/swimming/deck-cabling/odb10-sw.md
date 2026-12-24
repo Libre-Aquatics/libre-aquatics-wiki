@@ -29,7 +29,7 @@ infobox:
   - label: Introduced
     value: By December 2011
   - label: Manual
-    value: '[ODB10-SW User''s Manual (3494.501.02)](https://www.swisstiming.com/fileadmin/Resources/Instruction_Manuals/3494.501.02_AQU_ODB10_User_Manual.pdf)'
+    value: '[ODB10-SW User''s Manual (3494.501.02)](https://www.swisstiming.com/pdfs/3494.501.02.pdf)'
 maintenance:
   - task: Switch off and disconnect the Quantum
     intervals: [after-use]
@@ -271,7 +271,7 @@ product. A distributor lists it as discontinued, at 60 × 40 × 23.5 cm and 13�
 
 ## References
 
-[^manual]: [Swiss Timing, ODB10-SW User's Manual (3494.501.02, v1.7, December 2018)](https://www.swisstiming.com/fileadmin/Resources/Instruction_Manuals/3494.501.02_AQU_ODB10_User_Manual.pdf).
+[^manual]: [Swiss Timing, ODB10-SW User's Manual (3494.501.02, v1.7, December 2018)](https://www.swisstiming.com/pdfs/3494.501.02.pdf).
 [^concept]: [Swiss Timing, Swimming Concept: Quantum / OSB with footrest (0017.509.02, v4.9, January 2017)](https://web.archive.org/web/20230315150625/https://www.swisstiming.com/fileadmin/Resources/Instruction_Manuals/0017.509.02.pdf).
-[^programmer]: [Swiss Timing, Programmer AQ User's Manual (3480.501.02)](https://www.swisstiming.com/fileadmin/Resources/Instruction_Manuals/3480.501.02_AQU_Programmer_User_Manual.pdf).
+[^programmer]: [Swiss Timing, Programmer AQ User's Manual (3480.501.02)](https://www.swisstiming.com/pdfs/3480.501.02.pdf).
 [^avk]: [AVK Group, Distribution box ODB10](https://www.avkgroup.at/catalog/distribution-box-odb10/) (distributor listing, October 2026).

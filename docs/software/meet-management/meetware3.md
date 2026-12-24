@@ -30,8 +30,8 @@ Current catalogue (istime.com product catalogue, read 2026-12-12 (the store's pr
   one program on one computer. Extra networked computers handle deck seeding and offline scoring.
   Replacement USB drive MEETWARE3-USB ($45) needs the licensee name.
 History: MEETWARE is in the istime.com software menu in the June 2012 and June 2016 captures. The 1998
-  site sold SWIMWARE software covering timing, meet and team management, the same scope; that
-  MEETWARE descends from it is inferred, not stated.
+  site sold SWIMWARE software covering timing, meet and team management, the same scope. IST's 2017 news post says
+  MEETWARE and TIMEWARE grew out of SWIMWARE, https://web.archive.org/web/20201126071627/https://www.istime.com/news/page/4/ (verified).
 Not established: operating system requirements, file formats (SDIF, Hy-Tek import or export), release
   dates of MEETWARE and MEETWARE3.
 Sources:

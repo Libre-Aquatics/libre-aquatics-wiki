@@ -303,6 +303,6 @@ model or the TOP-8 version it was tested with.
 [^hytek]: [Hy-Tek, Meet Manager 6 guide, Omega PowerTime](https://hytek.active.com/user_guides_html/swmm6/omegapowertime.htm).
 [^hytekow]: [Hy-Tek, Meet Manager 6 guide, Omega Power Time open water download](https://hytek.active.com/user_guides_html/swmm6/omegapowertime2.htm).
 [^splashfaq]: [Splash Software, Splash Meet Manager 11 FAQ](https://wiki.swimrankings.net/images/4/45/Meet_Manager_FAQ.pdf) (October 2011).
-[^piccolo]: [Swiss Timing, Omega Piccolo White swimming scoreboard datasheet (10-2015)](https://www.swisstiming.com/fileadmin/Resources/Data/Datasheets/DOCM_AQ_PiccoloWhite_1015_EN.pdf).
+[^piccolo]: [Swiss Timing, Omega Piccolo White swimming scoreboard datasheet (10-2015)](https://www.swisstiming.com/pdfs/DOCM_AQ_PiccoloWhite_1015_EN.pdf).
 [^sw2000]: Daktronics, SW-2000 Series 10" Numeric Digit Display Manual (ED-12156, Rev 14, May 2015), drawing A-118395.
 [^as5000]: Daktronics, All Sport 5000 Series Control Console Operation Manual (ED-11976, Rev 32, November 2024), track.

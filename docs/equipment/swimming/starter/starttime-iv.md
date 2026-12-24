@@ -207,7 +207,7 @@ E-gun:
 ## References
 
 [^datasheet]: Swiss Timing, StartTime IV Electronic Starting Device datasheet (document 3481.0511-01).
-[^st4man]: [Swiss Timing, StartTime IV E-Gun User's Manual (3481.501.02)](https://www.swisstiming.com/fileadmin/Resources/Instruction_Manuals/3481.501.02.pdf), section 5.1 Dimensions and weights.
-[^stv]: [Swiss Timing, StartTime V Electronic Starting Device datasheet (10-2015)](https://www.swisstiming.com/fileadmin/Resources/Data/Datasheets/DOCM_MS_StartTimeV_1015_EN.pdf) (the incompatibility of the V's e-gun and microphone unit with the older device; V main-unit and e-gun specifications used for comparison).
-[^egun]: [Swiss Timing, e-GUN Electronic Starting System datasheet (EGUN_3434_1303, 09-2013)](https://www.swisstiming.com/fileadmin/Resources/Data/Datasheets/DOCM_MS_EgunStartingSystem_0913_EN.pdf) (the e-gun as a new-generation flash gun replacing the powder gun and its transducer, debuting at the Vancouver Winter Games and run from the StartTime IV).
+[^st4man]: Swiss Timing, StartTime IV E-Gun User's Manual (3481.501.02), section 5.1 Dimensions and weights.
+[^stv]: [Swiss Timing, StartTime V Electronic Starting Device datasheet (10-2015)](https://www.swisstiming.com/pdfs/DOCM_MS_StartTimeV_1015_EN.pdf) (the incompatibility of the V's e-gun and microphone unit with the older device; V main-unit and e-gun specifications used for comparison).
+[^egun]: [Swiss Timing, e-GUN Electronic Starting System datasheet (EGUN_3434_1303, 09-2013)](https://www.swisstiming.com/pdfs/DOCM_MS_EgunStartingSystem_0913_EN.pdf) (the e-gun as a new-generation flash gun replacing the powder gun and its transducer, debuting at the Vancouver Winter Games and run from the StartTime IV).
 [^core77]: [Core77, Omega's Olympic Electronic Starting Pistol Redesign](https://www.core77.com/posts/23073/omegas-olympic-electronic-starting-pistol-redesign-23073) (the electronic gun debuted at the 2010 Vancouver Olympics, makes no report of its own, and sounds only through speakers wired behind each competitor; the earlier failed attempt to wire a live pistol to loudspeakers).

@@ -157,7 +157,7 @@ The figures for size and weight disagree across ALGE's documents:
 | 2017 general catalogue | 740 × 560 × 400 mm | 24 kg |
 | 2020 Spanish leaflet | 740 × 560 × 400 mm | 24 kg |
 | TM-SWIM manual (2024) | 740 × 560 × 400 mm, "see drawing" | 25 kg |
-| 2021 drawing in the manual | 751 × 600 × 610 mm | — |
+| 2021 drawing in the manual | 751 × 600 × 610 mm | Not stated |
 | Product page (2026) | 600 × 740 × 610 mm | 24 kg |
 | 2026 aquatics catalogue | 740 × 560 × 400 mm | 24 kg |
 

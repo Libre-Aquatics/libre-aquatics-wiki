@@ -31,6 +31,8 @@ infobox:
     value: 10 lb (4.5 kg)
   - label: Power
     value: Mains wallpack; internal backup battery (about 10 min)
+  - label: Status
+    value: Being retired; no new orders planned as of fall 2023
   - label: Manual
     value: Daktronics ED-13312
     href: >-
@@ -59,7 +61,7 @@ Research note, added 2026-10-21 while building out daktronics-lane-interface.md:
 DD4199116 (an SW-2000 time-of-day article) has a section headed "OmniSport EOL plan as of fall
 2023": Daktronics has decided to sunset the OmniSport timing system, no new orders are planned,
 and existing systems have up to a 7-year service plan. pc-2001.md cites the same decision from
-KB DD2796781. This page does not yet carry a status line; add one when the page is next revised.
+KB DD2796781. Status line added 2026-12-22.
 Maintenance checklist (3 December 2026): ED-13312 Basic Timing System Maintenance and DD3691471 (six-monthly) OmniSport 2000 rows were read.
 -->
 
@@ -99,13 +101,16 @@ computer each have their own ports.[^manual]
 
 ## History and predecessors
 
+Daktronics is retiring the console. Its support notes say that, as of fall 2023, no new orders were
+planned and existing systems could have a service plan of up to seven years.[^kbeol]
+
 The OmniSport 2000 is the third of Daktronics' OmniSport swim timing consoles and
 the only one the company still documents; its predecessors survive mainly in the
 interface guides of Hy-Tek's MEET MANAGER software and in period discussion among
 timing operators, and Daktronics publishes no manuals or specifications for
 either.[^usenet] The earliest of the line, the
 [OmniSport 1000](omnisport-1000.md), was a results-and-splits console with a
-serial meet-computer interface, in the field by 1996; the
+serial meet-computer interface, in use by April 1986; the
 [OmniSport 6000](omnisport-6000.md) followed as the top model of the line in about
 1995 or 1996. Each is covered in its own article.
 
@@ -296,6 +301,7 @@ programs.[^manual]
 ## References
 
 [^manual]: [Daktronics, OmniSport 2000 Timing Console Operation Manual (ED-13312, Rev 16, 23 May 2019)](https://www.daktronics.com/web-documents/customer-service-manuals/ed13312.pdf).
+[^kbeol]: [Daktronics, Knowledge base article DD4199116](https://www.daktronics.com/en-us/support/kb/DD4199116), OmniSport EOL plan as of fall 2023.
 [^support]: [Daktronics, OmniSport 2000 console support](https://www.daktronics.com/en-us/support/controllers/omnisport-2000) (aquatics and track timing; diving and rodeo judging via RC-100 and JC-100 controllers; built-in thermal printer).
 [^revhist]: [Daktronics, All Sport & OmniSport Revision Histories (DD3679410, Rev 06, 5 November 2024)](https://www.daktronics.com/web-documents/customer-service-manuals/dd3679410.pdf) (OmniSport 2000 initial software release 16 August 2002; OmniSport 6000 compatibility mode noted in version 3.1.7).
 [^usenet]: [rec.sport.swimming, Timing Systems: Daktronics vs Colorado (August-September 1996)](https://groups.google.com/g/rec.sport.swimming/c/RSGSrRXawPA) (period Usenet discussion; the Daktronics 1000 weighed against the CTS System 5, and the OmniSport 6000 described as newly introduced).

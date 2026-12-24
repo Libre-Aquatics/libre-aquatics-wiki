@@ -108,7 +108,8 @@ Web (2026-10-16):
   a similar powered chain.
 
 Not found: internal circuit; what Lane Modules I to III were or when; which of 0A-1056-0103 and
-0F-1056-0064 is which; dimensions; lead length; whether the OmniSport 6000 or 1000 used it.
+0F-1056-0064 is which; dimensions; lead length. (Added 2026-12-22: the OmniSport
+1000 and 6000 used 0A-1056-0103, per drawings A-130978 and A-130977 in ED-12156 Rev 14.)
 -->
 
 The Daktronics lane module is the on-deck connection box for one lane of a
@@ -153,7 +154,9 @@ CTS System 6, whose inputs are simple contact closures, it does not.[^mnswim]
 
 The label on the module photographed in the 2019 manual is dated July 2003.[^manual] Daktronics
 also lists `0A-1056-0103` and `0F-1056-0064` as lane modules, without saying how they differ
-from the Lane Module IV; earlier models numbered I to III have not been documented.[^kblanemod]
+from the Lane Module IV; earlier models numbered I to III have not been documented.[^kblanemod] A
+drawing of April 2000 shows `0A-1056-0103` with the [OmniSport 1000](../timers/omnisport-1000.md) and
+[OmniSport 6000](../timers/omnisport-6000.md) consoles.[^ed12156]
 
 ## Lane identification
 
@@ -264,3 +267,4 @@ This section lists the parts used with the module.
 [^maint]: Daktronics, Aquatics Maintenance Checklist (DD3691471, July 2017), on-deck equipment.
 [^mnswim]: [Minnesota Swimming, Timing Systems 101](https://www.gomotionapp.com/czmnlsc/UserFiles/File/Officials/Clinics/eq101-nov2024_044097.pdf) (officials' clinic slides, November 2024).
 [^kbclean]: [Daktronics, How do I maintain or clean a pool's OmniSport 2000 and timing system? (KB DD2425415)](https://www.daktronics.com/en-us/support/kb/DD2425415).
+[^ed12156]: [Daktronics, SW-2000 Series Display Manual (ED-12156, Rev 14, 15 May 2015)](https://www.daktronics.com/web-documents/customer-service-manuals/ed12156.pdf), drawings A-130977 and A-130978.

@@ -50,7 +50,7 @@ Not established: connector types, wire gauge, weight, whether it is on a winder,
 
 Sources:
   - Swiss Timing, e-GUN Electronic Starting System datasheet, EGUN_3434_1303 (held;
-    https://www.swisstiming.com/fileadmin/Resources/Data/Datasheets/DOCM_MS_EgunStartingSystem_0913_EN.pdf).
+    https://www.swisstiming.com/pdfs/DOCM_MS_EgunStartingSystem_0913_EN.pdf).
     Verified.
   - Swiss Timing, E-Gun / StartTime IV User's Manual, 3481.501.02, Version 1.1, August 2011,
     sections 2.1.3 and 4.2 (held). Verified for context only.

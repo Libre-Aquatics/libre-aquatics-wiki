@@ -4,7 +4,7 @@ seoTitle: Kyroscope swim timing console
 description: >-
   The Kyroscope was a battery-powered swim timer and place judge made by Taroda Industries of
   Chicago from 1969, with touch pads, split timers and printers.
-updated: 2026-12-19
+updated: 2026-12-23
 tags:
   - Equipment
   - Timing
@@ -65,7 +65,7 @@ was read as text.
   source says the pads were made to the patent. No Kyroscope timer patent was found, though every ad
   to 1980 says patent pending.
 - Trademark KYROSCOPE, US serial 72344155, filed 20 November 1969 for timing and finish order apparatus:
-  seen only as a search summary of Justia, whose page refuses automated access.
+  USPTO record read 2026-12-23; registered 26 October 1971, expired 1992.
 - Web searches for a manual, brochure, court case or company filing found none. How Taroda ended is unknown.
 Maintenance: no source gives a task or interval.
 -->
@@ -119,13 +119,15 @@ depends on the starting signal and the touch pads.
 
 ## Touch pads
 
-In 1969 each lane could have a touch switch that was built in or removable.[^ad6908] By 1972 Taroda sold pads
+In 1969 each lane could have a touch switch that was built in or removable.[^ad6908] An advertisement in
+January 1970 pictured a pad 6-1/2 ft wide and 3 ft high, made of narrow upright panels in a frame.[^ad7001] By 1972 Taroda sold pads
 for any lane width that lifted out of the pool. A standard pad weighed 55 lb. Versions were offered at water level and above
 it.[^ad7202] A used system sold in 1973 had pads on adjustable gutter brackets.[^sdi73]
 
 A 1971 patent by Joseph G. Baran of Northbrook, Illinois, for a swimming lane switch also shows one pad that
-reaches below the water and one entirely above it. Baran was a co-inventor on a separate Taroda patent.
-No source states that the Kyroscope pads used his design.[^baran][^taroda-patent]
+reaches below the water and one entirely above it. Baran was a co-inventor on a separate Taroda patent and
+was the company's secretary in 1974. His drawings show the same row of upright panels as the 1970 advertisement, though no
+source states that the Kyroscope pads used his design.[^baran][^taroda-patent][^corplist]
 
 ## Models
 
@@ -200,6 +202,7 @@ Figures are Taroda's, for the original console.
 [^ad6908]: Taroda Industries, Kyroscope advertisement, Swimming World, August 1969, p. 29.
 [^stark69]: Swimming World, Soundings, October 1969, p. 16, note on Paul Stark.
 [^stark70]: Paul Stark, letter, Swimming World, February 1970, p. 54.
+[^ad7001]: Taroda Industries, Kyroscope advertisement, Swimming World, January 1970, p. 37.
 [^ad7006]: Taroda Industries, Kyroscope advertisement, Swimming World, June 1970, p. 36.
 [^ncaa70]: Swimming World, photograph caption, June 1970, p. 50.
 [^ad7102]: Taroda Industries, Kyroscope advertisement, Swimming World, February 1971, p. 38.
@@ -226,4 +229,5 @@ Figures are Taroda's, for the original console.
 [^ad8204]: Taroda Industries, Kyroscope Mark II advertisement, Swimming World, April 1982, PDF p. 44.
 [^kt8209]: Kyrotech Industries, AutoCoach advertisement, Swimming World, September 1982, p. 72.
 [^baran]: [US Patent 3,590,181, Lane switch for swimming timers](https://patents.google.com/patent/US3590181A/en) (filed 1970, issued 1971).
+[^corplist]: [Illinois Secretary of State, Certified List of Domestic and Foreign Corporations, 1974](https://archive.org/details/certifiedlistofd1974unse).
 [^taroda-patent]: [US Patent 3,559,757, Automobile theft prevention device](https://patents.google.com/patent/US3559757A/en) (issued 1971).

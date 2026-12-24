@@ -361,7 +361,7 @@ This section lists the parts the manuals name for the timer.
 [^hist2001]: [ALGE-Timing, history page](https://web.archive.org/web/20010515053846/http://alge-timing.com:80/alge/history-e.htm) (archived May 2001).
 [^about2018]: [ALGE-Timing, About](https://web.archive.org/web/20180904071141/https://alge-timing.com/AlgeTiming_V2/en/about.html) (archived September 2018).
 [^gaz4]: [ALGE, Display Board GAZ4](https://www.splitsecond.com.au/manuals/gaz4-be.pdf) (manual, Version E-98-06-22).
-[^gaz5]: [ALGE-Timing, Display Board GAZ5](https://alge-timing.com/downloads/userGuides/gaz5-be.pdf) (manual, Version E120911).
+[^gaz5]: ALGE-Timing, Display Board GAZ5 (manual, Version E120911).
 [^dline]: [ALGE-Timing, Manual D-LINE / D-SAT](https://alge-timing.com/downloads/userGuides/D-LINE-BE.pdf) (Version E240226).
 [^cat2017]: [ALGE-Timing, The Sports Timing Experts](https://www.alge-timing.fi/images/ALGE-yleisesite_eng.compressed.pdf) (general catalogue, 2017), p. 42.
 [^fis2010]: [FIS, Homologated Timing Equipment](https://reliableracing.com/downloads/homologated%20timing%20devices%20FIS.pdf) (list valid as of 22 October 2010).

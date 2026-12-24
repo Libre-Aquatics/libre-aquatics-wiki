@@ -27,6 +27,11 @@ Research notes, EasyClub. Surfaced 2026-10-28 while building out easywk.md.
   - The 2016 EasyWk manual names "EasyBest" as a German best-times program that reads Lenex;
     whether that is an earlier name for this program is not established.
 Still to research: the version history, whether 1.x followed an older numbering, and WebClub.
+
+Added 2026-12-22:
+The version history (easywk.de/clubversion.php) has now been opened. It runs from 1.01 on 2 November 2011 to 1.38 on
+16 September 2026. Version 1.37 (22 July 2026) added the DSV8 format and two kick strokes. Only the first and latest
+entries were read; the rest needs reading before a build-out.
 -->
 
 This article is a stub. EasyClub is the club administration and best-times program that Björn

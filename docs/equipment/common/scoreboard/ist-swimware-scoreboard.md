@@ -41,7 +41,9 @@ History: 1998 site lists SWIMWARE alphanumeric scoreboards and argues against gr
   "Are Pictures Really Worth It?"); January 2003 home page offers alphanumeric or numeric SWIMWARE
   scoreboards. The 2008 home page gives a five-year warranty on all products, against ten years on
   the boards now.
-Not established: character height, cabinet sizes, power, the data protocol, or whether boards accept
+Earlier record: Swimming World, May 1994, PDF p. 71, SWIMWARE board with 6.5 in characters, six or eight lanes. An unnamed LED board built in
+  1991 for Ottawa Hills High School in Grand Rapids was the forerunner (Athletic Business, December 2019).
+Not established: cabinet sizes, power, the data protocol, or whether boards accept
   other makers' consoles (IST sells a cable to run a Colorado LED board from a PC, the reverse case).
 Sources:
   - https://istime.com/products/alphanumeric-scoreboard, https://istime.com/products/numeric-scoreboard, https://istime.com/products/video-graphic-scoreboard (verified).
@@ -50,6 +52,6 @@ Sources:
 
 This article is a stub. SWIMWARE scoreboards are the alphanumeric and numeric LED boards that
 [International Sports Timing](../../../vendors/international-sports-timing.md) has sold for swimming and diving since
-at least 1998, now offered alongside a video board built from LED cabinets.
+1994 or earlier, now offered alongside a video board built from LED cabinets.
 
 See the [scoreboards overview](index.md) for the shared background that applies to every scoreboard.

@@ -1,6 +1,7 @@
 ---
 title: Diving cables and accessories
 description: "Cables and accessories for diving judging equipment: charging station, junction box, wall-box cover and judging cable for Daktronics judge consoles."
+updated: 2026-12-24
 tags:
   - Equipment
   - Diving
@@ -17,6 +18,22 @@ cables.
 - Cables between judging equipment and a timing console.
 
 Base stations and interface boxes are listed under [diving equipment](../index.md).
+
+## Wired and wireless judging connections
+
+This section describes how the Daktronics parts below fit together. An
+[OmniSport 2000](../../swimming/timers/omnisport-2000.md) has two judging ports, J14 and J15. Each
+accepts either a chain of up to nine wired [JC-100](../jc-100.md) consoles or a base station for the
+wireless models.[^manual]
+
+In a pool wired for in-deck judging, a `W-1823` cable runs from the port to a wall plate. Cable in
+the wall carries the connection on to boxes at the other judging locations, where the judges'
+consoles plug in. A termination plug goes on the last console in a chain, and extension
+cables come in lengths of 30, 100 and 200 ft.[^deck][^chain]
+
+The wired console has no battery and draws its power through the cable.[^jcspec] The RC-200 has a
+rechargeable battery that runs it for 8–10 hours, and it recharges from its own
+adapter or on the six-position charging station.[^rc200][^charger]
 
 ## Articles
 
@@ -39,3 +56,12 @@ keypads to Swiss Timing's scoring programs in diving and artistic swimming, is w
 - [Equipment](../../index.md): the equipment reference
 
 See everything tagged [Diving](../../../categories.md).
+
+## References
+
+[^manual]: [Daktronics, OmniSport 2000 Timing Console Operation Manual (ED-13312 Rev 16, 2019)](https://www.daktronics.com/web-documents/customer-service-manuals/ed13312.pdf), section 7.
+[^deck]: Daktronics, DWG-190817, OmniSport 2000 Judging Equipment, In-Deck (2003, rev. 2011), in ED-13312.
+[^chain]: Daktronics, DWG-189089, OmniSport 2000 and JC-100 Equipment (2003, rev. 2011), in ED-13312.
+[^jcspec]: [Daktronics, JC-100 Product Specifications (SL-05775)](https://www.daktronics.com/web-documents/hspr-documents/sl05775.pdf) (September 2014).
+[^rc200]: [Daktronics, RC-200 Product Specifications (DD3715714)](https://www.daktronics.com/web-documents/hspr-documents/dd3715714.pdf) (November 2018).
+[^charger]: Daktronics, DWG-3639831, Charging Station: Specifications and Operation (May 2017), in DD3572889.

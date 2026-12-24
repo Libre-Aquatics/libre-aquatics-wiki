@@ -205,7 +205,7 @@ Atlanta Olympic Games.[^about]
 
 [^about]: [Accusplit, About us](https://accusplit.com/pages/about-us).
 [^cat2018]: [Accusplit, 2018–2019 timing catalog](https://cdn.shopify.com/s/files/1/2172/4517/files/2018_ACCUSPLIT_CATALOG.pdf).
-[^museum]: Collector and museum listings: [Electronics USA, vintage digital stopwatch museum](https://electronicsusa.com/vintage-digital-stopwatch-museum.html); [Heinz History Center](https://heinzhistorycenter.emuseum.com/objects/22856/stopwatch).
+[^museum]: Collector and museum listings: [Electronics USA, vintage digital stopwatch museum](https://web.archive.org/web/20250523213614/https://electronicsusa.com/vintage-digital-stopwatch-museum.html) (archived May 2025); [Heinz History Center](https://heinzhistorycenter.emuseum.com/objects/22856/stopwatch).
 [^heuer]: [TAG Heuer, The Heuer digital era](https://www.tagheuer.com/my/en/vintage-collection/heuer-digital-era.html).
 [^sw7304]: TAFCO, Harper Accusplit I advertisement, Swimming World, April 1973.
 [^sw7402]: Accusplit I advertisement, Swimming World, February 1974.

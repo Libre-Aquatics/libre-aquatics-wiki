@@ -1,7 +1,7 @@
 ---
 title: Omega Swim-O-Matic
 description: >-
-  Swim-O-Matic is the name Omega gave its automatic swimming timing systems from the 1960s,
+  Swim-O-Matic is the name Omega gave its swimming timing systems from 1960 or earlier,
   later printed at the head of results from the OSM 6 console.
 tags:
   - Equipment
@@ -14,7 +14,7 @@ infobox:
   - label: Type
     value: Automatic swim timing system
   - label: Introduced
-    value: 1960s
+    value: By 1960
   - label: Status
     value: Name no longer used
 ---
@@ -38,14 +38,16 @@ Research notes, Swim-O-Matic. Surfaced while building out osm6.md (October 2026)
     page read. Conflicts with the 1965 date in the 1973 advertisement.
   - Omega's swimming page dates its touchpads to 1967.
 
+  - Rome 1960 official report, v.1 (extract in sources/reference/olympic-reports/): names the Omega-Swim-O-Matic Timer, three
+    timekeepers' buttons a lane, started by the pistol. So the name is older than the 1965 of the 1973 ad, which may date the touchpad version.
+
 Still to research: whether Swim-O-Matic named a console, a whole system, or both; how it relates
 to the OSM-3 and OSM-5 model numbers seen in 1970s Swim News advertising.
 -->
 
-This article is a stub. Swim-O-Matic was Omega's name for its automatic swim timing system,
-advertised in North America in 1973 as a touchpad system that printed splits and finals to the
-thousandth of a second, and it remained the heading printed by the [OSM6](osm6.md) console in
-the 1980s.
+This article is a stub. Swim-O-Matic was Omega's name for its swim timing system, used at Rome in
+1960 with timekeepers' buttons and advertised in North America in 1973 with touchpads and a printer. The
+[OSM6](osm6.md) console of the 1980s still printed the name at the head of its results.
 
 Its later consoles included the [OSM-3](osm-3.md), [OSM-4](osm-4.md) and [OSM-5](osm-5.md); see the [timers overview](index.md) for the
 shared background.

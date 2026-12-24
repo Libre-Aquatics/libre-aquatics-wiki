@@ -15,7 +15,7 @@ infobox:
   - label: Type
     value: Multisport scoreboard series and controller
   - label: Manual
-    value: '[Saturn 2 datasheet](https://www.swisstiming.com/fileadmin/Resources/Data/Datasheets/DOCM_SCB_Saturn2_0913_EN.pdf)'
+    value: '[Saturn 2 datasheet](https://www.swisstiming.com/pdfs/DOCM_SCB_Saturn2_0913_EN.pdf)'
 ---
 
 <!--

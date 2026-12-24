@@ -107,15 +107,20 @@ also", then "References".
 3. For an equipment article, new or substantively updated, add its maintenance tasks
    where a source states them (see [Maintenance checklists](#maintenance-checklists)).
 
-You do not need to write a search-engine description. One is derived from the
-article's opening paragraph at build time. Add an optional `description:` to the
-front matter only when that derived text reads badly, for example when the lead
-opens by saying the article is a stub:
+4. Write the search metadata in the front matter:
 
-```yaml
-description: >-
-  One sentence, about 150 characters, describing the subject rather than the page.
-```
+   ```yaml
+   description: >-
+     Complete sentences, 120 to 160 characters, saying what the thing is and who makes it.
+   seoTitle: ALGE Timy hand-held timer
+   ```
+
+   Every article needs a `description:`. It appears in search results, in the feed and on
+   the page's share card. Add `seoTitle:` when the title alone does not say what kind of
+   thing the page covers, as with a bare product or company name. Keep it to 43 characters.
+   Stubs do not need a `seoTitle:`.
+
+`npm run build` warns about descriptions, titles and page lengths that need attention.
 
 `tags:` come from a fixed taxonomy and become the browsable categories at
 `/categories/`:

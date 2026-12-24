@@ -345,12 +345,12 @@ datasheet.[^hts][^ast]
 
 ## References
 
-[^manual]: [Swiss Timing, OSB14 Swimming Starting Block User's Manual (3454.519.02, v1.4, March 2020)](https://www.swisstiming.com/fileadmin/Resources/Instruction_Manuals/3454.519.02_OSB14_User_Manual.pdf).
-[^datasheet]: [Swiss Timing, OSB14 Swimming Starting Block datasheet (V2, 03-2019)](https://www.swisstiming.com/fileadmin/Resources/Data/Datasheets/DOCM_AQ_OSB14_anTiSlip_0519_EN.pdf).
-[^concept]: [Swiss Timing, Swimming Concept: Quantum / OSB with footrest (0017.509.02, v4.9, January 2017)](https://www.swisstiming.com/fileadmin/Resources/Instruction_Manuals/0017.509.02_AQU_Concept.pdf), 3.2.
-[^osb11m]: [Swiss Timing, OSB11 Swimming Starting Block User's Manual (3454.504.02, v1.8, December 2022)](https://www.swisstiming.com/fileadmin/Resources/Instruction_Manuals/3454.504.02_OSB11_User_Manual.pdf).
-[^osb12m]: [Swiss Timing, OSB12 Swimming Starting Block User's Manual (3454.507.02, v1.4, March 2020)](https://www.swisstiming.com/fileadmin/Resources/Instruction_Manuals/3454.507.02_OSB12_User_Manual.pdf).
-[^maint]: [Swiss Timing, Maintenance and Prevention for OSB Starting Block (3454.517, revision B, September 2025)](https://www.swisstiming.com/fileadmin/Resources/Instruction_Manuals/3454.517_OSB_Maintenance_Procedure.pdf).
+[^manual]: [Swiss Timing, OSB14 Swimming Starting Block User's Manual (3454.519.02, v1.4, March 2020)](https://www.swisstiming.com/pdfs/3454.519.02.pdf).
+[^datasheet]: [Swiss Timing, OSB14 Swimming Starting Block datasheet (V2, 03-2019)](https://www.swisstiming.com/pdfs/DOCM_AQ_OSB14_anTiSlip_0519_EN.pdf).
+[^concept]: [Swiss Timing, Swimming Concept: Quantum / OSB with footrest (0017.509.02, v4.9, January 2017)](https://www.swisstiming.com/pdfs/0017.509.02.pdf), 3.2.
+[^osb11m]: [Swiss Timing, OSB11 Swimming Starting Block User's Manual (3454.504.02, v1.8, December 2022)](https://www.swisstiming.com/pdfs/3454.504.02.pdf).
+[^osb12m]: [Swiss Timing, OSB12 Swimming Starting Block User's Manual (3454.507.02, v1.4, March 2020)](https://www.swisstiming.com/pdfs/3454.507.02.pdf).
+[^maint]: [Swiss Timing, Maintenance and Prevention for OSB Starting Block (3454.517, revision B, September 2025; linked copy dated May 2015, same text)](https://www.swisstiming.com/pdfs/3454.517.pdf).
 [^obl2]: [Swiss Timing, OBL2-PRO Omega Backstroke Ledge User's Manual (3454.521.02)](https://resources.fina.org/fina/document/2021/01/12/74da06fc-1f8a-4f5d-af57-4149ae1fb513/omega_backstroke_ledge_user_manual.pdf).
 [^swimsystems]: [Swimsystems, Projects](https://swimsystems.se/en/projects/) (Bodin simhallen, Bodø, 2015).
 [^hts]: [HTS Group, OSB14 Swimming Starting Blocks](https://www.htsgroup.co.nz/shop/Sports+Timing/Aquatics/OSB14+Swimming+Starting+Blocks%3Fsku=01424.html).

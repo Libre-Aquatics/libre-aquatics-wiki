@@ -218,8 +218,8 @@ No article number for the OSB9 itself has been found.
 
 [^avk]: [AVK Group, Swimming starting block OSB9](https://www.avkgroup.at/catalog/swimming-starting-block-osb9/) (marked no longer supplied).
 [^osb14ds]: Swiss Timing, OSB14 Swimming Starting Block datasheet (OSB14/10-2015).
-[^drill]: [Swiss Timing, Preparing the drillings for starting block (Swimming Pool) (3393.505)](https://www.swisstiming.com/fileadmin/Resources/Instruction_Manuals/3393.505.pdf).
-[^osb14m]: [Swiss Timing, OSB14 Swimming Starting Block User's Manual (3454.519.02, v1.4, March 2020)](https://www.swisstiming.com/fileadmin/Resources/Instruction_Manuals/3454.519.02_OSB14_User_Manual.pdf).
+[^drill]: [Swiss Timing, Preparing the drillings for starting block (Swimming Pool) (3393.505)](https://web.archive.org/web/20170919054557/http://www.swisstiming.com/fileadmin/Resources/Instruction_Manuals/3393.505.pdf) (archived September 2017).
+[^osb14m]: [Swiss Timing, OSB14 Swimming Starting Block User's Manual (3454.519.02, v1.4, March 2020)](https://www.swisstiming.com/pdfs/3454.519.02.pdf).
 [^osb6comm]: Swiss Timing, Official Communication: Relay Break Detection in Swimming (307.225, V002, October 2001).
 [^fina2008]: [World Aquatics, PR19: FINA, first International Federation to approve the new WADA Code](https://www.worldaquatics.com/news/1914263/pr19-fina-first-international-federation-to-approve-the-new-wada-world-anti-doping-code-) (7 April 2008).
 [^kibele]: [Kibele, Biel and Fischer, Swim start standpoints on the OSB11 starting block](https://ojs.ub.uni-konstanz.de/cpa/article/view/6577) (ISBS Proceedings, 2015).

@@ -515,7 +515,7 @@ case.[^flyer22]
 [^f911r0707]: Colorado Time Systems, Dolphin Wireless Stopwatch Timing System Set Up (F911 Rev. 0707), the 2007 revision; earlier cable and case part numbers.
 [^f912]: [Colorado Time Systems, Dolphin User Guide (F912)](https://coloradotime.com/hubfs/CTS%20Website%20%20Assets/Manuals/Swim%20Timing%20Components/Dolphin/Dolphinextendedinstructions-F912.pdf) (Rev. 202412, for Dolphin version 5 and later).
 [^f922]: Colorado Time Systems, El Dolphin como sistema de cronometraje primario (F922 rev 0607), the Computer Operator sheet, held only in Spanish.
-[^f927]: [Colorado Time Systems, Mini Scoreboard User Guide (F927)](https://coloradotime.com/hubfs/CTS%20Website%20%20Assets/Manuals/Scoreboards/Mini_Scoreboard_F927.pdf) (Rev. 201202; Dolphin module addressing).
+[^f927]: [Colorado Time Systems, Mini Scoreboard User Guide (F927)](https://coloradotime.com/hubfs/CTS%20Website%20%20Assets/Manuals/Aquatic%20Electronic%20Scoreboards/Mini%20Boards/Mini_Scoreboard_F927.pdf) (Rev. 201608; Dolphin module addressing).
 [^datasheet]: [Colorado Time Systems, Dolphin Wireless Stopwatch System datasheet](https://coloradotime.com/hubfs/CTS%20Website%20%20Assets/Datasheets/Dolphin_2.pdf) (Rev. 10/20; modes, components, specifications).
 [^flyer22]: Colorado Time Systems, Dolphin Wireless Stopwatch System flyer (Rev. 09/22); `K-DSCB` and `K-DSS-x` kits, package contents.
 [^bro12]: Colorado Time Systems, Wireless Stopwatch Timing System brochure (Rev. 08/12); splits introduced, redesigned watch, first patent cited.

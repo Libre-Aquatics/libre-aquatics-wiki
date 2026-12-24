@@ -263,7 +263,7 @@ This section lists the part numbers in Swiss Timing's datasheet.
 
 [^manual]: Swiss Timing, Calypso 8-digit LED Scoreboard User's Manual (3403.500, version 2.2, August 2016).
 [^alpha]: Swiss Timing, Calypso Alphanumerical 17-character Line User's Manual (3403.507, version 1.2, June 2018).
-[^ds]: [Swiss Timing, Calypso Modular Scoreboards datasheet](https://www.swisstiming.com/fileadmin/Resources/Data/Datasheets/DOCM_AQ_CalypsoWhite_1015_EN.pdf) (Calypso_White/10-2015).
+[^ds]: [Swiss Timing, Calypso Modular Scoreboards datasheet](https://www.swisstiming.com/pdfs/DOCM_AQ_CalypsoWhite_1015_EN.pdf) (Calypso_White/10-2015).
 [^wpo]: Swiss Timing, Calypso WPO Console Instructions for Use (3403.504.02, version 2.7, January 2026).
 [^sw]: Swiss Timing, Quantum-Swimming User's Manual (3480.509.02, version 1.4, October 2019), scoreboard settings.
 [^concept]: [Swiss Timing, Quantum Concept Swimming User's Manual (3480.508.02, v1.4, July 2015)](https://web.archive.org/web/20230315150630/https://www.swisstiming.com/fileadmin/Resources/Instruction_Manuals/3480.508.02.pdf).

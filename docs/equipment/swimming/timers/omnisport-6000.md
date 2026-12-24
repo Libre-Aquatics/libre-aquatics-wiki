@@ -39,8 +39,8 @@ of Brookings, South Dakota, the top model of the company's OmniSport line in the
 second half of the 1990s, between the earlier [OmniSport 1000](omnisport-1000.md)
 and the [OmniSport 2000](omnisport-2000.md) of 2002. It recorded each lane's touch
 and split times and passed results to the meet computer over a serial
-connection.[^hytek6000] Daktronics publishes no manual or specifications for the
-console; its surviving record is the interface documentation of Hy-Tek's
+connection.[^hytek6000] No manual or specifications for the
+console have been found; its main surviving record is the interface documentation of Hy-Tek's
 meet-management software, the compatibility provisions that the OmniSport 2000
 still carries for it, and period discussion among timing
 operators.[^hytek6000][^manual2000][^usenet] The overview of [timing consoles for swimming](index.md)
@@ -87,17 +87,26 @@ output.[^revhist][^manual2000]
 
 ## Documentation status
 
-Daktronics no longer documents the OmniSport 6000: it appears in neither the
-company's support pages nor its discontinued-product resources, and no manual or
-document number for it is published. Its hardware specifications, including the
-number of lanes and the deck inputs it accepted, are therefore not publicly
-recorded; the details above are those preserved by Hy-Tek's documentation and by
-the OmniSport 2000's own manual and revision history.[^hytek6000][^manual2000][^revhist]
+No Daktronics manual for the OmniSport 6000 has been found. A Daktronics wiring drawing of April 2000
+gives its part number, `0A-1109-0005`, and its deck inputs: a chain of
+[lane modules](../deck-cabling/daktronics-lane-module.md), each taking one touchpad and up to three backup
+buttons, and a start input for a horn start, a pushbutton or a
+[gun transducer](../accessories/daktronics-gun-transducer.md).[^ed12156] The drawing gives no maximum number of
+lanes. The other details above come from Hy-Tek's documentation and from the OmniSport 2000's own manual
+and revision history.[^hytek6000][^manual2000][^revhist]
 
-<!-- TODO: needs source: lane count, the deck inputs the console accepted, physical
-     dimensions, weight, and power. Daktronics publishes nothing for this console, so
-     these need an owner's manual, a period catalog, or a photograph of a unit and its
-     rating label. Do not infer them from the OmniSport 2000. -->
+<!--
+Research notes, OmniSport 6000. Added 2026-12-22.
+- Drawing A-130977, 14 April 2000 (ED-12156 Rev 14, PDF p. 73; an image, absent from the text extraction). Transformers T-1085 (120 V)
+  and T-1093 (240 V); J5 feeds a one-line and J6 a multi-line display, and both can run at once with cable
+  0A-1109-0030. Drawn as a sloped desk console with a large screen and a full keyboard. Cables, lane modules and pads are
+  the same parts as for the OmniSport 1000 (listed on that page).
+- Swimming World, January 1996, PDF p. 52: earliest ad found, as a new console. Swimming Technique, April-June 1997, PDF p. 35:
+  still advertised as new.
+- Swimming Technique, April-June 2000, PDF p. 25: timed the FINA World Cup at the University of Maryland, 17-18
+  November 1999, with HS-100 horn starts and FT-6240T touchpads (no page for that pad yet).
+Needs a source: lane count, dimensions, weight. Next: work the drawing and the 1999 meet into the article.
+-->
 
 ## See also
 
@@ -121,3 +130,4 @@ the OmniSport 2000's own manual and revision history.[^hytek6000][^manual2000][^
 [^usenet]: [rec.sport.swimming, Timing Systems: Daktronics vs Colorado (August-September 1996)](https://groups.google.com/g/rec.sport.swimming/c/RSGSrRXawPA) (period Usenet discussion; the OmniSport 6000 described as newly introduced and weighed against the CTS System 5).
 [^revhist]: [Daktronics, All Sport & OmniSport Revision Histories (DD3679410, Rev 06, 5 November 2024)](https://www.daktronics.com/web-documents/customer-service-manuals/dd3679410.pdf) (OmniSport 2000 initial software release 16 August 2002; OmniSport 6000 compatibility mode noted in version 3.1.7).
 [^manual2000]: [Daktronics, OmniSport 2000 Timing Console Operation Manual (ED-13312, Rev 16, 23 May 2019)](https://www.daktronics.com/web-documents/customer-service-manuals/ed13312.pdf), Setup Comm Ports menu (OMNI 6000 bi-directional results protocol and OmniSport 6000 RTD item numbers).
+[^ed12156]: [Daktronics, SW-2000 Series Display Manual (ED-12156, Rev 14, 15 May 2015)](https://www.daktronics.com/web-documents/customer-service-manuals/ed12156.pdf), drawing A-130977.

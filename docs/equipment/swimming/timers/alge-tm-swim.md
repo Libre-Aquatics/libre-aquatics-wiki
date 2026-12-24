@@ -373,7 +373,7 @@ In North America ALGE equipment is sold by ALGE-Swim USA and by [Nevco](../../..
 [^su3]: [ALGE-Timing, SU3 Start Unit](https://alge-timing.com/en/product/2129/su3); Start Unit SU3 manual (Version E-23-11-02).
 [^sim]: [ALGE-Timing, SWIM-SIM10](https://alge-timing.com/en/product/2285/swim-sim10).
 [^s4]: [ALGE, Swimming System, Timer S4 installation guide](https://alge-timing.com/downloads/userGuides/s4-schwimmen-installation-be.pdf) (Version E-97-03-24, 1997).
-[^usa]: [ALGE-Swim USA, Solutions](https://www.alge-swimusa.com/solutions/).
+[^usa]: [ALGE-Swim USA, Systems](https://www.alge-swimusa.com/systems/).
 [^nevco]: [Nevco, Aquatic Facility Timing and Scoring Systems](https://nevco.com/products/aquatic-solutions).
 [^swim2000]: [ALGE, SWIM2000](https://www.splitsecond.com.au/brochures/swim2000-pe.pdf) (brochure, 2002; Split Second Timing copy).
 [^hytek]: [Hy-Tek, ALGE SWIM 2000](https://hytek.active.com/user_guides_html/swmm6/algeswim2000.htm) (Meet Manager guide).

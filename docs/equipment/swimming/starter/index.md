@@ -268,6 +268,7 @@ series of loudspeaker start systems, the [SS-1](ss-1.md) and then the
 |---|---|---|---|
 | [Infinity Start System](infinity-start-system.md) | `INF-SSM` | Infinity, portable, entry | Discontinued 2024 |
 | [Infinity Pro Start System](infinity-pro-start-system.md) | `INF-PRO` | Infinity, portable, entry | Current |
+| [Loudspeaker Start System](cts-loudspeaker-start-system.md) | Not published | Loudspeaker with a horn for each lane | Advertised 1976–1978 |
 | [SS-1](ss-1.md) | `SS-1` | SS series, loudspeaker, legacy | Advertised 1991; succeeded by the SS2 |
 | [SS2 Electronic Start System](ss2.md) | `SS2-1` … `SS2-10` | SS series, loudspeaker, legacy | Discontinued |
 | [Championship Start System (CHAMP-SSM)](champ-ssm.md) | `CHAMP-SSM` | Championship, deck-wired, legacy | Discontinued (pre-2005) |
@@ -379,6 +380,7 @@ smaller units on the start cable. Its semi-automatic systems use a speaker start
 |---|---|---|---|
 | [Kyroscope AH-1200](kyroscope-ah-1200.md) | `AH-1200` | Portable horn start and public address | Introduced 1980 |
 | [Tec-Start](kyrotech-tec-start.md) | Not published | Electronic start and public address with lane speakers | Advertised from 1984 |
+| [Champion P/A-Starter MC 201A](mct-champion-mc-201a.md) | `MC 201A` | Portable start and public address with flash | Advertised 1984 |
 
 ### Related accessories
 
@@ -413,12 +415,12 @@ speakers, [external speakers](../external-speaker/index.md):
 [^omegahist]: [Monochrome Watches, Omega's Gold Medal Olympic Timekeeping Equipment](https://monochrome-watches.com/omegas-gold-medal-olympic-timekeeping-equipment/) (on the loudspeaker placed behind each starting block to equalise the start signal).
 [^seiko]: [Google Patents, EP0557888B1, Timing system for swimming race](https://patents.google.com/patent/EP0557888B1/en) (Seiko Instruments; start-signal detection with a visual display for deaf swimmers; priority 1992).
 [^watiming]: [Wikipedia, Aquatic timing system](https://en.wikipedia.org/wiki/Aquatic_timing_system).
-[^f503]: [Colorado Time Systems, Electronic Start System Model SS2 Instruction Guide (F503 Rev. 0897, ©1993)](https://spanish.coloradotime.com/manuals/StartSystem2-man.pdf).
+[^f503]: Colorado Time Systems, Electronic Start System Model SS2 Instruction Guide (F503 Rev. 0897, ©1993).
 [^f849]: [Colorado Time Systems, Infinity Start System User Guide (F849 Rev. 202202)](https://coloradotime.com/hubfs/CTS%20Website%20%20Assets/Manuals/Swim%20Timing%20Components/Start%20Systems/Infinity_User_Guide_F849.pdf).
 [^f875]: [Colorado Time Systems, Championship Start Instruction Guide (F875 Rev. 202202)](https://coloradotime.com/hubfs/CTS%20Website%20%20Assets/Manuals/Swim%20Timing%20Components/Start%20Systems/Champ_Start_User_Guide_F875.pdf).
 [^f1064]: [Colorado Time Systems, Championship Elite Start System User Instructions (F1064 Rev. 202606)](https://coloradotime.com/hubfs/CTS%20Website%20%20Assets/Manuals/Swim%20Timing%20Components/Start%20Systems/Elite/Championship%20Elite%20Starter_F1064.pdf).
 [^f1063]: [Colorado Time Systems, Infinity Pro Start System User Instructions (F1063)](https://coloradotime.com/hubfs/CTS%20Website%20%20Assets/Manuals/Swim%20Timing%20Components/Start%20Systems/Infinity%20Pro/INF-PRO%20Starter_F1063.pdf).
 [^dak]: [Daktronics, Horn Start HS-200 Owner's Manual (ED-12935, Rev 17, 17 March 2021)](https://www.daktronics.com/web-documents/customer-service-manuals/ed-12935.pdf).
 [^st2]: Swiss Timing, StartTime II User's Manual (document 3399.502.02, Version 2.1, July 2007).
-[^st5]: [Swiss Timing, StartTime V User's Manual (3481.560.02, Version 1.2, March 2018)](https://www.swisstiming.com/fileadmin/Resources/Instruction_Manuals/3481.560.02_STV_Egun_User_Manual.pdf).
+[^st5]: [Swiss Timing, StartTime V User's Manual (3481.560.02, Version 1.2, March 2018)](https://www.swisstiming.com/pdfs/3481.560.02.pdf).
 [^algeswim]: [ALGE-Timing, Swimming Timing System Manual (Version E24-08-29)](https://alge-timing.com/downloads/userGuides/Swimming-BE.pdf), 4.5.1.4.

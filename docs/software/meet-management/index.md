@@ -44,6 +44,7 @@ from a
 
 - [The Interface](the-interface.md): a disk and cable announced in 1988 that connected Meet
   Manager to timing consoles.
+- [CTS 3000 Swim Management](cts-3000-swim-management.md): a 1980s program for the IBM PC from Colorado Time Systems.
 - [Computerized Swim League](computerized-swim-league.md): a package published by Hy-Tek,
   Ltd. and attested once, in 1984.
 - [ACTIVEWorks Swim Manager](activeworks-swim-manager.md): The Active Network's web product
@@ -69,6 +70,8 @@ from a
   2001.
 - [Aquabec](aquabec.md): written in 1984 and spread to clubs across Quebec through the
   provincial federation.
+- [SWIMWARE](swimware-software.md): a 1990s DOS program from International Sports Timing that also did the timing, followed by
+  [MEETWARE3](meetware3.md).
 - [WinSwim](winswim.md): moves entries and results between teams and programs as
   [SDIF](../file-formats/sdif.md).
 - [Swimcloud Meet](swimcloud-meet.md) and [TeamUnify TouchPad](teamunify-touchpad.md):

@@ -111,7 +111,7 @@ the starter not to stand in front of the speaker to avoid feedback.[^manual] For
 start training, the speaker can be turned off so the unit fires the strobe
 alone.[^brochure]
 
-The optional SWIMSTART Remote Start is a wireless transmitter and receiver that
+The optional SWIMSTART [Remote Start](ist-remote-start.md) is a wireless transmitter and receiver that
 lets an official trigger the start tone, the recall, and the public address
 without a cable.[^manual][^brochure] It uses 900 MHz radio in the 903.3 to
 921.3 MHz band with eight selectable channels, and the receiver responds only to

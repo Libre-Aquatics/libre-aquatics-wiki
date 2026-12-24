@@ -26,6 +26,8 @@ page in comments on alge-mc9.md and alge-tm-swim.md.
     ones, used with camera coverage of the finish. Verified; it is the only held document with
     the name.
   - The name suggests a 30 by 100 cm pad. That is a guess from the number, not a stated size.
+  - ALGE's open water schematic (https://alge-timing.com/en/sports/aquatics/open-water-swimming, read 2026-12-23) calls it a contact mat, CM30/100 or CM100x30, and shows six in a row
+    on MC9 channels C1 to C6. The page's own parts list has the CM60X43 mat instead, and the leaflet of about 2016 has the CM20/60. Verified.
 Not established: dimensions, construction, mounting, connector, price, and how it relates to the
 TP pool pads.
 

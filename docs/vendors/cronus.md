@@ -86,7 +86,8 @@ CPPI period (verified):
   Action Logic" (successive splits with one press each). (c) CPPI 1979.
 - ST Aug 1980, Feb-Apr 1981 (198008, 198102): a Cupertino advertiser (20430 Town Center Lane, 800
   538-3082) sells the Chronomix CC721 nine-lane printing timer with Cronus LC-MST $79.95, LC-SJ
-  $39.95, LC-AJ $29.95 (or $34.95). The advertiser's name did not survive OCR; not identified.
+  $39.95, LC-AJ $29.95 (or $34.95). Page image checked 2026-12-22: the
+  advertiser is Timing Products, Inc. (timing-products.md).
 - ST Feb-Apr 1981: team prices: single-event and time-out from $29.95, split from $39.95, lap/split
   from $59.95; toll-free 800 538-5127. Same issue, Aquatic Accessories Directory: Cronus Precision
   Products, Inc., "2890" Northwestern Parkway (every ad says 2895), contact named; Accusplit at
@@ -269,6 +270,7 @@ used its watches for official hand timing.[^sw7903]
   in the United States and Canada
 - [Accusplit](accusplit.md): the stopwatch maker from whose address Cronus was later sold
 - [Chronomix](chronomix.md): a maker of printing swim timers, advertised alongside Cronus
+- [Timing Products, Inc.](timing-products.md): a dealer that sold both makes
   stopwatches in 1980 and 1981
 - [Heuer](heuer.md), [Siliconix](siliconix.md) and [Microsel](microsel.md): other stopwatch
   makers advertised to swimmers

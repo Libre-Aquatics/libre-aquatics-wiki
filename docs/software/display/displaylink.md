@@ -96,8 +96,7 @@ tags:
 
   Still open: the introduction and withdrawal dates; the 1.x and 2.0 history; part numbers
   for the software and for the GameLink console; whether GameLink was ever sold separately;
-  what HWPM 110 and HWPM 220 (named in F853 as optional display equipment) are; and what
-  the Swim IV timer, named in both guides, actually was.
+  and what HWPM 110 and HWPM 220 (named in F853 as optional display equipment) are.
 -->
 
 DisplayLink is a Windows program from [Colorado Time Systems](../../vendors/colorado-time-systems.md)

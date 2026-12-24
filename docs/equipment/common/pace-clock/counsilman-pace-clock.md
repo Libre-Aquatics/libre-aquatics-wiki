@@ -57,7 +57,7 @@ ASCA column (Mike Milliman) says Counsilman, Daland and Haines each trained with
 clock, set at an end of the pool or at each end.
 
 Later: Counsilman Company, Inc. ads (from 1972; R.R. 12 Box 200, then 2606 E. Second Street,
-then 3806 Cameron Avenue, Bloomington; a book address in Anderson, Indiana, 1980-81) sell stroke
+then 3806 Cameron Avenue, Bloomington; a book address in Anderson, Indiana, 1977-1989) sell stroke
 films and videos, Mini-Gym isokinetic exercisers and the Competitive Swimming Manual. Every
 Counsilman Co. ad 1972-1990 was checked for clock wording; none offers a pace clock.
 Wikipedia (read 2026-11-17) says he co-founded a pool-consulting firm with Joseph Hunsaker in 1970
@@ -72,11 +72,13 @@ Invention claims, not reconciled:
   - SwimSwam (paywalled; seen only through a search summary, 2026-11-17): gives 1959 as the year he
     designed and began selling his first clock, and suggests an Australian clock came 13 years
     before it. Not read; not used in the body.
+  - Indiana University honoree page for Marge Counsilman (read 2026-12-22): first clock sold in 1959, which agrees with the
+    SwimSwam date. The 1948 and 1949 dates may refer to a clock he built rather than sold; inferred.
   - Swimming World, January 2001, century review: pace clock listed third among five overlooked
     innovations, no inventor named.
 Patents: a search summary (patentleaderboard.com, 2026-11-17) lists only US 4,184,678
 (programmable acceleration exerciser, with Evan R. Flavell) and US 4,302,007 (swimmer's drag belt,
-with George Oprean) under Counsilman; Google Patents returned errors so neither was read. No pace
+with George Oprean) under Counsilman. Both read on Google Patents 2026-12-22; neither is a clock. No pace
 clock patent found.
 Still to research: who built the clocks (no maker named in any ad); pre-1964 models; sales after
 1971; whether the Indiana University archives hold anything.
@@ -100,11 +102,13 @@ time every swimmer with a stopwatch.[^asca64]
 
 ## Origins
 
-The earliest dated record of the clock found is the October 1964 advertisement. It called the clock
+An Indiana University profile of Marge Counsilman, James Counsilman's wife, says the first clock was sold in
+1959 and that she ran the clock and film business from then on.[^iu] The earliest printed record of the clock found is
+the October 1964 advertisement. It called the clock
 an improved model and compared its motor with the one in earlier models, so earlier versions
 existed, but none was found in print.[^sw6410]
 
-Later accounts date Counsilman's first pace clock much earlier, and they disagree with each other.
+Other accounts date Counsilman's first pace clock about ten years earlier, and they disagree with each other.
 A 1994 Swimming World tribute dates both his introduction of interval training and his design of
 a clock to suit it to 1949, and credits him with building thousands of the first clocks made for
 that kind of training.[^sw9411] A Swim News profile of 2004 puts it a year earlier, in 1948,
@@ -143,10 +147,10 @@ advertised alongside his stroke-analysis and starts-and-turns films.[^sw6410][^s
 | March – July 1970 | $65.00 | $40.00 | R.R. 12, Heritage Woods Road[^sw7003] |
 | August 1970 – August 1971 | $75.00 | $45.00 (by October 1970) | R.R. 12, Heritage Woods Road[^sw7008][^sw7010] |
 
-The last advertisement found is from August 1971.[^sw7108] From December 1972 Counsilman's films
+The last advertisement found is from August 1971.[^sw7108] From October 1972 Counsilman's films
 were sold by the [Counsilman Company](../../../vendors/counsilman-company.md), at first from the
 same rural-route address, which also sold isokinetic exercisers and books. None of its
-advertisements found offers a pace clock.[^sw7212][^sw7406]
+advertisements found offers a pace clock.[^sw7210][^sw7406]
 
 None of the advertisements names the firm that built the clocks, and no patent for a pace clock in
 Counsilman's name has been found.
@@ -192,8 +196,9 @@ Figures are from Counsilman's advertisements.
 [^sw7008]: James E. Counsilman, advertisement, Swimming World, August 1970.
 [^sw7010]: James E. Counsilman, advertisement, Swimming World, October 1970, p. 37.
 [^sw7108]: James E. Counsilman, advertisement, Swimming World, August 1971.
-[^sw7212]: Counsilman Company, film advertisement, Swimming World, December 1972, p. 41.
+[^sw7210]: Counsilman Company, film advertisement, Swimming World, October 1972, p. 29.
 [^sw7406]: Counsilman Co., Mini-Gym advertisement, Swimming World, June 1974.
+[^iu]: [Indiana University, Marge Counsilman honoree page](https://honorsandawards.iu.edu/awards/honoree/6097.html).
 [^asca64]: Mike Milliman, "Counsilman, Daland & Haines: a study in methods", Swimming World, March 1964.
 [^sw9411]: Swimming World, November 1994, Counsilman tribute and research timeline.
 [^swimnews04]: Swim News, February 2004, Counsilman profile.

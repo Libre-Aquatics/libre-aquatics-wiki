@@ -27,7 +27,7 @@ infobox:
   - label: Production
     value: 1998–2010
   - label: Successor
-    value: PT-8000
+    value: '[Seiko PT-8000](equipment/swimming/timers/seiko-pt-8000.md)'
   - label: Used with
     value: '[Seiko PS-1200](equipment/swimming/starter/seiko-ps-1200.md), [Seiko lane box](equipment/swimming/deck-cabling/seiko-lane-box.md)'
 ---
@@ -94,7 +94,7 @@ Sources:
 This article is a stub. The Seiko `PT-7000` is a ten-lane printing timer in a briefcase-style
 case, made by [Seiko](../../../vendors/seiko.md) from 1998 to 2010 to take the start from the
 [PS-1200](../starter/seiko-ps-1200.md) and the touch and relay signals from each
-[lane box](../deck-cabling/seiko-lane-box.md), and replaced by the `PT-8000`.
+[lane box](../deck-cabling/seiko-lane-box.md), and replaced by the [PT-8000](seiko-pt-8000.md).
 
 See the [timers overview](index.md) for the shared background that applies to every swim timing
 console.

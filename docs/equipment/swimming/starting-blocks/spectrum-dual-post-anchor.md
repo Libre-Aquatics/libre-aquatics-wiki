@@ -40,6 +40,8 @@ days' cure. The Record Breaker product page (2026) lists both, as 24070-00 and 2
 dual-post Record Breaker, which settles the question below for that model.
 Not verified: whether the same set serves the Record Breaker and Xcellerator dual-post models
 (likely, not stated).
+Update 2026-12-24: the dual-post Xcellerator drawing (133171, 2021, held) shows the same 20 in post spacing
+and a 6 in anchor, but neither it nor the manual gives an anchor part number.
 -->
 
 This article is a stub. The Spectrum dual-post anchor (`24070` 6 in deep, `24071` 10 in deep)

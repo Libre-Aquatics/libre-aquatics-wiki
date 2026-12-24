@@ -57,7 +57,7 @@ mains inlet type on the charger.
 Sources:
   - Swiss Timing, StartTime V User's Manual, 3481.560.02, Version 1.2, 12 March 2018, sections
     1.2-1.6, 4.1, 4.2, 5.1 (held;
-    https://www.swisstiming.com/fileadmin/Resources/Instruction_Manuals/3481.560.02_STV_Egun_User_Manual.pdf).
+    https://www.swisstiming.com/pdfs/3481.560.02.pdf).
     Verified.
   - Swiss Timing, StartTime V Electronic Starting Device datasheet, StartTime V/10-2015 (held).
     Verified.

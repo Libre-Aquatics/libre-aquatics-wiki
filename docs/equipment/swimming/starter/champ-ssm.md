@@ -259,7 +259,7 @@ start and end of each season.[^f875]
 
 ## References
 
-[^f875-0604]: [Colorado Time Systems, Championship Start Instruction Guide, F875 Rev. 0604 (©2004)](https://spanish.coloradotime.com/manuals/ChampStart_0604.pdf), hosted as "ChampStart" on the CTS Spanish-language site; the current generation is covered by later revisions of the same document number (see F875 Rev. 202202 below).
+[^f875-0604]: Colorado Time Systems, Championship Start Instruction Guide, F875 Rev. 0604 (©2004), formerly hosted as "ChampStart" on the CTS Spanish-language site; the current generation is covered by later revisions of the same document number (see F875 Rev. 202202 below).
 [^tones]: [Libre Aquatics Wiki, Start systems: start tones](index.md#start-tones) (recordings measured for the wiki, 2026).
 [^advert]: Colorado Time Systems advertisement, "Tips for Training with the Championship Start System," *Swimming Technique* 41(1), April–June 2004, p. 16 (©2004 Colorado Time Systems). [Issue PDF](https://www.swimmingworldmagazine.com/premium/samples/200404st.pdf).
 [^psu]: [Colorado Time Systems shop, Start System Power Supply (R-920-059)](https://shop.coloradotime.com/products/start-system-power-supply-920-029), compatibility list covering `SS`/`SSF`/`WSS`/`WSSF`, `INF-SSM`/`INF-SSMF`, and legacy `SS-01`/`SS-02`.

@@ -2,7 +2,7 @@
 title: Colorado Time Systems Backstroke Start Device
 seoTitle: CTS Backstroke Start Device
 description: "Colorado Time Systems Backstroke Start Device (143081-C): self-retracting wedge design, mounting, operation, effect on timing, patents, care, and specs."
-updated: 2026-11-25
+updated: 2026-12-23
 tags:
   - Equipment
   - Timing
@@ -13,6 +13,8 @@ infobox:
     value: Colorado Time Systems
   - label: Part number
     value: '`143081-C`, `143081-CL` (competition); `143060`, `143060-L` (earlier)'
+  - label: Also sold by
+    value: '[Spectrum Aquatics](vendors/spectrum-aquatics.md), as `143081`'
   - label: Type
     value: Backstroke starting device (mechanical foot wedge)
   - label: Wedge
@@ -52,6 +54,17 @@ and US Masters Swimming; company materials variously add NFHS (US high school) o
 (US college) to that list.[^product][^swpatent] The actual regulatory status differs by
 body and is covered in the [backstroke start devices overview](index.md), along with
 the history of the equipment and the foot-placement rule that governs its use.
+
+## Spectrum Aquatics version
+
+[Spectrum Aquatics](../../../vendors/spectrum-aquatics.md), a sister company of CTS under
+[PlayCore](../../../vendors/playcore.md), sells the same device under part number `143081`. Its 2026
+catalogue calls it the Automatic Retraction Backstroke Start Device and cites the patent described
+below.[^spectrumcat] Spectrum announced the device in May 2014 as its own development, with the patent
+pending.[^sw2014] Spectrum's manual, Rev B of 2014, also describes a pop-up anchor kit (`143061`) that
+leaves the anchors in the deck and lets the device be taken away.[^spectrumman] Spectrum also makes
+the [Stationary Backstroke Start Wedge](spectrum.md), which uses the same wedge and straps
+without the retraction mechanism.[^spectrumcat]
 
 ## Design and components
 
@@ -150,6 +163,7 @@ being stored in a clean, dry place.[^f1024]
 ## See also
 
 - [Backstroke start devices](index.md): the category overview, history, and rules
+- [Spectrum Stationary Backstroke Start Wedge](spectrum.md): the version without retraction
 - [FINIS Backstroke Start Wedge](finis.md): a manual device in the same class
 - [Omega OBL2 Pro Backstroke Ledge](swiss-timing.md): a platform-mounted device in the same class
 - [Start systems](../starter/index.md): the electronic starter that signals the race
@@ -162,3 +176,6 @@ being stored in a clean, dry place.[^f1024]
 [^product]: [Colorado Time Systems, Backstroke Start Device for Competition](https://coloradotime.com/products/backstroke-start-device-for-competition) (product page and datasheet; wedge dimensions, brackets, and compliance claim).
 [^patent]: [US Patent 10,245,524 B2, Start assist device for swimmers with positioning and removal mechanism](https://patents.google.com/patent/US10245524B2/en) (inventors Christian Stockinger and Eric Solanyk; assignee Everlast Climbing Industries; filed 31 July 2013, granted 2 April 2019).
 [^swpatent]: [Swimming World, Colorado Time Systems Awarded Patent For Backstroke Start Device](https://www.swimmingworldmagazine.com/news/colorado-time-systems-awarded-patent-for-backstroke-start-device/) (Australian patent 2013382748 granted 9 November 2016).
+[^spectrumcat]: [Spectrum Aquatics, Commercial Stainless Steel Starting Blocks](https://spectrumproducts.com/hubfs/Brochures/Starting%20Blocks%20with%20Dash_2026.pdf) (August 2026), pp. 20–21.
+[^spectrumman]: [Spectrum Aquatics, Backstroke Start Device manual](https://spectrumproducts.com/hubfs/Manuals/Backstroke-Start-Device-Manual-Part-143081.pdf) (143081 Rev B, 2014).
+[^sw2014]: [Swimming World, Spectrum Aquatics Introduces Anti-Slip Retractable Backstroke Starting Device](https://www.swimmingworldmagazine.com/news/spectrum-aquatics-introduces-anti-slip-retractable-backstroke-starting-device) (21 May 2014).

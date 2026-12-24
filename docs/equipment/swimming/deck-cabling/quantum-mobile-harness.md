@@ -98,7 +98,7 @@ Sources read in full (local copies under sources/vendors/swiss-timing/):
   cabled to the Quantum and the HA1 harness deselected in software, then two writes (one marked
   with a star) for the two circuits.
 - Quantum Aquatics datasheet, Quantum AQ/10-2015
-  (https://www.swisstiming.com/fileadmin/Resources/Data/Datasheets/DOCM_AQ_Quantum_1015_EN.pdf):
+  (https://www.swisstiming.com/pdfs/DOCM_AQ_Quantum_1015_EN.pdf):
   console current 0.55 A (Primary) / 1.1 A (P&S) without harness modules, 1.00 A / 2.0 A with 24
   harness modules. Read 2026-10-08. The 24-module figure implies more than one harness on a
   console (two ends of up to ten, plus spares); inferred.
@@ -275,10 +275,10 @@ and dry, between −10 and 60 °C, and are rated for use between 0 and 45 °C.[^
 ## References
 
 [^harness]: [Swiss Timing, Quantum Mobile Harness User's Manual (3480.500.02, v1.1, August 2019)](https://web.archive.org/web/20230315150623/https://www.swisstiming.com/fileadmin/Resources/Instruction_Manuals/3480.500.02.pdf).
-[^ds2013]: [Swiss Timing, Aquatics Harness Swimming Pool datasheet (HARNESS_3480_1303)](https://www.swisstiming.com/fileadmin/Resources/Data/Datasheets/DOCM_AQ_HarnessSwimmingPool_0913_EN.pdf) (2013; kit contents).
+[^ds2013]: [Swiss Timing, Aquatics Harness Swimming Pool datasheet (HARNESS_3480_1303)](https://www.swisstiming.com/pdfs/DOCM_AQ_HarnessSwimmingPool_0913_EN.pdf) (2013; kit contents).
 [^concept]: [Swiss Timing, Quantum Concept Swimming User's Manual (3480.508.02, v1.4, July 2015)](https://web.archive.org/web/20230315150630/https://www.swisstiming.com/fileadmin/Resources/Instruction_Manuals/3480.508.02.pdf).
 [^swconcept]: [Swiss Timing, Swimming Concept: Quantum / OSB with footrest (0017.509.02, v4.9, January 2017)](https://web.archive.org/web/20230315150625/https://www.swisstiming.com/fileadmin/Resources/Instruction_Manuals/0017.509.02.pdf), 3.4.3 Harness.
-[^sw]: [Swiss Timing, Quantum-Swimming User's Manual (3480.509.02, v1.4, October 2019)](https://www.swisstiming.com/fileadmin/Resources/Instruction_Manuals/3480.509.02.pdf).
+[^sw]: [Swiss Timing, Quantum-Swimming User's Manual (3480.509.02, v1.4, October 2019)](https://www.swisstiming.com/pdfs/3480.509.02.pdf).
 [^programmer]: [Swiss Timing, Programmer AQ User's Manual (3480.501.02, v1.1, January 2019)](https://web.archive.org/web/20230315150625/https://www.swisstiming.com/fileadmin/Resources/Instruction_Manuals/3480.501.02.pdf).
 [^odb10]: [Swiss Timing, ODB10-SW User's Manual (3494.501.02, v1.7, December 2018)](https://web.archive.org/web/20230315150617/https://www.swisstiming.com/fileadmin/Resources/Instruction_Manuals/3494.501.02.pdf).
-[^ds]: [Swiss Timing, Quantum Aquatics datasheet](https://www.swisstiming.com/fileadmin/Resources/Data/Datasheets/DOCM_AQ_Quantum_1015_EN.pdf) (Quantum AQ/10-2015).
+[^ds]: [Swiss Timing, Quantum Aquatics datasheet](https://www.swisstiming.com/pdfs/DOCM_AQ_Quantum_1015_EN.pdf) (Quantum AQ/10-2015).

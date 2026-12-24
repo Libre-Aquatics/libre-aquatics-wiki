@@ -1,5 +1,7 @@
 ---
 title: Hy-Tek Meet Manager
+seoTitle: Hy-Tek Meet Manager swim meet software
+updated: 2026-12-24
 description: >-
   Hy-Tek Meet Manager is the meet-management program that seeds and scores swimming
   competitions and reads race times from the timing equipment on the deck.
@@ -95,12 +97,28 @@ activenetwork and active.com finds only unrelated event-registration links; the 
 reported nowhere in these three titles, and Meet Mobile appears once, in passing, in a 2014
 obituary. Section sources for the acquisition are external by necessity.
 
-The version numbering does not form one series and the body says so rather than papering
-over it. Swimming World has Meet Manager 8.1 in 1997, on DOS-era product line numbering. The
-current Windows product is MEET MANAGER 8.0 for Swimming. Nothing found explains the reset,
-and the CTS AquaLink guide F854:119, which requires "Hy-Tek Meet Management software v8.2 or
-later" for its team-score download, cannot be placed confidently on either line. Do not
-assert a continuous version history.
+The version numbering forms two series, one per platform (settled December 2026). Hy-Tek's
+fall 1998 bulletin sells the DOS Meet Manager as 8.2.1, with the Windows program still in
+development, and the 1999 store lists MEET MANAGER/INTERFACE 8.2 beside a Windows start-up. The
+CTS AquaLink guide F854 (Rev. 0404, line 119) asks for "Hy-Tek Meet Management software v8.2 or
+later". In April 2004 the Windows line was at 1.4, so that requirement fits only the DOS line.
+CTS does not say so itself; it is an inference from the dates.
+
+Windows release dates, each from Hy-Tek's own release notes:
+  1.4    updates to 1.4Qe, 1 March 2005.
+  2.0    alpha 28 December 2004, beta 1 March 2005, first release 2.0B on 12 April 2005; last
+         2.0Hm.
+  3.0    release date not found. The surviving log starts at 3.0Cm, 5 January 2010, and the
+         downloads page archived on 14 January 2010 sells 3.0 and ends 2.0 support that month.
+  4.0    4.0Ca, 27 July 2011.
+  5.0    beta 18 June 2013, 5.0Ca 6 August 2013.
+  6.0    beta 19 July 2015, 6.0Ca 16 August 2015, announced as production on 18 August.
+  7.0    7.0Ca, 19 June 2017.
+  8.0    8.0Ca, 14 February 2020; 8.0Gh, 30 June 2026 was the newest in December 2026.
+
+A trap in those logs. The live page at swim/mm/MM6ReleaseNotes is really the Track and Field
+Meet Manager 6.0 log (December 2016), and the live swim/tmII/TM6ReleaseNotes page is really the
+swimming Meet Manager 6.0 log. The dates above come from archived copies of the right pages.
 
 Commlink against SDIF is the best story here and neither is documented on this wiki. Commlink
 is Hy-Tek's own exchange product, advertised from 1989 and described in 1991 as the thing
@@ -179,13 +197,18 @@ swimming-world/199412.txt:2117-2143 alternates fragments of the SDIF item with a
 story about officials' applications, and reads as nonsense unless every other fragment is
 discarded. Every magazine claim above was checked against the raw lines.
 
-Still to research: the DOS to Windows transition and when it happened; the version-number
-reset; Team Manager in its own right; what The Interface and Swim Training were; whether
-Commlink survived SDIF or was replaced by it; the relationship between Meet Manager and Meet
-Mobile beyond the fact that Active owns both; pricing beyond the 1989 figure; the track and
-field products, which are out of scope here but share the code base; and Hy-Point Software's
-SwimMeet Manager, a competitor whose advertisements run through 2000 and 2001 and which is
-easy to mistake for Hy-Tek in a grep.
+Swim Training: named in the May 1989 family advertisement and nowhere else found. Workout Manager
+followed in September 1990, which makes it a possible successor, but nothing links the two.
+
+The evaluation edition, reread in December 2026: the 8.0 and 6.0 guides carry the same limits.
+They bind new databases and edits; a finished meet of any size can be opened and viewed. The
+guide also calls it the Demo. No product named Meet Manager Lite was found; Lite is the Team
+Manager edition.
+
+Still to research: the 3.0 release date; whether Commlink survived SDIF or was replaced by it;
+pricing before 1999 beyond the 1988 figure; the track and field products, which are out of scope
+here but share the code base; and Hy-Point Software's SwimMeet Manager, a competitor whose
+advertisements run through 2000 and 2001 and which is easy to mistake for Hy-Tek in a grep.
 -->
 
 Hy-Tek Meet Manager is the meet-management program that builds a swimming competition,
@@ -207,20 +230,32 @@ already pairs Meet Manager with Team Manager,[^sw8610] and Hy-Tek's own advertis
 Systems writes it as two words, Daktronics as one phrase in capitals with a registered mark,
 and CTS occasionally drops the hyphen from the company name.[^f912][^dakbro]
 
-Version numbers do not form one series, and Hy-Tek's own record explains why. The company
-sold a DOS Meet Manager and a Windows one side by side for years, numbering them
-separately. A news release of 23 August 1999 announced the Windows product as scheduled for production
-release a week later, starting a second series at 1.x while the DOS line was already at
-8.1.[^whatsnew] The Windows line then ran 1.3D in early 2000, 1.4G that August, 1.4J in
-2001, and on through 2.0 to the present 8.0, which Hy-Tek dates to 14 February
-2020.[^news00][^store] Both products were still on sale together in 2001, with an upgrade
-path from one to the other priced at $149.[^store01]
+Version numbers form two series, because Hy-Tek sold a DOS Meet Manager and a Windows one side by
+side and numbered them separately. The DOS line was at 8.1 in 1997 and 8.2 in fall 1998, when the
+Windows program was still in development.[^sw9704][^bulletin98] A news release of 23 August 1999
+scheduled the first Windows production release for a week later, and that line started again at
+1.x.[^whatsnew] Both were still on sale in 2001, with an upgrade from the DOS program to the
+Windows one priced at $149.[^store01]
 
-So Swimming World's Meet Manager 8.1 of 1997 and today's MEET MANAGER 8.0 are different
-programs that happen to share a number, and the 2.0E reported in January 2007 is a Windows
-release, not a step backwards.[^sw9704][^sw0701] A version number here is worth little
-without saying which line it belongs to, which is why a CTS guide requiring "version 8.2 or
-later" cannot be placed with confidence.[^f854]
+| Windows version | Released |
+|---|---|
+| 1.x | scheduled for 30 August 1999; at 1.4G by August 2000 and updated until March 2005 |
+| 2.0 | 12 April 2005 |
+| 3.0 | on sale by January 2010 |
+| 4.0 | 27 July 2011 |
+| 5.0 | 6 August 2013 |
+| 6.0 | August 2015 |
+| 7.0 | 19 June 2017 |
+| 8.0 | 14 February 2020 |
+
+The dates are from Hy-Tek's announcement and its release notes, except 3.0, whose release date was not
+found.[^whatsnew][^news00][^rn14][^rn2005][^dl2010][^rn4][^rn5][^rn6][^rn7][^rn8] Hy-Tek supports only 8.0,
+which was still receiving updates in June 2026.[^support][^rn8]
+
+Meet Manager 8.1 of 1997 and today's 8.0 are therefore different programs, and the 2.0E reported
+in January 2007 is a Windows release.[^sw9704][^sw0701] A CTS guide of April 2004 that requires
+"version 8.2 or later" appears to mean the DOS program, since the Windows line had only reached
+1.4 by then.[^f854][^rn14]
 
 A small artefact records the join: in the guides for Meet Manager 6.0 and 7.0, the page
 listing each release's new features still sits in a file named for version 2.0, because the
@@ -236,6 +271,17 @@ advertisement is contemporaneous and the newsletter is the company's later recol
 which is the usual reason to prefer the former, but the conflict is recorded rather than
 resolved.[^st9801][^news0008] Meet Manager is advertised for Windows by October 2000, where
 the line has stayed since.[^sw0010]
+
+### Changes in version 8.0
+
+Version 8.0 added para-swimming multi-class divisions, an extra final heat that takes the best
+remaining swimmers across age groups, notes on events, intervals set event by event, and a check
+of split times against records. It shares its database format with versions 3.0 to 7.0 and
+converts a 2.0 database when it opens one.[^new8]
+
+Later updates changed what the program sends out. Since March 2022 a swimmer can be marked as
+anonymous, which hides the name and age in [Meet Mobile](../live-results/meet-mobile.md) and in web
+results. Updates in 2025 and 2026 reworked the publishing screens.[^rn8]
 
 ## Role in a meet
 
@@ -318,6 +364,11 @@ Daktronics was advertising Meet Manager free with the purchase of one of its swi
 systems and putting the software's value at $500, which is the only firm price the
 magazines give for it.[^st8811] A competing timing manufacturer bundling the program says
 more about its position than any of Hy-Tek's own copy does.
+
+The Interface was still a separate purchase in 1999, listed in Hy-Tek's online store at $295 with
+an alpha scoreboard option at $495. The buyer picked one console from the Colorado, Daktronics,
+Kyrotech and Omega models supported.[^store99][^mm99] The console and scoreboard options sold for Meet Manager 8.0
+carry the same two prices.[^store]
 
 By May 1989 Hy-Tek was advertising six programs together for the IBM-PC, under the line
 that they were written for swimming people and not computer people.[^st8905] A feature in
@@ -417,6 +468,15 @@ Meet Manager itself will convert a CL2 to SDIF, which is the one sanctioned rout
 Hy-Tek's formats to the open one.[^convert] Those extensions appear nowhere in the source
 collection held for this wiki, so their pages rest on external sources.
 
+### Meet Mobile
+
+Meet Manager is where the results in [Meet Mobile](../live-results/meet-mobile.md) come from. The
+release notes for Meet Manager 4.0 announce Meet Mobile 2.0 in June 2012. In August of that year
+hosts gained the option to sell heat sheets in the app, from $1.99 a meet, and Ctrl-M on the Run
+screen began to send the current heat.[^rn4] Version 5.0 let hosts offer the heat sheets
+free. From March 2015 the program's own real-time web results also required Meet Mobile to be
+switched on.[^rn5]
+
 ## Connections to timing systems
 
 Meet Manager talks to a lot of consoles. The current guide documents seventeen, among them
@@ -484,13 +544,18 @@ the program.
 The licence itself is granted to a club or a school rather than to a machine, and Hy-Tek is
 strict about the boundary: a club and a school sharing a pool and a coach need one licence
 each, and a set of district meets feeding a state championship needs a licence per
-meet.[^licensing] A free evaluation edition runs meets of up to six events and twenty-five
-athletes and cannot print reports or import entries, which is also the recommended way to
-open an old database whose program is no longer licensed.[^demo]
+meet.[^licensing]
 
-That arrangement has tightened over time. In 2007 CTS documented the Dolphin primary-mode
+Some terms have tightened over time. In 2007 CTS documented the Dolphin primary-mode
 interface as included with Meet Manager at no extra charge, with only backup mode sold
 separately.[^f922] The Dolphin article sets out the current position.
+
+The free evaluation edition, which Hy-Tek also calls the demo, has the full program's functions
+with limits on what can be entered. A new meet can have six events, numbered 1 to 6, with up to 25
+athletes and 8 relays in them. Reports can be viewed on screen but not printed, and entries cannot be
+imported.[^demo] It will open a completed meet of any size for viewing, which makes it a way to read
+an old database without a licence. Hy-Tek has no "Lite" edition of Meet Manager;
+[TM Lite](../team-management/hy-tek-team-manager.md#packages-and-editions) belongs to Team Manager.
 
 ## Adoption
 
@@ -576,6 +641,19 @@ documentation has outlived the hardware vendor's.
 [^points]: [HY-TEK, Set up point scoring](https://hytek.active.com/user_guides_html/swmm8/setuppointscoring.htm).
 [^scoring]: [HY-TEK, Scoring and awards preferences](https://hytek.active.com/user_guides_html/swmm8/scoringawards.htm).
 [^whatsnew]: [Hy-Tek news release 21, 23 August 1999](https://web.archive.org/web/1999/http://www.hy-tekltd.com/whatsnew.htm) (MEET MANAGER for Windows production release 30 August 1999).
+[^bulletin98]: [Hy-Tek, fall 1998 product releases](https://web.archive.org/web/1999/http://www.hy-tekltd.com/swnews98.html) (MEET MANAGER 8.2.1 for DOS).
+[^store99]: [Hy-Tek online store, October 1999](https://web.archive.org/web/1999/http://www.hy-tekltd.com/swstore.html).
+[^mm99]: [Hy-Tek, Meet Manager product page](https://web.archive.org/web/1999/http://www.hy-tekltd.com/swmmgr.html) (August 1999; consoles for The Interface).
+[^dl2010]: [Hy-Tek downloads page](https://web.archive.org/web/20100114224501/http://www.hy-tekltd.com/downloads.html) (archived 14 January 2010).
+[^rn14]: [HY-TEK, MEET MANAGER 1.4 release notes](https://hytek.active.com/swim/mm/MMReleaseNotes/currentupdates.htm).
+[^rn2005]: [HY-TEK, MEET MANAGER 2.0 release notes for 2005](https://hytek.active.com/swim/mm/MM2ReleaseNotes/2005updates.htm).
+[^rn4]: [HY-TEK, MEET MANAGER 4.0 release notes](https://hytek.active.com/swim/mm/MM4ReleaseNotes/currentupdates.htm).
+[^rn5]: [HY-TEK, MEET MANAGER 5.0 release notes](https://hytek.active.com/swim/mm/MM5ReleaseNotes/currentupdates.htm).
+[^rn6]: [HY-TEK, MEET MANAGER 6.0 release notes](https://web.archive.org/web/20150910003617/http://www.hy-tekltd.com/swim/mm/MM6ReleaseNotes/currentupdates.htm) (archived 2015).
+[^rn7]: [HY-TEK, MEET MANAGER 7.0 release notes](https://hytek.active.com/swim/mm/MM7ReleaseNotes/currentupdates.htm).
+[^rn8]: [HY-TEK, MEET MANAGER 8.0 release notes](https://hytek.active.com/swim/mm/MM8ReleaseNotes/currentupdates.htm).
+[^new8]: [HY-TEK, New in MEET MANAGER 8.0](https://hytek.active.com/user_guides_html/swmm8/newinmeetmanager8_0.htm).
+[^support]: [HY-TEK, Technical support policy](https://activenetwork.my.salesforce-sites.com/hytekswimming/articles/en_US/Article/Hy-Tek-Technical-Support-Policy).
 [^news00]: [Hy-Tek swim newsletter, August 2000](https://web.archive.org/web/20010719031554/http://www.hy-tekltd.com/swim/newsaug00/newsau00main.html) (WIN-MM at 1.4G; DOS features completed May 2000).
 [^store01]: [Hy-Tek online store, MEET MANAGER for Windows](https://web.archive.org/web/2001/http://www.hy-tekltd.com/store/swim/mmwin.html) (archived 2001; DOS upgrade at $149 alongside the Windows start-up).
 [^store]: [HY-TEK, MEET MANAGER 8.0 store page](https://hytek.active.com/store/swim/mm8.0.html) (release date and current prices).

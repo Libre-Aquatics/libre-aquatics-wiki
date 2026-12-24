@@ -71,7 +71,12 @@ export const CATEGORY_PAGES = {
       'The Water polo category lists the equipment and software used at water polo matches. A match runs a ' +
       'game clock and a shot clock at the same time, so its displays and table controllers have to show ' +
       'both. Most of the boards and display programs here are shared with other sports; the ' +
-      '[water polo equipment](equipment/water-polo/index.md) overview covers what is specific to the game.',
+      '[water polo equipment](equipment/water-polo/index.md) overview covers what is specific to the game. ' +
+      'The [consoles](equipment/water-polo/console/index.md) at the officials\' table run the clocks, and ' +
+      '[shot clocks](equipment/water-polo/shot-clock/index.md) at the ends of the pool repeat the time left ' +
+      'to shoot. [Water polo scoreboards](equipment/water-polo/scoreboard/index.md) add the score and the ' +
+      'period, and some have a panel for penalties. The portable ' +
+      '[WP-2103](equipment/water-polo/scoreboard/wp-2103.md) shows game time and shot time only.',
   },
   Diving: {
     seoTitle: 'Diving scoreboards and display software',
@@ -81,7 +86,15 @@ export const CATEGORY_PAGES = {
     intro:
       "The Diving category lists the displays and software used at diving competitions. Diving is judged rather than " +
       "timed, so a board shows the judges' awards and the running score instead of a race time. The " +
-      '[diving equipment](equipment/diving/index.md) overview covers the rest of what a diving meet needs.',
+      '[diving equipment](equipment/diving/index.md) overview covers the rest of what a diving meet needs. ' +
+      'Judges enter their awards on wired terminals such as the ' +
+      '[JC-100](equipment/diving/jc-100.md), or on [wireless judging](equipment/diving/wireless-judging.md) ' +
+      'handhelds that report by radio. The awards go to a timing console or to a computer, where ' +
+      '[diving and artistic swimming software](software/diving-artistic-swimming/index.md) combines them ' +
+      "with the dive's degree of difficulty and keeps the standings. Much of this equipment also serves " +
+      'artistic swimming, which is judged as well. Cables, chargers and junction boxes are listed under ' +
+      '[diving accessories](equipment/diving/accessories/index.md). Daktronics and Colorado Time ' +
+      'Systems, which make judging terminals, also make the swim timing consoles that some of them plug into.',
   },
   'Meet management': {
     seoTitle: 'Swim meet management software',
@@ -93,7 +106,16 @@ export const CATEGORY_PAGES = {
       'competition, such as [Hy-Tek Meet Manager](software/meet-management/hy-tek-meet-manager.md), and the file formats ' +
       'they use to take in ' +
       'entries and publish results, among them [SDIF](software/file-formats/sdif.md), [HY3](software/file-formats/hy3.md) and ' +
-      '[Lenex](software/file-formats/lenex.md).',
+      '[Lenex](software/file-formats/lenex.md). The work falls into three stages. Before a meet, the program builds the list of events, ' +
+      'takes in entries and seeds swimmers into heats and lanes. During it, the program reads finish times ' +
+      'from the [timing console](equipment/swimming/timers/index.md) and records disqualifications and ' +
+      'scratches. Afterwards it scores the teams and exports the results. The choice of program often ' +
+      'follows the country: Hy-Tek is the most common in the United States, while Switzerland requires ' +
+      '[Splash Meet Manager](software/meet-management/splash-meet-manager.md). Entries usually come from ' +
+      '[team management software](software/team-management/index.md) on the club side, and finished ' +
+      'results go on to [live results and rankings services](software/live-results/index.md). Early ' +
+      'programs, such as [Speed-Seed](software/meet-management/speed-seed.md) on a 1971 mainframe and the ' +
+      '1990s DOS program [SWIMWARE](software/meet-management/swimware-software.md), are listed as well.',
   },
   Equipment: {
     seoTitle: 'Aquatics equipment articles',

@@ -66,7 +66,7 @@ handset's flash fires on a recall.
 Sources:
   - Swiss Timing, StartTime V User's Manual, 3481.560.02, Version 1.2, 12 March 2018, sections
     1.4-1.7, 1.10, 2.2, 3.3, 5.4, 8.2 (held;
-    https://www.swisstiming.com/fileadmin/Resources/Instruction_Manuals/3481.560.02_STV_Egun_User_Manual.pdf).
+    https://www.swisstiming.com/pdfs/3481.560.02.pdf).
     Verified.
   - Swiss Timing, E-Gun / StartTime IV User's Manual, 3481.501.02, Version 1.1, August 2011,
     sections 3.4 and 3.7 (held). Verified for the earlier recall menu.

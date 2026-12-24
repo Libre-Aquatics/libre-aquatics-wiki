@@ -26,7 +26,6 @@ infobox:
     value: Discontinued
   - label: Manual
     value: CTS F503
-    href: 'https://spanish.coloradotime.com/manuals/StartSystem2-man.pdf'
 maintenance:
   - task: Switch the power off and leave the unit plugged in to charge
     intervals: [after-use]
@@ -284,7 +283,7 @@ checklist, which names only current start systems.
 
 ## References
 
-[^f503]: [Colorado Time Systems, Electronic Start System Model SS2 Instruction Guide (F503 Rev. 0897, ©1993)](https://spanish.coloradotime.com/manuals/StartSystem2-man.pdf), hosted on the CTS Spanish-language legacy site.
+[^f503]: Colorado Time Systems, Electronic Start System Model SS2 Instruction Guide (F503 Rev. 0897, ©1993), formerly on the CTS Spanish-language site.
 [^tones]: [Libre Aquatics Wiki, Start systems: start tones](index.md#start-tones) (recordings measured for the wiki, 2026).
 [^f506]: [Colorado Time Systems, Swimming 5 for the System 5 Sports Timer user guide (F506, Rev. 0698)](https://coloradotime.com/hubfs/CTS%20Website%20%20Assets/Manuals/Swim%20Timing%20Components/System5/System5swim-man.pdf), hardware-setup chapter (the SS2 as the standard package start system) and start-system appendix (the `SS-1`/SS2/LS series).
 [^f890]: [Colorado Time Systems, Swimming 6 for the System 6 Sports Timer user guide (F890)](https://coloradotime.com/hubfs/CTS%20Website%20%20Assets/Manuals/Swim%20Timing%20Components/System6/System_6_Swimming_Manual_F890.pdf), timing-corrections section ("a CTS Infinity, ChampStart or SS-2").

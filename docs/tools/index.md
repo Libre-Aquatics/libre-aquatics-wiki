@@ -25,6 +25,12 @@ care routine, to a file or a list the reader supplies.
 Each tool has its own page explaining what it does and where its limits are, with links back
 to the articles it draws on.
 
+The tools need JavaScript and no account. The file reader accepts a results file from any program
+that writes SDIF, and comes with an invented sample meet for trying it out. The checklist tool
+covers only products whose sources state how often a task is due, so equipment without a sourced
+interval is missing from its list. It saves each checklist as a PDF that can be filled in on
+screen, or as LaTeX source for a facility that wants to add its own tasks.
+
 ## Articles
 
 - [Maintenance checklists](maintenance-checklists.md): printable checklists for a facility's own

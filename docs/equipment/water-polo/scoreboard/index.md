@@ -91,6 +91,6 @@ See everything tagged [Water polo](../../../categories.md).
 [^discontinued]: Daktronics, discontinued products list, WP-2101 and WP-2102 LED water polo scoreboards (1999–2014).
 [^as5000]: Daktronics, All Sport 5000 Series Control Console Operation Manual (ED-11976), section 19, Water Polo Operation.
 [^calypso]: Swiss Timing, Calypso 8-digit LED Scoreboard User's Manual (3403.500, version 2.2, August 2016), 5.1.
-[^calypsods]: [Swiss Timing, Calypso Modular Scoreboards datasheet](https://www.swisstiming.com/fileadmin/Resources/Data/Datasheets/DOCM_AQ_CalypsoWhite_1015_EN.pdf) (Calypso_White/10-2015).
+[^calypsods]: [Swiss Timing, Calypso Modular Scoreboards datasheet](https://www.swisstiming.com/pdfs/DOCM_AQ_CalypsoWhite_1015_EN.pdf) (Calypso_White/10-2015).
 [^wpo]: Swiss Timing, Calypso WPO Console Instructions for Use (3403.504.02, version 2.7, January 2026), shot clock settings.
 [^cat2015]: Colorado Time Systems, Complete Timing, Scoring, Training and Display Solutions catalogue (2015), Numeric Scoreboards section.

@@ -161,7 +161,7 @@ See everything tagged [Water polo](../../categories.md).
 
 [^wacr]: [World Aquatics, Competition Regulations](https://resources.fina.org/fina/document/2026/02/18/e6815ecc-06d9-4f0b-98e9-4c441cf5e6a3/2026-02-18_World-Aquatics_CR-Final.pdf), Part Six, 3, 4, 5, 8, 9 and 21.12.
 [^fr]: [World Aquatics, Facilities Rules 2021–2025](https://resources.fina.org/fina/document/2022/02/08/77c3058d-b549-4543-8524-ad51a857864e/210805-Facilities-Rules_clean.pdf), FR 4.1 and FR 4.3.
-[^calypsods]: [Swiss Timing, Calypso LED Shot Clocks datasheet](https://www.swisstiming.com/fileadmin/Resources/Data/Datasheets/DOCM_WP_CalypsoShotClock_1020_EN.pdf) (Calypso_Shot Clocks/10-2015).
+[^calypsods]: [Swiss Timing, Calypso LED Shot Clocks datasheet](https://www.swisstiming.com/pdfs/DOCM_WP_CalypsoShotClock_1020_EN.pdf) (Calypso_Shot Clocks/10-2015).
 [^nfhs]: NFHS, Swimming, Diving and Water Polo Rules Book 2012-13, Water Polo Rules 1-2, 9-1 to 9-3 and 11.
 [^wpo]: Swiss Timing, Calypso WPO Console Instructions for Use (3403.504.02, version 2.7, January 2026), shot clock settings.
 [^st2023]: Swiss Timing, WPO Shot Clocks User's Manual (3403.514.02, version 1.1, September 2023).

@@ -29,7 +29,7 @@
       // flushSync commits in this task: React clears the old markup and puts in its own
       // without a frame between, where an empty box would let the page below jump.
       const root = createRoot(el);
-      flushSync(() => root.render(React.createElement(MaintenanceTool, { initialProducts })));
+      flushSync(() => root.render(React.createElement<{ initialProducts?: Product[] }>(MaintenanceTool, { initialProducts })));
       el.inert = false;
     });
   }

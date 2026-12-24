@@ -62,8 +62,8 @@ Taroda's own advertisements (3525 West Peterson Avenue, Chicago 60659, (312) 588
 Taroda product context: "the Kyroscope people"; the company claimed to be the biggest maker of
 athletic timing computers anywhere (vendor claim). The KYROSCOPE mark (US serial
 72344155, filed 20 Nov 1969, first use 11 Nov 1969, registered 26 Oct 1971 as no. 922,777,
-expired 1992, owner Taroda Industries, Inc.) appears in a search summary of Justia; the page
-itself returned 403 and was not read.
+expired 1992, owner Taroda Industries, Inc.) was confirmed on the USPTO status page on
+2026-12-23.
 
 Name collision: Daktronics also sold a "PC-2001" pace clock (see pc-2001.md) from about 2003. It
 is unrelated to the Kyroscope Model 2001.
@@ -75,8 +75,7 @@ out of the body except as a pointer in See also.
 
 No patent for a Kyroscope clock was found on Google Patents; for the Baran touchpad patent see
 vendors/taroda-industries.md (Mark II ads say "patent
-pending"). Still to research: Taroda's founders (H. R. Weiss is the 1981 contact) and the
-company's end.
+pending"). Taroda's officers and history are on its vendor page.
 -->
 
 The Kyroscope pace clock was a programmable digital pace clock made by

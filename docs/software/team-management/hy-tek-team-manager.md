@@ -1,6 +1,8 @@
 ---
 title: Hy-Tek Team Manager
-description: "Team Manager is the club-side half of the Hy-Tek pair, holding a team's roster and best times and producing the entries Meet Manager seeds from."
+seoTitle: Hy-Tek Team Manager swim team software
+description: "Hy-Tek Team Manager 8.0 is a Windows program for a swim club's roster, best times and meet entries. The Lite edition sends entries to Meet Manager hosts."
+updated: 2026-12-24
 tags:
   - Software
   - Team management
@@ -75,8 +77,19 @@ Dates, each from a dated Hy-Tek page unless marked:
           2008. Three months before the Active acquisition of 8 July 2008.
   2015-12 TM 8.0, 15 December 2015 (store page and the release notes' first entry, 8.0Ca).
   2026-06 8.0Gf, 23 June 2026, the latest in the release notes as of September 2026.
-TM 6.0 and 7.0 are undated here. A search result claimed TM 6.0 support ended 15 July 2012;
-that was a search-engine summary and was not verified, so it is not used.
+  2010-06 archived TM 6.0 product page (Wayback 20100613014519): Bronze, Silver and Gold replace
+          the twelve separate options; Team Stats and Team Connect Online are already free with
+          Bronze; Meet Fee Collection announced.
+  2010-07 6.0Ca, 14 July 2010, first production release (Wayback 20160604195330).
+  2012-06 7.0Ba, 11 June 2012, first beta. 7.0Ca followed on 14 July 2012 and is the first entry
+          not marked beta, so it is read as the production release; the log does not use the word.
+          Last build 7.0Gc, 26 February 2016.
+  2014-09 7.0Fa, 17 September 2014: online meet entries switched off in Team Manager and moved to
+          the new Swim Manager from the end of October. Synchronising with Swim Manager is in the
+          notes from 7.0Eg, July 2014.
+The live hytek.active.com page for TM 6.0's release notes serves the swimming Meet Manager 6.0 log
+by mistake, so the archived copy is the one to use. A search summary said TM 6.0 support ended on
+15 July 2012; that was never verified and is not used.
 
 Prices, from hytek.active.com/store/swim/TM8.html as of September 2026: Bronze $170, Silver
 $395, Gold $570; upgrade from 7.0 or earlier $59; replacement $25; advancing Bronze to Silver
@@ -134,10 +147,13 @@ pages), the Commlink diskette era (commlink.md), the Workout Manager history
 (hy-tek-workout-manager.md), and the clock-side pace-clock procedure (upc-c.md and the
 Daktronics pages).
 
-Still to research: release dates for TM 6.0 and 7.0; when Team Connect Online and TM.Net
-began; whether TM II Lite and today's TM Lite are one continuous product (the guide's
-description matches the 2001 notice closely); and whether Active Swim Manager is meant to
-succeed Team Manager, which nothing found says.
+Checked in December 2026. TM II Lite and TM Lite: Hy-Tek's TM Lite sheet (Updates/TM_Lite.pdf, from
+the hy-tekltd.com years) gives the edition the same two jobs as the 2001 notice, a demo and a free
+way to send entries, but does not say one became the other. TM.Net: no dated page names it. Swim
+Manager: no source calls it a replacement, and Hy-Tek's support policy lists both as supported.
+
+Still to research: when Team Connect Online began, beyond its being on sale by June 2010; and what
+TM.Net was.
 -->
 
 Hy-Tek Team Manager is a Windows program in which a swimming club keeps its roster, its
@@ -145,7 +161,8 @@ swimmers' results and best times, and the entries it sends to meets.[^howto][^pr
 the club-side counterpart of [Hy-Tek Meet Manager](../meet-management/hy-tek-meet-manager.md): a club declares
 its entries in Team Manager and exports them to the meet host, the host seeds and runs the
 meet in Meet Manager, and the results file comes back to update each swimmer's
-times.[^tmlite][^importres] The two programs have been advertised as a pair since
+times.[^tmlite][^importres] A free edition, TM Lite, covers teams that only need to send
+entries.[^tmlite] The two programs have been advertised as a pair since
 1986.[^sw8610]
 
 Hy-Tek Sports Software publishes it, and The Active Network has owned the company since
@@ -206,6 +223,10 @@ data, opened in October 2002, and a Windows Workout Manager shipped the same mon
 then advertised together with Team Manager II.[^whatsnew05][^sw0211] Team Manager 5.0 went into production on 7 April 2008, three months before the Active
 acquisition.[^whatsnew09][^active08]
 
+Team Manager 6.0 followed on 14 July 2010 and replaced a list of twelve separately priced options with the
+Bronze, Silver and Gold packages.[^rn6][^tm6page] Version 7.0 went into beta in June 2012, and its
+first release not marked as a beta is dated 14 July 2012.[^rn7]
+
 Hy-Tek released Team Manager 8.0 on 15 December 2015, and it remains the current version. Its
 updates have mostly tracked outside changes, such as new World Aquatics points tables and
 revised USA Swimming motivational standards, along with bug fixes.[^relnotes]
@@ -221,10 +242,12 @@ each.[^convert]
 | 2 | WIN-TM, releases to 1.6 | 16-bit Windows | 1998 |
 | 3 | Team Manager II, releases 2 and 3 | 32-bit Windows | 30 April 2001 |
 | 4 | Team Manager 4.0 | Windows | 12 March 2004 |
-| 5–7 | Team Manager 5.0, 6.0, 7.0 | Windows | 5.0 on 7 April 2008 |
+| 5 | Team Manager 5.0 | Windows | 7 April 2008 |
+| 6 | Team Manager 6.0 | Windows | 14 July 2010 |
+| 7 | Team Manager 7.0 | Windows | 14 July 2012 |
 | 8 | Team Manager 8.0 | Windows | 15 December 2015 |
 
-The dates come from Hy-Tek's advertising and its own dated release announcements.[^sw8610][^st9801][^news0008][^whatsnew01][^whatsnew05][^whatsnew09][^store]
+The dates come from Hy-Tek's advertising and its own dated release announcements and notes.[^sw8610][^st9801][^news0008][^whatsnew01][^whatsnew05][^whatsnew09][^rn6][^rn7][^store]
 
 The count contains a small conflict. The conversion page places versions 5.0 to 7.0 in the
 fifth to seventh generations, which makes 8.0 the eighth, but the introduction to the same
@@ -297,7 +320,7 @@ difference in steps, from $175 to $400.[^store] The results-prediction option si
 meet from the best times of two teams in the database, which Hy-Tek aims at high school and
 college dual meets.[^packages]
 
-The free edition, TM Lite, continues what TM II Lite began in 2001. It is the full program
+The free edition, TM Lite, does the job TM II Lite was given in 2001. It is the full program
 with limits: three meets, two teams and a hundred athletes, three of the program's exports with
 the entry export among them, and printing of the entry report only.[^tmlite][^whatsnew01] It doubles as the
 evaluation copy.[^eval]
@@ -310,6 +333,9 @@ for June 2026 show that a program whose licence lapses is reduced to the Lite
 edition.[^relnotes]
 
 ## Web services
+
+Hosted services began with Team Manager Online in 2002, and by June 2010 the two offered today
+already came with Team Manager 6.0.[^whatsnew05][^tm6page]
 
 Two online services come free with Team Manager 8.0.[^packages] Team Connect Online keeps a
 master copy of a team's database on Hy-Tek's server, so coaches and volunteers on different
@@ -362,9 +388,11 @@ article.[^swims]
 Competing products are built around it as well. SwimTopia documents a migration from Team
 Manager and describes its team product as a replacement for it that still exchanges files
 with Meet Manager.[^swtimport][^swtcompat] Active's own web product,
-[ACTIVEWorks Swim Manager](../meet-management/activeworks-swim-manager.md), sits alongside Team Manager rather
-than replacing it: Team Manager's release notes include fixes for importing Swim Manager
-entry files and for synchronising with it.[^relnotes]
+[ACTIVEWorks Swim Manager](../meet-management/activeworks-swim-manager.md), took over one part of Team
+Manager. In September 2014 Hy-Tek switched off online meet entries in Team Manager 7.0 and moved
+them to Swim Manager.[^rn7] The two are otherwise sold side by side. Hy-Tek supports
+both,[^support] and Team Manager's release notes include fixes for importing Swim Manager entry
+files and for synchronising with it.[^relnotes]
 
 ## Compared with other club software
 
@@ -420,6 +448,10 @@ Active's other products.[^teamconnect][^swtcompat]
 [^product]: [HY-TEK, Team Manager for Swimming](https://hytek.active.com/swimming-management-software.html) (product page).
 [^store]: [HY-TEK, Team Manager 8.0 store page](https://hytek.active.com/store/swim/TM8.html) (release date and prices, as of 2026).
 [^relnotes]: [HY-TEK, TEAM MANAGER 8.0 service pack release notes](https://hytek.active.com/swim/tmII/TM8ReleaseNotes/current_update.htm) (8.0Ca 2015 to 8.0Gf 2026).
+[^rn6]: [HY-TEK, TEAM MANAGER 6.0 release notes](https://web.archive.org/web/20160604195330/http://hy-tekltd.com/swim/tmII/TM6ReleaseNotes/current_update.htm) (archived).
+[^rn7]: [HY-TEK, TEAM MANAGER 7.0 release notes](https://hytek.active.com/swim/tmII/TM7ReleaseNotes/current_update.htm).
+[^tm6page]: [Hy-Tek, TEAM MANAGER 6.0](https://web.archive.org/web/20100613014519/http://www.hy-tekltd.com:80/swim/TMII/TM6.html) (archived June 2010).
+[^support]: [HY-TEK, Technical support policy](https://activenetwork.my.salesforce-sites.com/hytekswimming/articles/en_US/Article/Hy-Tek-Technical-Support-Policy).
 [^tmonline]: [HY-TEK, Team Stats Online team selection](https://sports-tek.active.com/TMOnline/index.asp) (Version 2.0C, at the TMOnline address).
 [^news0008]: [Hy-Tek swim newsletter, August 2000](https://web.archive.org/web/20010719031554/http://www.hy-tekltd.com/swim/newsaug00/newsau00main.html) (WIN-TM April 1998; TM II planned).
 [^whatsnew01]: [Hy-Tek, What's new, November 2001](https://web.archive.org/web/20011214083428/http://www.hy-tekltd.com/whatsnew.htm) (TM II shipping 30 April 2001; TM II Lite).

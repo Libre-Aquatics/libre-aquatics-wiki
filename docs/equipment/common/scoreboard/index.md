@@ -158,6 +158,7 @@ the shared overview they refer back to.
 | [Multisport portable scoreboard](multisport-portable-scoreboard.md) | Colorado Time Systems | Wheeled game-time and score board, `MS-` family | Attested 2015 |
 | [Mercury16](mercury16.md) | Colorado Time Systems | Indoor LED matrix display, with outdoor and Sun Series variants | Attested 1996; discontinued |
 | [4009](4009.md) | Colorado Time Systems | Light-reflective numeric scoreboard module, 9 in sliding flip-segment digits | Named 1993; absent from the 2015 catalogue |
+| [System 300](cts-system-300.md) | Colorado Time Systems | Modular scoreboard with a keyboard for each water sport | Advertised 1978–1980 |
 | [3009](3009.md) | Colorado Time Systems | Numeric scoreboard series named beside the 4009 | Named 1995 and 2004 |
 | [P-1](cts-p-1.md) | Colorado Time Systems | Portable two-line flip-digit board, clock and scores | Documented 2000 and 2008 |
 | [P-3](cts-p-3.md) | Colorado Time Systems | Portable one-line flip-digit board, scores and inning | Documented 2000 and 2008 |

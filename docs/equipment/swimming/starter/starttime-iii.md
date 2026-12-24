@@ -175,5 +175,5 @@ Main unit:
 
 [^manual]: Swiss Timing, StartTime III User's Manual (document 3399.504.02, Version 1.1, August 2009).
 [^stiv]: [Libre Aquatics Wiki, StartTime IV](starttime-iv.md), drawing on the Swiss Timing StartTime IV datasheet (document 3481.0511-01).
-[^egun]: [Swiss Timing, e-GUN Electronic Starting System datasheet (EGUN_3434_1303, 09-2013)](https://www.swisstiming.com/fileadmin/Resources/Data/Datasheets/DOCM_MS_EgunStartingSystem_0913_EN.pdf) (the e-gun as a new-generation flash gun replacing the powder gun and its transducer, debuting at the Vancouver Winter Games and run from the StartTime IV).
+[^egun]: [Swiss Timing, e-GUN Electronic Starting System datasheet (EGUN_3434_1303, 09-2013)](https://www.swisstiming.com/pdfs/DOCM_MS_EgunStartingSystem_0913_EN.pdf) (the e-gun as a new-generation flash gun replacing the powder gun and its transducer, debuting at the Vancouver Winter Games and run from the StartTime IV).
 [^core77]: [Core77, Omega's Olympic Electronic Starting Pistol Redesign](https://www.core77.com/posts/23073/omegas-olympic-electronic-starting-pistol-redesign-23073) (the electronic gun debuted at the 2010 Vancouver Olympics and sounds only through the loudspeakers so that every athlete hears the start at the same instant).

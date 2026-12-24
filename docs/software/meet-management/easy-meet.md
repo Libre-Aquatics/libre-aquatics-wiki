@@ -42,6 +42,8 @@ Caution on the buyer's guides. Those pages are multi-column and the OCR interlea
 phone number on the line after a company name frequently belongs to a different company. Do
 not take adjacency as attribution.
 
+Chronomix's website (archived December 1998, chronomix.com/software.htm) lists a Windows program, Easy Meet Manager, from
+EASYWARE, David Abineri, PO Box 231, Milford: track and cross country, saving times sent by the Chronomix CC737.
 Still to research: whether EasyWare still trades; what Easy Meet cost; which timing consoles
 it interfaced with, which none of the held sources says; and the relationship between Easy
 Meet and Easy Team Manager.

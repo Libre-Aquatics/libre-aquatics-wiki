@@ -25,7 +25,7 @@ infobox:
   - label: Power
     value: Internal battery, 12 hours at 20 °C; charging at 8–30 V DC
   - label: Manual
-    value: '[MTE Judge''s Portable Terminal datasheet (3474.525.02)](https://www.swisstiming.com/fileadmin/Resources/Data/Datasheets/DOCM_AQ_MTEjudgesPortableTerminal_0913_EN.pdf)'
+    value: '[MTE Judge''s Portable Terminal datasheet (3474.525.02)](https://web.archive.org/web/20231106153453/https://www.swisstiming.com/fileadmin/Resources/Data/Datasheets/DOCM_AQ_MTEjudgesPortableTerminal_0913_EN.pdf)'
 ---
 
 <!--

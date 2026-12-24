@@ -1,13 +1,55 @@
 ---
 title: Backstroke start devices
 seoTitle: Backstroke ledges (start wedges)
-description: "Backstroke ledges and wedges: dimensions with a labelled diagram, World Aquatics, USA Swimming, NCAA and NFHS rules, history, Para use, and the devices on sale."
-updated: 2026-12-18
+description: "Backstroke ledges and wedges: dimensions, the World Aquatics, USA Swimming, NCAA and NFHS rules, state high school rulings, and the devices on sale."
+updated: 2026-12-24
 tags:
   - Equipment
   - Timing
   - Swimming
 ---
+
+<!--
+Research notes, state high school ledge rulings (December 2026).
+
+All fifty state associations and the District of Columbia were looked for. The table lists a
+state only where the association's own rules, minutes, bulletin or announcement was opened and
+read. Tennessee is the one exception to "own": the coaches association that runs the state
+meet took the vote. A page that only repeats the NFHS announcement was not counted as an
+adoption, and silence was not counted as a ban.
+
+Refusals: Idaho, Oregon and New Hampshire. The New Hampshire note is dated 2025-26 and no later
+edition could be opened, so its 2026-27 position is unknown.
+
+No ruling found, and where the search went:
+  - Swimming manual, handbook section or meet packet for 2026-27 read, no mention: Arizona,
+    Florida, Maine, Nebraska, Virginia, Washington.
+  - Indiana, Maryland and California (Southern Section): the national rule change is reposted,
+    with teaching material in Maryland's case, but no decision is stated.
+  - Mississippi: the 2025 state meet page lists CTS ledges among the pool's equipment. The
+    2026 page does not, and no rule was found either way.
+  - Wyoming: board minutes from April 2025 to November 2026 do not mention them.
+  - Iowa boys: the union that runs girls' swimming says the boys' association's advisory
+    committee recommended ledges too, but the boys' manual page has nothing.
+  - Swimming pages or handbooks opened or attempted, nothing found: Arkansas, Delaware, the
+    District of Columbia, Nevada, New Mexico, North Dakota, Oklahoma, Rhode Island, South
+    Dakota, Vermont, West Virginia. Several of these sites refused the request, so a ruling
+    could exist there.
+  - Independent-school leagues: one search, nothing found.
+
+Points to recheck:
+  - Pennsylvania: the PIAA notice says optional; TribLive's report of a PIAA officials' briefing
+    says required at district and state meets. Both are in the text.
+  - Colorado: the vote was for the 2026-28 cycle, so the first season is read as 2026-27. The
+    boys' bulletin of April 2026 still said not approved, for the season then ending.
+  - Michigan: a 2023 committee motion wanted ledges mandatory at Finals pools if the national
+    rule passed. Whether that part was carried into the adopted rule was not found.
+  - Wisconsin: the 2026-27 adaptations give conditions for use without a sentence of adoption.
+    The first season was not found.
+  - Ledge length: Texas gives the minimum as 65 cm, Montana as 60 cm, both citing Rule 2-7-3.
+    The 2025-26 NFHS book itself was not available to settle it.
+  - The NFHS list of 2026-27 changes does not touch Rule 2-7-3.
+-->
 
 A backstroke start device, also called a backstroke ledge or wedge, is an adjustable
 foot rest fixed at the wall above a swimming lane that gives a backstroke swimmer a
@@ -188,7 +230,9 @@ Swiss Timing documents. The [OBL2 Pro](swiss-timing.md) article covers the devic
 
 Colorado Time Systems filed its patent for a self-retracting start device in July 2013,
 and FINIS introduced its strap-hung wedge in March 2018; both are described in their own
-articles.[^ctspatent][^sw2018]
+articles.[^ctspatent][^sw2018] Spectrum Aquatics, a sister company of CTS that sells the same
+self-retracting device, added the [Stationary Backstroke Start Wedge](spectrum.md) in May
+2018.[^spectrumlaunch]
 
 ## Governing-body requirements
 
@@ -253,11 +297,6 @@ Delegate checks the pool and its technical equipment against Article 15 and appr
 Approval at that level therefore belongs to the equipment installed for one competition,
 not to a product.[^wacr]
 
-State associations that adopt the NFHS rule also approve ledges by criteria rather than by
-model. The Massachusetts association's 2025–26 briefing lists its criteria as the rule's
-depth and dimension requirements, identical ledges supplied by the host in every lane,
-and use left to each swimmer.[^miaa]
-
 Statements of approval made by manufacturers are their own claims. Swiss Timing states that
 its OBL2 Pro was approved by FINA in December 2014, and FINIS describes its wedge as
 compliant with FR 2.10, a rule number from an earlier edition of the facilities
@@ -266,6 +305,69 @@ the specification of the body sanctioning that meet. The main difference between
 specifications is length: a 60 cm ledge satisfies the current World Aquatics and NCAA
 minimum but falls short of the 65 cm that the 2026 USA Swimming and World Para Swimming
 rules still set.[^wacr][^ncaanews][^usas][^wps]
+
+### State high school associations
+
+Under the NFHS rule a ledge is illegal in high school meets until the state association adopts
+it and sets a policy, even in a pool that is deep enough.[^nfhs2627] The associations below have
+allowed ledges. The list covers rulings that could be confirmed in December 2026, and other
+states may have ruled as well. "By" marks the earliest rules found where the first season is not
+stated.
+
+| State | Season | Ruling |
+|---|---|---|
+| Alabama | 2026 | Optional all season, state meet included.[^ahsaa] |
+| Alaska | By 2026–27 | Allowed at regular-season meets and the state championships; conference championships are excluded.[^asaa] |
+| Colorado | 2026–27 | Vote of 3 February 2026: used at state championships; optional in the regular season.[^chsaa] |
+| Connecticut | 2026–27 | Leagues decide for the regular season. Girls' state trials and finals use them only if every divisional championship can; boys' championships use them where available.[^ciacg][^ciacb] |
+| Georgia | 2025–26 | Vote of 6 October 2025: every coach at the meet must agree, and the host needs enough matching ledges for all entrants. From 2026–27 each team fits and removes its own.[^ghsa][^ghsa27] |
+| Hawaii | 2025–26 | Adopted on the NFHS terms for the state tournament.[^hhsaa] |
+| Illinois | By 2026–27 | Allowed in the regular season and the State Series.[^ihsa] |
+| Iowa (girls) | 2025 | Board approval in May 2025; used at all six regional sites and the state meet that season.[^ighsau][^ighsauoct] |
+| Kansas | 2026–27 | Board approval in June 2025 for the state meet; the host decides in the regular season.[^kshsaa] |
+| Kentucky | 2025–26 | Used at the state meet; allowed at first-round sites only if all of those sites have them.[^khsaa] |
+| Louisiana | By 2026 | Provided at the state meet; optional for swimmers.[^lhsaa] |
+| Massachusetts | 2025–26 | Board vote in August 2025; optional.[^globe][^miaa] |
+| Michigan | 2025–26 | Allowed for the girls' and boys' seasons in both peninsulas.[^mhsaafall][^mhsaawin] |
+| Minnesota | 2025–26 | Board approval on 29 July 2025 for regular and postseason meets.[^mshsl] |
+| Missouri | 2026–27 | Written into the association's own swimming manual as a state adoption.[^mshsaa] |
+| Montana | 2025–26 | Allowed; the swimmer sets the ledge, and it may not be modified.[^mhsa] |
+| New Jersey | 2025–26 | Phased in; see below.[^njsiaa] |
+| New York | Fall 2026 | Vote of 21 October 2025: optional; the minutes expect them at the state championships.[^nysphsaa] |
+| North Carolina | 2026–27 | Board approval in spring 2026; optional.[^nchsaa] |
+| Ohio | 2025–26 | Used at district and state meets; at sectionals only if every sectional site in the district has them.[^ohsaa] |
+| Pennsylvania | 2026–27 | Optional where the pool has them; see below for championships.[^piaa] |
+| South Carolina | 2026–27 | Allowed all season, state meet included; not applied in 2025.[^schsl][^schsl25] |
+| Tennessee | 2025–26 | Adopted on 20 May 2025 by the coaches association, TISCA, which runs the state meet.[^tisca] |
+| Texas | 2025–26 | Regional and state sites must supply them; not required in the regular season or at district meets.[^uil] |
+| Utah | 2025–26 | Vote of 9 June 2025: allowed at any meet that has them and at the state meet.[^uhsaa] |
+| Wisconsin | By 2026–27 | Conditions for use are in the state's rule adaptations.[^wiaa] |
+
+Where the rulings give conditions, they keep those of the NFHS rule: 6 ft of water, the same ledge in
+every lane, and a free choice for each swimmer. They differ mostly on championships. Texas makes
+ledges compulsory equipment at its regional and state pools, while Alaska bars them from
+conference meets.[^uil][^asaa]
+
+New Jersey set its policy out over three school years. In 2025–26 both schools had to agree to
+ledges in a regular-season meet, and the Meet of Champions was the only tournament round to use
+them. From 2026–27 no agreement is needed, and the team tournament uses
+them too.[^njsiaa]
+
+The accounts of Pennsylvania's rule differ. The association's notice of 4 June 2026 describes
+ledges as optional where a pool has them. TribLive, reporting a briefing for officials, wrote that they
+are required at district and state meets.[^piaa][^trib]
+
+The ledge's minimum length is also reported two ways. The Texas policy gives 65 cm and the Montana
+policy 60 cm, both under NFHS Rule 2-7-3.[^uil][^mhsa]
+
+Three associations are on record against ledges. Idaho does not allow them, and Oregon will not
+use them in 2026–27 while its coaches study pool specifications.[^idhsaa][^osaa] New Hampshire's
+swimming committee declined to adopt the rule for 2025–26.[^nhiaa]
+
+The NFHS has also ruled on how adopted ledges are run. If ledges will be used in competition,
+swimmers must have them in warm-up. A ledge should come out of the water straight after the start,
+but the national rule has no penalty for leaving it in, so any penalty has to come from the
+state.[^nfhs2526]
 
 ## Effect on the start
 
@@ -280,7 +382,7 @@ ledge.[^obl2]
 This section gathers what the manufacturers say about service life and checks; each product
 article gives its own cleaning and storage steps.
 
-None of the three manufacturers' documents gives a service life or a replacement interval, so
+None of the four manufacturers' documents compared here gives a service life or a replacement interval, so
 replacement is left to the condition of the device. CTS says only that a unit installed
 correctly and properly maintained should give "many years of trouble free use".[^f1024] FINIS
 presents its care advice as a way of making the wedge and its grip tape last
@@ -295,6 +397,8 @@ The documents point to different wear items in each design:
 - FINIS Backstroke Start Wedge: the grip tape's adhesive can let go with regular use and with
   large temperature changes. The tape, straps and hooks are sold as replacement
   parts.[^finisfaq][^finistech]
+- Spectrum Stationary Backstroke Start Wedge: the wedge is checked for damage and loose
+  connections before every use and before long storage.[^spectrumman]
 - Swiss Timing OBL2 Pro: a missing safety clasp is replaced at once, screws and springs are
   checked periodically for oxidation, and a unit that has taken a severe impact stays out of
   use if there is any doubt about it.[^obl2man]
@@ -311,13 +415,14 @@ full strap extension so that the wet straps retract evenly.[^f1024]
 
 ## Products
 
-This section catalogs the devices of four manufacturers, whose designs differ mainly
+This section catalogs the devices of five manufacturers, whose designs differ mainly
 in how the ledge attaches and how it clears the water after the start:
 [Swiss Timing](../../../vendors/swiss-timing.md) (Omega) makes the OBL2 Pro, which
 mounts on the company's own starting blocks and is lifted off by an official;
 [Colorado Time Systems](../../../vendors/colorado-time-systems.md) (CTS) makes a device
 that retracts automatically; [FINIS](../../../vendors/finis.md) makes a manual
-strap-hung wedge; and [ALGE-Timing](../../../vendors/alge-timing.md) makes a hook-on aid that
+strap-hung wedge; [Spectrum Aquatics](../../../vendors/spectrum-aquatics.md) sells the CTS device
+under its own name and makes a manual wedge that clips under the block; and [ALGE-Timing](../../../vendors/alge-timing.md) makes a hook-on aid that
 the swimmer adjusts.
 
 | Product | Manufacturer | Attachment | Retraction | Status |
@@ -325,9 +430,12 @@ the swimmer adjusts.
 | [BSA backstroke start aid](alge-bsa.md) | ALGE-Timing | Hooks onto a platform, rests on the wall | None; lifted off by a handle | Current |
 | [Backstroke Start Device](cts.md) | Colorado Time Systems | Strap or deck anchors | Automatic, torsion-spring | Current |
 | [Backstroke Start Wedge](finis.md) | FINIS | Straps to block posts, hand grips, or block edge | None (manual) | Current |
-| [Stationary Backstroke Start Wedge](spectrum.md) | Spectrum Aquatics | Not documented here | Not documented here | Listed in 2026 |
+| [Stationary Backstroke Start Wedge](spectrum.md) | Spectrum Aquatics | Straps clipped to loops under the block top | None (manual) | Current |
 | [OBL2 Pro Backstroke Ledge](swiss-timing.md) | Swiss Timing (Omega) | Hooks over an Omega OSB platform top | None; removed by an official | Current |
 | [OBL1 Backstroke Ledge](obl1.md) | Swiss Timing (Omega) | Mounts on the OSB14 platform | Not documented here | Succeeded by the OBL2 Pro |
+
+The CTS device is sold with a long or a short bracket to suit the pool's gutter. The
+[CTS article](cts.md) gives the part numbers and lengths of both.
 
 Each product article covers its device in full, its parts, mounting, operation, and
 care; this page is the shared overview they refer back to.
@@ -354,7 +462,7 @@ care; this page is the shared overview they refer back to.
 [^ncaarules]: [NCAA, Swimming and Diving Rules Book 2025–26 and 2026–27](https://ncaaorg.s3.amazonaws.com/championships/sports/swimdive/rules/PRXSW_RulesBook.pdf), Rule 2-2-1a (backstroke start).
 [^ncaanews]: [NCAA, Rule on adjustable backstroke ledges approved in men's and women's swimming](https://www.ncaa.org/news/rule-on-adjustable-backstroke-ledges-approved-in-mens-and-womens-swimming/) (30 July 2026).
 [^wps]: [World Para Swimming, Rules and Regulations](https://www.paralympic.org/sites/default/files/2026-01/2025_12_06_World%20Para%20Swimming%20Rules%20and%20Regulations%201%20February%202026%20-FINAL%20_0.pdf) (February 2026), 10.2.7.5, 11.3.1 and facilities 1.2.7.11.
-[^obl2ds]: [Swiss Timing, OBL2 Pro Backstroke Ledge datasheet](https://www.swisstiming.com/fileadmin/Resources/Data/Datasheets/DOCM_AQ_OBL2_Pro_1015_EN.pdf) (October 2015; second generation, Doha approval December 2014).
+[^obl2ds]: [Swiss Timing, OBL2 Pro Backstroke Ledge datasheet](https://www.swisstiming.com/pdfs/DOCM_AQ_OBL2_Pro_1015_EN.pdf) (October 2015; second generation, Doha approval December 2014).
 [^finisfaq]: [FINIS, Backstroke Start Wedge FAQ](https://www.finisswim.com/faq?title=backstroke-start-wedge) (care instructions).
 [^finistech]: [FINIS, Backstroke Start Wedge Tech Sheet](https://www.finisswim.com/documents/TechSheets/BackstrokeStartWedge_TechSheet.pdf) (replacement parts).
 [^obl2man]: Swiss Timing, OBL2-PRO Omega Backstroke Ledge User's Manual (3454.521.02, version 1.4, April 2026), water-level setting, positions and version history.
@@ -363,4 +471,43 @@ care; this page is the shared overview they refer back to.
 [^ctspatent]: [US Patent 10,245,524 B2, Start assist device for swimmers with positioning and removal mechanism](https://patents.google.com/patent/US10245524B2/en) (filed 31 July 2013).
 [^wacr]: [World Aquatics, Competition Regulations](https://resources.fina.org/fina/document/2026/02/18/e6815ecc-06d9-4f0b-98e9-4c441cf5e6a3/2026-02-18_World-Aquatics_CR-Final.pdf), Part One 6.16; Part Two 1.8 and 15.10.1.3.
 [^miaa]: [MIAA, Backstroke Ledges Information and Product Examples 2025-26](https://www.miaa.net/sites/default/files/2025-09/backstroke-ledges-information-an-product-examples.pdf).
+[^nfhs2627]: [NFHS, Swimming and Diving Rules Interpretations 2026–27](https://nfhs.org/resources/sports/swimming-and-diving-rules-interpretations-2026-27), Situation 4.
+[^nfhs2526]: [NFHS interpretations for 2025–26, on the Wisconsin association's rules page](https://www.wiaawi.org/sports/boys-swim-dive/swim-dive-rules), Situations 1 and 7.
+[^ahsaa]: [AHSAA, Swimming and Diving manual](https://www.ahsaa.com/LinkClick.aspx?fileticket=3kZcf3qNVsw%3D&portalid=0&timestamp=1785344926422) (2026 season).
+[^asaa]: [ASAA, Swim and Dive handbook 2026–27](https://asaa.org/wp-content/uploads/26-27-Swim-and-Dive.pdf).
+[^chsaa]: [CHSAA, Legislative Council changes](https://chsaanow.com/news/2026/02/03/general-classification-changes-approved-at-legislative-council) (3 February 2026).
+[^ciacg]: [CIAC, Girls Swimming information packet 2026–27](https://ciac.fpsports.org/resources/Tournament%20Info/Swimming%20Girls/Information%20Packet%202026-2027.pdf), 1.5.
+[^ciacb]: [CIAC, Boys Swimming information packet 2026–27](https://ciac.fpsports.org/resources/Tournament%20Info/Swimming%20Boys/Information%20Packet%202026-2027.pdf), 1.1.
+[^ghsa]: [GHSA, State Executive Committee minutes](https://www.ghsa.net/sites/default/files/documents/executive-committee/GHSA_SEC_Meeting_Minutes_October_6_2025.pdf) (6 October 2025).
+[^ghsa27]: [GHSA, Constitution section, Swimming and Diving 2026–27](https://www.ghsa.net/constitution-section-2026-2027-swimming-and-diving), C.
+[^hhsaa]: [HHSAA, Swimming and Diving packet 2026](https://hhsaa.org/assets/content/sports/swimming_diving/tournament/2026/2026-Swimming-%26-Diving-Packet-rev-1.28.pdf) (rules revised June 2025).
+[^ihsa]: [IHSA, Girls Swimming and Diving manual 2026–27](https://ihsa-assets-prod.nyc3.cdn.digitaloceanspaces.com/documents/girls-swimming-diving/2026-27/school-manual.pdf), item K.
+[^ighsau]: [IGHSAU, Swimming and Diving memo](https://ighsau.org/news/swimming-and-diving-memo) (board decisions of May 2025).
+[^ighsauoct]: [IGHSAU, Swimming and Diving memo](https://ighsau.org/news/101325-swimming-and-diving-memo) (13 October 2025).
+[^kshsaa]: [KSHSAA, Executive Board minutes](https://www.kshsaa.org/Publications/Board/JuneEB-Minutes-2025.pdf) (June 2025).
+[^khsaa]: [KHSAA, 2026 first-round swimming instructions](https://khsaa.org/swimming/2026/firstroundinstructions.pdf).
+[^lhsaa]: [LHSAA, 2026 state swim meet bulletin](https://www.lhsaa.org/siteuploads/lhsaa/1785_pdf_2026-lhsaa-state-bulletin---swim.pdf).
+[^globe]: [The Boston Globe, MIAA board of directors meeting](https://www.bostonglobe.com/2025/08/20/sports/miaa-board-of-directors-meeting/) (20 August 2025).
+[^mhsaafall]: [MHSAA, 2025 fall sports preview](https://www.mhsaa.com/media/press-releases/field-hockey-debut-tennis-finals-change-among-most-notable-2025-mhsaa-fall) (Lower Peninsula girls).
+[^mhsaawin]: [MHSAA, 2025–26 winter sports preview](https://www.mhsaa.com/media/press-releases/mhsaa-girls-wrestling-district-regional-team-titles-headline-2025-26-winter) (the other three seasons).
+[^mshsl]: [MSHSL, Board of Directors synopsis](https://www.mshsl.org/about/news/league-news/board-directors-meeting-synopsis-july-29-2025) (29 July 2025).
+[^mshsaa]: [MSHSAA, Swimming and Diving manual 2026–27](https://www.mshsaa.org/Resources/Activities/SwimmingandDiving/Manual.pdf), 2.F.6.
+[^mhsa]: [MHSA, Backstroke ledge language](https://assets-rst7.rschooltoday.com/rst7files/uploads/sites/152/2025/09/19103927/Backstroke-ledge-Language.pdf) (September 2025).
+[^njsiaa]: [NJSIAA, Backstroke Ledge Usage Guidelines](https://www.njsiaa.org/sites/default/files/documents/2025-11/bsl-usage.pdf) (15 October 2025).
+[^nysphsaa]: [NYSPHSAA, Executive Committee minutes](https://s3.amazonaws.com/nysphsaa.org/documents/2025/10/29/2025_October_Executive_Committee_Meeting_Minutes.pdf) (October 2025).
+[^nchsaa]: [NCHSAA, 2026 spring board meeting](https://www.nchsaa.org/2026-spring-board-of-directors-annual-meeting/).
+[^ohsaa]: [OHSAA, Board of Directors minutes](https://ohsaaweb.blob.core.windows.net/files/Board-of-Directors-Minutes/2024-25/20250612BoardMinutes.pdf) (12 June 2025).
+[^piaa]: [PIAA, Backstroke Ledges Information](https://www.piaa.org/news/details.aspx?ID=4643) (4 June 2026).
+[^trib]: [TribLive, WPIAL officials hear from PIAA](https://triblive.com/sports/high-school/wpial-officials-hear-from-piaa-on-co-op-plans-for-charter-cyber-private-faith-based-schools/) (2026).
+[^schsl]: [SCHSL, 2026–27 rules section](https://schsl.org/wp-content/uploads/2026/07/2026-27-Rules-Section.docx-2.pdf).
+[^schsl25]: [SCHSL, NFHS rules changes 2025–26](https://schsl.org/wp-content/uploads/2025/07/NFHS-Swimming-and-Diving-Rules-Changes.pdf) (not applied for 2025).
+[^tisca]: [TISCA, Board minutes](https://www.tisca.net/hstisca/UserFiles/Image/QuickUpload/25-5-20-may-board_070189.pdf) (20 May 2025).
+[^uil]: [UIL, Adoption of NFHS Rule 2-7-3](https://www.uiltexas.org/files/athletics/UIL_Rule_Adoption_of_NFHS_2-7-3_BS_Ledges.pdf).
+[^uhsaa]: [UHSAA, Executive Committee minutes](https://web.archive.org/web/20260813151646/https://uhsaa.org/ec/EC%20Minutes%206-9-2025.pdf) (9 June 2025), Swim Items.
+[^wiaa]: [WIAA (Wisconsin), Swimming and Diving adaptations 2026–27](https://www.wiaawi.org/sites/default/files/pdfs/PDF/Sports/SwimmingDiving/Fall%202026/swimming-diving-adaptations-2026-27_0.pdf), item i.
+[^idhsaa]: [IDHSAA, 2026 swimming packet](https://idhsaa.org/asset/SWIM/Swimming%2026.pdf).
+[^osaa]: [OSAA, 2026–27 swimming plan book](https://www.osaa.org/docs/planbooks/swplan.pdf).
+[^nhiaa]: [NHIAA, Swimming and Diving policy 2025–26](https://web.archive.org/web/20260214073606/https://www.nhiaa.org/ckfinder/userfiles/files/SwimmingandDiving2025-26.pdf).
 [^sw2018]: [Swimming World, FINIS Creates New Backstroke Start Wedge](https://www.swimmingworldmagazine.com/news/finis-creates-new-backstroke-start-wedge/) (28 March 2018).
+[^spectrumman]: [Spectrum Aquatics, Stationary Backstroke Start Wedge manual](https://spectrumproducts.com/hubfs/Manuals/Stationary%20Backstroke%20Start%20Wedge%20Owners%20Manual.pdf) (1710083 Rev A, 2018).
+[^spectrumlaunch]: [Athletic Business, Spectrum Aquatics Launches Stationary Backstroke Start Wedge](https://www.athleticbusiness.com/industry-press-room/article/15154131/spectrum-aquatics-launches-stationary-backstroke-start-wedge) (7 May 2018).

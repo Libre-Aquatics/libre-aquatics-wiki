@@ -364,7 +364,7 @@ This section lists the part numbers in Swiss Timing's documents.
 
 ## References
 
-[^ds]: [Swiss Timing, Quantum Aquatics datasheet](https://www.swisstiming.com/fileadmin/Resources/Data/Datasheets/DOCM_AQ_Quantum_1015_EN.pdf) (Quantum AQ/10-2015).
+[^ds]: [Swiss Timing, Quantum Aquatics datasheet](https://www.swisstiming.com/pdfs/DOCM_AQ_Quantum_1015_EN.pdf) (Quantum AQ/10-2015).
 [^concept]: [Swiss Timing, Quantum Concept Swimming User's Manual (3480.508.02, v1.4, July 2015)](https://web.archive.org/web/20230315150630/https://www.swisstiming.com/fileadmin/Resources/Instruction_Manuals/3480.508.02.pdf).
 [^sw]: Swiss Timing, Quantum-Swimming User's Manual (3480.509.02, version 1.4, October 2019).
 [^harness]: [Swiss Timing, Quantum Mobile Harness User's Manual (3480.500.02, v1.1, August 2019)](https://web.archive.org/web/20230315150623/https://www.swisstiming.com/fileadmin/Resources/Instruction_Manuals/3480.500.02.pdf).
@@ -372,7 +372,7 @@ This section lists the part numbers in Swiss Timing's documents.
 [^odb10]: [Swiss Timing, ODB10-SW User's Manual (3494.501.02, v1.7, December 2018)](https://web.archive.org/web/20230315150617/https://www.swisstiming.com/fileadmin/Resources/Instruction_Manuals/3494.501.02.pdf).
 [^swconcept]: [Swiss Timing, Swimming Concept: Quantum / OSB with footrest (0017.509.02, v4.9, January 2017)](https://web.archive.org/web/20230315150625/https://www.swisstiming.com/fileadmin/Resources/Instruction_Manuals/0017.509.02.pdf).
 [^ares]: Swiss Timing, Concept ARES 21 Swimming User's Manual (3330.560.02, version 3.30, April 2008).
-[^st4]: [Swiss Timing, StartTime IV E-Gun User's Manual (3481.501.02)](https://www.swisstiming.com/fileadmin/Resources/Instruction_Manuals/3481.501.02.pdf).
+[^st4]: Swiss Timing, StartTime IV E-Gun User's Manual (3481.501.02).
 [^st5]: Swiss Timing, StartTime V User's Manual (3481.560.02).
 [^hytek]: [Hy-Tek, Meet Manager 7 guide, Omega Quantum-AQ](https://hytek.active.com/user_guides_html/swmm7/omegaquantum-aq.htm).
 [^hytekv]: [Hy-Tek, Timing Console Interface Vendor Contacts](https://support.activenetwork.com/hytekswimming/articles/en_US/Article/Timing-Console-Interface-Vendor-Contacts).

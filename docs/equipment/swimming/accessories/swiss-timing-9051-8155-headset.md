@@ -58,10 +58,10 @@ Not established: maker, one or two ears, plug type, cable length, microphone typ
 Sources:
   - Swiss Timing, StartTime V User's Manual, 3481.560.02, Version 1.2, 12 March 2018, sections
     1.2-1.4, 1.9 and 2.2 (held;
-    https://www.swisstiming.com/fileadmin/Resources/Instruction_Manuals/3481.560.02_STV_Egun_User_Manual.pdf).
+    https://www.swisstiming.com/pdfs/3481.560.02.pdf).
     Verified.
   - Swiss Timing, StartTime V Electronic Starting Device datasheet, StartTime V/10-2015 (held;
-    https://www.swisstiming.com/fileadmin/Resources/Data/Datasheets/DOCM_MS_StartTimeV_1015_EN.pdf).
+    https://www.swisstiming.com/pdfs/DOCM_MS_StartTimeV_1015_EN.pdf).
     Verified for the photo caption only.
   - Web search for the number, 2026-12-11: no dealer or catalogue listing found.
 -->

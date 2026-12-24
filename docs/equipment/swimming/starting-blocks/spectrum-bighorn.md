@@ -38,7 +38,12 @@ Sources and what each supports:
   lane numbers on all four sides; anchor of two stainless sleeves 20 in apart on a stainless
   channel, with a bonding bolt and lids (anchor not included with the block); setback 20-30 in;
   two-year limited warranty.
-Not verified: introduction date; long-reach setback.
+Added 2026-12-24 while building out the Grizzly:
+- Spectrum's website list archived 8 July 2011 (www.spectrumproducts.com, Starting Platforms) gives setbacks of 20-30 in for
+  the standard model and up to 40 in for the long reach. Verified.
+- Measuring form MG-SP (2009, held as spectrum-grizzly-bighorn-measuring-guide-form-mg-sp.pdf) serves both blocks.
+- To read: archived drawings 21095 and 21115 and product pages from 2008 to 2023 in the Internet Archive.
+Not verified: introduction date (a product page was archived in July 2008).
 -->
 
 This article is a stub. The Bighorn (`21095` standard reach, `21115` long reach) is a

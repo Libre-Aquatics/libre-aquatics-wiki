@@ -14,7 +14,8 @@ sources/vendors/swiss-timing/catalogs-brochures/swiss-timing-athletics-sales-con
 1984 colour photo-finish prints at Los Angeles; 1995 first colour Scan'O'Vision images; 2008
 Scan'O'Vision STAR at 2000 frames per second; 2016 MYRIA at up to 10,000.
 Still to research: how a line-scan photo-finish camera works; World Aquatics and World Athletics
-rules on photo-finish evidence; its use in swimming as a backup to touchpads.
+rules on photo-finish evidence (the open water part of the February 2026 regulations, 12.3.3.1 and
+12.4.2.2, uses video of the finish for placings; cited on alge-idcam.md); its use in swimming as a backup to touchpads.
 -->
 
 This article is a stub. A photo-finish system is a camera aimed along the finish line that

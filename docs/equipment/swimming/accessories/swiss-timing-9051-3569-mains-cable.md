@@ -44,7 +44,7 @@ other Swiss Timing products, maker.
 
 Sources:
   - Swiss Timing, StartTime V User's Manual, 3481.560.02, Version 1.2, 12 March 2018, sections
-    1.2-1.4 (held; https://www.swisstiming.com/fileadmin/Resources/Instruction_Manuals/3481.560.02_STV_Egun_User_Manual.pdf).
+    1.2-1.4 (held; https://www.swisstiming.com/pdfs/3481.560.02.pdf).
     Verified.
 -->
 

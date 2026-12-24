@@ -154,7 +154,7 @@ or drop it should be checked and not used in case of doubt.[^manual]
 
 ## References
 
-[^datasheet]: [Swiss Timing, OBL2 Pro Backstroke Ledge datasheet](https://www.swisstiming.com/fileadmin/Resources/Data/Datasheets/DOCM_AQ_OBL2_Pro_1015_EN.pdf) (October 2015; reference, dimensions, materials, compliance, and Doha approval).
+[^datasheet]: [Swiss Timing, OBL2 Pro Backstroke Ledge datasheet](https://www.swisstiming.com/pdfs/DOCM_AQ_OBL2_Pro_1015_EN.pdf) (October 2015; reference, dimensions, materials, compliance, and Doha approval).
 [^manual]: [Swiss Timing, OBL2-PRO Omega Backstroke Ledge User's Manual (3454.521.02)](https://resources.fina.org/fina/document/2021/01/12/74da06fc-1f8a-4f5d-af57-4149ae1fb513/omega_backstroke_ledge_user_manual.pdf) (linked copy is version 1.1, November 2015; component part numbers follow the revised version 1.4, April 2026).
 [^study]: [Barkwell & Dickey, Backstroke start performance: the impact of using the Omega OBL2 backstroke ledge](https://www.tandfonline.com/doi/full/10.1080/14763141.2017.1353130) (Sports Biomechanics, 2018).
 [^fr]: [World Aquatics, Facilities Rules 2021–2025](https://resources.fina.org/fina/document/2022/02/08/77c3058d-b549-4543-8524-ad51a857864e/210805-Facilities-Rules_clean.pdf), FR 2.1.11 (backstroke ledge).

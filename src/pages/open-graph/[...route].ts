@@ -79,7 +79,6 @@ for (const article of articles) {
 }
 
 export const { getStaticPaths, GET } = await OGImageRoute({
-  param: 'route',
   pages,
   getImageOptions: (_path, page: Card) => ({
     title: page.title,

@@ -79,14 +79,14 @@ main unit, price, whether a 3481.704 can be bought on its own.
 
 Sources:
   - Swiss Timing, e-GUN Electronic Starting System datasheet, EGUN_3434_1303 (held;
-    https://www.swisstiming.com/fileadmin/Resources/Data/Datasheets/DOCM_MS_EgunStartingSystem_0913_EN.pdf).
+    https://www.swisstiming.com/pdfs/DOCM_MS_EgunStartingSystem_0913_EN.pdf).
     Verified.
   - Swiss Timing, StartTime IV datasheet, 3481.0511-01 (held). Verified.
   - Swiss Timing, E-Gun / StartTime IV User's Manual, 3481.501.02, Version 1.1, August 2011,
     sections 1.4, 2.2, 4.2, 5.1 (held). Verified.
   - Swiss Timing, StartTime V User's Manual, 3481.560.02, Version 1.2, 12 March 2018, sections
     1.3, 1.9, 4.2, 5.2 (held;
-    https://www.swisstiming.com/fileadmin/Resources/Instruction_Manuals/3481.560.02_STV_Egun_User_Manual.pdf).
+    https://www.swisstiming.com/pdfs/3481.560.02.pdf).
     Verified.
   - Swiss Timing, StartTime V Electronic Starting Device datasheet, StartTime V/10-2015 (held).
     Verified.

@@ -262,7 +262,7 @@ This section lists the parts the sources name with the pump.
 [^f908]: [Colorado Time Systems, Using Your Needle/Vacuum Pump (F908 Rev.200909)](https://coloradotime.com/hubfs/CTS%20Website%20%20Assets/Manuals/Swim%20Timing%20Components/Touchpads/VP-2_Trigger_Vacuum_Pump_F908.pdf).
 [^f908a]: [Colorado Time Systems, Using Your Needle/Vacuum Pump (F908 Rev.0806)](https://web.archive.org/web/20071020212845/http://www.coloradotime.com/manuals/TriggerVacuumPump_VP-2.pdf).
 [^f207]: [Colorado Time Systems, Using Your Needle/Vacuum Pump (F207 Rev.1102)](https://coloradotime.com/hubfs/CTS%20Website%20%20Assets/Manuals/Swim%20Timing%20Components/Touchpads/VacuumPump_VP-1.pdf), VP-1.
-[^f147]: [Colorado Time Systems, Standard and AquaGrip Touchpads User Guide (F147)](https://spanish.coloradotime.com/manuals/touchpad-man.pdf) (Rev. 202604).
+[^f147]: [Colorado Time Systems, Standard and AquaGrip Touchpads User Guide (F147)](https://coloradotime.com/hubfs/CTS%20Website%20%20Assets/Manuals/Swim%20Timing%20Components/Touchpads/Touchpad_Manual_F147.pdf) (Rev. 202604).
 [^f147old]: Colorado Time Systems, Touchpads User Guide (F147, Rev. 201407, July 2014), the earlier edition of the same manual.
 [^f696]: [Colorado Time Systems, Test Meter Instructions (F696 Rev. 0205)](https://coloradotime.com/hubfs/CTS%20Website%20%20Assets/Manuals/Misc/Maintenance/TestMeterInstr.pdf).
 [^arch]: Colorado Time Systems, Architectural Guidelines: A Guide for Designing Competitive Aquatic Facilities, touchpad accessories.

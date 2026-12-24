@@ -1,25 +1,27 @@
 ---
 title: Swiss Timing
 seoTitle: Swiss Timing aquatics timing (Omega)
-description: "Swiss Timing, the Swatch Group timekeeping company in Corgémont, Switzerland, whose aquatics equipment appears under the Omega brand: history and products."
+description: "Swiss Timing is the Swatch Group timekeeping company in Corgémont, Switzerland. It makes the swim timing equipment sold under the Omega name."
 sameAs:
   - https://www.wikidata.org/wiki/Q3506652
-updated: 2026-10-01
+updated: 2026-12-22
 tags:
   - Equipment
   - Reference
 infoboxTitle: Swiss Timing
 infobox:
   - label: Founded
-    value: '1972 (Biel, Switzerland)'
+    value: 'July 1972 (Biel, Switzerland)'
+  - label: Founders
+    value: 'Federation of the Swiss Watch Industry, Omega and Longines'
   - label: Headquarters
-    value: 'Corgémont, Switzerland'
+    value: 'Corgémont, Switzerland (since 2006)'
   - label: Parent
     value: The Swatch Group
-  - label: Brands
-    value: 'Omega, Longines'
+  - label: Aquatics brand
+    value: 'Omega'
   - label: Industry
-    value: 'Sports timing, scoring & displays'
+    value: 'Sports timing, scoring and displays'
   - label: Key products
     value: >-
       Quantum Aquatics timing, OCP5 touchpads, OSB starting blocks, StartTime
@@ -29,132 +31,196 @@ infobox:
     href: 'https://www.swisstiming.com'
 ---
 
-Swiss Timing Ltd is a Swiss sports-timekeeping company, part of the Swatch Group and
-based in Corgémont, Switzerland. It develops timing, scoring, and display systems for
-many sports, and its aquatics equipment is sold and displayed under the Omega brand at
-major international meets. It is one of a small number of principal aquatic-timing
-manufacturers, and the Omega line it produces is generally credited with the first
-electronic swim-timing system using in-lane touchpads.[^history][^swatch][^wiki-timing]
+<!--
+Research notes, Swiss Timing. Rewritten 2026-12-22. An earlier version said Omega's and Longines' timing operations became one
+company in 1972. The company's own history puts that in 1988 (teams) and 2005 (the Omega Electronics sport department).
+SW = Swimming World, SN = Swim News, ST = Swimming Technique, under sources/periodicals/. PDF pages.
 
-Part of the Swiss Timing hardware documented in the
-[equipment reference](../equipment/index.md) is
-aquatic timing gear built around the company's Quantum console and OSB starting blocks.
+Corporate dates that conflict:
+- Omega Electronics: created 1973 (Swiss Timing milestones); or formed after the 1968 Games as SSIH Equipment and renamed when the
+  parent became SMH, which it dates 1985 (its own history page, 1999 capture). Swiss Timing dates the SMH merger 1983.
+- First Omega touchpads: Winnipeg 1967 (Omega Electronics, World Aquatics, SW June 1967 and May 1968) or Mexico 1968 (Swiss Timing).
+- SW January 1978 p. 72 calls the founding a merger of Longines and Omega. SN n46 (August 1978) p. 8, a Seagull newsletter, adds Heuer and Swissair.
+- Touchpad force: 2 to 3 kg on the OCP5 datasheet, 1.5 to 2.5 kg on the website's swimming page.
+
+Who timed swimming at the Games:
+- Rome 1960: official report names the Omega Swim-O-Matic with buttons. Tokyo 1964: Seiko (SW November 1965 p. 3).
+- Mexico 1968: Omega (SW November 1965 p. 3, May 1968 p. 13).
+- Munich 1972: Longines (Donze; SW November 1970 p. 17, a FINA bureau report). SW August 1971 p. 19 calls the scoreboard an Omega product.
+  Seagull's May 1973 ad says Omega timed the last two Games. SW February 1973 p. 64: Belgrade bought Longines equipment like Munich's.
+  The held extract of the Munich report names no maker.
+- Montreal 1976: SW September 1976 p. 14. Moscow 1980: SW January 1978 p. 72, an appointment only.
+- Los Angeles 1984: LA84 report v.1 p. 776, and SW November 1985 p. 55 for the equipment list.
+
+Other items seen, not used in the text: SW July 1983 p. 33 and ST August 1983 p. 34 (Los Angeles pool board); SW September 1986 p. 57 (officials
+corrected a pad failure in the 50 free); SN n155 p. 5 (missed finish in a 1500 free); SW June 1997 p. 26 (a wave blamed for a false time);
+SW April 1998 p. 15 (Omega system for the Indianapolis pool, with a Daktronics board); SN n143 p. 16 (relay takeoffs judged at Seoul 1988).
+The home page gave Saint-Imier as the address in a January 2003 capture. Archived Omega Electronics aquatics and company pages did not open.
+Canadian distributors now: Integrated Sports Systems (east) and RecTec Management Group (Ontario, Manitoba, Saskatchewan).
+-->
+
+Swiss Timing Ltd is a Swiss sports timekeeping company, part of the Swatch Group and based in Corgémont. It
+makes the swim timing equipment sold under the Omega name, and it times the Olympic Games and other major meets on
+Omega's behalf.[^history][^brands] It was founded in 1972 by Omega, Longines and the Swiss watch industry's
+federation, and took over the timing equipment business of [Omega Electronics](omega-electronics.md) in
+2005.[^milestones]
 
 ## History
 
-Swiss Timing was founded in 1972 in Biel, Switzerland, when the sports-timing
-operations of two Swiss watch houses, Omega and Longines, were combined into a single
-company. Both brands had timed sporting events for decades before then: Omega had served
-as sole timekeeper of the 1932 Los Angeles Olympic Games, and Longines had a parallel
-history in Olympic and equestrian timekeeping.[^history][^omega]
-[Heuer](heuer.md) joined the company in 1973, was one of its three partner brands at the 1976
-Games in Montreal and Innsbruck, and left soon after timing the 1980 Winter Games at Lake
-Placid.[^donze][^milestones]
+This section covers the company itself and the Omega and Longines timing businesses it grew from.
 
-Swiss Timing became part of the Swatch Group through the 1983 merger, led by Nicolas G.
-Hayek, of the watchmaking holdings ASUAG and SSIH into the company later renamed the
-Swatch Group; the group retained Swiss Timing rather than dissolving it.[^swatch][^history]
-In 1988 the Longines timing team and Omega sports timing were brought together under
-Swiss Timing. The company is based in Corgémont, with additional offices in Leipzig,
-Germany, and Liberec, Czech Republic, both from later acquisitions in those
-countries.[^history]
+### Before 1972
 
-Swiss Timing operates as the Swatch Group's timekeeping arm on behalf of the group's
-watch brands. At the Olympic Games and other top-level events its equipment carries the
-Omega name, under Omega's long-running role as official Olympic timekeeper, a role Omega
-first held in 1932 and that runs under contract into the 2030s; Longines carries the
-brand at other events.[^omega][^history]
+Omega and Longines each timed sports for decades as competitors. Omega was given sole charge of timing at the 1932
+Olympic Games in Los Angeles.[^milestones] At the 1960 Games in Rome, timekeepers stopped an Omega
+[Swim-O-Matic](../equipment/swimming/timers/swim-o-matic.md) with buttons, three to a lane.[^rome60] The 1964
+Games in Tokyo went to [Seiko](seiko.md), the first time a company from outside Switzerland had the work.[^donze]
+
+Omega timed the 1967 Pan American Games in Winnipeg, with equipment reported as worth more than
+$500,000, and the same type was chosen for the 1968 Olympic Games in Mexico City.[^sw6706][^sw6805] Those two events
+are where Omega's touchpads were first used (see [In swim timing](#in-swim-timing)).
+
+### Founding and early years
+
+According to the historian Pierre-Yves Donzé, competition from Japan pushed the Swiss watchmakers to work together after
+years of rivalry. The Federation of the Swiss Watch Industry, Omega and [Longines](longines.md) set up the Société
+Suisse de Chronométrage Sportif in 1972, and it soon became known as Swiss Timing.[^donze] The founding documents were
+signed in July, in Biel.[^history][^milestones] [Heuer](heuer.md) joined in 1973 and left soon after the 1980 Winter Games
+in Lake Placid.[^donze]
+
+The founders kept their own timing departments, and the new company shared out events between
+them.[^donze] It timed the 1976 Games in Montreal and Innsbruck, and was appointed to time swimming and water polo,
+among other sports, at Moscow in 1980.[^milestones][^sw7801] In 1981 it handled timing and scoring for swimming, diving,
+water polo and synchronized swimming at the European Championships.[^sw8111]
+
+### Swatch Group
+
+The parent companies of Omega and Longines merged in 1983 into the group later named the Swatch Group, and Swiss
+Timing went with them. In 1988 the Omega and Longines timing teams moved under one roof in Saint-Imier, and the Longines
+development, production and marketing departments joined Omega Electronics.[^milestones]
+
+For the next 17 years the two companies had separate jobs. Omega Electronics designed and sold timing equipment and
+scoreboards. Swiss Timing was the service company that timed medium and large events, under whichever Swatch Group
+brand sponsored them.[^oe98] The group moved Omega Electronics' sport department into Swiss Timing in
+2005. A year later Swiss Timing moved to Corgémont and bought two Wige companies in Germany and one in the Czech
+Republic, which are the origin of its offices in Leipzig and Liberec.[^milestones][^history]
+
+Its Olympic contract has been extended several times and now runs to the Brisbane Games of
+2032.[^milestones]
 
 ## Products
 
-Swiss Timing develops timing, scoring, and display systems across many sports, with a
-dedicated aquatics line built around its Quantum console.[^history][^quantum]
+Most of the current equipment carries the Omega name. Articles on this wiki cover the following aquatic products.
 
-- Aquatic timing, the Quantum Aquatics timing system, a primary and secondary
-  [timing console](../equipment/swimming/timers/index.md) arrangement that collects finish signals from in-lane touchpads, receives the start
-  pulse, runs the race clock, and drives the scoreboard, supplied with swimming
-  software and cabling.[^quantum]
-- Touchpads, the OMEGA OCP5 [swimming touchpad](../equipment/swimming/touchpad/index.md), which records a swimmer's finish at the wall; its
-  contact strips close under about 2 to 3 kg of localized pressure and the surface is
-  built to resist false impulses from waves and wash and to withstand hard water and
-  pool chemicals.[^ocp5]
-- Starting blocks, the OSB series of swimming starting blocks (the OSB11 and OSB14
-  full blocks and the OSB12 platform), with an adjustable footrest, an anti-slip
-  surface, and optional relay break detection (RBD), which does the work of a
-  [relay judging platform](../equipment/swimming/relay-judging/index.md) by judging relay exchanges from the block, plus the
-  [OBL2 Pro](../equipment/swimming/backstroke-start/swiss-timing.md), a
-  [backstroke ledge](../equipment/swimming/backstroke-start/index.md) that gives backstrokers a fixed foothold at the start.[^osb11][^ocp5]
-- Start systems, the StartTime electronic starting device, across the earlier acoustic
-  StartTime II and III and the later StartTime IV and current StartTime V generations,
-  whose e-gun (from the StartTime IV on) produces the start light and tone and drives the
-  per-lane start audio.[^stconcept]
-- Lane speakers, an in-block loudspeaker fitted inside the OSB blocks for fixed
-  installations and mobile loudspeaker sets for portable cabling, both
-  [starter speakers](../equipment/swimming/external-speaker/index.md) driven by the start device.[^stconcept]
-- Scoreboards and displays, [aquatic scoreboards](../equipment/common/scoreboard/index.md), multisport scoreboards, and LED displays that
-  show the race clock and results.[^quantum]
-- Other sports, beyond aquatics Swiss Timing supplies timing, scoring, and results
-  systems for a wide range of Olympic and international sports under the Omega and
-  Longines brands.[^history]
+| Kind | Current | Earlier |
+|---|---|---|
+| [Timing systems](../equipment/swimming/timers/index.md) | [Quantum Aquatics](../equipment/swimming/timers/quantum.md), [PowerTime II](../equipment/swimming/timers/powertime-ii.md) | [OSM-3](../equipment/swimming/timers/osm-3.md), [OSM-4](../equipment/swimming/timers/osm-4.md), [OSM-5](../equipment/swimming/timers/osm-5.md), [OSM6](../equipment/swimming/timers/osm6.md), [ARES 21](../equipment/swimming/timers/ares-21.md) |
+| [Touchpads](../equipment/swimming/touchpad/index.md) | [OCP5](../equipment/swimming/touchpad/ocp5.md) | |
+| [Starting blocks](../equipment/swimming/starting-blocks/index.md) | [OSB11](../equipment/swimming/starting-blocks/osb11.md), [OSB12](../equipment/swimming/starting-blocks/osb12.md), [OSB14](../equipment/swimming/starting-blocks/osb14.md) | [OSB9](../equipment/swimming/starting-blocks/osb9.md) |
+| [Backstroke ledges](../equipment/swimming/backstroke-start/index.md) | [OBL2 Pro](../equipment/swimming/backstroke-start/swiss-timing.md) | [OBL1](../equipment/swimming/backstroke-start/obl1.md) |
+| [Start systems](../equipment/swimming/starter/index.md) | [StartTime V](../equipment/swimming/starter/starttime-v.md) | [ORA2](../equipment/swimming/starter/ora2.md), [StartTime II](../equipment/swimming/starter/starttime-ii.md), [StartTime III](../equipment/swimming/starter/starttime-iii.md), [StartTime IV](../equipment/swimming/starter/starttime-iv.md) |
+| [Speakers](../equipment/swimming/external-speaker/index.md) | [In-block and mobile lane speakers](../equipment/swimming/external-speaker/swiss-timing.md) | |
+| [Relay judging](../equipment/swimming/relay-judging/index.md) | Relay break detection, an option on the OSB blocks[^osb11] | [OSB-3](../equipment/swimming/relay-judging/osb-3.md), [OSB6](../equipment/swimming/relay-judging/osb6.md) |
+| [Scoreboards](../equipment/common/scoreboard/index.md) | [Calypso](../equipment/common/scoreboard/calypso.md), [Piccolo](../equipment/common/scoreboard/piccolo.md) | [UNT4](../equipment/common/scoreboard/unt4.md), [UNT6](../equipment/common/scoreboard/unt6.md) |
 
-Individual Swiss Timing aquatic products are catalogued in the
-[equipment reference](../equipment/index.md): the
-[StartTime II](../equipment/swimming/starter/starttime-ii.md),
-[StartTime III](../equipment/swimming/starter/starttime-iii.md),
-[StartTime IV](../equipment/swimming/starter/starttime-iv.md), and
-[StartTime V](../equipment/swimming/starter/starttime-v.md) [swim start systems](../equipment/swimming/starter/index.md)
-that start the race, the
-[in-block and mobile lane speakers](../equipment/swimming/external-speaker/swiss-timing.md)
-it drives under and around each block, and the
-[OBL2 Pro backstroke ledge](../equipment/swimming/backstroke-start/swiss-timing.md)
-that mounts on the OSB blocks. The
-[Quantum Aquatics](../equipment/swimming/timers/quantum.md) console has its own article, with
-stubs for its predecessor [ARES 21](../equipment/swimming/timers/ares-21.md), the
-[OCP5](../equipment/swimming/touchpad/ocp5.md) touchpad and the
-[Calypso](../equipment/common/scoreboard/calypso.md) scoreboard; the OSB starting blocks are
-added as those pages are written.
+The Quantum Aquatics system reads the touchpads and backup buttons, takes the start signal from a StartTime device,
+runs the race clock and drives the scoreboard.[^quantum][^stconcept] For open water races the company supplies a finish
+gate that combines touchpads with antennas, which read a transponder on each swimmer's wrist.[^swimming]
+
+### Sales in North America
+
+Omega timing has reached North American pools through a series of agents.
+
+| Agent | Period | Region |
+|---|---|---|
+| [Seagull Enterprises](seagull.md) | About 1972 to 1979 | United States and Canada[^sw7410] |
+| John F. Bickel, then [Sportyme](sportyme.md) | From 1979 | United States[^sw7911][^sw8511] |
+| [Kiefer](kiefer.md) | From 1988 | United States[^sw8805] |
+| [United Sports Services](united-sports-services.md) | From 2013 | United States[^united] |
+
+[Integrated Sports Systems](integrated-sports-systems.md) is one of two Canadian distributors listed now.[^sales]
 
 ## In swim timing
 
-The first electronic swim-timing system using in-lane touchpads is generally credited to
-Omega, in 1967, with contact pads designed to register a swimmer's touch rather than
-incidental water movement. The 1964 Tokyo Olympic Games had already adopted a touch board
-as the official timer for swimming, and the Munich 1972 report describes those earlier
-boards as pneumatic rather than electronic.[^tokyo64][^munich72] Swiss Timing, which produces that Omega line today, is one of
-a small number of major aquatic-timing manufacturers, alongside
-[Colorado Time Systems](colorado-time-systems.md), [Daktronics](daktronics.md), and
-[Seiko](seiko.md).[^wiki-timing] Its aquatics offering centers on the Quantum
-console, which reads the OCP5 touchpads and backup buttons, receives the start pulse from
-the StartTime device, runs the race clock, and drives the scoreboard.[^quantum][^stconcept]
+Omega is usually credited with the first electronic swim timing system to use touchpads in the lanes.[^wiki-timing] The
+sources disagree on the year. Omega Electronics gave 1967, at Winnipeg, while Swiss Timing gives the Mexico City Games of
+1968.[^oehist][^innov] Touch boards of another kind had been the official timer at Tokyo in 1964; the Munich report
+describes them as pneumatic.[^tokyo64][^munich72]
+
+The current OCP5 pad needs a definite push before its contacts close, so that waves do not stop the clock. The datasheet gives the force as about 2 to 3 kg, and the company's website gives 1.5 to
+2.5 kg.[^ocp5][^swimming]
+
+Swiss Timing also backs up the pads with [overhead cameras](../equipment/common/photo-finish/swiss-timing-high-speed-video.md).
+A 2003 article described cameras that each covered two lanes at 100 frames per second, linked to the start, so that a
+referee could read a time from the picture if a pad failed.[^sw0308] The company dates its first color video timing for
+swimming to 1996.[^innov]
 
 ## In competition
 
-Swiss Timing equipment, under the Omega brand, is used at the Olympic Games and the World
-Aquatics Championships and at other top-level international meets, where Omega serves as
-official timekeeper.[^omega][^history] The company's aquatic systems are built to the
-requirements of the international federation (World Aquatics, formerly FINA) that govern
-timing and starting equipment at those competitions.[^quantum][^stconcept]
+The table shows who timed the swimming at the Olympic Games up to 1984, as far as the sources found establish it.
+
+| Games | Timing of swimming |
+|---|---|
+| Rome 1960 | Omega[^rome60] |
+| Tokyo 1964 | Seiko[^sw6511] |
+| Mexico City 1968 | Omega[^sw6805] |
+| Munich 1972 | Longines[^donze][^sw7011] |
+| Montreal 1976 | Omega and Swiss Timing[^sw7609] |
+| Moscow 1980 | Swiss Timing (appointed)[^sw7801] |
+| Los Angeles 1984 | Swiss Timing, with Omega equipment[^la84][^sw8511] |
+
+Accounts of Munich conflict. Donzé says Longines had the swimming, and a report on a 1970 meeting of the FINA Bureau
+says the same.[^donze][^sw7011] Omega's American agent claimed in 1973 that Omega had timed swimming at both of the last two
+Games.[^sw7305] The Longines account is preferred here because it has two independent sources.
+
+Seiko was the official timekeeper again at Barcelona in 1992.[^donze] In 1985 FINA allowed the Omega equipment used at Los
+Angeles to be described as FINA approved. The list covered the OSM6 console, OCP5 touchpads, OSB6 relay blocks, ORA2 start
+system and UNT4 scoreboards.[^sw8511]
+
+In Canada, Omega became official timekeeper of the national federation's main events in 1990 under a four-year agreement,
+and was named to time the 1991 Pan Pacific Championships in Edmonton.[^sn162] Swiss Timing says it now works with World Aquatics and
+European Aquatics on pool and open water events.[^swimming]
 
 ## See also
 
-- [Vendors](index.md): other manufacturers referenced in Libre Aquatics Wiki
-- [Equipment](../equipment/index.md): the equipment reference
-- [Colorado Time Systems](colorado-time-systems.md), [Daktronics](daktronics.md) and [Seiko](seiko.md): peer aquatic-timing manufacturers
-- [StartTime V](../equipment/swimming/starter/starttime-v.md) and
-  [Swiss Timing lane speakers](../equipment/swimming/external-speaker/swiss-timing.md): its documented aquatic products
-- [Sources & citations](../about/sources.md): how Libre Aquatics Wiki references vendors and manuals
+- [Omega Electronics](omega-electronics.md): the equipment maker absorbed in 2005
+- [Longines](longines.md) and [Heuer](heuer.md): the other watch brands in the early company
+- [Colorado Time Systems](colorado-time-systems.md), [Daktronics](daktronics.md) and [Seiko](seiko.md): other makers of swim timing equipment
+- [Timers](../equipment/swimming/timers/index.md): the timing-console overview
+- [Vendors](index.md): other manufacturers covered by the wiki
 
 ## References
 
-[^history]: [Swiss Timing, History](https://www.swisstiming.com/company/history/).
-[^donze]: [Pierre-Yves Donzé, Timing the Olympic Games, Europa Star](http://www.europastar.com/archives/1004092724-timing-the-olympic-games.html) (April 2021).
+[^history]: [Swiss Timing, About Swiss Timing](https://www.swisstiming.com/company/history/).
+[^brands]: [Swiss Timing, Swatch Group Brands](https://www.swisstiming.com/Company/SwatchGroupBrands).
 [^milestones]: [Swiss Timing, History milestones](https://www.swisstiming.com/company/history-milestones/).
-[^swatch]: [Wikipedia, The Swatch Group](https://en.wikipedia.org/wiki/The_Swatch_Group).
-[^omega]: [Wikipedia, Omega SA](https://en.wikipedia.org/wiki/Omega_SA).
+[^rome60]: [Rome Organising Committee, Official Report of the 1960 Olympic Games, v.1](https://digital.la84.org/digital/collection/p17103coll8/id/19376/) (LA84 Foundation; thirty timekeepers, three buttons per lane).
+[^donze]: [Pierre-Yves Donzé, Timing the Olympic Games, Europa Star](http://www.europastar.com/archives/1004092724-timing-the-olympic-games.html) (April 2021).
+[^sw6706]: Swimming World, news notes, June 1967, PDF p. 22.
+[^sw6805]: Swimming World, report on the Mexico City pool, May 1968, PDF p. 13.
+[^sw7801]: Swimming World, news notes, January 1978, PDF p. 72.
+[^sw8111]: Swimming World, European Championships report, November 1981, PDF p. 37.
+[^oe98]: [Omega Electronics, home page](https://web.archive.org/web/19981206171859/http://www.omega-electronics.ch/) (archived December 1998).
+[^osb11]: [Swiss Timing, OSB11 Swimming Starting Block datasheet (V3, 03-2019)](https://www.swisstiming.com/pdfs/DOCM_AQ_OSB11_anTiSlip_0519.pdf).
+[^quantum]: [Swiss Timing, Quantum Aquatics timing system datasheet](https://www.swisstiming.com/pdfs/DOCM_AQ_Quantum_1015_EN.pdf).
+[^stconcept]: [Swiss Timing, Swimming Concept installation manual (0017.509.02, Version 4.9, January 2017)](https://www.swisstiming.com/pdfs/0017.509.02.pdf).
+[^swimming]: [Swiss Timing, Swimming](https://www.swisstiming.com/sports/swimming/).
+[^sw7410]: Swimming World, Seagull Enterprises advertisement, October 1974, PDF p. 84.
+[^sw7911]: Swimming World, Omega advertisement, November 1979, PDF p. 38.
+[^sw8511]: Swimming World, Sportyme notice, November 1985, PDF p. 55.
+[^sw8805]: Swimming World, Kiefer Sports Timing Systems advertisement, May 1988, PDF p. 22.
+[^united]: [United Sports Services, Company](https://unitedsportsservices.com/company/).
+[^sales]: [Swiss Timing, Official Distributors](https://www.swisstiming.com/Sales).
 [^wiki-timing]: [Wikipedia, Aquatic timing system](https://en.wikipedia.org/wiki/Aquatic_timing_system).
+[^oehist]: [Omega Electronics, Short History](https://web.archive.org/web/19990418093459/http://www.omega-electronics.ch:80/History.htm) (archived April 1999).
+[^innov]: [Swiss Timing, Innovation Milestones](https://www.swisstiming.com/company/innovation-milestones/).
 [^tokyo64]: [Tokyo Organising Committee, Official Report of the 1964 Olympic Games, v.1](https://digital.la84.org/digital/collection/p17103coll8/id/27446/), p. 177 (LA84 Foundation; touch board adopted as the official timer).
 [^munich72]: [Munich Organising Committee, Official Report of the 1972 Olympic Games, v.1](https://digital.la84.org/digital/collection/p17103coll8/id/24816/) (LA84 Foundation; contact mats first used in Tokyo 1964, electronic rather than pneumatic).
-[^quantum]: [Swiss Timing, Quantum Aquatics timing system datasheet](https://www.swisstiming.com/fileadmin/Resources/Data/Datasheets/DOCM_AQ_Quantum_1015_EN.pdf).
-[^ocp5]: [Swiss Timing, OMEGA OCP5 Touchpad datasheet](https://www.swisstiming.com/fileadmin/Resources/Data/Datasheets/DOCM_AQ_OCP5Touchpad_1015_EN.pdf).
-[^osb11]: [Swiss Timing, OSB11 Swimming Starting Block datasheet (V3, 03-2019)](https://www.swisstiming.com/fileadmin/Resources/Data/Datasheets/DOCM_AQ_OSB11_anTiSlip_0519.pdf).
-[^stconcept]: [Swiss Timing, Swimming Concept installation manual (0017.509.02, Version 4.9, January 2017)](https://www.swisstiming.com/fileadmin/Resources/Instruction_Manuals/0017.509.02_AQU_Concept.pdf).
+[^ocp5]: [Swiss Timing, OMEGA OCP5 Touchpad datasheet](https://www.swisstiming.com/pdfs/DOCM_AQ_OCP5Touchpad_1015_EN.pdf).
+[^sw0308]: Swimming World, John T. Wilson, "Modern Technology", August 2003, PDF p. 19.
+[^sw6511]: Swimming World, note on Olympic timing, November 1965, PDF p. 3.
+[^sw7011]: Swimming World, FINA Bureau meeting report, November 1970, PDF p. 17.
+[^sw7609]: Swimming World, Montreal Olympic report, September 1976, PDF p. 14.
+[^la84]: [Los Angeles Olympic Organizing Committee, Official Report of the 1984 Olympic Games, v.1](https://digital.la84.org/digital/collection/p17103coll8/id/39503/), p. 776.
+[^sw7305]: Swimming World, Seagull Enterprises advertisement, May 1973, PDF p. 63.
+[^sn162]: Swim News, "Omega-Swiss Timing Official Timekeeper for 1991 Pan Pacific Championships", issue 162, PDF p. 12.

@@ -39,10 +39,17 @@ Note the Colorado models named are the 4000 and the 3000. The wiki has a System 
 3000 is uncovered, and a 3009 scoreboard is separately named on ultimate-pace-clock.md. Do not
 conflate them without evidence.
 
+In 1999 it was still sold on its own. Hy-Tek's store page of October 1999
+(web.archive.org/web/1999/http://www.hy-tekltd.com/swstore.html) prices it at $295, with an alpha
+scoreboard version at $495 and one console chosen per order. The product page of August 1999
+(same archive, swmmgr.html) lists the CTS 3000, 4 and 5, the Daktronics OmniSport 1000 and 6000, the
+Kyrotech Tec-Timer and the Omega OSM 5 and 6. It says the link is an RS-232 cable from a PC, or from a
+Mac running DOS emulation. A download option sent the meet setup to the CTS 5 and Daktronics 6000. So the
+name did reach the first Windows years, and the cable question is answered in general terms.
+
 Still to research: when The Interface stopped being a separate product, which it plainly is
 not now, since modern Meet Manager has the timer interfaces built in and sells them as licence
-options instead; what the cable actually was for each console; and whether the name survived
-into the Windows era at all.
+options instead; and how the cable was wired for each console.
 -->
 
 This article is a stub. The Interface was a Hy-Tek package of a disk and a cable, announced

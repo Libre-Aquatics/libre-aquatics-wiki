@@ -478,14 +478,14 @@ overview they refer back to.
 | [S.R. Smith Legacy](srsmith-legacy.md) | S.R. Smith | None | Not documented here | Listed 2021 |
 | [S.R. Smith Legacy II](srsmith-legacy-ii.md) | S.R. Smith | None | Not documented here | Listed 2021 |
 | [S.R. Smith Quikblox](quikblox.md) | S.R. Smith | Not documented here | Built-in strobe | Advertised 2002 |
-| [Spectrum Xcellerator](spectrum-xcellerator.md) | Spectrum Aquatics | Footrest, 12 positions | Not documented here | Sell sheet by 2020 |
-| [Spectrum Record Breaker](spectrum-record-breaker.md) | Spectrum Aquatics | Optional; pre-drilled for a track wedge | Timing top sold separately | Drawn by 2012; still listed in 2026; Dash announced as successor |
-| [Spectrum Dash](spectrum-dash.md) | Spectrum Aquatics | Not documented here | Not documented here | Announced after the Sprint |
+| [Spectrum Xcellerator](spectrum-xcellerator.md) | Spectrum Aquatics | Footrest, 12 positions | Timing top sold separately (dual post) | First used July 2010, per its trademark; to be retired 31 December 2026 |
+| [Spectrum Record Breaker](spectrum-record-breaker.md) | Spectrum Aquatics | Optional; pre-drilled for a track wedge | Timing top sold separately | Drawn by 2010; to be retired 31 December 2026 |
+| [Spectrum Dash](spectrum-dash.md) | Spectrum Aquatics | Optional; upgrade kit adds the Sprint wedge | Timing top sold separately (dual post) | Introduced August 2026 |
 | [Spectrum Bighorn](spectrum-bighorn.md) | Spectrum Aquatics | None | Not documented here | Listed in the brochure |
 | [Spectrum Cougar](spectrum-cougar.md) | Spectrum Aquatics | Not documented here | Not documented here | Listed in the brochure |
 | [Spectrum Growler](spectrum-growler.md) | Spectrum Aquatics | None | Not documented here | Listed in the brochure |
-| [Spectrum Grizzly](spectrum-grizzly.md) | Spectrum Aquatics | None | Not documented here | Listed in the brochure |
-| [Spectrum Quicksilver](spectrum-quicksilver.md) | Spectrum Aquatics | None | Not documented here | 2026 catalogue; not rule-compliant, per Spectrum |
+| [Spectrum Grizzly](spectrum-grizzly.md) | Spectrum Aquatics | Pre-drilled for a track wedge | None documented by Spectrum | Advertised by 2003; current |
+| [Spectrum Quicksilver](spectrum-quicksilver.md) | Spectrum Aquatics | Pre-drilled for a track wedge | None documented by Spectrum | Drawn by 2010; current; not rule-compliant, per Spectrum |
 | [Seiko starting block](seiko-starting-block.md) | Seiko | Five positions; none on the 2006 `SB-200SL` | Built-in relay sensor, or none | Current |
 | [Swiss Timing OSB9](osb9.md) | Swiss Timing (Omega) | None | Relay contact | Discontinued by 2015 |
 | [Swiss Timing OSB11](osb11.md) | Swiss Timing (Omega) | Adjustable footrest | Optional RBD contact, in-block speaker | Current |
@@ -514,11 +514,14 @@ OSB11 and OSB14 blocks and the OSB12 top share.
 |---|---|---|---|---|
 | [AVK track start top](avk-track-start-top.md) | Retrofit top | Sold by AVK Group; maker not named | Existing blocks, including the AVK Classic | Current |
 | [S.R. Smith Anti Wave retrofit platform](srsmith-anti-wave-retrofit-platform.md) | Retrofit top | S.R. Smith (Australia) | Swimplex and PoolDeck block frames | Listed 2019 |
-| [Spectrum Sprint with Rapid Lock](spectrum-sprint-rapid-lock.md) | Retrofit top | Spectrum Aquatics | Spectrum bases and, Spectrum says, most others | Current |
+| [Spectrum Sprint with Rapid Lock](spectrum-sprint-rapid-lock.md) | Retrofit top | Spectrum Aquatics | Spectrum bases and, Spectrum says, most others | Introduced 2025; also sold as a complete block |
+| [Spectrum Sprint adapters](spectrum-sprint-adapters.md) | Adapter | Spectrum Aquatics | Cougar, Growler, Bighorn and Grizzly frames | Catalogued 2026 |
 | [Swiss Timing OSB12](osb12.md) | Retrofit top | Swiss Timing (Omega) | Existing blocks; adjustable footrest, optional RBD contact | Current |
+| [FINIS Swim Block Track-Start](finis-swim-block-track-start.md) | Retrofit top | FINIS | Blocks at least 50 cm wide and 50–81 cm long | Undated datasheet |
 | [Kiefer HT foot chock](kiefer-ht-foot-chock.md) | Wedge | Sold by Adolph Kiefer & Associates | Kiefer HT starting block tops | Current |
 | [Paragon Track Start PLUS+](track-start-plus.md) | Backplate and hand grips | Paragon Aquatics | Paragon track start tops; STS for standard tops | Catalogued 2015 |
 | [S.R. Smith track start upgrade kit](srsmith-track-start-upgrade-kit.md) | Wedge | S.R. Smith | Velocity blocks ordered without the wedge | Listed 2021 |
+| [Spectrum Record Breaker to Xcellerator upgrade kit](spectrum-xcellerator-upgrade-kit.md) | Wedge and side rails | Spectrum Aquatics | Spectrum Record Breaker | Instructions dated 2019 |
 | [Paragon Colorado Block adapter kit](paragon-colorado-block-adapter-kit.md) | Timing adapter kit | Paragon Aquatics | Paragon Track Start, Competitor, Paraflyte and Quickset platforms | Catalogued 2015 |
 | [Paragon platform safety covers](paragon-platform-safety-covers.md) | Cover | Paragon Aquatics | Paragon standard, track start and Track Start PLUS+ tops | Catalogued 2015 |
 | [S.R. Smith starting block safety covers](srsmith-starting-block-safety-covers.md) | Cover | S.R. Smith | S.R. Smith blocks; full-surface version for the Velocity | Listed 2021 |
@@ -544,7 +547,7 @@ OSB11 and OSB14 blocks and the OSB12 top share.
 [^yang]: [Yang, Kinematics research progress of swim-start on the new start block](https://doi.org/10.5334/paah.7) (Physical Activity and Health, 2018).
 [^welcher]: [Welcher, Hinrichs and George, Front- or rear-weighted track start or grab start](https://doi.org/10.1080/14763140701683247) (Sports Biomechanics, 2008).
 [^osb6comm]: Swiss Timing, Official Communication: Relay Break Detection in Swimming (307.225, V002, October 2001).
-[^osb14ds]: [Swiss Timing, OSB14 Swimming Starting Block datasheet (V2, 03-2019)](https://www.swisstiming.com/fileadmin/Resources/Data/Datasheets/DOCM_AQ_OSB14_anTiSlip_0519_EN.pdf).
+[^osb14ds]: [Swiss Timing, OSB14 Swimming Starting Block datasheet (V2, 03-2019)](https://www.swisstiming.com/pdfs/DOCM_AQ_OSB14_anTiSlip_0519_EN.pdf).
 [^cts-qc]: [Colorado Time Systems, Quick Connect Deck Plate Instructions (F881 Rev. 1204)](https://coloradotime.com/hubfs/CTS%20Website%20%20Assets/Manuals/Misc/Other/QuickConnectDeckplateInstr.pdf).
 [^larue]: Richard J. LaRue, Foot supports: a question of equality (Swimming World, April 1986, Editorial Side).
 [^sw1984]: Swimming World, September 1984, Olympic women's 100 m butterfly report.

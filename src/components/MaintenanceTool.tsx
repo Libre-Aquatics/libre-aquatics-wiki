@@ -105,7 +105,7 @@ export default function MaintenanceTool({ initialProducts }: { initialProducts?:
     }
   };
 
-  const picked = useMemo(() => selectProducts(products, list.items), [products, list.items]);
+  const picked = useMemo<Product[]>(() => selectProducts(products, list.items), [products, list.items]);
   const intervals = useMemo(() => availableIntervals(picked), [picked]);
   const reminders = useMemo(() => reminderIntervals(picked), [picked]);
   const makers = useMemo(() => unique(products.map((p) => p.manufacturer)).sort(), [products]);

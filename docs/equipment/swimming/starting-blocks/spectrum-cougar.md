@@ -31,7 +31,12 @@ Sources and what each supports:
   white standard, four other colours.
 - Spectrum Aquatics vendor stub research (2026-10-11, search summaries): dual post. Not confirmed
   in the brochure, which does not say how many posts the Cougar has.
-Not verified: post count from a primary source; top material (the brochure names moulded
+Added 2026-12-24 while building out the Grizzly, both from archived Spectrum pages (verified):
+- March 2005 (spectrumproducts.com shop): rear step 21145 at $2,381.72 and a coloured-top version, 21146; top 24 x 32 in;
+  setback 30-40 in.
+- July 2011 (Starting Platforms list): both versions are dual post, which settles the post count; side step setback
+  18-22 in, rear step 30-40 in.
+Not verified before that: post count from a primary source; top material (the brochure names moulded
 polyethylene only for the Growler and Grizzly); introduction date.
 -->
 

@@ -34,6 +34,8 @@ is listed beside the round 21700-02, a bulkhead anchor and an anchor set tool (p
 in the extracted text), and the square single-post blocks use the Expansion Post Anchoring System
 (US Patent 10,035,034 B1), which expands the post inside the anchor. This supports, without
 stating it, that the square anchor serves the Dash and Sprint square posts.
+Added 2026-12-24: the Dash single-post manual (July 2026, held) and drawing 2610494 confirm that the square post uses
+the expanding lock with a 6 in deep anchor, but neither gives the anchor part number.
 Still to research: a drawing or manual, depth, bonding, how a post locks in.
 -->
 

@@ -44,6 +44,12 @@ only so the next person does not conflate the three.
 Still to research: the product page itself, licence and price, whether it is still
 available and still maintained, which version of the specification it checks against, and
 what it reports.
+
+Added 2026-12-22:
+The product page has now been read in an archived copy (http://web.archive.org/web/20060430090720/http://www.winswim.com/sdifchk.htm,
+page dated 8 February 2006). First hand: checks SDIF versions 2 and 3 for record format, length and valid values; editable
+templates; a log of warnings and serious faults; Windows. Conversion to Access or comma-delimited files needs the
+registered version, so there was a paid tier. Publisher WinSwim Software. The 2015 version details above remain second-hand.
 -->
 
 This article is a stub. SDIFCheck is a Windows utility distributed from the

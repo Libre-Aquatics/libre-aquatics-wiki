@@ -33,7 +33,7 @@ The TIMEWARE3 and MEETWARE3 listings both say the software becomes a timing cons
 Deck side: IST deck cables (SWDECK series) carry touchpads, buttons and the start on a 25-pin
   connector; that the 25-pin end plugs into the CTI is inferred, not stated.
 Not established: lane count, inputs, power, the meaning of the 11 in CTI11, earlier models
-  (the 1998 site sold SWIMWARE software with scoreboards but names no interface box).
+  (the 1990s serial unit has its own page, ist-computer-interface.md).
 Sources:
   - https://istime.com/products/computer-timing-interface-cti (verified).
   - https://istime.com/products/timeware3-software, https://istime.com/products/meetware3, https://istime.com/products/workware3-software (CTI requirement; verified).

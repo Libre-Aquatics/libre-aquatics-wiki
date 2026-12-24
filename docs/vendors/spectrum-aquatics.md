@@ -4,7 +4,7 @@ seoTitle: Spectrum Aquatics pool equipment
 description: >-
   Spectrum Aquatics is a Missoula, Montana manufacturer of swimming starting platforms,
   deck anchors, pool lifts and other commercial pool equipment.
-updated: 2026-12-19
+updated: 2026-12-24
 tags:
   - Reference
   - Equipment
@@ -236,14 +236,14 @@ Spectrum's range includes the single-post
 dual-post [Bighorn](../equipment/swimming/starting-blocks/spectrum-bighorn.md) and
 [Cougar](../equipment/swimming/starting-blocks/spectrum-cougar.md). Its 2026 catalogue
 also lists the low-profile [Quicksilver](../equipment/swimming/starting-blocks/spectrum-quicksilver.md),
-which Spectrum excludes from its competition compliance claims.[^faq][^catalogue]
+which is sold for lessons and training and which Spectrum excludes from its competition compliance claims.[^faq][^catalogue]
 
 The [Dash](../equipment/swimming/starting-blocks/spectrum-dash.md) can be upgraded with
 parts from the [Sprint with Rapid Lock](../equipment/swimming/starting-blocks/spectrum-sprint-rapid-lock.md)
 system. Spectrum also offers the Sprint top as a retrofit for existing platforms,
 including the Xcellerator and [Record Breaker](../equipment/swimming/starting-blocks/spectrum-record-breaker.md).
-Spectrum has announced that those two models will be discontinued in favour of the Dash and
-Sprint, with service and parts still available. Both models still have product pages on the company's site.[^dash][^sprint][^retrofit][^transition][^record][^xcellerator]
+Spectrum set 31 December 2026 as the date for retiring those two models in favour of the Dash and
+Sprint, with service and parts still available.[^retire] Both models still have product pages on the company's site.[^dash][^sprint][^retrofit][^transition][^record][^xcellerator]
 
 Spectrum describes its [single-post anchor](../equipment/swimming/starting-blocks/spectrum-single-post-anchor.md)
 as a patented design intended to steady the block. U.S. Patent 7,058,994 describes
@@ -260,9 +260,11 @@ a [bulkhead anchor](../equipment/swimming/starting-blocks/spectrum-bulkhead-anch
 and an [anchor set tool](../equipment/swimming/starting-blocks/spectrum-anchor-set-tool.md).[^faq][^pinpatent][^catalogue]
 
 Spectrum sells soft and rigid [starting block covers](../equipment/swimming/starting-blocks/spectrum-starting-block-covers.md)
-for protecting the platform surface between uses. Its other competition equipment
-includes [backstroke start wedges](../equipment/swimming/backstroke-start/spectrum.md),
-lane lines and water polo goals. The wider product range includes pool lifts,
+for protecting the platform surface between uses. It has two backstroke start devices: the
+manual [Stationary Backstroke Start Wedge](../equipment/swimming/backstroke-start/spectrum.md)
+and an automatic-retraction model that is the same product as the
+[CTS Backstroke Start Device](../equipment/swimming/backstroke-start/cts.md). Its other
+competition equipment includes lane lines and water polo goals. The wider product range includes pool lifts,
 lifeguard chairs, custom rails and ladders, pool covers and reels, and recreational
 equipment such as slides and climbing walls.[^catalogue][^competition][^products][^about]
 
@@ -319,6 +321,7 @@ natatorium. The school announcement did not identify the model.[^milan]
 [^sprint]: [Spectrum Aquatics, Sprint with Rapid Lock](https://spectrumproducts.com/products/all-new-sprint-with-rapid-lock?hsLang=en).
 [^retrofit]: [Spectrum Aquatics, 2026 Product Catalogue](https://info.spectrumproducts.com/hubfs/Documents/Product%20Catalog.pdf#page=7), Sprint retrofit.
 [^transition]: [Spectrum Aquatics, Discontinuing the Xcellerator and Record Breaker](https://spectrumproducts.com/news/faqs-discontinuing-the-xcellerator-and-record-breaker).
+[^retire]: [Spectrum Aquatics, Why Spectrum Aquatics Is Retiring Xcellerator & Record Breaker](https://spectrumproducts.com/news/why-spectrum-aquatics-is-retiring-xcellerator-record-breaker) (October 2026).
 [^record]: [Spectrum Aquatics, Record Breaker Starting Block](https://spectrumproducts.com/products/record-breaker-starting-block).
 [^xcellerator]: [Spectrum Aquatics, Single Post Xcellerator Starting Block](https://spectrumproducts.com/products/single-post-xcellerator-starting-block?hsLang=en).
 [^pinpatent]: [US Patent 7,058,994 B2, Starting platform and anchor system](https://patents.google.com/patent/US7058994B2/en) (2006).

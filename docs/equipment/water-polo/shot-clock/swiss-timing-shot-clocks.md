@@ -26,7 +26,7 @@ infobox:
   - label: Console
     value: '[Calypso WPO console](equipment/water-polo/console/calypso-wpo-console.md); ARES'
   - label: Manual
-    value: '[WPO Shot Clocks User''s Manual (3403.514.02)](https://www.swisstiming.com/fileadmin/Resources/Instruction_Manuals/3403.514.02_WPO_GT_Shotclock_User_Manual.pdf)'
+    value: '[WPO Shot Clocks User''s Manual (3403.514.02)](https://www.swisstiming.com/pdfs/3403.514.02.pdf)'
 maintenance: none
 ---
 
@@ -244,9 +244,9 @@ console to the current World Aquatics limits.[^ds]
 
 ## References
 
-[^m2014]: [Swiss Timing, Water polo Shot Clocks User's Manual (3403.511, March 2014)](https://www.swisstiming.com/fileadmin/Resources/Instruction_Manuals/3403.511_WPO_Shotclock_User_Manual.pdf).
-[^m2023]: [Swiss Timing, WPO Shot Clocks User's Manual (3403.514.02, v1.1, September 2023)](https://www.swisstiming.com/fileadmin/Resources/Instruction_Manuals/3403.514.02_WPO_GT_Shotclock_User_Manual.pdf).
-[^ds]: [Swiss Timing, Calypso LED Shot Clocks datasheet](https://www.swisstiming.com/fileadmin/Resources/Data/Datasheets/DOCM_WP_CalypsoShotClock_1020_EN.pdf) (Calypso_Shot Clocks/10-2015).
-[^montreal]: [Swiss Timing, Montreal LED Shot Clocks datasheet](https://www.swisstiming.com/fileadmin/Resources/Data/Datasheets/DOCM_WP_MontrealLEDshotClocks_0913_EN.pdf) (2013).
+[^m2014]: [Swiss Timing, Water polo Shot Clocks User's Manual (3403.511, March 2014)](https://www.swisstiming.com/pdfs/3403.511.pdf).
+[^m2023]: [Swiss Timing, WPO Shot Clocks User's Manual (3403.514.02, v1.1, September 2023)](https://www.swisstiming.com/pdfs/3403.514.02.pdf).
+[^ds]: [Swiss Timing, Calypso LED Shot Clocks datasheet](https://www.swisstiming.com/pdfs/DOCM_WP_CalypsoShotClock_1020_EN.pdf) (Calypso_Shot Clocks/10-2015).
+[^montreal]: [Swiss Timing, Montreal LED Shot Clocks datasheet](https://www.swisstiming.com/pdfs/DOCM_WP_MontrealLEDshotClocks_0913_EN.pdf) (2013).
 [^avk]: [AVK Group, Shot clock Omega Calypso (3403.951.CA)](https://www.avkgroup.at/catalog/3403.951.CA/) (dealer listing, October 2026).
 [^avkcoyote]: [AVK Group, Coyote Horn (3435.900)](https://www.avkgroup.at/catalog/3435.900/).

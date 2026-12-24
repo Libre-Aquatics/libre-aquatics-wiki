@@ -9,7 +9,7 @@ tags:
 ---
 
 The smaller items used with swim timing equipment: printers, power supplies, headsets,
-start microphones, wireless links, cables, service tools, holders and transport cases.
+start microphones, wireless links, cables, service tools, holders, transport cases and training devices.
 
 ## What lives here
 
@@ -19,6 +19,7 @@ start microphones, wireless links, cables, service tools, holders and transport 
 - Separate cables and leads, apart from the deck wiring itself.
 - Test meters, pumps, simulators and programming tools used for service.
 - Holders for touchpads, and bags, boxes, stands and trolleys for transport and storage.
+- Training devices, including swim benches and other dry-land exercisers.
 
 The harnesses, plates and lane modules on the deck have their own section,
 [deck cabling](../deck-cabling/index.md), and loudspeakers are under
@@ -149,6 +150,14 @@ scoreboards, pace clocks or more than one discipline are under
 |---|---|---|
 | [Swim-Pacer](sts-swim-pacer.md) | Swim Training Supply | Towed a balloon along the lane for a swimmer to follow, from 1961 |
 | [Swimulator](sts-swimulator.md) | Swim Training Supply | Exercise machine for training out of the water, from 1961 |
+| [Super Mini-Gym](super-mini-gym.md) | Mini-Gym | Rope-pull exerciser for a wall or floor, 1970s and 1980s |
+| [Mini-Gym Swim Bench](mini-gym-swim-bench.md) | Mini-Gym | Bench for practicing arm strokes against two exercisers, from 1973 |
+| [Biokinetic Swim Bench](biokinetic-swim-bench.md) | Isokinetics, Inc. | Bench with an electromagnetic speed regulator, from 1978 |
+| [Pacer](isokinetics-pacer.md) | Isokinetics, Inc. | Readout of the work done on an exerciser |
+| [Circuitimer](isokinetics-circuitimer.md) | Isokinetics, Inc. | Countdown timer for work and rest periods in circuit training |
+| [Tempo Trainer](finis-tempo-trainer.md) | FINIS | Beeper worn while swimming to set a stroke rate, on sale by 2002 |
+| [Swimsense](finis-swimsense.md) | FINIS | Training monitor with an online log, advertised 2011 |
+| [Smart Goggle](finis-smart-goggle.md) | FINIS | Goggle with a workout data display, from 2021 |
 
 ## See also
 

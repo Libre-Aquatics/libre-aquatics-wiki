@@ -58,7 +58,7 @@ bought in, dates of sale.
 Sources:
   - Swiss Timing, StartTime IV datasheet, 3481.0511-01 (held). Verified.
   - Swiss Timing, e-GUN Electronic Starting System datasheet, EGUN_3434_1303 (held;
-    https://www.swisstiming.com/fileadmin/Resources/Data/Datasheets/DOCM_MS_EgunStartingSystem_0913_EN.pdf).
+    https://www.swisstiming.com/pdfs/DOCM_MS_EgunStartingSystem_0913_EN.pdf).
     Verified.
   - Swiss Timing, E-Gun / StartTime IV User's Manual, 3481.501.02, Version 1.1, August 2011,
     sections 1.2-1.4 and 2.2.4 (held). Verified.

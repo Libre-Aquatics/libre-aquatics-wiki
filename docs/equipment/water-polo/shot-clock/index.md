@@ -98,8 +98,8 @@ Items listed under [water polo cables and accessories](../accessories/index.md):
 ## References
 
 [^wacr]: [World Aquatics, Competition Regulations](https://resources.fina.org/fina/document/2026/02/18/e6815ecc-06d9-4f0b-98e9-4c441cf5e6a3/2026-02-18_World-Aquatics_CR-Final.pdf), Part Six, 9 and 21.12.
-[^st2014]: [Swiss Timing, Water polo Shot Clocks User's Manual (3403.511)](https://www.swisstiming.com/fileadmin/Resources/Instruction_Manuals/3403.511_WPO_Shotclock_User_Manual.pdf) (March 2014).
+[^st2014]: [Swiss Timing, Water polo Shot Clocks User's Manual (3403.511)](https://www.swisstiming.com/pdfs/3403.511.pdf) (March 2014).
 [^st2023]: Swiss Timing, WPO Shot Clocks User's Manual (3403.514.02, version 1.1, September 2023).
-[^calypsods]: [Swiss Timing, Calypso LED Shot Clocks datasheet](https://www.swisstiming.com/fileadmin/Resources/Data/Datasheets/DOCM_WP_CalypsoShotClock_1020_EN.pdf) (Calypso_Shot Clocks/10-2015).
+[^calypsods]: [Swiss Timing, Calypso LED Shot Clocks datasheet](https://www.swisstiming.com/pdfs/DOCM_WP_CalypsoShotClock_1020_EN.pdf) (Calypso_Shot Clocks/10-2015).
 [^deckclock]: [Colorado Time Systems, Deck Clock User Guide (F985 Rev. 202007)](https://coloradotime.com/hubfs/CTS%20Website%20%20Assets/Manuals/Multisport%20Electronic%20Scoreboards/LED%20Scoreboards/Deck_Clock_User_Guide_F985.pdf).
 [^f410]: Colorado Time Systems, Shot Clocks (SC1, 2, 4 & 5) User Guide (F410 Rev 0595).

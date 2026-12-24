@@ -31,7 +31,7 @@ infobox:
   - label: Power
     value: 4 × AA cells, or 9–15 V DC external
   - label: Manual
-    value: '[PowerTime II General User''s Manual (3462.501.02)](https://www.swisstiming.com/fileadmin/Resources/Instruction_Manuals/3462.501.02_PowerTime2_General.pdf)'
+    value: '[PowerTime II General User''s Manual (3462.501.02)](https://www.swisstiming.com/pdfs/3462.501.02.pdf)'
 maintenance: none
 ---
 
@@ -332,16 +332,16 @@ a carrying bag with its system software installed.[^general]
 
 ## References
 
-[^datasheet]: [Swiss Timing, PowerTime II Timing Device datasheet (3434.525.02 B)](https://www.swisstiming.com/fileadmin/Resources/Data/Datasheets/DOCM_MS_PowerTimeII_0913_EN.pdf).
-[^general]: [Swiss Timing, PowerTime II General User's Manual (3462.501.02, version 1.0)](https://www.swisstiming.com/fileadmin/Resources/Instruction_Manuals/3462.501.02_PowerTime2_General.pdf).
-[^top8]: [Swiss Timing, User Manual TOP-8 (3462.511.02, version 3.2)](https://www.swisstiming.com/fileadmin/Resources/Instruction_Manuals/3462.511.02_PowerTime2_TOP8.pdf).
+[^datasheet]: [Swiss Timing, PowerTime II Timing Device datasheet (3434.525.02 B)](https://www.swisstiming.com/pdfs/DOCM_MS_PowerTimeII_0913_EN.pdf).
+[^general]: [Swiss Timing, PowerTime II General User's Manual (3462.501.02, version 1.0)](https://www.swisstiming.com/pdfs/3462.501.02.pdf).
+[^top8]: [Swiss Timing, User Manual TOP-8 (3462.511.02, version 3.2)](https://www.swisstiming.com/pdfs/3462.511.02.pdf).
 [^top8old]: [Omega Electronics, User Manual TOP-8 (3361-511-02, version 2.0)](https://manualzilla.com/doc/5821748/user-manual-top-8) (ManualZilla copy).
-[^piccolo]: [Swiss Timing, Omega Piccolo White swimming scoreboard datasheet (10-2015)](https://www.swisstiming.com/fileadmin/Resources/Data/Datasheets/DOCM_AQ_PiccoloWhite_1015_EN.pdf).
+[^piccolo]: [Swiss Timing, Omega Piccolo White swimming scoreboard datasheet (10-2015)](https://www.swisstiming.com/pdfs/DOCM_AQ_PiccoloWhite_1015_EN.pdf).
 [^sw2000]: Daktronics, SW-2000 Series 10" Numeric Digit Display Manual (ED-12156, Rev 14, May 2015), drawing A-118395.
 [^as5000]: Daktronics, All Sport 5000 Series Control Console Operation Manual (ED-11976, Rev 32, November 2024), track.
 [^st2]: Swiss Timing, StartTime II User's Manual (3399.502.02; Omega Electronics v1.1, 2004; Swiss Timing v2.1, 2007).
 [^st3]: Swiss Timing, StartTime III User's Manual (document 3399.504.02, Version 1.1, August 2009).
-[^st4]: [Swiss Timing, StartTime IV E-Gun User's Manual (3481.501.02)](https://www.swisstiming.com/fileadmin/Resources/Instruction_Manuals/3481.501.02.pdf).
+[^st4]: Swiss Timing, StartTime IV E-Gun User's Manual (3481.501.02).
 [^idb1]: Swiss Timing, IDB1 Impulse Distribution Box User's Manual (3411.510, version 2.0, December 2007).
 [^avk]: [AVK Group, Power Time](https://www.avkgroup.at/catalog/timing-console-power-time/).
 [^hytek]: [Hy-Tek, Meet Manager 6 guide, Omega PowerTime](https://hytek.active.com/user_guides_html/swmm6/omegapowertime.htm).

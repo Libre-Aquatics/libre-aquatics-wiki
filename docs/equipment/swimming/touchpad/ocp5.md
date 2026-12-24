@@ -330,7 +330,7 @@ This section lists the parts named in Swiss Timing's documents.
 ## References
 
 [^manual]: Swiss Timing, Touchpad OCP5 User's Manual (2924.510.02, version 3.1, February 2015).
-[^ds]: [Swiss Timing, Omega OCP5 Touchpad datasheet](https://www.swisstiming.com/fileadmin/Resources/Data/Datasheets/DOCM_AQ_OCP5Touchpad_1015_EN.pdf) (OCP5-Touchpad/10-2015).
+[^ds]: [Swiss Timing, Omega OCP5 Touchpad datasheet](https://www.swisstiming.com/pdfs/DOCM_AQ_OCP5Touchpad_1015_EN.pdf) (OCP5-Touchpad/10-2015).
 [^swconcept]: [Swiss Timing, Swimming Concept: Quantum / OSB with footrest (0017.509.02, v4.9, January 2017)](https://web.archive.org/web/20230315150625/https://www.swisstiming.com/fileadmin/Resources/Instruction_Manuals/0017.509.02.pdf).
 [^harness]: [Swiss Timing, Quantum Mobile Harness User's Manual (3480.500.02, v1.1, August 2019)](https://web.archive.org/web/20230315150623/https://www.swisstiming.com/fileadmin/Resources/Instruction_Manuals/3480.500.02.pdf).
 [^sw]: Swiss Timing, Quantum-Swimming User's Manual (3480.509.02, version 1.4, October 2019), maintenance.

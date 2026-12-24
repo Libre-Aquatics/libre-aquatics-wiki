@@ -18,7 +18,7 @@ infobox:
   - label: Display
     value: 40 cm red shot-time digits; 15 cm white game-time digits
   - label: Manual
-    value: '[Montreal LED Shot Clocks datasheet](https://www.swisstiming.com/fileadmin/Resources/Data/Datasheets/DOCM_WP_MontrealLEDshotClocks_0913_EN.pdf)'
+    value: '[Montreal LED Shot Clocks datasheet](https://www.swisstiming.com/pdfs/DOCM_WP_MontrealLEDshotClocks_0913_EN.pdf)'
 ---
 
 <!--

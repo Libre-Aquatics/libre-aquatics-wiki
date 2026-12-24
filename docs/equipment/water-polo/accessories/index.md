@@ -54,4 +54,4 @@ See everything tagged [Water polo](../../../categories.md).
 ## References
 
 [^f872]: [Colorado Time Systems, System 6 Water Polo Software User Guide (F872 Rev. 202006)](https://coloradotime.com/hubfs/CTS%20Website%20%20Assets/Manuals/Swim%20Timing%20Components/System6/System_6_Water_Polo_Manual_F872.pdf), pp. 6–8.
-[^st2014]: [Swiss Timing, Water polo Shot Clocks User's Manual (3403.511)](https://www.swisstiming.com/fileadmin/Resources/Instruction_Manuals/3403.511_WPO_Shotclock_User_Manual.pdf) (March 2014).
+[^st2014]: [Swiss Timing, Water polo Shot Clocks User's Manual (3403.511)](https://www.swisstiming.com/pdfs/3403.511.pdf) (March 2014).

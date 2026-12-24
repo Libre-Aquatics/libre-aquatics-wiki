@@ -309,4 +309,4 @@ This section lists the parts ALGE names with the pad.
 [^fwlog]: [ALGE-Timing, History file for Time Manager Swim](https://alge-timing.com/alge/download/uC/Change_TMS.txt) (V 24.C1, 4 December 2024).
 [^usa]: [ALGE-Swim USA, Modules](https://www.alge-swimusa.com/modules/) (as of November 2026).
 [^ocp5man]: Swiss Timing, Touchpad OCP5 User's Manual (2924.510.02, version 3.1, February 2015).
-[^ocp5ds]: [Swiss Timing, Omega OCP5 Touchpad datasheet](https://web.archive.org/web/20260305211825/https://www.swisstiming.com/fileadmin/Resources/Data/Datasheets/DOCM_AQ_OCP5Touchpad_1015_EN.pdf) (OCP5-Touchpad/10-2015; archived).
+[^ocp5ds]: [Swiss Timing, Omega OCP5 Touchpad datasheet](https://web.archive.org/web/20260305211825/https://www.swisstiming.com/pdfs/DOCM_AQ_OCP5Touchpad_1015_EN.pdf) (OCP5-Touchpad/10-2015; archived).

@@ -24,15 +24,18 @@ CTS first announced Gen7 in April 2017, beginning with the Serial in-deck system
 launched it more broadly later that year.[^launch2][^launch] Where those consoles were self-contained
 units operated from a built-in keypad, the Gen7 timers move the operator interface
 to a Windows laptop or tablet connected over Ethernet and keep all timing data on
-the console itself, so a race finishes even if the interface drops.[^f1058] An older
-console, the [Swim IV](swim-iv.md), sits behind the System 5 in the same line, named in
-CTS display-software manuals but not yet documented here.[^dl37] The
-[System 4000](system-4000.md), a CTS sports timer of the late 1980s, was also succeeded by
-the System 5.
+the console itself, so a race finishes even if the interface drops.[^f1058]
 
-Daktronics' current console, the [OmniSport 2000](omnisport-2000.md), succeeded the
-company's [OmniSport 1000](omnisport-1000.md) and [OmniSport 6000](omnisport-6000.md)
-consoles of the 1990s; the lineage is covered in the OmniSport 2000 article's
+CTS's earlier timers were the [Systems 60A to 8000A](cts-60a.md) of 1972, the
+[Printing Timer](cts-printing-timer.md) of 1974, the [Swimming II](cts-swimming-ii.md) of 1978 and the
+[Swimming III](cts-swimming-iii.md) of 1981. The [Swim IV](swim-iv.md), introduced in 1989, came before
+the System 5 and is still named in later CTS display-software manuals.[^dl37] The
+[System 4000](system-4000.md), named in other CTS manuals, belongs to the same generation and is
+[probably the same console](swim-iv.md#relationship-to-the-system-4000).
+
+Daktronics' last console, the [OmniSport 2000](omnisport-2000.md), succeeded the
+company's [OmniSport 1000](omnisport-1000.md) of the 1980s and
+[OmniSport 6000](omnisport-6000.md) of the 1990s; the lineage is covered in the OmniSport 2000 article's
 [history section](omnisport-2000.md#history-and-predecessors).
 
 Some systems move the console onto a laptop altogether. The
@@ -71,13 +74,23 @@ newer connect-hub cabling and suits new construction; the Legacy timer is a dire
 replacement for an existing CTS console that drives a facility's current multi-pin
 lane hardware and scoreboards without rewiring the deck.[^blog]
 
+CTS timers from before the System 5 are known mainly from magazine advertisements:
+
+| Product | Part number | Deck cabling | Lanes | Status |
+|---|---|---|---|---|
+| [Swimming IV](swim-iv.md) | Not published | Not documented here | Not documented here | Advertised 1989–1993 |
+| [Swimming III](cts-swimming-iii.md) | Not published | Touchpads | 6, 8 or 10 | Advertised 1981–1985 |
+| [Swimming II](cts-swimming-ii.md) | `302SW` | Touchpads or push buttons | 6, 8 or 10 | Advertised 1978–1979 |
+| [Printing Timer](cts-printing-timer.md) | Not published | Touchpads or push buttons | 6, 8 or 10 | Advertised 1974–1979 |
+| [Systems 60A to 8000A](cts-60a.md) | `60A`, `80A`, `600A`, `800A`, `6000A`, `8000A` | Touchpads | 6 or 8 | Advertised 1972–1974 |
+
 Separate from its consoles, CTS also makes the
 [Dolphin Wireless Stopwatch Timing System](../semi-automatic/dolphin.md), in which each
 lane timer holds a wireless stopwatch reporting to a base unit on the meet computer. Its
 [Dolphin Starter Unit](../starter/dolphin-starter-unit.md) can start every watch
 together, either by hand or from an electronic start system.
 
-Daktronics makes one aquatics console, the multi-sport
+The last Daktronics aquatics console, which the company is retiring, is the multi-sport
 [OmniSport 2000](omnisport-2000.md), which times swimming and also runs diving,
 water polo, track, and pace clock programs from swappable sport inserts. Consoles
 shipped from June 2013 carry an Ethernet jack and are marketed as the OmniSport
@@ -99,7 +112,7 @@ with a switch between them. Its predecessor was [ARES 21](ares-21.md).
 | [OSM-5](osm-5.md) | `OSM-5 (6)-A`, `(8)-A`, `(10)-A` systems | Single-cord deck harness | Up to 10 | Advertised 1975–1982; discontinued |
 | [OSM-4](osm-4.md) | None published | Not documented here | 6–10 | Shown 1973; discontinued |
 | [OSM-3](osm-3.md) | None published | Not documented here | 8–10 (display) | Advertised 1974; discontinued |
-| [Swim-O-Matic](swim-o-matic.md) | None published | Touchpads | Not documented here | Advertised 1973; the name later printed by the OSM6 |
+| [Swim-O-Matic](swim-o-matic.md) | None published | Touchpads | Not documented here | Used at the 1960 Games with buttons; advertised with touchpads in 1973; the name later printed by the OSM6 |
 
 [ALGE-Timing](../../../vendors/alge-timing.md) sells its console as the
 [TM-SWIM](alge-tm-swim.md), which runs the race itself while the SwimTime program on a PC
@@ -145,6 +158,11 @@ Timers from other makers:
 | [Tec-Timer](kyrotech-tec-timer.md) | Not published | Not documented here | 10 | Dates not established |
 | [Data-Time](data-time.md) | Not published | [Touch pads](../touchpad/data-time-touch-pads.md) or push buttons | 6 or 8 | Advertised 1970–1975 |
 | [Daktronics Swimmaster 100](daktronics-swimmaster-100.md) | Not published | Touchpads | Up to 9 | Advertised 1981–1984 |
+| [Chronomix CC721](chronomix-cc721.md) | `CC721` | Push buttons on a nine-lane cable | 9 | Advertised 1980–1981 |
+| [Chronomix Compusport 834](chronomix-compusport-834.md) | `CC834` | Touchpads | Up to 9 | Advertised 1981–1983 |
+| [Chronomix Compusport 727](chronomix-compusport-727.md) | `CC727` | Push buttons | 9 | Advertised 1986 |
+| [Chronomix Compusport 737](chronomix-compusport-737.md) | `CC737` | Not documented here | Not documented here | Offered for swimming in 1991 |
+| [Champion MC 301](mct-champion-mc-301.md) | `MC 301` | Push buttons on lane modules | 8 | Advertised 1984 |
 | [University of Michigan Automatic Judging and Timing System](avionic-timing-system.md) | Models `AJ`, `AJT1`, `AJT` | Finish pads hinged to the starting blocks | 6 at Michigan | Tried 1961; advertised 1964–1969 |
 | [STS Judge-Aid](sts-judge-aid.md) | Not published | Not documented here | Not documented here | Advertised 1971–1975 |
 | [ZES99](zes99.md) | Not published | Not documented here | Not documented here | Maker not established |

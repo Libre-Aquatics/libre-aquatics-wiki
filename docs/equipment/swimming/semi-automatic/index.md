@@ -260,12 +260,12 @@ start system.[^timedrops][^wylas]
 [^rome60]: [Rome Organising Committee, Official Report of the 1960 Olympic Games, v.1](https://digital.la84.org/digital/collection/p17103coll8/id/19376/) (LA84 Foundation; thirty timekeepers, three buttons per lane).
 [^tokyo64]: [Tokyo Organising Committee, Official Report of the 1964 Olympic Games, v.1](https://digital.la84.org/digital/collection/p17103coll8/id/27446/), p. 177 (LA84 Foundation; touch board adopted as the official timer).
 [^munich72]: [Munich Organising Committee, Official Report of the 1972 Olympic Games, v.1](https://digital.la84.org/digital/collection/p17103coll8/id/24816/) (LA84 Foundation; contact mats first used in Tokyo 1964, electronic rather than pneumatic).
-[^f506]: [Colorado Time Systems, Swimming 5 Software User Guide (F506 Rev. 0698)](https://spanish.coloradotime.com/manuals/System5swim-man.pdf), pp. 2-2 to 2-3 (button finish) and 4-4 (timing corrections).
+[^f506]: [Colorado Time Systems, Swimming 5 Software User Guide (F506 Rev. 0698)](https://coloradotime.com/hubfs/CTS%20Website%20%20Assets/Manuals/Swim%20Timing%20Components/System5/System5swim-man.pdf), pp. 2-2 to 2-3 (button finish) and 4-4 (timing corrections).
 [^tdp]: [Colorado Time Systems, Titanium Deckplate (TDP)](https://www.coloradotime.com/titanium-deckplate/) (plug-in connections for touchpads and A/B/C backup pushbuttons).
 [^watiming]: [Wikipedia, Aquatic timing system](https://en.wikipedia.org/wiki/Aquatic_timing_system) (touchpads as primary timing with backup buttons and stopwatches).
 [^dakcompat]: [Daktronics, Are Daktronics and Colorado Timing System push buttons cross compatible? (KB DD2017009)](https://www.daktronics.com/en-us/support/kb/DD2017009).
 [^ist]: [International Sports Timing, Timing systems](https://istime.com/) (two buttons per lane in place of a touchpad for smaller budgets).
-[^alge]: [ALGE-Swim USA, Solutions](https://www.alge-swimusa.com/solutions) (cabled and radio semi-automatic packages, eight lanes plus the start channel).
+[^alge]: [ALGE-Swim USA, Systems](https://www.alge-swimusa.com/systems/) (cabled and radio semi-automatic packages, eight lanes plus the start channel).
 [^timedrops]: [Time Drops, Wireless Swim Timing System](https://time-drops.com/) (SA-1 start adapter relays the start from an existing electronic start system to wireless buttons).
 [^wylas]: [Wylas Timing, Wireless timing system](https://wylas-timing.com/wireless-timing-system/) (integrates with existing CTS and Swiss Timing starters).
 [^blog]: [Colorado Time Systems, Great News for Dolphin Users](https://coloradotime.com/blog/great-news-for-dolphin-users) (USA Swimming semi-automatic use effective April 13, 2023).

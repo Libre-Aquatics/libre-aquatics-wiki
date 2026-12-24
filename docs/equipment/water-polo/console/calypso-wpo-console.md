@@ -364,11 +364,11 @@ and dry.[^manual]
 [^manual]: Swiss Timing, Calypso WPO Console Instructions for Use (3403.504.02, version 2.7, January 2026).
 [^alpha]: Swiss Timing, Calypso Alphanumerical 17-character Line User's Manual (3403.507, version 1.2, June 2018), 2.3.
 [^calypso]: Swiss Timing, Calypso 8-digit LED Scoreboard User's Manual (3403.500, version 2.2, August 2016).
-[^shot2014]: [Swiss Timing, Water polo Shot Clocks User's Manual (3403.511)](https://www.swisstiming.com/fileadmin/Resources/Instruction_Manuals/3403.511_WPO_Shotclock_User_Manual.pdf) (March 2014).
+[^shot2014]: [Swiss Timing, Water polo Shot Clocks User's Manual (3403.511)](https://www.swisstiming.com/pdfs/3403.511.pdf) (March 2014).
 [^shot2023]: Swiss Timing, WPO Shot Clocks User's Manual (3403.514.02, version 1.1, September 2023).
-[^shotds]: [Swiss Timing, Calypso LED Shot Clocks datasheet](https://www.swisstiming.com/fileadmin/Resources/Data/Datasheets/DOCM_WP_CalypsoShotClock_1020_EN.pdf) (Calypso_Shot Clocks/10-2015).
-[^montreal]: [Swiss Timing, Montreal LED Shot Clocks datasheet](https://www.swisstiming.com/fileadmin/Resources/Data/Datasheets/DOCM_WP_MontrealLEDshotClocks_0913_EN.pdf) (2013).
-[^saturn2]: [Swiss Timing, Saturn 2 Multisport Scoreboard datasheet](https://www.swisstiming.com/fileadmin/Resources/Data/Datasheets/DOCM_SCB_Saturn2_0913_EN.pdf) (2013).
+[^shotds]: [Swiss Timing, Calypso LED Shot Clocks datasheet](https://www.swisstiming.com/pdfs/DOCM_WP_CalypsoShotClock_1020_EN.pdf) (Calypso_Shot Clocks/10-2015).
+[^montreal]: [Swiss Timing, Montreal LED Shot Clocks datasheet](https://www.swisstiming.com/pdfs/DOCM_WP_MontrealLEDshotClocks_0913_EN.pdf) (2013).
+[^saturn2]: [Swiss Timing, Saturn 2 Multisport Scoreboard datasheet](https://www.swisstiming.com/pdfs/DOCM_SCB_Saturn2_0913_EN.pdf) (2013).
 [^avkwpo]: [AVK Group, Omega Calypso Waterpolo controller (3403.900)](https://www.avkgroup.at/catalog/3403.900/) (Swiss Timing representative).
 [^avksat]: [AVK Group, Omega Multisport controller Saturn 2 (3500.900)](https://www.avkgroup.at/catalog/3500.900/).
 [^avkstwp]: [AVK Group, Water polo scoring and timing system (STWP)](https://www.avkgroup.at/catalog/STWP/).

@@ -23,7 +23,7 @@ powertime-ii.md.
 
 Sources:
 - Swiss Timing, PowerTime II datasheet 3434.525.02 B
-  (https://www.swisstiming.com/fileadmin/Resources/Data/Datasheets/DOCM_MS_PowerTimeII_0913_EN.pdf):
+  (https://www.swisstiming.com/pdfs/DOCM_MS_PowerTimeII_0913_EN.pdf):
   options list names 3361.611 as the OMEGA PowerTime nine-box swimming harness. Verified.
 - Swiss Timing, PowerTime II General User's Manual 3462.501.02, section 7: 3361.611 is a swimming
   harness with one start and eight stops, listed beside the 2872.003 pushbutton (3 m coiled

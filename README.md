@@ -39,11 +39,10 @@ build resolves them to site URLs and fails if a target is missing.
    ```yaml
    ---
    title: My Article
+   description: What it is and who makes it, in 120 to 160 characters.
    tags:
      - Timing
    ---
-
-   # My Article
    ```
 3. Register it under the right section in `src/data/nav.ts`.
 4. For an equipment page, add `maintenance:` tasks where a source states them.
@@ -95,6 +94,9 @@ npm run dev     # http://localhost:4321
 
 For a production build: `npm run build` (strict link check + static output in
 `dist/`; `npm run preview` serves it, which is also how to test search).
+
+`npm test` runs the tests and `npm run check` checks the types; CI runs both.
+`npm run check:external` looks for dead outside links and is run by hand.
 
 ---
 

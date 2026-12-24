@@ -4,7 +4,7 @@ seoTitle: Spectrum single-post starting block anchor
 description: >-
   The Spectrum single-post anchor is a machined bronze deck socket for Spectrum single-post
   starting blocks, with pins and slots that fix the block's direction.
-updated: 2026-12-18
+updated: 2026-12-24
 tags:
   - Equipment
   - Facilities
@@ -16,7 +16,7 @@ infobox:
   - label: Type
     value: 'Deck anchor for starting blocks'
   - label: Models
-    value: '`21700` (with stainless cover plate); `21700-02` (Series 2, 2025)'
+    value: '`21700` (with stainless cover plate); `21700-02` (Series 2, by April 2016)'
   - label: Construction
     value: 'Machined bronze body, bolted stainless steel bottom plate'
   - label: Bore
@@ -106,7 +106,8 @@ anchor with a stainless steel cover plate, next to a `21705` alignment tool for 
 and the 2014 installation manual (Rev B) carries the same part number.[^brochure][^om21700]
 
 The August 2026 catalogue lists a Series 2 anchor, `21700-02`, from an engineering sheet dated 31
-July 2025. It comes with a stainless lid and a removal tool, and the catalogue offers an optional
+July 2025. The part number is older than that sheet: Spectrum's website listed it in April
+2016.[^web2016] It comes with a stainless lid and a removal tool, and the catalogue offers an optional
 [anchor set tool](spectrum-anchor-set-tool.md) under a different number, `35033`.[^cat2026] No
 source says whether `35033` replaced `21705`. The same catalogue page lists a
 [square single-post anchor](spectrum-square-single-post-anchor.md) (`193401`) and a
@@ -145,8 +146,10 @@ centre of the anchor. The ranges differ from one document to the next.
 | Platform | Document | Setback |
 |---|---|---|
 | [Xcellerator](spectrum-xcellerator.md), single post | Sell sheet, undated | 24–38 in; 30 in suggested[^xcel] |
+| Xcellerator, single post | Owner's manual 57282, 2017 | 18–35 in; 30 in recommended[^om57282] |
 | [Fusion](fusion-starting-platform.md) | Owner's manual 57281, 2017 | 18–35 in; 30 in recommended[^om57281] |
 | [Record Breaker](spectrum-record-breaker.md), single post | Owner's manual 57283, 2017 | 18–35 in; 30 in recommended[^om57283] |
+| [Dash](spectrum-dash.md), single post | Owner's manual, 2026 | 18–35 in; 30 in recommended[^omdash] |
 | [Grizzly](spectrum-grizzly.md) | 2026 catalogue | 18–30 in (rear step 24–30 in) in the text; the drawing reads 24–36 in[^cat2026] |
 | [Growler](spectrum-growler.md) | 2026 catalogue | 18–36 in (rear step 30–36 in)[^cat2026] |
 | [Quicksilver](spectrum-quicksilver.md) | 2026 catalogue | 12–24 in; 20 in suggested[^cat2026] |
@@ -154,8 +157,8 @@ centre of the anchor. The ranges differ from one document to the next.
 The anchor manual itself recommends 30 in for most single-post blocks and asks installers to
 check any other setback with Spectrum.[^om21700] The catalogue states that the low-profile
 Quicksilver complies with none of the NCAA, NFHS, USA Swimming or World Aquatics rules, and that
-its anchor is sold separately. The [Dash](spectrum-dash.md) is offered in a single-post version, but its
-catalogue page names no anchor part.[^cat2026]
+its anchor is sold separately. The manual for the single-post [Dash](spectrum-dash.md)
+describes a slotted anchor like this one but gives no part number for it.[^omdash]
 
 ## Installation and mounting
 
@@ -226,10 +229,13 @@ place.[^om21700][^cat2026]
 ## References
 
 [^om21700]: [Spectrum Aquatics, Single Post Anchor manual, part 21700](https://assets.poolweb.com/products/Spectrum/Single-Post-Anchor-Part-21700.pdf) (Rev B, March 2014).
+[^omdash]: [Spectrum Products, Dash SP manual, 2610474 and 2610494](https://spectrumproducts.com/hubfs/Starting%20Platforms%20-%20Competitive%20Swim/Dash/Dash%20SP%20Manual.pdf) (July 2026).
 [^cat2026]: [Spectrum Aquatics, Commercial Stainless Steel Starting Blocks](https://spectrumproducts.com/hubfs/Brochures/Starting%20Blocks%20with%20Dash_2026.pdf) (catalogue, August 2026).
 [^brochure]: [Spectrum Aquatics, Performance Aquatics Starting Platforms](https://assets.poolweb.com/products/Spectrum/Starting-Platforms-Brochure-General.pdf) (brochure, undated), pp. 2–3.
+[^om57282]: [Spectrum Products, Xcellerator owner's manual, part 57282](https://spectrumproducts.com/hubfs/Manuals/OM%20-%20XCELLERATOR%20SP.pdf) (Rev B, June 2017).
 [^xcel]: [Spectrum Aquatics, Xcellerator single post sell sheet](https://www.commercialaquaticsupplies.com/wp-content/uploads/2020/02/Xcellerator-Sell-Sheet-Single-Post.pdf) (undated).
 [^om57281]: [Spectrum Products, Fusion owner's manual, part 57281](https://cdn.shopify.com/s/files/1/0557/6084/7057/files/FUSION_REV_A.pdf) (Rev A, May 2017).
 [^om57283]: [Spectrum Products, Record Breaker owner's manual, part 57283](https://spectrumproducts.com/hubfs/Manuals/OM%20-%20RECORD%20BREAKER.pdf) (Rev A, June 2017).
 [^care2014]: [Spectrum Aquatics, Maintenance and Care for Spectrum Starting Platforms](https://spectrumproducts.com/hubfs/Manuals/Maintenance-and-Care-for-Stainless-Steel-Spectrum-Starting-Platforms.pdf) (October 2014).
 [^pat7058994]: [US Patent 7,058,994 B2, Starting platform and anchor system](https://patents.google.com/patent/US7058994B2/en) (Spectrum Products, granted 13 June 2006).
+[^web2016]: [Spectrum Products, Quicksilver Low Profile Starting Platform](https://web.archive.org/web/20160419065456/http://www.spectrumproducts.com/product/quicksilver-low-profile-starting-platform/) (archived 19 April 2016).

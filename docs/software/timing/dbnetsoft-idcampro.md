@@ -29,6 +29,8 @@ Not merged with equipment/common/photo-finish/alge-idcam.md. That page is ALGE's
 and software, sold by ALGE. IDCamPro is a separate product sold by dbnetsoft with its own version
 line. The two are plainly related (see below) but the exact lineage is inferred.
 
+ALGE's IDCam page was built out 2026-12-23 and holds the camera details.
+
 No swimming source for IDCamPro. dbnetsoft's examples are motocross and running finishes. (ALGE's
 own IDCam software does have swimming support; see below.)
 

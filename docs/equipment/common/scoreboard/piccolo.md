@@ -26,7 +26,7 @@ infobox:
   - label: Introduced
     value: By 2008 (original); Piccolo White by 2012
   - label: Manual
-    value: '[Piccolo User''s Manual (3402.502.02)](https://www.swisstiming.com/fileadmin/Resources/Instruction_Manuals/3402.502.02_Piccolo_User_Manual.pdf)'
+    value: '[Piccolo User''s Manual (3402.502.02)](https://www.swisstiming.com/pdfs/3402.502.02.pdf)'
 maintenance: none
 ---
 
@@ -250,10 +250,10 @@ This section lists the part numbers found for the board and its cables.
 
 ## References
 
-[^manual]: [Swiss Timing, Piccolo User's Manual (3402.502.02, v1.1, May 2015)](https://www.swisstiming.com/fileadmin/Resources/Instruction_Manuals/3402.502.02_Piccolo_User_Manual.pdf).
-[^datasheet]: [Swiss Timing, Omega Piccolo White swimming scoreboard datasheet (10-2015)](https://www.swisstiming.com/fileadmin/Resources/Data/Datasheets/DOCM_AQ_PiccoloWhite_1015_EN.pdf).
+[^manual]: [Swiss Timing, Piccolo User's Manual (3402.502.02, v1.1, May 2015)](https://www.swisstiming.com/pdfs/3402.502.02.pdf).
+[^datasheet]: [Swiss Timing, Omega Piccolo White swimming scoreboard datasheet (10-2015)](https://www.swisstiming.com/pdfs/DOCM_AQ_PiccoloWhite_1015_EN.pdf).
 [^omega2008]: [Omega Electronics, Scoreboard PICCOLO](http://web.archive.org/web/20080121111823/http://products.swisstiming.com:80/owxv3/modules/base/sienlo.do?vmodule=sportsprod&section=publics&element=dw-detail&locale=en_GB&baseId=18) (archived January 2008).
 [^wpo]: Swiss Timing, Calypso WPO Console Instructions for Use (3403.504.02, v2.7, January 2026), 5 and 7.3.
 [^qconcept]: Swiss Timing, Quantum Concept User's Manual (3480.508.02), scoreboard cabling.
-[^concept]: [Swiss Timing, Swimming Concept: Quantum / OSB with footrest (0017.509.02, v4.9, January 2017)](https://www.swisstiming.com/fileadmin/Resources/Instruction_Manuals/0017.509.02_AQU_Concept.pdf), 3.5.2.
+[^concept]: [Swiss Timing, Swimming Concept: Quantum / OSB with footrest (0017.509.02, v4.9, January 2017)](https://www.swisstiming.com/pdfs/0017.509.02.pdf), 3.5.2.
 [^avk]: [AVK Group, OMEGA PICCOLO white swimming scoreboard](https://www.avkgroup.at/catalog/3402.921/).

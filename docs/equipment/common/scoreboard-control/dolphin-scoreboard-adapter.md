@@ -257,7 +257,7 @@ This section lists the parts CTS names for the adapter.
 [^f928]: Colorado Time Systems, Dolphin Scoreboard Adapter installation instructions (F928 Rev. 201505).
 [^datasheet]: [Colorado Time Systems, Dolphin Wireless Scoreboard Adapter datasheet](https://coloradotime.com/hubfs/PDFs/data%20sheets/Dolphin%20Scoreboard%20Adapter.pdf) (Rev 03/14).
 [^f912]: [Colorado Time Systems, Dolphin User Guide (F912)](https://coloradotime.com/hubfs/CTS%20Website%20%20Assets/Manuals/Swim%20Timing%20Components/Dolphin/Dolphinextendedinstructions-F912.pdf) (Rev. 202412), scoreboard settings and device updates.
-[^f927]: [Colorado Time Systems, Mini Scoreboard User Guide (F927)](https://coloradotime.com/hubfs/CTS%20Website%20%20Assets/Manuals/Scoreboards/Mini_Scoreboard_F927.pdf) (Rev. 201202), connections.
+[^f927]: [Colorado Time Systems, Mini Scoreboard User Guide (F927)](https://coloradotime.com/hubfs/CTS%20Website%20%20Assets/Manuals/Aquatic%20Electronic%20Scoreboards/Mini%20Boards/Mini_Scoreboard_F927.pdf) (Rev. 201608), connections.
 [^f1004]: [Colorado Time Systems, Otter Scoreboard for Swimming and Track (F1004)](https://coloradotime.com/hubfs/CTS%20Website%20%20Assets/Manuals/Multisport%20Electronic%20Scoreboards/LED%20Scoreboards/Otter_Swimming+Track_Scbd_User_Guide_F1004.pdf) (Rev. 202605), Dolphin.
 [^flyer22]: Colorado Time Systems, Dolphin Wireless Stopwatch System flyer (Rev. 09/22), accessories.
 [^flyer14]: Colorado Time Systems, Dolphin Wireless Stopwatch System flyer (Rev. 03/14), packages.

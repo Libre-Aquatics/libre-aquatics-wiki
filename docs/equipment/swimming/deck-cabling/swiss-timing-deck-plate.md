@@ -23,7 +23,7 @@ infobox:
   - label: Mounting
     value: Over a Ø120–122 mm hole, four Ø4 × 45 mm Torx screws into nylon plugs
   - label: Manual
-    value: '[Swimming Concept (0017.509.02)](https://www.swisstiming.com/fileadmin/Resources/Instruction_Manuals/0017.509.02_AQU_Concept.pdf)'
+    value: '[Swimming Concept (0017.509.02)](https://www.swisstiming.com/pdfs/0017.509.02.pdf)'
 maintenance:
   - task: Clean the deck plate connections and fill the sockets with silicone paste again
     intervals: [weekly, after-use]
@@ -305,11 +305,11 @@ gives the face as 151 × 151 mm in one place and 153 × 153 mm in another.[^ast]
 
 ## References
 
-[^concept]: [Swiss Timing, Swimming Concept: Quantum / OSB with footrest (0017.509.02, v4.9, January 2017)](https://www.swisstiming.com/fileadmin/Resources/Instruction_Manuals/0017.509.02_AQU_Concept.pdf).
-[^odb]: [Swiss Timing, ODB10-SW User's Manual (3494.501.02, v1.7, December 2018)](https://www.swisstiming.com/fileadmin/Resources/Instruction_Manuals/3494.501.02_AQU_ODB10_User_Manual.pdf), 2.3 and 5.2.
-[^osb14m]: [Swiss Timing, OSB14 Swimming Starting Block User's Manual (3454.519.02, v1.4, March 2020)](https://www.swisstiming.com/fileadmin/Resources/Instruction_Manuals/3454.519.02_OSB14_User_Manual.pdf), 2.1 and 2.4.
-[^osb11]: [Swiss Timing, OSB11 Swimming Starting Block datasheet (V3, 03-2019)](https://www.swisstiming.com/fileadmin/Resources/Data/Datasheets/DOCM_AQ_OSB11_anTiSlip_0519.pdf).
-[^osb14]: [Swiss Timing, OSB14 Swimming Starting Block datasheet (V2, 03-2019)](https://www.swisstiming.com/fileadmin/Resources/Data/Datasheets/DOCM_AQ_OSB14_anTiSlip_0519_EN.pdf).
+[^concept]: [Swiss Timing, Swimming Concept: Quantum / OSB with footrest (0017.509.02, v4.9, January 2017)](https://www.swisstiming.com/pdfs/0017.509.02.pdf).
+[^odb]: [Swiss Timing, ODB10-SW User's Manual (3494.501.02, v1.7, December 2018)](https://www.swisstiming.com/pdfs/3494.501.02.pdf), 2.3 and 5.2.
+[^osb14m]: [Swiss Timing, OSB14 Swimming Starting Block User's Manual (3454.519.02, v1.4, March 2020)](https://www.swisstiming.com/pdfs/3454.519.02.pdf), 2.1 and 2.4.
+[^osb11]: [Swiss Timing, OSB11 Swimming Starting Block datasheet (V3, 03-2019)](https://www.swisstiming.com/pdfs/DOCM_AQ_OSB11_anTiSlip_0519.pdf).
+[^osb14]: [Swiss Timing, OSB14 Swimming Starting Block datasheet (V2, 03-2019)](https://www.swisstiming.com/pdfs/DOCM_AQ_OSB14_anTiSlip_0519_EN.pdf).
 [^quantum]: Swiss Timing, Quantum Swimming Software User's Manual (3480.509.02, version 1.4, October 2019), 8.1.2 and 8.1.4.
 [^stv]: Swiss Timing, StartTime V User's Manual (3481.560.02, v1.2, March 2018), accessories.
 [^ast]: [Australasia Sports Timing, Deck plate](https://www.sportstiming.com.au/shop/Aquatic+Sports/Swimming/Deck+plate%3Fsku=DECK_PLATE.html) (kit contents).

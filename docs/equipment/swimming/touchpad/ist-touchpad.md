@@ -41,8 +41,10 @@ IST home page, archived June 2008: announces the patent, granted 15 April 2008, 
   touchpad, and offers a five-year warranty on all products.
 Inferred, not stated: that the TP6022 and TP7822 are built to that patent (IST ties the patent to
   "our touchpad" in 2008; the current listings do not mention it).
+October 2006 specification, https://web.archive.org/web/20061025210722/http://www.istime.com/Products/Specs/SpecTouch.htm (verified): earliest IST page found for the pads. 0.3 in thick;
+  26 lb (TP6022) and 33 lb (TP7822); two-year warranty. In 1996 IST had supplied Daktronics pads instead.
 Not established: sensing pressure, cable and connector (IST deck cables use banana plugs to a 25-pin
-  connector, so a banana plug is likely), weight, introduction date, any World Aquatics approval.
+  connector, so a banana plug is likely), exact introduction date, any World Aquatics approval.
 Sources:
   - https://istime.com/products/60-touchpad and https://istime.com/products/70-touchpad (sizes, surface, brackets; verified).
   - https://istime.com/products/touchpad-bracket, https://istime.com/products/touchpad-cart (verified).

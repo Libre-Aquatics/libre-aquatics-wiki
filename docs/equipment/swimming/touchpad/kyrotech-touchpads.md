@@ -81,7 +81,7 @@ A touchpad patent was issued in June 1971 to Joseph G. Baran of Northbrook, the 
 later based. A person of the same name and town was co-inventor on a patent held by
 [Taroda Industries](../../../vendors/taroda-industries.md), maker of the
 [Kyroscope](../timers/kyroscope.md) timer, and Kyrotech's contact in the late 1980s was Mark
-Baran.[^patent][^taroda][^contact] No source says that the people were related or that Kyrotech's pads used the
+Baran.[^patent][^taroda][^contact] Illinois listed Joseph G. Baran as Taroda's secretary in 1974.[^corplist] No source says that the people were related or that Kyrotech's pads used the
 patented design.
 
 The patent covers a frame that hooks into the pool gutter and spans the lane. It carries a row of narrow
@@ -108,5 +108,6 @@ The panels rose above the water to catch a high backstroke finish.[^patent]
 [^products]: [Kyrotech Timers, product page](https://web.archive.org/web/20011201202928/http://kyrotech.com:80/product.html) (archived December 2001).
 [^manual]: [Hy-Tek, Meet Manager 8 User Guide](https://files.pvswim.org/official/training/MEETMANAGER8.pdf#page=390), May 2024, pp. 389–390.
 [^patent]: [US Patent 3,590,181, Lane switch for swimming timers](https://patents.google.com/patent/US3590181A/en) (filed 1970, issued 1971).
+[^corplist]: [Illinois Secretary of State, Certified List of Domestic and Foreign Corporations, 1974](https://archive.org/details/certifiedlistofd1974unse).
 [^taroda]: [US Patent 3,559,757, Automobile theft prevention device](https://patentimages.storage.googleapis.com/10/0b/96/37b985e1c417e5/US3559757.pdf#page=1), p. 1.
 [^contact]: Swimming Technique, aquatic accessories directory, May–July 1988, p. 20.

@@ -39,17 +39,21 @@ their equipment.
 | [ALGE-Timing](alge-timing.md) | Lustenau, Austria | The TM-SWIM timing console, SWIM 2000 and Timy timers, start units, touchpads, starting platforms and display boards |
 | [American Sign and Indicator](american-sign-and-indicator.md) | Spokane, Washington, United States | Scoreboards sold with the Data-Time swim timers from 1970 to 1973 |
 | [BestBet](bestbet.md) | Not established | A timing console documented only by comparison with the Colorado Time Systems 4 |
-| [Chronomix](chronomix.md) | Sunnyvale, California, United States | A battery-powered eight-lane printing swim timer from 1977 and the nine-lane `CC721` from 1980 |
+| [Chronomix](chronomix.md) | Sunnyvale, California, United States | Printing swim timers from 1977 to 1986, including the nine-lane `CC721` and Compusport 834 |
 | [Colorado Time Systems (CTS)](colorado-time-systems.md) | Loveland, Colorado, United States | Timing consoles (System 5, System 6, Gen7), the Championship and Infinity start systems, AquaGrip touchpads, lane speakers, relay-judging platforms, and the DisplayLink display software |
+| [Cox Electronic Systems](cox-electronic-systems.md) | Salt Lake City, Utah, United States | No equipment pages; swim timers with touch pads, advertised 1972–1973 |
 | [Daktronics](daktronics.md) | Brookings, South Dakota, United States | OmniSport timing consoles, T-7000 touchpads, the HS-200 Horn Start, RTOP relay platforms, lane speakers, and scoreboards |
 | [Ideal Aerosmith](ideal-aerosmith.md) | Cheyenne, Wyoming, later Grand Forks, North Dakota, United States | The Data-Time swim timing system from 1973 |
 | [Incomar](incomar.md) | Utica, Michigan, United States | The Splash I pacing system of 1980, and a console Hy-Tek supported in 1988 |
 | [International Sports Timing (IST)](international-sports-timing.md) | Grand Rapids, Michigan, United States | The SWIMSTART start system and an under-block speaker system |
 | [Kyrotech](kyrotech.md) | Northbrook, Illinois, later Sacramento, California, United States | The Tec-Timer printing meet timer, the Tec-Start start system, the Databoard display and the AutoCoach pace clock, sold from 1982 until at least 2015 |
+| [Longines](longines.md) | Saint-Imier, Switzerland | The swim timing equipment of the 1972 Olympic Games |
+| [M.C.T. Inc.](mct.md) | El Monte, California, United States | The Champion MC 301 timer and P/A-Starter MC 201A start system, advertised in 1984 |
 | [Macsha](macsha.md) | Not established | The Macsha Swim touchpad and lane-unit system |
 | [Microgate](microgate.md) | Bolzano, Italy | REI2 and ReiPro timers and LinkPod lane modules; the owner of ALGE-Timing |
 | [Microplus](microplus.md) | Marene, Italy | No equipment; data processing at the 2014 European swimming championships |
 | [Nevco](nevco.md) | Edwardsville, Illinois, United States | Aquatic timing and scoring systems built on ALGE-Timing equipment |
+| [Omega Electronics](omega-electronics.md) | Biel, Switzerland | OSM consoles, ARES 21 and Omega scoreboards until 2005 |
 | [Seiko](seiko.md) | Tokyo, Japan | PS-series electronic starters and the AQUA and Full-Frame touch plates |
 | [Sportronic](sportronic.md) | Germany | A swimming timing system with an STM-11 control unit, and transponder lap counting |
 | [Stramatel](stramatel.md) | Le Cellier, France | The Aquasport V swim timer, Aquaswim software and Aquatouch touchpads |
@@ -57,7 +61,7 @@ their equipment.
 | [Swim Training Supply](swim-training-supply.md) | Succasunna, later Denville, New Jersey, United States | The University of Michigan Automatic Judging and Timing System, the Judge-Aid and the STS giant pace clock, 1961–1977 |
 | [Swiss Timing](swiss-timing.md) | Corgémont, Switzerland | Quantum Aquatics, ARES 21 and OSM timing consoles, StartTime starting devices, in-block loudspeakers, the OBL2 Pro backstroke ledge and Calypso scoreboards, sold under the Omega brand |
 | [Take Your Mark](take-your-mark.md) | Not established | A timing console reached by shared file rather than by cable |
-| [Taroda Industries](taroda-industries.md) | Chicago, Illinois, United States | The Kyroscope meet timer from 1969, the Kyroscope pace clock and the AH-1200 horn start |
+| [Taroda Industries](taroda-industries.md) | Chicago, Illinois, United States | The Kyroscope meet timer from 1969, its printing successors, the Kyroscope pace clock and the AH-1200 horn start |
 | [Time Drops](time-drops.md) | Walnut Creek, California, United States | A wireless timing system of keyfob buttons and a tablet controller |
 | [Wylas Timing](wylas-timing.md) | Not established | A wireless timing system for six to ten lanes, with its own screen displays |
 
@@ -69,8 +73,10 @@ equipment rather than timing systems.
 | Vendor | Headquarters | Equipment documented here |
 |---|---|---|
 | [Adolph Kiefer & Associates](kiefer.md) | Bloomington, Illinois, United States | HT starting blocks and pace clocks; Omega's exclusive US timing agent by 1988 |
-| [Counsilman Company](counsilman-company.md) | Bloomington, Indiana, United States | The Counsilman Pace Clock, advertised earlier by James Counsilman; stroke films and isokinetic exercisers |
-| [FINIS](finis.md) | Livermore, California, United States | The Backstroke Start Wedge |
+| [Counsilman Company](counsilman-company.md) | Bloomington, Indiana, United States | No race timing equipment; the Super Mini-Gym, swim benches, the Circuitimer, stroke films and a training manual. James Counsilman sold the Counsilman Pace Clock before the company appeared |
+| [FINIS](finis.md) | Livermore, California, United States | No race timing equipment; the Backstroke Start Wedge, the Swim Block Track-Start, pace clocks and the Tempo Trainer |
+| [Isokinetics, Inc.](isokinetics-inc.md) | Albany, California, United States | The Biokinetic Swim Bench, Pacer work readouts and the Circuitimer |
+| [Mini-Gym](mini-gym.md) | Independence, Missouri, United States | The Super Mini-Gym exerciser and the Mini-Gym Swim Bench |
 | [Myrtha Pools](myrtha-pools.md) | Castiglione delle Stiviere, Italy | No timing equipment; modular stainless steel pools and the Track Start starting blocks |
 | [Paragon Aquatics](paragon-aquatics.md) | LaGrangeville, New York, United States | No timing equipment; starting platforms, including the Track Start Competitor block used in the Colorado Block |
 | [S.R. Smith](s-r-smith.md) | Canby, Oregon, United States | No timing equipment; the Velocity and Legacy starting blocks, the RockSolid anchor and block add-ons |
@@ -99,7 +105,7 @@ These companies make no equipment. They publish or developed the programs listed
 
 | Vendor | Headquarters | Equipment documented here |
 |---|---|---|
-| [The Active Network](active-network.md) | United States | No equipment; owner of the Hy-Tek line and of Meet Mobile since 2008 |
+| [The Active Network](active-network.md) | United States | No equipment; owner of the Hy-Tek line since 2008 and publisher of Meet Mobile |
 | [CleanEntries](cleanentries.md) | Macedon, New York, United States | No equipment; the eDive diving meet program |
 | [GeoLogix](geologix.md) | Berne, Switzerland | No equipment; developed and supported Splash Meet Manager from 2003 to about 2015 |
 | [Hy-Point Software](hy-point-software.md) | Northwest Indiana, United States | No equipment; the SwimMeet Manager meet software, advertised around 2000 and unrelated to Hy-Tek |
@@ -123,9 +129,12 @@ These companies sell, represent or maintain equipment made by others.
 | [Seagull Enterprises](seagull.md) | Los Altos and Palo Alto, California, United States | No equipment of its own; Omega's US and Canadian representative in the 1970s, which sold the OSM-4 and OSM-5 |
 | [Spectronics](spectronics.md) | Edmonton, Alberta, Canada | No equipment of its own; a service contractor to Seagull |
 | [Split Second Timing](split-second-timing.md) | Dee Why, New South Wales, Australia | No equipment of its own; the Australian distributor of ALGE-Timing |
+| [SportsTek](sportstek.md) | United Kingdom | No equipment of its own; sells and supports Hy-Tek software, and lists the Wylas Timing system |
 | [Sportyme](sportyme.md) | Hatboro, Pennsylvania, United States | No equipment of its own; Omega's US sales and service agent in the early 1980s, which advertised the OSM6 |
+| [Stark's Aquatics](starks-aquatics.md) | Cleveland and Chagrin Falls, Ohio, United States | Racing lanes and lifelines; a dealer for the Kyroscope in 1970 and Cox timers in 1973 |
 | [Swimnerd](swimnerd.md) | Not established | A seller of pace clocks and timing equipment, including Superior Swim Timing products |
 | [Thrifty Timing](thrifty-timing.md) | Eau Claire, Wisconsin, United States | No equipment of its own; a 1970s dealer that first advertised the Kyroscope pace clock |
+| [Timing Products, Inc.](timing-products.md) | Cupertino, California, United States | No equipment of its own; a dealer in Chronomix timers and Cronus stopwatches from 1979 to 1981 |
 | [The Woodchester Company](woodchester-company.md) | Mississauga, Ontario, Canada | No equipment of its own; the 1984 Canadian distributor of the Kyrotech AutoCoach |
 
 ### Component and tool makers

@@ -150,6 +150,7 @@ pool, and Swimming World in 2016 gave 1946 and both pools.[^swimnews93][^carlile
 American accounts credit James "Doc" Counsilman of Indiana University, though they disagree
 on the year: a Swim News obituary in 2004 says he was the first to manufacture pace clocks,
 in 1948, and a Swimming World timeline of 1994 says he invented one in 1949.[^swimnews04][^sw9411]
+Indiana University gives 1959 as the year the first Counsilman clock was sold.[^iu]
 Other claims appear in passing, for the Canadian coach Howard Firby and for Counsilman jointly
 with Jim Montrella.[^swimnews91][^swimnews90]
 
@@ -201,6 +202,7 @@ the shared overview they refer back to.
 | [QuickStart](quickstart.md) | Colorado Time Systems | Portable LED pace clock and start, relay and turn reaction trainer | Advertised 1996–1998 |
 | [QuickStart Pro](quickstart-pro.md) | Colorado Time Systems | Successor to the QuickStart with fifteen training modes | Documented 2006 |
 | [Handheld segment timer](whc-2.md) | Colorado Time Systems | Wireless handheld interval controller, `WHC-2` | Current[^ctsstp] |
+| [Pace Clock IV](cts-pace-clock-iv.md) | Colorado Time Systems | Program that ran lane workouts on a Swimming IV timer and scoreboard | Listed 1991 |
 | [Slim pace clock](slim-pace-clock.md) | Colorado Time Systems | Wall-mounted LED clock, four or six digits, `MS-0037`–`MS-0040` | Current |
 | [Deck clock](deck-clock.md) | Colorado Time Systems | Portable game, shot and pace clock, `MS-0043`–`MS-0045` | Current |
 | [Pace Clock/Shot Clock](pace-clock-shot-clock.md) | Colorado Time Systems | 10 in LED pace and shot clocks, wired `PC-` and 900 MHz `PCW-`, Standard, Portable and Pro | Current[^f904] |
@@ -214,6 +216,7 @@ the shared overview they refer back to.
 | [Kiefer pace clocks](kiefer-pace-clocks.md) | Adolph Kiefer & Associates | Convertible sweep-hand clocks in 15, 31 and 36 in sizes | Listed 2026 |
 | [AutoCoach](kyrotech-autocoach.md) | Kyrotech | Microprocessor-programmed digital pace clock | Advertised from 1982[^autocoach82]; on sale until at least 2015 |
 | [Daktronics LED timer](daktronics-led-timer.md) | Daktronics | LED timer designed as a pace clock | Announced 1995[^dak95] |
+| [FINIS pace clocks](finis-pace-clocks.md) | [FINIS](../../../vendors/finis.md) | Solar-powered deck clock and small underwater clock | Listed 2008–2012 |
 | [PC-2001](pc-2001.md) | Daktronics | Portable battery LED pace clock with eleven programs, including start and relay reaction timers | Introduced 2003; manual revised 2023 |
 | [PC-2002](pc-2002.md) | Daktronics | Mains-powered wall-mounted indoor version of the PC-2001 | Documented 2003–2021 |
 | [TI-2022](ti-2022.md) | Daktronics | Portable LED timer on the PC-2001 cabinet, with general sports programs | Documented 2003–2023 |
@@ -250,7 +253,7 @@ Items listed under [common cables and accessories](../accessories/index.md):
 [^f904]: Colorado Time Systems, Wireless Pro Pace Clock and Shot Clock User Guide (F904 Rev. 202507).
 [^f910]: Colorado Time Systems, Wireless Portable and Standard Pace Clock and Shot Clock User Guide (F910 Rev. 202008).
 [^ctspc]: [Colorado Time Systems, Pace Clocks and Shot Clocks](https://coloradotime.com/pace-clocks-shot-clocks) (current line, as of 2026).
-[^usas10320]: [USA Swimming, Rulebook](https://www.usaswimming.org/officials/rulebook), 103.20 Pace Clocks (warm-up and warm-down areas).
+[^usas10320]: [USA Swimming, 2026 Rulebook](https://www.usaswimming.org/docs/default-source/governance/governance-lsc-website/rules_policies/rulebooks/2026-rulebook.pdf), 103.20 Pace Clocks (warm-up and warm-down areas).
 [^f509]: Colorado Time Systems, Pace Clock for the System 5 Sports Timer Software User Guide (F509 Rev. 0698).
 [^f925]: Colorado Time Systems, Counting Clock Pro User Guide (F925).
 [^simone61]: Irv Simone, "Pacing Devices", Junior Swimmer–Swimming World, March 1961.
@@ -262,6 +265,7 @@ Items listed under [common cables and accessories](../accessories/index.md):
 [^sw9411]: Swimming World, November 1994, Counsilman obituary and research timeline.
 [^swimnews91]: Swim News, October 1991, recollection of Howard Firby.
 [^swimnews90]: Swim News, September 1990.
+[^iu]: [Indiana University, Marge Counsilman honoree page](https://honorsandawards.iu.edu/awards/honoree/6097.html).
 [^asca64]: Mike Milliman, "Counsilman, Daland & Haines: a study in methods", Swimming World, March 1964.
 [^sts62]: Swim Training Supply, advertisement, Swimming World, September 1962.
 [^sts64]: Swim Training Supply, advertisements, Swimming World, January 1964 to 1967.

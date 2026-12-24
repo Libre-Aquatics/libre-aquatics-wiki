@@ -16,7 +16,7 @@ infobox:
   - label: Top
     value: '24 × 32 in, sloped 10°'
   - label: Height
-    value: '29 in above the deck; 29-1/2 in with a timing top'
+    value: 'Front edge 29 in above the water; 29-1/2 in with a timing top'
   - label: Setback
     value: '18–35 in (single post) or 24–35 in (dual post); 30 in suggested'
   - label: Frame
@@ -24,11 +24,11 @@ infobox:
   - label: Anchors
     value: '[Single-post anchor](equipment/swimming/starting-blocks/spectrum-single-post-anchor.md) or [dual-post anchor](equipment/swimming/starting-blocks/spectrum-dual-post-anchor.md)'
   - label: Introduced
-    value: 'By September 2012'
+    value: 'By August 2010'
   - label: Succeeded by
     value: '[Dash](equipment/swimming/starting-blocks/spectrum-dash.md) (press release)'
   - label: Status
-    value: 'On Spectrum''s product page as of December 2026; not in the 2026 catalogue'
+    value: 'Retirement announced for 31 December 2026'
   - label: Manual
     value: '[Record Breaker owner''s manual, 57283 Rev A](https://spectrumproducts.com/hubfs/Manuals/OM%20-%20RECORD%20BREAKER.pdf)'
 maintenance:
@@ -74,8 +74,8 @@ Held and read in full (sources/vendors/spectrum-aquatics/catalogs-brochures/):
     Engineering data sheet "RECORD BREAKER DP - 30" SETBACK 4" WD", model and catalog 57741,
     revision A, title block dated 9 April 2021 (SolidWorks 2021, author at PlayCore, Spectrum's
     parent); a note on the sheet says it was updated 17 September 2012. Read from the rendered
-    page: 24 x 32 in non-slip top, 10 degree slope; top front edge 29 in above the deck, 29-1/2 in
-    with a timing top sold separately; backstroke bar centre 14-3/4 in above the deck; overall
+    page: 24 x 32 in non-slip top, 10 degree slope; top front edge 29 in above the water line (corrected 2026-12-24 from "deck"), 29-1/2 in
+    with a timing top sold separately; backstroke bar centre 14-3/4 in above the water line; overall
     width 24-1/8 in; posts 20 in apart on centre; 17-3/4 in and 8 in centre dimensions on the
     front view; anchor depth 6 in; setback 24-35 in from wall to anchor centre, 30 in suggested,
     custom setbacks offered; water draft varies; steps 8 x 8 in, or 8 x 16 in with custom logos and
@@ -171,7 +171,8 @@ citation tables not read first hand.
 
 Not stubbed: transport cart, spring plunger kits, footboards, touch-up kit, Spectra Clean,
 Spectra Shield (cleaning products), timing top (not named or numbered).
-Not established: release date before 2012; whether the timing top is a CTS or other relay
+Added 2026-12-24: an older 57741 drawing (file of 23 August 2010) was found in the Internet Archive.
+Not established: release date before 2010; whether the timing top is a CTS or other relay
 platform; Dash release date; weight.
 -->
 
@@ -181,19 +182,21 @@ stainless steel frame and a 24 × 32 in top covered in a non-slip surface, and i
 single-post version, `57283`, and a dual-post version, `57741`.[^product][^spec57741] Spectrum's
 range brochure groups it with the [Xcellerator](spectrum-xcellerator.md) and the
 [Fusion](fusion-starting-platform.md), the three models that share that top size.[^brochure]
-Spectrum has announced the [Dash](spectrum-dash.md) as its successor, but still listed the
-Record Breaker for sale in 2026.[^dash][^product]
+Spectrum names the [Dash](spectrum-dash.md) as its successor and set 31 December 2026 as the
+Record Breaker's retirement date.[^dash][^retire]
 
 ## History
 
 This section covers the dates the documents give.
 
-The earliest dated document is the dual-post drawing, whose note reads "updated September 17,
-2012". The copy Spectrum publishes now has a title block revised in April 2021, under the name of
+The earliest dated document is a drawing of the dual-post `57741` in a file from August 2010. It shows plain
+posts, before the expanding lock was added, and a front edge 29-1/2 in above the water.[^rb2010] The
+current drawing carries a note updated in September 2012 and a title block from April 2021, under the name of
 Spectrum's parent company, PlayCore.[^spec57741] The single-post owner's manual is revision A of June 2017, and the
-single-post measuring guide was drawn in September 2017.[^om57283][^mg57283] A press release
-from Spectrum introduces the Dash as the block that replaces the Record Breaker. It gives no
-date.[^dash] Spectrum's 2026 catalogue presents the Dash and the Sprint with Rapid Lock as its
+single-post measuring guide was drawn in September 2017.[^om57283][^mg57283]
+
+In August 2026 Spectrum introduced the Dash as the block that replaces the Record
+Breaker.[^meetdash][^dash] Spectrum's 2026 catalogue presents the Dash and the Sprint with Rapid Lock as its
 next generation of blocks and has no page for the Record Breaker. The Record Breaker appears there
 only among the blocks offered with custom logos, and as a base the Sprint top fits.[^cat2026]
 
@@ -219,8 +222,8 @@ anchor setback of at least 30 in.[^mg57283][^product]
 
 The frame is 304L stainless steel, passivated to ASTM A967. 316L steel and powder coating are
 options at extra cost.[^spec57741][^mg57283] The top slopes 10° toward the water. Its front edge
-stands 29 in above the deck, or 29-1/2 in with a timing top, which is sold separately. The
-backstroke bar is centred 14-3/4 in above the deck, and Spectrum describes it as an 18 in
+stands 29 in above the water, or 29-1/2 in with a timing top, which is sold separately. The
+backstroke bar is centred 14-3/4 in above the water, and Spectrum describes it as an 18 in
 H-shaped bar with several places to grip.[^spec57741][^product] The step is about 8 × 8 in as
 standard, with a larger 8 × 16 in step as an option.[^spec57741][^mg57283] The top is black as
 standard. White, grey and a custom logo cost extra.[^mg57283][^brochure]
@@ -260,7 +263,9 @@ once the block and anchor have been in use for a while.[^om57283]
 
 This section lists the add-ons Spectrum names for the Record Breaker.
 
-- A track start wedge, for which the frame is pre-drilled.[^om57283][^brochure]
+- A track start wedge, for which the frame is pre-drilled.[^om57283][^brochure] Spectrum's
+  [upgrade kit](spectrum-xcellerator-upgrade-kit.md) adds the wedge and side rails, which makes the block
+  an Xcellerator.[^upgrade]
 - A timing top, sold separately, which raises the top's front edge by 1/2 in.[^spec57741]
 - The [Sprint with Rapid Lock](spectrum-sprint-rapid-lock.md) top, sold to fit existing Spectrum
   bases; Spectrum names the Record Breaker among the bases it fits.[^sprint]
@@ -313,8 +318,8 @@ The documents disagree on these points:
 |---|---|
 | Versions | Single post `57283`; dual post `57741` |
 | Top | 24 × 32 in, non-slip, 10° slope |
-| Height of top above deck | 29 in; 29-1/2 in with a timing top |
-| Backstroke bar | 18 in H bar, centred 14-3/4 in above the deck |
+| Height of front edge above water | 29 in; 29-1/2 in with a timing top |
+| Backstroke bar | 18 in H bar, centred 14-3/4 in above the water |
 | Frame | 304L stainless steel (316L optional), passivated to ASTM A967 |
 | Dual-post spacing | 20 in on centre |
 | Anchor depth | 6 in |
@@ -338,27 +343,31 @@ This section lists the part numbers the Record Breaker documents name.
 | [`193401`](spectrum-square-single-post-anchor.md) | Square single-post anchor[^product] |
 | [`1710083`](../backstroke-start/spectrum.md) | Stationary Backstroke Start Wedge[^product] |
 | [`21400` or `26315`, `153174`](spectrum-starting-block-covers.md) | Soft and hard covers[^product][^cat2026] |
-| `152155` | Maintenance kit: Spectra Clean, Spectra Shield, a scrub pad, a nylon brush, edge sealer and repair grit[^product][^cat2026] |
-| `202050-00` | Spectra Clean kit[^om57283] |
+| [`152155`](../accessories/spectrum-152155-maintenance-kit.md) | Maintenance kit: Spectra Clean, Spectra Shield, a scrub pad, a nylon brush, edge sealer and repair grit[^product][^cat2026] |
+| [`202050-00`](../accessories/spectrum-spectra-clean.md) | Spectra Clean kit[^om57283] |
 
 ## See also
 
 - [Xcellerator](spectrum-xcellerator.md), [Fusion](fusion-starting-platform.md) and [Dash](spectrum-dash.md): Spectrum's other platforms with the same top size or role
 - [Spectrum single-post anchor](spectrum-single-post-anchor.md) and [dual-post anchor](spectrum-dual-post-anchor.md), and the [Expansion Post Anchoring System](spectrum-expansion-post-anchor.md): the anchors it fits
-- [Quicksilver](spectrum-quicksilver.md): the low-profile block in Spectrum's 2026 catalogue
+- [Quicksilver](spectrum-quicksilver.md): Spectrum's low-profile block for lessons and training
 - [Starting blocks](index.md): the starting-blocks overview
 - [Spectrum Aquatics](../../../vendors/spectrum-aquatics.md): the manufacturer
 
 ## References
 
 [^spec57741]: [Spectrum Aquatics, Record Breaker DP engineering data, model 57741](https://spectrumproducts.com/hubfs/PDF,%20CAD,%20SPECs,%20Drawings%20by%20Product/Starting%20Platforms/Record%20Breaker/SPEC%20-%20STARTING%20PLATFORMS%20-%20RECORD%20BREAKER%20DP%20-%2057741.pdf) (rev. A, 2021).
+[^rb2010]: [Spectrum Products, Record Breaker DP engineering data, 57741](https://web.archive.org/web/20220525032858/https://www.spectrumproducts.com/files/specifications/startingplatforms/57741-Record-Breaker-Dual-Post.pdf) (file of August 2010, archived).
 [^om57283]: [Spectrum Products, Record Breaker owner's manual, part 57283](https://spectrumproducts.com/hubfs/Manuals/OM%20-%20RECORD%20BREAKER.pdf) (Rev A, June 2017).
 [^mg57283]: [Spectrum Aquatics, Record Breaker SP measuring guide, model 57283](https://spectrumproducts.com/hubfs/Measuring%20Guides/MG-RECORD%20BREAKER-SP-57283.pdf) (rev. A, September 2017).
 [^brochure]: [Spectrum Aquatics, Performance Aquatics Starting Platforms](https://assets.poolweb.com/products/Spectrum/Starting-Platforms-Brochure-General.pdf) (brochure, undated), pp. 2–3.
 [^product]: [Spectrum Aquatics, Record Breaker Starting Block](https://spectrumproducts.com/products/record-breaker-starting-block) (product page, December 2026).
+[^upgrade]: [Spectrum Products, Record Breaker to Xcellerator Upgrade](https://cdn.shopify.com/s/files/1/0557/6084/7057/files/RECORD_BREAKER_TO_XCELLERATOR_UPGRADE.pdf) (September 2019).
 [^care2014]: [Spectrum Aquatics, Maintenance and Care for Spectrum Starting Platforms](https://spectrumproducts.com/hubfs/Manuals/Maintenance-and-Care-for-Stainless-Steel-Spectrum-Starting-Platforms.pdf) (October 2014).
 [^careweb]: [Spectrum Aquatics, Starting Platforms: Maintenance and Care](https://spectrumproducts.com/starting-platforms-maintenance-and-care) (web page, 2023).
 [^sprint]: [Athletic Business, Redefining Performance: Sprint with Rapid Lock](https://www.athleticbusiness.com/sponsored/spectrum-aquatics/redefining-performance-sprint-with-rapid-lock-is-changing-the-game-in-competitive-swimming/68629efa4c39d062a3a91de8) (sponsored, 2025).
 [^cat2026]: [Spectrum Aquatics, Commercial Stainless Steel Starting Blocks](https://spectrumproducts.com/hubfs/Brochures/Starting%20Blocks%20with%20Dash_2026.pdf) (catalogue, August 2026), pp. 3, 6–9, 18, 23–24, 30.
 [^patent]: [US Patent 10,035,034 B1, Systems and methods for locking a starting block stem within an anchor](https://patents.google.com/patent/US10035034B1/en) (2018).
+[^meetdash]: [Spectrum Aquatics, Spectrum Aquatics Newest Starting Block](https://spectrumproducts.com/news/meet-dash) (August 2026).
+[^retire]: [Spectrum Aquatics, Why Spectrum Aquatics Is Retiring Xcellerator & Record Breaker](https://spectrumproducts.com/news/why-spectrum-aquatics-is-retiring-xcellerator-record-breaker) (October 2026).
 [^dash]: [Athletic Business, Spectrum Aquatics Introduces Dash Starting Block](https://www.athleticbusiness.com/industry-press-room/press-release/15833255/about:blank) (press release, undated).
