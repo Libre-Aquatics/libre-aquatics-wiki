@@ -81,7 +81,7 @@ vendor's.[^datasheet][^ctspage]
 
 Whichever mode is used, the watches report by radio to the Dolphin base unit on
 the meet computer, and the Dolphin software passes results to a meet-management
-program such as Hy-Tek Meet Manager or SwimTopia Meet Maestro. When a
+program such as Hy-Tek Meet Manager or Swimtopia Meet (formerly Meet Maestro). When a
 [timing console](../timers/index.md) with touchpads is the primary system, the
 Dolphin serves as the backup layer instead.[^f912][^hytekbackup]
 

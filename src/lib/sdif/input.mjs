@@ -7,7 +7,7 @@ const u8 = (input) => (input instanceof Uint8Array ? input : new Uint8Array(inpu
 
 /**
  * Work out what a file is before trying to read it as SDIF.
- * @returns {{kind: 'zip'|'pdf'|'rec'|'std'|'masters'|'utf16'|'hy3'|'ev3'|'hyv'|'track'|'sdif'|'html'|'empty'|'unknown', message?: string}}
+ * @returns {{kind: 'zip'|'pdf'|'rec'|'std'|'masters'|'utf16'|'hy3'|'ev3'|'hyv'|'gen'|'track'|'sdif'|'html'|'empty'|'unknown', message?: string}}
  */
 export function sniff(input) {
   const b = u8(input);
@@ -41,6 +41,10 @@ export function sniff(input) {
   }
   const events = sniffEvents(start);
   if (events) return events;
+  // A timing program's race file: event, heat, number of splits and round, then three more fields.
+  if (/^(ï»¿)?\s*\d{1,4}[A-Z]?;\s*\d{1,3};\s*\d{1,3};\s*[A-Z]?;[^;\r\n]*(;[^;\r\n]*){1,3}\r?(\n|$)/i.test(start)) {
+    return { kind: 'gen', message: 'This is a GEN file, which holds the results of one race for Hy-Tek Meet Manager. Open it in the GEN file reader.' };
+  }
   // Line-length census over the first lines: SDIF and CL2 are 160 wide, HY3 is 130.
   const head = new TextDecoder('windows-1252').decode(b.subarray(0, 8000));
   const lines = head.split(/\r\n|\n|\r/).slice(0, 40).filter((l) => l.length > 0);

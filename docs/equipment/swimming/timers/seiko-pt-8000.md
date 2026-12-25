@@ -2,7 +2,7 @@
 title: Seiko PT-8000
 seoTitle: Seiko PT-8000 printing timer
 description: >-
-  The Seiko PT-8000 is a ten-lane swimming printing timer that replaced the PT-7000 and was itself replaced by the PT-9000 in 2026.
+  The Seiko PT-8000 is a ten-lane swimming printing timer that replaced the PT-7000 and was itself succeeded by the PT-9000.
 tags:
   - Equipment
   - Timing
@@ -45,7 +45,7 @@ Not found: launch date (the PT-7000 ended in 2010), interfaces, printer details,
 
 This article is a stub. The Seiko `PT-8000` is a discontinued ten-lane printing timer from [Seiko](../../../vendors/seiko.md) that
 stored 600 races, twice as many as the [PT-7000](seiko-pt-7000.md) before it, and was succeeded by the
-[PT-9000](seiko-pt-9000.md).
+[PT-9000](seiko-pt-9000.md). It took its lane signals from Seiko [lane boxes](../deck-cabling/seiko-lane-box.md).
 
 See the [timers overview](index.md) for the shared background that applies to every swim timing
 console.

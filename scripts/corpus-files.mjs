@@ -44,7 +44,7 @@ function walk(dir, out = []) {
 const BLOCK_KIND = { rec: 'rec', bcs: 'rec', std: 'std', st2: 'std', stb: 'std' };
 
 /** True when the bytes begin as the extension says; a few archives hold renamed files. */
-export const looksRight = (ext, b) => (ext === 'ev3' || ext === 'hyv' ? sniff(b).kind === ext : BLOCK_KIND[ext] ? sniff(b).kind === BLOCK_KIND[ext] : ext === 'hy3' ? b[0] === 0x41 && b[1] === 0x31 : b[0] === 0x41 && b[1] === 0x30);
+export const looksRight = (ext, b) => (ext === 'gen' || ext === 'ge2' ? sniff(b).kind === 'gen' : ext === 'ev3' || ext === 'hyv' ? sniff(b).kind === ext : BLOCK_KIND[ext] ? sniff(b).kind === BLOCK_KIND[ext] : ext === 'hy3' ? b[0] === 0x41 && b[1] === 0x31 : b[0] === 0x41 && b[1] === 0x30);
 
 /**
  * @param {string[]} exts lower-case extensions to list

@@ -166,6 +166,7 @@ Timers from other makers:
 | [University of Michigan Automatic Judging and Timing System](avionic-timing-system.md) | Models `AJ`, `AJT1`, `AJT` | Finish pads hinged to the starting blocks | 6 at Michigan | Tried 1961; advertised 1964–1969 |
 | [STS Judge-Aid](sts-judge-aid.md) | Not published | Not documented here | Not documented here | Advertised 1971–1975 |
 | [ZES99](zes99.md) | Not published | Not documented here | Not documented here | Maker not established |
+| [SST timer](sst-timer.md) | `SST-4P-V3`; `SST-4P-D-V2` (with Daktronics) | [SST](../deck-cabling/sst-lane-harness.md) or Colorado harnesses; Daktronics on the second model | Up to 10 | Current; sold since 2012 or earlier |
 
 Each article covers one console in full (its specifications, connections, and
 part-number variants) and how it differs from the others; this page is the shared

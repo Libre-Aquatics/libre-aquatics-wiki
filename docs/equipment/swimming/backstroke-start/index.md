@@ -430,6 +430,8 @@ the swimmer adjusts.
 | [BSA backstroke start aid](alge-bsa.md) | ALGE-Timing | Hooks onto a platform, rests on the wall | None; lifted off by a handle | Current |
 | [Backstroke Start Device](cts.md) | Colorado Time Systems | Strap or deck anchors | Automatic, torsion-spring | Current |
 | [Backstroke Start Wedge](finis.md) | FINIS | Straps to block posts, hand grips, or block edge | None (manual) | Current |
+| [Backstroke Start System](srsmith-backstroke-start-system.md) | S.R. Smith | Deck anchors, pool-edge bracket with strap, or square-post bracket | None (manual) | Current |
+| [Backstroke Start Training Device](srsmith-backstroke-start-training-device.md) | S.R. Smith | Two straps from the platform | None (manual) | Current |
 | [Stationary Backstroke Start Wedge](spectrum.md) | Spectrum Aquatics | Straps clipped to loops under the block top | None (manual) | Current |
 | [OBL2 Pro Backstroke Ledge](swiss-timing.md) | Swiss Timing (Omega) | Hooks over an Omega OSB platform top | None; removed by an official | Current |
 | [OBL1 Backstroke Ledge](obl1.md) | Swiss Timing (Omega) | Mounts on the OSB14 platform | Not documented here | Succeeded by the OBL2 Pro |

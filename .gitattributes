@@ -4,6 +4,7 @@
 *.hy3 binary
 *.ev3 binary
 *.hyv binary
+*.gen binary
 # Binary record and time standards files.
 *.rec binary
 *.std binary

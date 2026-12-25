@@ -47,7 +47,7 @@ What the sources say:
       - A "Product Version 3.6.4" field appears on both this page and the LynxPad page; it looks
         like a website template value, not a software version. Inferred.
   - Hy-Tek Track and Field Meet Manager 6.0 user guide, updated 5 November 2018 (held locally,
-    sources/samples/hytek-ghidra-2026-11/cross-product/tfmm6/manual.txt, pp. 316 and 338).
+    pp. 316 and 338).
     Verified: ResulTV is described as a configurable Windows display program that takes Meet
     Manager's scoreboard output and drives video boards, TV or projection, as an alternative to a
     Chyron graphics generator. Meet Manager sends to it over a serial link using the Daktronics

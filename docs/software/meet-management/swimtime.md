@@ -185,9 +185,9 @@ Lenex export has not been built.[^help]
 
 ### Hy-Tek
 
-Hy-Tek data arrives in two files: the event schedule, `generic.sch`, and then the scoreboard start list,
+Hy-Tek data arrives in two files: the event schedule, [`generic.sch`](../file-formats/sch.md), and then the scoreboard start list,
 `startlist.slx`, which needs Hy-Tek's scoreboard license. The schedule has no names and no heat
-counts.[^help] SwimTime writes a result file for each heat, by hand or at every End Heat. The Standard
+counts.[^help] SwimTime writes a [GEN](../file-formats/gen.md) result file for each heat, by hand or at every End Heat. The Standard
 format serves pools of up to 10 lanes, and Format version 2 is for larger ones.[^help] The
 [generic network file sharing](../file-formats/generic-network-file-sharing.md) article covers the Hy-Tek side.
 

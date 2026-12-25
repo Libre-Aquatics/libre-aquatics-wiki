@@ -391,7 +391,7 @@ rosters and results to clubs as HY3 files that Team Manager imports directly, an
 policy manuals that require Hy-Tek entry files are described in the Meet Manager
 article.[^swims]
 
-Competing products are built around it as well. SwimTopia documents a migration from Team
+Competing products are built around it as well. Swimtopia documents a migration from Team
 Manager and describes its team product as a replacement for it that still exchanges files
 with Meet Manager.[^swtimport][^swtcompat] Active's own web product,
 [ACTIVEWorks Swim Manager](../meet-management/activeworks-swim-manager.md), took over one part of Team
@@ -409,7 +409,7 @@ Active's other products.[^teamconnect][^swtcompat]
 
 - [TeamUnify](teamunify.md), founded in 2007 in Bend, Oregon, and bought by SportsEngine
   in 2016, gave its own reach then as 4,000 swimming organizations.[^teamunify]
-- [SwimTopia](swimtopia.md) was started by a swim-team parent and imports a Team Manager
+- [Swimtopia](swimtopia.md) was started by a swim-team parent and imports a Team Manager
   database directly.[^swtabout][^swtimport]
 - [Splash Team Manager](splash-team-manager.md), from Splash Software, has the same name
   but is a different program from a different company.
@@ -424,7 +424,7 @@ Active's other products.[^teamconnect][^swtcompat]
 - [Commlink](../file-formats/commlink.md): the diskette and modem exchange of the DOS era
 - [HY3](../file-formats/hy3.md), [CL2](../file-formats/cl2.md) and [SDIF](../file-formats/sdif.md): the entry and result formats it writes
 - [ACTIVEWorks Swim Manager](../meet-management/activeworks-swim-manager.md): Active's web product for clubs
-- [TeamUnify](teamunify.md) and [SwimTopia](swimtopia.md): competing club software
+- [TeamUnify](teamunify.md) and [Swimtopia](swimtopia.md): competing club software
 - [Easy Meet](../meet-management/easy-meet.md): whose Easy Team Manager competed with it from 1990
 - [Hy-Tek Sports Software](../../vendors/hy-tek.md): the publisher
 - [The Active Network](../../vendors/active-network.md): its owner since 2008

@@ -362,7 +362,7 @@ level.[^f912]
 
 The Dolphin does not score a meet; it hands times to a program that
 does.[^f912] CTS names [Hy-Tek Meet Manager](../../../software/meet-management/hy-tek-meet-manager.md),
-[SwimTopia Meet Maestro](../../../software/meet-management/meet-maestro.md) and
+[Swimtopia Meet](../../../software/meet-management/meet-maestro.md) (under its former name, Meet Maestro) and
 [Splash](../../../software/meet-management/splash-meet-manager.md) in its current
 documentation, and refers operators to each vendor for the details.[^f912]
 
@@ -502,7 +502,7 @@ case.[^flyer22]
 - [Colorado Time Systems Pushbutton](pushbutton/cts.md) and
   [Pushbuttons](pushbutton/index.md): the wired alternative to a wireless stopwatch
 - [Hy-Tek Meet Manager](../../../software/meet-management/hy-tek-meet-manager.md),
-  [SwimTopia Meet Maestro](../../../software/meet-management/meet-maestro.md) and
+  [Swimtopia Meet](../../../software/meet-management/meet-maestro.md) and
   [Splash](../../../software/meet-management/splash-meet-manager.md): the meet-management programs that
   read Dolphin result files
 - [Timers](../timers/index.md): the timing consoles the Dolphin backs up

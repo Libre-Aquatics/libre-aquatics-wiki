@@ -179,8 +179,8 @@ outdoor use.[^datasheet]
 A meet-management program connects to COM1 and exchanges the event sequence and race
 results with the console. CTS specifies a male-to-female nine-pin DB-9 straight-through
 RS-232 cable for the link.[^f890] The console is compatible with Hy-Tek Meet Manager and
-other meet-management programs.[^product] SwimTopia's Meet Maestro also lists the System 5
-and System 6 among the CTS consoles it supports.[^swimtopia]
+other meet-management programs.[^product] [Swimtopia
+Meet](../../../software/meet-management/meet-maestro.md), formerly Meet Maestro, also supports the System 6.[^swimtopia]
 
 ## Compared with the Gen7 timers
 
@@ -236,7 +236,7 @@ run completely flat once a year.[^f873]
 [^datasheet]: [Colorado Time Systems, System 6 Timing Console datasheet](https://coloradotime.com/hubfs/CTS%20Website%20%20Assets/Datasheets/System%206.pdf).
 [^f873]: [Colorado Time Systems, Pace Clock for the System 6 Sports Timer software user guide (F873, Rev. 20100820)](https://coloradotime.com/hubfs/CTS%20Website%20%20Assets/Manuals/Swim%20Timing%20Components/System6/System_6_Pace_Clock_Manual_F873.pdf).
 [^product]: [Colorado Time Systems, System 6 Timing Console](https://coloradotime.com/products/system-6-timing-console).
-[^swimtopia]: [SwimTopia, CTS System 5/6 or CTS Gen 7 Timing Consoles: Meet Maestro Setup](https://help.swimtopia.com/hc/en-us/articles/360056845272--IN-BETA-CTS-System-5-6-or-CTS-Gen-7-Timing-Consoles-Meet-Maestro-Setup).
+[^swimtopia]: [Swimtopia, CTS System 6 or Gen7 Timing Consoles](https://help.swimtopia.com/hc/en-us/articles/360056845272-CTS-System-6-or-Gen7-Timing-Consoles-Integration-Setup-and-Running-Your-Meet) (help article, November 2026).
 [^dealer]: Dealer listings: [Colorado Time Systems, System 6 Timing Console (Refurbished, SYS6.S)](https://shop.coloradotime.com/products/system-6-timing-console-refurbished-sys6-s); [Poolweb, System 6 Sports Timing System](https://www.poolweb.com/products/system-6-sports-timing-system).
 [^warules]: [World Aquatics, Swimming Technical Rules](https://resources.fina.org/fina/document/2023/01/04/65961a45-bde5-4217-b666-ca1f5dc2d1f0/1_Swimming-Technical-Rules.04.01.2023.pdf), competition times are recorded to a hundredth of a second, timed by automatic officiating equipment.
 [^gen7serialds]: [Colorado Time Systems, Gen7 Serial Swimming datasheet](https://web.archive.org/web/20260409172128/https://coloradotime.com/hubfs/CTS%20Website%20%20Assets/Datasheets/Gen7_Serial_Swimming.pdf), archived (up to four courses with one timer).

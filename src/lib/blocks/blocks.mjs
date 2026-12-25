@@ -172,17 +172,26 @@ function recordDate(raw, century, made) {
 
 /* ---------- REC ---------- */
 
-const REC_HEAD = [
+// Meet Manager ends the 18-byte name with the century of the file date; Team Manager does not.
+const NAME_AND_CENTURY = [
+  ['set', 'Name of the set', 19, 16, 'TEXT'],
+  ['madeCentury', 'Century of the file date', 35, 2, 'TEXT', null, 'blank in many files'],
+];
+const NAME_ONLY = [['set', 'Name of the set', 19, 18, 'TEXT']];
+const recHead = (b) => [
   ['magic', 'File mark', 0, 3, 'TEXT'],
   ['count', 'Number of blocks', 3, 4, 'INT', null, 'with the header'],
   ['made', 'File date', 7, 6, 'DATE'],
   ['course', 'Course', 14, 1, 'CODE', 'COURSE'],
   ['year', 'Year of the set', 15, 4, 'TEXT'],
-  ['set', 'Name of the set', 19, 16, 'TEXT'],
-  ['madeCentury', 'Century of the file date', 35, 2, 'TEXT', null, 'blank in many files'],
+  ...(nameFillsField(b) ? NAME_ONLY : NAME_AND_CENTURY),
   ['program', 'Program and version', 37, 13, 'TEXT'],
   ['spare', 'Unused', 50, 70, 'TEXT'],
 ];
+function nameFillsField(b) {
+  if (cp1252.decode(b.subarray(37, 43)) === 'WIN-TM') return true;
+  return !/^(19|20|[ \0]{2})$/.test(cp1252.decode(b.subarray(35, 37)));
+}
 const REC_REST = [
   ['date', 'Date', 91, 6, 'DATE'],
   ['time', 'Time', 97, 4, 'TIME', null, 'number, shown byte by byte'],
@@ -229,7 +238,7 @@ function cut(b, size) {
 
 export function parseRec(input, { fileName = '' } = {}) {
   const { blocks, rest } = cut(u8(input), REC_SIZE);
-  const records = blocks.map((b, i) => (i ? readBlock(b, i + 1, 'Record', [...eventLayout(b), ...holderLayout(b), ...REC_REST]) : readBlock(b, 1, 'Header', REC_HEAD)));
+  const records = blocks.map((b, i) => (i ? readBlock(b, i + 1, 'Record', [...eventLayout(b), ...holderLayout(b), ...REC_REST]) : readBlock(b, 1, 'Header', recHead(b))));
   const head = records[0];
   const made = head ? headerDate(head.values.made) : null;
   if (head) {

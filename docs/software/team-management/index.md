@@ -1,7 +1,7 @@
 ---
 title: Team management
 seoTitle: Swim team management programs
-description: "Team management for swimming clubs: rosters, best times, entries and results, and the programs from Hy-Tek, TeamUnify, SwimTopia and Splash."
+description: "Team management for swimming clubs: rosters, best times, entries and results, and the programs from Hy-Tek, TeamUnify, Swimtopia and Splash."
 updated: 2026-11-25
 tags:
   - Software
@@ -35,7 +35,8 @@ The work covers four areas:
 | [Team Registration](hy-tek-team-registration.md) | Hy-Tek Sports Software | Club sign-up and registration |
 | [Team Websites](hy-tek-team-websites.md) | Hy-Tek Sports Software | A club website |
 | [TeamUnify](teamunify.md) | TeamUnify | Web-based club management founded in 2007; owned by SportsEngine from 2016 and by PlayMetrics from 2026 |
-| [SwimTopia](swimtopia.md) | Team Topia, Inc. | Web-based team management begun for summer-league teams |
+| [Swimtopia](swimtopia.md) | Team Topia, Inc. | Web-based team management begun for summer-league teams |
+| [Swim-Team.US](swim-team-us.md) | Swim-Team.US | Mostly free web-based team management, bought by Swimtopia's maker in 2017 |
 | [Splash Team Manager](splash-team-manager.md) | [Splash Software](../../vendors/splash-software.md) | Windows club program for members, entries, results and records; compulsory for entering swimmers in Switzerland |
 | [EasyClub](easyclub.md) | Björn Stickan | Club administration and best times, sold alongside [EasyWk](../meet-management/easywk.md) |
 

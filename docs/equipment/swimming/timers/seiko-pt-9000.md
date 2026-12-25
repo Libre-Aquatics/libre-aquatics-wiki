@@ -38,12 +38,12 @@ Research notes, Seiko PT-9000. Stub created 2026-12-22 while rewriting vendors/s
   Swimming Federation Class AA and A are claimed.
 - Product page, https://www.seiko-stc.co.jp/products/detail/sts_2275.html (read 2026-12-22, verified): same functions. Its case size is that of the PT-8000, where the catalogue
   gives 480 x 142 x 334 mm; the catalogue figure is used here.
-- Took the place of the PT-8000 on Seiko's site between February and May 2026 (snapshots cited on equipment/swimming/starter/seiko-ps-1300.md).
+- Already in the December 2025 catalogue (held, PDF made 19 December 2025). Took the place of the PT-8000 on Seiko's site between February and May 2026 (snapshots cited on equipment/swimming/starter/seiko-ps-1300.md).
 Not found: price, interfaces, a manual, any English page.
 -->
 
 This article is a stub. The Seiko `PT-9000` is the current ten-lane printing timer from [Seiko](../../../vendors/seiko.md), which
-replaced the [PT-8000](seiko-pt-8000.md) in 2026 and added a tablet that shows timing data to the operator.
+had replaced the [PT-8000](seiko-pt-8000.md) in the company's swimming catalogue by December 2025 and added a tablet that shows timing data to the operator.
 
 See the [timers overview](index.md) for the shared background that applies to every swim timing
 console.

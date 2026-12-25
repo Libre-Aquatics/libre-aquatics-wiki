@@ -81,6 +81,13 @@ test('REC: the oldest layout, with ages of 0 0, nulls for spaces and the name in
   assert.deepEqual(findClues(p.records, 'rec'), []);
 });
 
+test('REC: the set name has 18 bytes from Team Manager, and 16 and a century from Meet Manager', () => {
+  const title = (head) => parseRec(new TextEncoder().encode(head.padEnd(120))).model.title;
+  assert.equal(title('REC   1091923 S2020Canadian Age GroupWIN-TM028.0Fd'), '2020 Canadian Age Group');
+  assert.equal(title('REC   1122426 Y2026Club Records Set20WIN-TM028.0Fd'), '2026 Club Records Set20');
+  assert.equal(title('REC   1122426 Y2026Lakeside Pool   20WIN-MM038.0Gh'), '2026 Lakeside Pool');
+});
+
 test('REC: joint holders written past the team are kept whole', () => {
   const p = rec([{ ...swim, holder: 'Ann Doe - AAA & 25-Jul-03 Samantha Roe - BBB same' }]);
   assert.equal(p.model.items[0].holder, 'Ann Doe - AAA & 25-Jul-03 Samantha Roe - BBB same');

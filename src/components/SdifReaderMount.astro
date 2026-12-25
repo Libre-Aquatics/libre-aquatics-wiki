@@ -1,6 +1,6 @@
 ---
 // Mounts the SDIF file reader wherever an article places
-//   <div class="sdif-reader" data-sdif-reader="full|compact" data-format="sdif|cl2|hy3|ev3|hyv|rec|std"></div>
+//   <div class="sdif-reader" data-sdif-reader="full|compact" data-format="sdif|cl2|hy3|ev3|hyv|rec|std|gen"></div>
 // The React bundle is imported only when such an element exists, so other pages load
 // nothing. Without JS, the element's own fallback text stays in place.
 ---
@@ -12,7 +12,7 @@
       ([React, { createRoot }, { default: SdifReader }]) => {
         for (const el of mounts) {
           const mode = el.dataset.sdifReader === 'compact' ? 'compact' : 'full';
-          const format = (['cl2', 'hy3', 'ev3', 'hyv', 'rec', 'std'] as const).find((f) => f === el.dataset.format) ?? 'sdif';
+          const format = (['cl2', 'hy3', 'ev3', 'hyv', 'rec', 'std', 'gen'] as const).find((f) => f === el.dataset.format) ?? 'sdif';
           el.replaceChildren();
           createRoot(el).render(
             React.createElement(SdifReader, {

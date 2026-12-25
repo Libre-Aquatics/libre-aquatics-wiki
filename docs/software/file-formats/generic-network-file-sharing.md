@@ -26,12 +26,18 @@ SST Timing, plus other consoles set up for it. Each race is saved as a file; the
 networked with shared folders; each meet or session is a numbered Data Set; Update Data Location
 sets the folder. Get Times (F3) matches event, heat and round, and Race # (F2) finds a file by race
 number, starting at 1 in each Data Set. It oddly also mentions a serial cable from the console.
-The file's layout and the results file format are not documented in any source read. Sample files
-would allow a format page.
+The two file formats have pages of their own since 24 December 2026: gen.md, whose layout Hy-Tek has published, and
+sch.md, whose layout is still unknown.
+Meet Manager 8.0Gh lists the option in its evaluation edition, but the Timer (GNET) menu on the Run screen is greyed out,
+because the Timing Console Interface is not part of that edition. The same option is missing from the
+evaluation editions of 4.0Cf and 5.0Ca. Each pool has its own Timer menu, and a second pool can use a different
+timing system.
+The Meet Manager 8 manual (2019) has the same exchange for the Swiss Timing Quantum under another name, QAQF, with
+quantum.sch and .qaq files; see quantum.md.
 -->
 
 This article is a stub. Generic network file sharing is a timing interface in
-[Hy-Tek Meet Manager](../meet-management/hy-tek-meet-manager.md) that writes the event schedule to a `generic.sch`
+[Hy-Tek Meet Manager](../meet-management/hy-tek-meet-manager.md) that writes the event schedule to a [`generic.sch`](sch.md)
 file in a shared folder, where a timing program such as
 [SST](../timing/sst-timing-software.md) reads it and leaves its results as [`.gen`](gen.md) files.
 

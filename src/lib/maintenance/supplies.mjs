@@ -8,6 +8,7 @@ export const SUPPLIES = [
   { id: 'cotton-pipe-cleaners', label: 'Cotton pipe cleaners' },
   { id: 'cotton-swabs', label: 'Cotton swabs' },
   { id: 'soft-toothbrush', label: 'Soft toothbrush' },
+  { id: 'soft-brush', label: 'Soft brush' },
   { id: 'soft-cloth', label: 'Soft cloth' },
   { id: 'clean-cloth', label: 'Clean cloth' },
   { id: 'glass-cleaner', label: 'Glass cleaner' },

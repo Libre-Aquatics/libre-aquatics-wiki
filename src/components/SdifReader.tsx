@@ -1,11 +1,12 @@
 // SDIF and CL2 file reader. Everything happens in the browser: the file is read with the
 // File API, parsed by src/lib/sdif/ (and src/lib/cl2/ in CL2 mode), and never sent
 // anywhere or stored. Mounted by SdifReaderMount.astro wherever an article places
-// <div data-sdif-reader="..." data-format="sdif|cl2|hy3|ev3|hyv|rec|std">. HY3 mode uses
+// <div data-sdif-reader="..." data-format="sdif|cl2|hy3|ev3|hyv|rec|std|gen">. HY3 mode uses
 // src/lib/hy3/, which builds the same meet model, so the results views serve all three
 // results formats. EV3 and HYV list events and no swims: src/lib/events/ reads them and
 // EventViews.tsx shows them. REC (records) and STD (time standards) are binary files read by
-// src/lib/blocks/ and shown by BlockViews.tsx.
+// src/lib/blocks/ and shown by BlockViews.tsx. GEN is one race from a timing program, read by
+// src/lib/timing/ and shown by TimingViews.tsx.
 import { Component, useCallback, useId, useMemo, useRef, useState } from 'react';
 import type { ReactNode } from 'react';
 import { parseSdif } from '../lib/sdif/parse.mjs';
@@ -15,10 +16,12 @@ import { parseCl2, validateCl2 } from '../lib/cl2/cl2.mjs';
 import { parseHy3, validateHy3 } from '../lib/hy3/hy3.mjs';
 import { parseEv3, parseHyv, validateEv3, validateHyv } from '../lib/events/events.mjs';
 import { BLOCK_CODES, parseRec, parseStd, validateRec, validateStd } from '../lib/blocks/blocks.mjs';
+import { parseGen, validateGen } from '../lib/timing/gen.mjs';
 import { MeetView, RecordsView, ValidationView, ExportView } from './SdifViews.tsx';
 import { RosterView } from './Cl2Views.tsx';
 import { EventsView, EventsExportView } from './EventViews.tsx';
 import { RecordSetView, StandardsView, BlocksExportView } from './BlockViews.tsx';
+import { RaceView, RaceExportView, raceTitle } from './TimingViews.tsx';
 import { findClues } from '../lib/sdif/clues.mjs';
 import { ClueNotice } from './ClueNotice.tsx';
 
@@ -44,7 +47,7 @@ class ViewBoundary extends Component<{ children: ReactNode; resetKey: string }, 
 }
 
 type Mode = 'full' | 'compact';
-type Format = 'sdif' | 'cl2' | 'hy3' | 'ev3' | 'hyv' | 'rec' | 'std';
+type Format = 'sdif' | 'cl2' | 'hy3' | 'ev3' | 'hyv' | 'rec' | 'std' | 'gen';
 type Tab = 'meet' | 'records' | 'validation' | 'export';
 
 const TABS: [Tab, string][] = [
@@ -62,9 +65,10 @@ const FORMAT_TEXT = {
   hyv: { tool: 'HYV file reader', noun: 'HYV', ext: /\.hyv$/i, accept: '.hyv,.zip,.txt,text/plain,application/zip' },
   rec: { tool: 'REC file reader', noun: 'REC', ext: /\.(rec|bcs)$/i, accept: '.rec,.bcs,.zip,application/zip' },
   std: { tool: 'STD file reader', noun: 'STD', ext: /\.(std|st2|stb)$/i, accept: '.std,.st2,.stb,.zip,application/zip' },
+  gen: { tool: 'GEN file reader', noun: 'GEN', ext: /\.(gen|ge2)$/i, accept: '.gen,.ge2,.zip,.txt,text/plain,application/zip' },
 };
-const PARSE = { sdif: parseSdif, cl2: parseCl2, hy3: parseHy3, ev3: parseEv3, hyv: parseHyv, rec: parseRec, std: parseStd };
-const VALIDATE = { sdif: validateSdif, cl2: validateCl2, hy3: validateHy3, ev3: validateEv3, hyv: validateHyv, rec: validateRec, std: validateStd };
+const PARSE = { sdif: parseSdif, cl2: parseCl2, hy3: parseHy3, ev3: parseEv3, hyv: parseHyv, rec: parseRec, std: parseStd, gen: parseGen };
+const VALIDATE = { sdif: validateSdif, cl2: validateCl2, hy3: validateHy3, ev3: validateEv3, hyv: validateHyv, rec: validateRec, std: validateStd, gen: validateGen };
 
 export default function SdifReader({
   mode = 'full',
@@ -80,12 +84,17 @@ export default function SdifReader({
   const words = FORMAT_TEXT[format];
   const eventList = format === 'ev3' || format === 'hyv';
   const blocks = format === 'rec' || format === 'std';
+  const race = format === 'gen';
   // What sniff() may call a file and still have it opened: the HY3 reader opens HY3s, and
   // also lets SDIF-shaped text through so its validator can say which reader to use.
-  // The event, record and standards readers open their own format only.
-  const readable = (kind: string) => (eventList || blocks ? kind === format : kind === 'sdif' || (format === 'hy3' && kind === 'hy3'));
-  const refusal = (kind: { kind: string; message?: string }) =>
-    blocks && (kind.kind === 'sdif' || kind.kind === 'unknown')
+  // The event, record, standards and race readers open their own format only.
+  const readable = (kind: string) => (eventList || blocks || race ? kind === format : kind === 'sdif' || (format === 'hy3' && kind === 'hy3'));
+  const refusal = (kind: { kind: string; message?: string }, name = '') =>
+    race && /\.sch$/i.test(name)
+      ? 'an event schedule, which Meet Manager writes for the timing system. Its layout is not published and no reader here opens it. If you can share one, please email info@libreaquatics.org.'
+      : race && (kind.kind === 'sdif' || kind.kind === 'unknown')
+      ? 'not a GEN file, whose first line gives an event, a heat, a number of splits and a round, separated by semicolons.'
+      : blocks && (kind.kind === 'sdif' || kind.kind === 'unknown')
       ? `not a Hy-Tek ${words.noun} file, which begins with the letters ${words.noun}, a count and a date.`
       : eventList && (kind.kind === 'sdif' || kind.kind === 'hy3')
       ? `not a Hy-Tek ${words.noun} file, whose fields are separated by semicolons.${format === 'ev3' && kind.kind === 'sdif' ? ' SDIF also uses the .ev3 extension, for a fixed-width file this reader does not open.' : ''}`
@@ -95,6 +104,8 @@ export default function SdifReader({
   const [error, setError] = useState('');
   const [tab, setTab] = useState<Tab>('meet');
   const [recordLine, setRecordLine] = useState<number | null>(null);
+  // A GEN file does not say whether its lanes start at 1 or 0, so the person chooses.
+  const [laneZero, setLaneZero] = useState(false);
   const [dragging, setDragging] = useState(false);
   const inputRef = useRef<HTMLInputElement>(null);
   const id = useId();
@@ -124,8 +135,9 @@ export default function SdifReader({
     setError('');
     setTab('meet');
     setRecordLine(null);
+    setLaneZero(false);
     const n = parsed.records.length;
-    setStatus(`Read ${name}: ${n} ${blocks ? 'block' : eventList ? 'line' : 'record'}${n === 1 ? '' : 's'}, ${report.summary.error} error(s), ${report.summary.warning} warning(s).${clues.length ? ' It holds something new to this reader; see the note below.' : ''}${
+    setStatus(`Read ${name}: ${n} ${blocks ? 'block' : eventList || race ? 'line' : 'record'}${n === 1 ? '' : 's'}, ${report.summary.error} error(s), ${report.summary.warning} warning(s).${clues.length ? ' It holds something new to this reader; see the note below.' : ''}${
       // Each sample has exactly one fault for the validator to find (checked in the tests).
       sample ? ` This sample has one fault planted on purpose; the ${mode === 'compact' ? 'validation report in the full reader' : 'Validation tab'} shows it.` : ''
     }`);
@@ -137,7 +149,7 @@ export default function SdifReader({
       setStatus(`Opening ${file.name} from ${zipName}…`);
       const inner = await readZipFile(file);
       const kind = sniff(inner);
-      if (!readable(kind.kind)) return fail(`${file.name} (in ${zipName}): ${refusal(kind)}`);
+      if (!readable(kind.kind)) return fail(`${file.name} (in ${zipName}): ${refusal(kind, file.name)}`);
       show(inner, `${file.name} (from ${zipName})`);
     },
     [fail, show],
@@ -150,7 +162,7 @@ export default function SdifReader({
         const bytes = new Uint8Array(buffer);
         const kind = sniff(bytes);
         if (kind.kind === 'zip') {
-          const found = await sdifFilesInZip(bytes, 0, format === 'hy3' || eventList || blocks ? words.ext : undefined);
+          const found = await sdifFilesInZip(bytes, 0, format === 'hy3' || eventList || blocks || race ? words.ext : undefined);
           const files = found.files.filter((f: { name: string }) => words.ext.test(f.name));
           const skipped = [...found.skipped, ...found.files.filter((f: { name: string }) => !words.ext.test(f.name)).map((f: { name: string }) => f.name)];
           if (!files.length) {
@@ -172,7 +184,7 @@ export default function SdifReader({
           setZipChoice({ zipName: name, bytes, files });
           return;
         }
-        if (!readable(kind.kind)) return fail(`${name}: ${refusal(kind)}`);
+        if (!readable(kind.kind)) return fail(`${name}: ${refusal(kind, name)}`);
         show(bytes, name, sample);
       } catch (e) {
         fail(`Could not read ${name}: ${(e as Error).message}`);
@@ -219,11 +231,11 @@ export default function SdifReader({
   }, []);
 
   const summary = useMemo(() => (state ? summarize(state.parsed) : null), [state]);
-  const about = state ? (state.parsed.cl2 ?? state.parsed.hy3 ?? state.parsed.events ?? state.parsed.blocks ?? null) : null;
+  const about = state ? (state.parsed.cl2 ?? state.parsed.hy3 ?? state.parsed.events ?? state.parsed.blocks ?? state.parsed.gen ?? null) : null;
   const roster = about?.kind === 'roster';
   const tabs = TABS.filter(([k]) => !(roster && k === 'export')).map(([k, label]): [Tab, string] => [
     k,
-    blocks && k === 'records' ? 'Raw data' : k !== 'meet' ? label : format === 'rec' ? 'Records' : format === 'std' ? 'Standards' : roster ? 'Swimmers' : eventList ? 'Events' : label,
+    blocks && k === 'records' ? 'Raw data' : k !== 'meet' ? label : format === 'rec' ? 'Records' : format === 'std' ? 'Standards' : roster ? 'Swimmers' : race ? 'Race' : eventList ? 'Events' : label,
   ]);
 
   const baseName = state ? state.name.replace(/ \(from .*\)$/, '').replace(/\.[^.]+$/, '') : '';
@@ -243,6 +255,10 @@ export default function SdifReader({
           {blocks ? (
             <>
               Drop {format === 'rec' ? <>a <code>.rec</code> or <code>.bcs</code></> : <>an <code>.std</code>, <code>.st2</code> or <code>.stb</code></>} file, or a <code>.zip</code> with one in it, here, or{' '}
+            </>
+          ) : race ? (
+            <>
+              Drop a <code>.gen</code> or <code>.ge2</code> file, or a <code>.zip</code> of them, here, or{' '}
             </>
           ) : format !== 'sdif' ? (
             <>
@@ -304,8 +320,8 @@ export default function SdifReader({
         <>
           {state.clues.length > 0 && <ClueNotice key={state.name} clues={state.clues} format={format} about={about} />}
           <dl className="sdif-summary">
-            <dt>{format === 'rec' ? 'Record set' : format === 'std' ? 'Tags' : 'Meet'}</dt>
-            <dd>{summary.meet || (eventList || blocks ? 'Not stated' : 'No B1 meet record')}</dd>
+            <dt>{format === 'rec' ? 'Record set' : format === 'std' ? 'Tags' : race ? 'Race' : 'Meet'}</dt>
+            <dd>{summary.meet || (eventList || blocks || race ? 'Not stated' : 'No B1 meet record')}</dd>
             <dt>File type</dt>
             <dd>{about ? about.kindLabel : summary.fileType || 'Unknown'}</dd>
             {blocks && (
@@ -332,7 +348,15 @@ export default function SdifReader({
                 <dd>{about.check.ok ? 'Right' : 'Wrong; see Validation'}</dd>
               </>
             )}
-            {about && !eventList && !blocks && (
+            {race && state.parsed.model.name && (
+              <>
+                <dt>From the file name</dt>
+                <dd>
+                  Data set {state.parsed.model.name.dataSet}, race number {state.parsed.model.name.race}
+                </dd>
+              </>
+            )}
+            {about && !eventList && !blocks && !race && (
               <>
                 <dt>Checksums</dt>
                 <dd>
@@ -342,7 +366,9 @@ export default function SdifReader({
             )}
             <dt>Contents</dt>
             <dd>
-              {blocks
+              {race
+                ? `${state.parsed.model.lanes.filter((l: any) => l.used).length} lane(s) in use, ${state.parsed.model.splitCount} split(s) each`
+                : blocks
                 ? `${state.parsed.model.items.length} ${format === 'rec' ? 'record(s)' : 'event(s)'}`
                 : eventList
                 ? `${state.parsed.model.events.length} event line(s)${state.parsed.model.sessions.length ? `, ${state.parsed.model.sessions.length} session(s)` : ''}`
@@ -399,6 +425,8 @@ export default function SdifReader({
                       <RecordSetView model={state.parsed.model} onShowRecord={showRecord} />
                     ) : format === 'std' ? (
                       <StandardsView model={state.parsed.model} onShowRecord={showRecord} />
+                    ) : race ? (
+                      <RaceView model={state.parsed.model} zero={laneZero} onZero={setLaneZero} onShowRecord={showRecord} />
                     ) : eventList ? (
                       <EventsView parsed={state.parsed} onShowRecord={showRecord} />
                     ) : roster ? (
@@ -422,7 +450,7 @@ export default function SdifReader({
                   {tab === 'records' && <RecordsView records={state.parsed.records} focusLine={recordLine} unit={blocks ? 'Block' : 'Line'} />}
                   {tab === 'validation' && <ValidationView report={state.report} onShowRecord={showRecord} unit={blocks ? 'block' : 'line'} />}
                   {tab === 'export' &&
-                    (blocks ? <BlocksExportView model={state.parsed.model} format={format} baseName={baseName} /> : eventList ? <EventsExportView model={state.parsed.model} baseName={baseName} /> : <ExportView model={state.parsed.model} baseName={baseName} />)}
+                    (race ? <RaceExportView model={state.parsed.model} baseName={baseName} zero={laneZero} onZero={setLaneZero} /> : blocks ? <BlocksExportView model={state.parsed.model} format={format} baseName={baseName} /> : eventList ? <EventsExportView model={state.parsed.model} baseName={baseName} /> : <ExportView model={state.parsed.model} baseName={baseName} />)}
                 </ViewBoundary>
               </div>
             </>
@@ -435,6 +463,7 @@ export default function SdifReader({
 
 function summarize(parsed: any) {
   const m = parsed.model;
+  if (parsed.gen) return { meet: raceTitle(m), fileType: '', software: '', teams: 0, swims: 0, relays: 0, splits: 0 };
   if (parsed.blocks) {
     const tags = (m.tags ?? []).filter((x: any) => x.tag).map((x: any) => (x.description && x.description !== x.tag ? `${x.tag} (${x.description})` : x.tag));
     return { meet: m.title ?? tags.join(', '), fileType: '', software: '', teams: 0, swims: 0, relays: 0, splits: 0 };

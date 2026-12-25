@@ -165,7 +165,7 @@ can be taken out when no race is being held.[^frules]
 
 ## Connection to the timer
 
-The plate does not wire directly to the timer. Each lane has a lane box, which takes
+The plate does not wire directly to the timer. Each lane has a [lane box](../deck-cabling/seiko-lane-box.md), which takes
 the signals from that lane's starting block and touch plate, sorts them by lane, and
 passes them to the printing timer.[^catalogue][^lanebox] The lane box is an ABS case in
 dark grey measuring 170 W × 50 H × 100 D mm excluding protrusions, weighing 450 g with a
@@ -179,8 +179,8 @@ timer, using an `LB-10M` lane box and `GS-72` grip switches on a 5.5 m cable, wi
 twelve lane boxes and thirty grip switches in a ten-lane configuration. The timer
 resolves the manual times by rule: where two of the three agree it takes that time,
 where all three differ it takes the middle one, where only two are available it averages
-them, and where only one is available it takes that.[^grip] Seiko's older English lane
-box page describes the same box sorting five signals from touch pads, relay take-off
+them, and where only one is available it takes that.[^grip] Seiko's English lane
+box page covers a different design, the `LB-90` range, which sorts five signals from touch pads, relay take-off
 sensors and three grip switches.[^enlanebox]
 
 At the timer the plate's signal is one of several the operator can check and correct.

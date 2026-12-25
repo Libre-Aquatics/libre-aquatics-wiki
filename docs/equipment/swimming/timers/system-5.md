@@ -206,8 +206,9 @@ to 240 events to the console and reads back race results, backup times, and spli
 its documentation notes that the CTS 5 and CTS 6 cannot store prelims and finals
 results for the same event in the same console meet.[^hytek] The Swimming software's
 remote-setup option allows all setups, including event sequences, to be edited on a PC
-and uploaded through COM1.[^f506] SwimTopia's Meet Maestro also lists the System 5
-among the CTS consoles it supports.[^swimtopia]
+and uploaded through COM1.[^f506] Swimtopia says that its
+[Swimtopia Meet](../../../software/meet-management/meet-maestro.md) program should work with the System 5 but
+is no longer developed for it.[^swimtopia]
 
 ## Compared with the System 6 and Gen7
 
@@ -270,7 +271,7 @@ System 5 predates CTS's 2024 maintenance checklist, which names the System 6, Ge
 [^f890]: [Colorado Time Systems, Swimming 6 for the System 6 Sports Timer user guide (F890)](https://coloradotime.com/hubfs/CTS%20Website%20%20Assets/Manuals/Swim%20Timing%20Components/System6/System_6_Swimming_Manual_F890.pdf) (System 6 power requirements and the System 5 power-supply warning).
 [^f507]: [Colorado Time Systems, Relay Judging Platform Installation Guide (F507, Rev. 1104, 2004)](https://coloradotime.com/hubfs/CTS%20Website%20%20Assets/Manuals/Swim%20Timing%20Components/Relay%20Judging/RJP_manual.pdf) (System 5 requires Swimming 3.29.20 or later for relay platform operation).
 [^hytek]: [Hy-Tek Swimming knowledge base, Interface with CTS 5 or CTS 6](https://activenetwork.my.salesforce-sites.com/hytekswimming/articles/en_US/Article/Interface-with-CTS-5-or-CTS-6) (serial interface, event download limits, and the prelims/finals limitation).
-[^swimtopia]: [SwimTopia, CTS System 5/6 or CTS Gen 7 Timing Consoles: Meet Maestro Setup](https://help.swimtopia.com/hc/en-us/articles/360056845272--IN-BETA-CTS-System-5-6-or-CTS-Gen-7-Timing-Consoles-Meet-Maestro-Setup).
+[^swimtopia]: [Swimtopia, CTS System 6 or Gen7 Timing Consoles](https://help.swimtopia.com/hc/en-us/articles/360056845272-CTS-System-6-or-Gen7-Timing-Consoles-Integration-Setup-and-Running-Your-Meet) (help article, November 2026).
 [^warules]: [World Aquatics, Swimming Technical Rules](https://resources.fina.org/fina/document/2023/01/04/65961a45-bde5-4217-b666-ca1f5dc2d1f0/1_Swimming-Technical-Rules.04.01.2023.pdf), competition times are recorded to a hundredth of a second, timed by automatic officiating equipment.
 [^gen7launch]: [Aquatics International, Colorado Time System Introduces Gen7 Swim Timing and Scoring](https://www.aquaticsintl.com/products/colorado-time-system-introduces-gen7-swim-timing-and-scoring_o) (April 2017).
 [^brochure]: [Colorado Time Systems, System 5 brochure (updated June 2004)](https://www.yumpu.com/en/document/view/38874710/system-5-brochurepdf-colorado-time-systems) (specifications, accessories, warranty, and compatibility; published on the company's Yumpu account).

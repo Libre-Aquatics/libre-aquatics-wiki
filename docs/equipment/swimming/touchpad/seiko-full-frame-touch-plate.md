@@ -34,7 +34,7 @@ The full-frame touch plate is a swimming touch panel made by
 [Seiko](../../../vendors/seiko.md) Time Creation Inc. of Tokyo, sold as the
 1,900 mm full-frame type. It senses a swimmer's finish and turn at the lane end and
 converts the touch into an electrical signal that reaches the printing timer through
-that lane's lane box, the same role the company's larger
+that lane's [lane box](../deck-cabling/seiko-lane-box.md), the same role the company's larger
 [AQUA touch plate](seiko-aqua-touch-plate.md) fills.[^jp][^catalogue] It is the
 narrower and much shallower of the two, and Seiko certifies it for Japanese domestic
 competition only: it carries a Japan Swimming Federation Class A listing with no World

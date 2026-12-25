@@ -216,7 +216,7 @@ Coaches can build a meet in Swimcloud's meet builder, copy an earlier meet, or c
 a Hy-Tek [EV3](../file-formats/ev3.md) or Lenex event file, which brings in the events but
 leaves rules, fees and invited teams to be set by hand. A meet created from Hy-Tek results
 cannot be copied, because results files do not hold the full event setup.[^createmeet] Entries
-made on Swimcloud can be exported for Splash, [SwimTopia](../team-management/swimtopia.md),
+made on Swimcloud can be exported for Splash, [Swimtopia](../team-management/swimtopia.md),
 [TeamUnify](../team-management/teamunify.md) and Hy-Tek; for a meet run in Hy-Tek, a visiting
 coach imports the host's event list, enters swimmers on Swimcloud and sends the host an HY3
 entry file.[^entries][^quick]
@@ -248,11 +248,11 @@ staff or a regional administrator.[^submit]
 |---|---|
 | [Hy-Tek Meet Manager](../meet-management/hy-tek-meet-manager.md) | Zipped results export, or a standalone [CL2](../file-formats/cl2.md) or [SDIF](../file-formats/sdif.md) (`.sd3`) |
 | [TeamUnify TouchPad](../meet-management/teamunify-touchpad.md) | SDIF (`.sd3`) |
-| [SwimTopia Meet Maestro](../meet-management/meet-maestro.md) | [HY3](../file-formats/hy3.md) or SDIF (`.sd3`) |
+| [Swimtopia Meet](../meet-management/meet-maestro.md) | [HY3](../file-formats/hy3.md) or SDIF (`.sd3`) |
 | Any [Lenex](../file-formats/lenex.md) program | `.len` |
 | [Splash Meet Manager](../meet-management/splash-meet-manager.md) | `.xml` |
 
-For a SwimTopia HY3, the meet has to exist on Swimcloud first, because that file does not
+For a Swimtopia HY3, the meet has to exist on Swimcloud first, because that file does not
 carry enough meet detail for Swimcloud to create it.[^submit] From Meet Manager, Swimcloud asks
 for the program's ordinary results export, with the team left blank and relays, time trials,
 swim-offs and splits included.[^create] Meet Manager 7 and 8 also have a dedicated Results for

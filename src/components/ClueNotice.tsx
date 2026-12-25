@@ -6,12 +6,12 @@ import { CLUE_EMAIL, clueEmail, clueLine, findClues } from '../lib/sdif/clues.mj
 
 const SHOWN = 5;
 
-export function ClueNotice({ clues, format, about }: { clues: ReturnType<typeof findClues>; format: 'sdif' | 'cl2' | 'hy3' | 'ev3' | 'hyv' | 'rec' | 'std'; about: any }) {
+export function ClueNotice({ clues, format, about }: { clues: ReturnType<typeof findClues>; format: 'sdif' | 'cl2' | 'hy3' | 'ev3' | 'hyv' | 'rec' | 'std' | 'gen'; about: any }) {
   const [hidden, setHidden] = useState(false);
   const [copied, setCopied] = useState('');
   if (hidden) return null;
   const events = format === 'ev3' || format === 'hyv';
-  const places = events ? 'fields' : format === 'rec' || format === 'std' ? 'positions' : 'columns';
+  const places = events || format === 'gen' ? 'fields' : format === 'rec' || format === 'std' ? 'positions' : 'columns';
   const mail = clueEmail(clues, format, about);
   const copy = async () => {
     try {
@@ -36,7 +36,9 @@ export function ClueNotice({ clues, format, about }: { clues: ReturnType<typeof 
         program that wrote the file, with no {events ? 'meet name' : 'names or results'}, and nothing is sent until you send it.
       </p>
       <p>
-        {format === 'std'
+        {format === 'gen'
+          ? 'The file would help too. It has lanes and times and no names. Attach it only if you are happy to share it.'
+          : format === 'std'
           ? 'The file would help too. It lists qualifying times and no swimmers. Attach it only if you are happy to share it.'
           : events
           ? 'The file would help too. It lists events and no swimmers, but it can name the program\'s licensee. Attach it only if you are happy to share it.'

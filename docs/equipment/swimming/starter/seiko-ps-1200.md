@@ -97,8 +97,9 @@ generations of equipment.
 
 The archived index shows what the PS-1200 was listed alongside. In 2007 that was the
 [`PT-7000`](../timers/seiko-pt-7000.md) printing timer, manufactured 1998 to 2010, the [`DHS-2000` high-speed video
-system](../../common/photo-finish/seiko-high-speed-video-system.md), touch plates, starting blocks, lane boxes, a battery and charger, connector
-boxes, an underwater lap display system, a light-stimulus start signal system, a
+system](../../common/photo-finish/seiko-high-speed-video-system.md), touch plates, starting blocks,
+[lane boxes](../deck-cabling/seiko-lane-box.md), a battery and charger,
+[connector boxes](../deck-cabling/seiko-connector-box.md), an underwater lap display system, a light-stimulus start signal system, a
 pacemaker and a results network system.[^wb2007][^pt7000] By the 2013 snapshot the
 timer alongside it was the `PT-8000` and the video system the `DHS-3000`.[^wb2013]
 

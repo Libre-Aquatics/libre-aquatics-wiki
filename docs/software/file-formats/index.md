@@ -1,7 +1,7 @@
 ---
 title: File formats
 seoTitle: Swimming meet file formats
-description: "Interchange formats for swim meet entries and results: SDIF, XSDIF, Lenex and the DSV-Standard, Hy-Tek's HY3, CL2, HYV, EV3, REC and STD, and scoreboard feeds."
+description: "Formats for swim meet entries and results: SDIF, XSDIF, Lenex and the DSV-Standard, Hy-Tek's HY3, CL2, HYV, EV3, REC, STD and GEN, and scoreboard feeds."
 updated: 2026-12-24
 tags:
   - Software
@@ -33,7 +33,7 @@ plain-text format of its own, the [DSV-Standard](dsv-standard.md).
 Hy-Tek's own formats are separate from that standard and come in pairs. Results go out as [CL2](cl2.md) and [HY3](hy3.md) together, event lists as
 [HYV](hyv.md) and [EV3](ev3.md) together, with the older of each pair read by Team Manager
 releases before 4.0G and the newer by 4.0G and later. Hy-Tek has published a specification
-for none of them. Each line of an HY3 ends with a checksum the company never documented,
+for none of these. Each line of an HY3 ends with a checksum the company never documented,
 which the program enforces on import; swimming volunteers worked it out and published it in
 2010, and it has been reproducible ever since.
 
@@ -43,8 +43,9 @@ Records and time standards travel in binary files instead of text. [REC](rec.md)
 Hy-Tek's earlier [Commlink](commlink.md) moved entries and results on a diskette and was
 treated as an alternative to SDIF rather than an implementation of it.
 [Generic network file sharing](generic-network-file-sharing.md) is the Meet Manager
-interface that exchanges schedule and result files with a timing program through a shared
-folder.
+interface that exchanges two text files with a timing program through a shared
+folder. [SCH](sch.md) is the event schedule it sends, and [GEN](gen.md) holds the results of each race that
+come back. GEN is the one Hy-Tek format here with a layout the company has published.
 
 ### Scoreboard data
 
@@ -84,8 +85,8 @@ checksum is wrong.[^delano] Volunteers worked out both calculations and posted t
 - [Data tools](../data-tools/index.md): libraries, validators and converters
 - [SDIF](../../tools/sdif-reader.md), [CL2](../../tools/cl2-reader.md),
   [HY3](../../tools/hy3-reader.md), [EV3](../../tools/ev3-reader.md),
-  [HYV](../../tools/hyv-reader.md), [REC](../../tools/rec-reader.md) and
-  [STD](../../tools/std-reader.md) file readers: open each kind of file in the browser
+  [HYV](../../tools/hyv-reader.md), [REC](../../tools/rec-reader.md),
+  [STD](../../tools/std-reader.md) and [GEN](../../tools/gen-reader.md) file readers: open each kind of file in the browser
 - [Meet management software](../meet-management/index.md) and
   [team management software](../team-management/index.md): the two ends of the exchange
 

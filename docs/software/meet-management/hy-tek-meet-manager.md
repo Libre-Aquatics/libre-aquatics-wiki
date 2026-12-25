@@ -474,7 +474,8 @@ The HY3 also records more of how a meet was set up than the CL2 does, such as ea
 type and rounds and the meet's division scoring, which the
 [HY3 file reader](../../tools/hy3-reader.md) decodes. The event exports open in the
 [EV3](../../tools/ev3-reader.md) and [HYV](../../tools/hyv-reader.md) file readers, and records and time
-standards in the [REC](../../tools/rec-reader.md) and [STD](../../tools/std-reader.md) file readers.
+standards in the [REC](../../tools/rec-reader.md) and [STD](../../tools/std-reader.md) file readers. The
+[GEN file reader](../../tools/gen-reader.md) opens the race files that timing systems send to the program.
 Meet Manager itself will convert a CL2 to SDIF, which is the one sanctioned route from
 Hy-Tek's formats to the open one.[^convert] Those extensions appear nowhere in the source
 collection held for this wiki, so their pages rest on external sources.
@@ -530,7 +531,7 @@ scoreboard side of the CTS arrangement.
 
 The laptop-based [SST timing software](../timing/sst-timing-software.md) uses the
 [generic network file sharing](../file-formats/generic-network-file-sharing.md) option, which exchanges a
-`generic.sch` schedule and race result files through a folder, or poses as a Colorado console
+[`generic.sch`](../file-formats/sch.md) schedule and [`.gen`](../file-formats/gen.md) race files through a folder, or poses as a Colorado console
 on a serial link. Its setup steps are covered on that page.
 
 CTS puts it more strongly in its own catalogues than the word option suggests. Both the

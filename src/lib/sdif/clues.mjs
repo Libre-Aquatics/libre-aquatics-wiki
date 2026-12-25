@@ -1,4 +1,4 @@
-// Spots an HY3, CL2, EV3, HYV, REC or STD file that could settle something the readers do not know yet: a value
+// Spots an HY3, CL2, EV3, HYV, REC, STD or GEN file that could settle something the readers do not know yet: a value
 // in a column whose use is still open, or a column, record type or code no layout covers.
 // The reader then asks the person to email about it. Nothing here sends anything, and the
 // email text names columns only: no names, results, file name or meet, because these files
@@ -8,6 +8,7 @@ import { CL2_RECORDS } from '../cl2/records.mjs';
 import { HY3_RECORDS } from '../hy3/records.mjs';
 import { hy3ChecksumDigits } from '../hy3/hy3.mjs';
 import { eventCheckCode } from '../events/events.mjs';
+import { FILE_VERSIONS } from '../timing/gen.mjs';
 
 export const CLUE_EMAIL = 'info@libreaquatics.org';
 
@@ -93,9 +94,23 @@ function findBlockClues(records, format, add) {
   }
 }
 
+/** The same for a race file, whose layout is published but whose versions and writers are not. */
+function findRaceClues(records, add) {
+  for (const rec of records) {
+    const line = rec === records[0] ? 'Header' : 'Lane line';
+    if (rec.fields.length > rec.expected) add('column', `${line} with ${rec.fields.length} fields, where the layout has ${rec.expected}`, rec);
+    for (const f of rec.fields) {
+      const value = short(f.raw);
+      const seen = value ? `the code "${value}"` : 'a code';
+      if (f.value?.unknown) add('code', `${line} field ${f.index} (${f.label}) holds ${seen} the reader does not know`, rec);
+      if (f.key === 'version' && f.value && !FILE_VERSIONS.includes(f.value)) add('open', `${line} field ${f.index} (${f.label}) holds ${seen}, a version not seen before`, rec);
+    }
+  }
+}
+
 /**
  * @param {any[]} records records from any of the parsers
- * @param {'sdif'|'cl2'|'hy3'|'ev3'|'hyv'|'rec'|'std'} format the reader's format; a CL2 opened as SDIF is checked as CL2
+ * @param {'sdif'|'cl2'|'hy3'|'ev3'|'hyv'|'rec'|'std'|'gen'} format the reader's format; a CL2 opened as SDIF is checked as CL2
  * @returns {{kind: 'open'|'column'|'record'|'code', text: string, lines: number, line: number, unit?: string}[]}
  */
 export function findClues(records, format) {
@@ -116,6 +131,10 @@ export function findClues(records, format) {
   if (as === 'rec' || as === 'std') {
     findBlockClues(records, as, add);
     return sorted().map((c) => ({ ...c, unit: 'block' }));
+  }
+  if (as === 'gen') {
+    findRaceClues(records, add);
+    return sorted();
   }
   const { layouts, width, valid } = FORMAT[as];
   for (const rec of records) {
@@ -161,13 +180,13 @@ const MOST = 8;
 /**
  * The email a person can send, with no personal data in it.
  * @param {ReturnType<typeof findClues>} clues
- * @param {'sdif'|'cl2'|'hy3'|'ev3'|'hyv'|'rec'|'std'} format
+ * @param {'sdif'|'cl2'|'hy3'|'ev3'|'hyv'|'rec'|'std'|'gen'} format
  * @param {{kind?: string, kindLabel?: string, program?: string, programVersion?: string} | null} [about]
  */
 export function clueEmail(clues, format, about) {
   const noun = format === 'sdif' ? 'CL2' : format.toUpperCase();
   // Program names come from the file, so only the ones we know are repeated.
-  const known = ['Hy-Tek Meet Manager', 'Hy-Tek Team Manager', 'SwimCloud'].includes(about?.program ?? '');
+  const known = ['Hy-Tek Meet Manager', 'Hy-Tek Team Manager', 'SwimCloud', 'Gen7 Swimming'].includes(about?.program ?? '');
   const version = known && /^[\w.]{1,12}$/.test(about?.programVersion ?? '') ? ` ${about?.programVersion}` : '';
   const text = [
     `The ${noun} file reader found something new in a file I opened.`,

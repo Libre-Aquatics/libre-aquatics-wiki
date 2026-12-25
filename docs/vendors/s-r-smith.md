@@ -135,18 +135,19 @@ and Legacy in 2017.[^dualpost]
 The current U.S. directory lists
 single-post and dual-post Velocity models, Velocity VR, Velocity Advantage,
 single-post and dual-post [Legacy](../equipment/swimming/starting-blocks/srsmith-legacy.md),
-[Legacy II](../equipment/swimming/starting-blocks/srsmith-legacy-ii.md) and Varsity
-Deluxe. S.R. Smith describes the VR as a replacement for existing Varsity blocks.
+[Legacy II](../equipment/swimming/starting-blocks/srsmith-legacy-ii.md) and
+[Varsity Deluxe](../equipment/swimming/starting-blocks/srsmith-varsity-deluxe.md). S.R. Smith describes the VR as a replacement for existing Varsity blocks.
 The company introduced the Advantage in 2019 as a model suited to bulkheads,
 with a backstroke ledge built into the platform.[^usblocks][^catalog][^advantage]
 
-The U.S. directory also lists a detachable backstroke start system and a
-training device. The 2024 brochure identifies them as BSS1000 and 03-650T and
+The U.S. directory also lists a detachable
+[backstroke start system](../equipment/swimming/backstroke-start/srsmith-backstroke-start-system.md) and a
+[training device](../equipment/swimming/backstroke-start/srsmith-backstroke-start-training-device.md). The 2024 brochure identifies them as BSS1000 and 03-650T and
 lists [safety covers](../equipment/swimming/starting-blocks/srsmith-starting-block-safety-covers.md)
 and a [track start upgrade kit](../equipment/swimming/starting-blocks/srsmith-track-start-upgrade-kit.md).
 An Australian data sheet describes two [Anti Wave retrofit tops](../equipment/swimming/starting-blocks/srsmith-anti-wave-retrofit-platform.md)
 that fit existing Swimplex and PoolDeck frames. Older sources list Quikblox,
-RecordQuest, Legacy Launch and Universal. Those names are absent from the
+RecordQuest, [Legacy Launch](../equipment/swimming/starting-blocks/srsmith-legacy-launch.md) and Universal. Those names are absent from the
 current U.S. starting block directory.[^usblocks][^catalog][^retrofitaus][^catalog2012][^stquik]
 
 S.R. Smith's 2012 product timeline dates its first

@@ -138,7 +138,7 @@ international meets.[^garcia][^murrell]
 US rules also allow back plates. The NCAA permits track-style blocks with wedges, and USA Swimming
 and the NFHS set rules for how a back plate or wedge may be used at relay
 take-overs.[^ncaa][^usas][^nfhs] US makers now sell blocks with a wedge. S.R. Smith's
-[Velocity](velocity.md), advertised from late 2015, has a wedge that folds away under the footboard when
+[Velocity](velocity.md), advertised from September 2015, has a wedge that folds away under the footboard when
 it is not wanted.[^velocity] Swimming World quoted a coach in 2013 who credited the wedge with
 changing how starts are taught.[^sw2013]
 
@@ -474,9 +474,12 @@ overview they refer back to.
 | [Paragon Track Start Platforms](paragon-track-start-platforms.md) | Paragon Aquatics | Track start top; PLUS+ kit available | Base of the Colorado Block | Catalogued 2015 |
 | [Paragon Competitor](paragon-competitor.md) | Paragon Aquatics | None; STS kit available | Colorado Block adapter kit available | Catalogued 2015 |
 | [Paragon Varsity](paragon-varsity.md) | Paragon Aquatics | Not documented here | Not documented here | Introduced 1990; catalogued 2015 |
-| [S.R. Smith Velocity](velocity.md) | S.R. Smith | Fold-away wedge | Compatible with CTS and Daktronics timing | Current |
+| [S.R. Smith Velocity](velocity.md) | S.R. Smith | Optional five-position wedge, stows under the top | Compatible with CTS and Daktronics timing | Current |
 | [S.R. Smith Legacy](srsmith-legacy.md) | S.R. Smith | None | Not documented here | Listed 2021 |
 | [S.R. Smith Legacy II](srsmith-legacy-ii.md) | S.R. Smith | None | Not documented here | Listed 2021 |
+| [S.R. Smith Legacy Launch](srsmith-legacy-launch.md) | S.R. Smith | Adjustable wedge, stows under the top | Separate version for CTS timing | Introduced 2011; last listed 2016 |
+| [S.R. Smith Varsity Deluxe](srsmith-varsity-deluxe.md) | S.R. Smith | Not documented here | Not documented here | In the U.S. product directory; not in the 2021 or 2024 brochure charts |
+| [S.R. Smith Anti Wave blocks](srsmith-anti-wave-starting-blocks.md) | S.R. Smith (Australia) | Fixed (600) or five-position (650 Launch) | Not documented here | Listed 2019 |
 | [S.R. Smith Quikblox](quikblox.md) | S.R. Smith | Not documented here | Built-in strobe | Advertised 2002 |
 | [Spectrum Xcellerator](spectrum-xcellerator.md) | Spectrum Aquatics | Footrest, 12 positions | Timing top sold separately (dual post) | First used July 2010, per its trademark; to be retired 31 December 2026 |
 | [Spectrum Record Breaker](spectrum-record-breaker.md) | Spectrum Aquatics | Optional; pre-drilled for a track wedge | Timing top sold separately | Drawn by 2010; to be retired 31 December 2026 |
@@ -521,6 +524,7 @@ OSB11 and OSB14 blocks and the OSB12 top share.
 | [Kiefer HT foot chock](kiefer-ht-foot-chock.md) | Wedge | Sold by Adolph Kiefer & Associates | Kiefer HT starting block tops | Current |
 | [Paragon Track Start PLUS+](track-start-plus.md) | Backplate and hand grips | Paragon Aquatics | Paragon track start tops; STS for standard tops | Catalogued 2015 |
 | [S.R. Smith track start upgrade kit](srsmith-track-start-upgrade-kit.md) | Wedge | S.R. Smith | Velocity blocks ordered without the wedge | Listed 2021 |
+| [S.R. Smith side handles](srsmith-side-handles.md) | Handles | S.R. Smith | Velocity and Legacy blocks | Listed 2024 |
 | [Spectrum Record Breaker to Xcellerator upgrade kit](spectrum-xcellerator-upgrade-kit.md) | Wedge and side rails | Spectrum Aquatics | Spectrum Record Breaker | Instructions dated 2019 |
 | [Paragon Colorado Block adapter kit](paragon-colorado-block-adapter-kit.md) | Timing adapter kit | Paragon Aquatics | Paragon Track Start, Competitor, Paraflyte and Quickset platforms | Catalogued 2015 |
 | [Paragon platform safety covers](paragon-platform-safety-covers.md) | Cover | Paragon Aquatics | Paragon standard, track start and Track Start PLUS+ tops | Catalogued 2015 |
@@ -556,7 +560,7 @@ OSB11 and OSB14 blocks and the OSB12 top share.
 [^sw2009jan]: Swimming World, January 2009, Year in Review: February 2008.
 [^sw2009may]: Swimming World, May 2009, FINA Bureau announces rulings on technology.
 [^sw2013]: Swimming World, October 2013, start technique feature.
-[^velocity]: S.R. Smith, Velocity starting block advertisement (Swimming World, November 2015 and March 2016).
+[^velocity]: S.R. Smith, Velocity starting block advertisement (Swimming World, September 2015, November 2015 and March 2016).
 [^gen7]: Colorado Time Systems, Gen7 Swimming User Guide (F1034 Rev 201807), Diagnostics and Settings.
 [^dejesus2014]: de Jesus et al., Backstroke starting variants under the current rules and block configuration (Journal of Swimming Research 22, 2014).
 [^dejesus2015]: [de Jesus et al., Neuromuscular activity during two backstroke start variants](https://pmc.ncbi.nlm.nih.gov/articles/PMC4541124/) (J Sports Sci Med, 2015).

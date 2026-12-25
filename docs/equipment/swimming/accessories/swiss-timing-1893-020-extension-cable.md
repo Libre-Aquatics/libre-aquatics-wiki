@@ -41,7 +41,9 @@ Context (verified from the StartTime IV manual 3481.501.02 v1.1):
 
 Not listed: the StartTime IV datasheet 3481.0511-01, the StartTime V datasheet 10-2015 and the
 StartTime V manual 3481.560.02 do not list it. Since the StartTime V uses a UTS 10-pin socket, an
-8-pin StartTime IV extension would not fit it; inferred. No StartTime V e-gun extension was found.
+8-pin StartTime IV extension would not fit it; inferred. The ASC3
+datasheet (July 2015) lists a 20 m extension, 1929.020, with the 3481.704 gun; see
+swiss-timing-1929-020-extension-cable.md.
 
 The 1893 prefix sits next to the 1892 Quantum harness cables (1892.025 and others) and the 1865
 start cables; whether Swiss Timing uses 18xx as a cable series is inferred.

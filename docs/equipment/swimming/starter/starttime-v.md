@@ -57,7 +57,7 @@ IP43. Setup is menu-driven through an LCD and keypad, and power comes from an
 integrated 12 volt, 7 Ah lead-acid battery with an indoor-only charger; the
 battery holds its charge for up to 12 months when not in use, and a battery
 indicator shows four levels of charge. The manual rates a full charge at 1,000 starts with
-the unit working stand-alone.[^manual] The operating range is -10 to +50 degrees
+the unit working stand-alone and no e-gun attached.[^manual] The operating range is -10 to +50 degrees
 C, the storage range -20 to +70 degrees C, and the unit is rated for 20 to 80
 percent relative humidity, non-condensing.[^datasheet] Three LEDs on the main unit's front panel
 report its state: a steady green light while it is on, a flashing green light while the battery
@@ -97,12 +97,12 @@ fires the gun without the start sound.[^manual]
 
 The e-gun is the current form of Swiss Timing's electronic start gun, a flash gun
 the company introduced to replace the powder pistol and its transducer. Swiss
-Timing first used the electronic gun at the 2010 Vancouver Winter Olympic Games,
-initially with the earlier StartTime IV; the StartTime V succeeds that unit, which
-is why the StartTime IV cannot use its e-gun or microphone unit.[^egunds][^datasheet] Independent coverage of the design notes that
+Timing first used the electronic gun at the 2010 Vancouver Winter Olympic Games,[^swisswatches]
+initially with the earlier StartTime IV; the StartTime V succeeds that unit, and
+its e-gun and microphone unit do not work with the StartTime IV.[^egunds][^datasheet] Independent coverage of the design notes that
 the gun makes no report of its own and sounds only through the loudspeakers, so
 that every athlete hears the start at the same instant rather than as the sound
-reaches them across the pool or track.[^core77][^swisswatches]
+reaches them across the pool or track.[^core77]
 
 ## Operation
 
@@ -248,7 +248,7 @@ Main unit:
 | External speaker load | 3.2 to 16 Ω recommended; 2 Ω with increased distortion |
 | Speaker cable runs | 30 m at 0.75 mm²; 50 m at 1 or 1.5 mm² |
 | Battery | Integrated 12 V, 7 Ah lead-acid; self-discharge 12 months |
-| Battery autonomy | 1,000 starts, stand-alone |
+| Battery autonomy | 1,000 starts, stand-alone, without e-gun |
 | Battery indicator | 4 levels |
 | Operating temperature | -10 to +50 C |
 | Storage temperature | -20 to +70 C |
@@ -309,4 +309,4 @@ package.[^datasheet][^manual]
 [^manual]: [Swiss Timing, StartTime V User's Manual (3481.560.02, Version 1.2, March 2018)](https://www.swisstiming.com/pdfs/3481.560.02.pdf).
 [^egunds]: [Swiss Timing, e-GUN Electronic Starting System datasheet (EGUN_3434_1303, 09-2013)](https://www.swisstiming.com/pdfs/DOCM_MS_EgunStartingSystem_0913_EN.pdf) (the e-gun as a new-generation flash gun replacing the powder gun and its transducer, debuting at the Vancouver Winter Games and run from the earlier StartTime IV).
 [^core77]: [Core77, Omega's Olympic Electronic Starting Pistol Redesign](https://www.core77.com/posts/23073/omegas-olympic-electronic-starting-pistol-redesign-23073) (the electronic gun debuted at the 2010 Vancouver Olympics, makes no report of its own, and sounds only through speakers wired behind each competitor).
-[^swisswatches]: [Swisswatches Magazine, To a Millionth of a Second: How Omega's Timekeeping Lab Revolutionised Olympic Timing](https://swisswatches-magazine.com/omegas-timekeeping-lab/) (the electronic starting pistol replaced the traditional revolver at the 2010 Vancouver Winter Olympics, first for short track and speed skating, with loudspeakers behind each starting block so all competitors hear the start simultaneously).
+[^swisswatches]: [Swisswatches Magazine, To a Millionth of a Second: How Omega's Timekeeping Lab Revolutionised Olympic Timing](https://swisswatches-magazine.com/omegas-timekeeping-lab/) (the electronic starting pistol replaced the traditional revolver at the 2010 Vancouver Winter Olympics, first for short track and speed skating).

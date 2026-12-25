@@ -65,7 +65,8 @@ Sources read for this page (all local copies under sources/vendors unless a URL 
   Rules 2025-26 and 2026-27, Rule 1, Section 4, Art. 4 note on below-deck conduit.
 
 Not found: any independent (non-vendor) technical description of deck plates beyond the
-patents; any Seiko or ALGE deck-cabling documentation in the local corpus.
+patents; any Seiko manual for its lane boxes (seiko-lane-box.md rests on catalogues, product pages and
+equipment lists).
 -->
 
 Deck cabling, in swimming timing, is the wiring between the equipment at each lane and the
@@ -448,6 +449,11 @@ covers the product itself, and this page is the shared overview they refer back 
 | [Daktronics deck plates](daktronics-deck-plate.md) | Daktronics | Deck plates | In-deck |
 | [Daktronics lane interface](daktronics-lane-interface.md) | Daktronics | Unit where the in-deck lane cables end | In-deck |
 | [Daktronics wall plate](daktronics-wall-plate.md) | Daktronics | Wall plate | In-deck |
+| [Seiko lane box](seiko-lane-box.md) | Seiko | Per-lane box wired in a line to the printing timer | On-deck |
+| [Seiko start box](seiko-start-box.md) | Seiko | Box that joins the starter to a row of lane boxes | On-deck |
+| [Seiko lane box terminator](seiko-lane-box-terminator.md) | Seiko | Part that closes a row of lane boxes | On-deck |
+| [Seiko CB-70 converter](seiko-cb-70-converter.md) | Seiko | Three-to-one converter for backup timing | Not stated |
+| [Seiko connector box](seiko-connector-box.md) | Seiko | Signal and power panel built to suit the venue | Fixed panel |
 | [SST lane harness](sst-lane-harness.md) | Superior Swim Timing | Lane harness for 6, 8 or 10 lanes | On-deck |
 | [Quantum Mobile Harness](quantum-mobile-harness.md) | Swiss Timing | Addressed lane module harness | On-deck |
 | [Quantum harness cable](quantum-harness-cable.md) | Swiss Timing | Harness-to-console cable | On-deck |

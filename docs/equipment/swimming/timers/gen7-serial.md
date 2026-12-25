@@ -286,9 +286,9 @@ laptop; file sharing serves a computer that is on the network but beyond USB rea
 both. Over any of the three the meet-management software downloads the event sequence to
 the timer, so the console matches the meet program, and reads back each race's
 results.[^f1034] With Hy-Tek Meet Manager the timer appears as a USB serial port; Meet
-Manager is then set to its Colorado Time Systems interface to open it.[^hytek] SwimTopia's
-Meet Maestro detects the timer automatically and imports each race's touchpad, pushbutton,
-reaction, and split times. SwimTopia lists its Gen7 support as a beta feature.[^swimtopia]
+Manager is then set to its Colorado Time Systems interface to open it.[^hytek] [Swimtopia
+Meet](../../../software/meet-management/meet-maestro.md), formerly Meet Maestro, detects the timer automatically and imports each race's touchpad, pushbutton,
+reaction, and split times.[^swimtopia] That support left its beta phase in June 2026.[^stnotes]
 
 The fourth connection, the UDP link, feeds display data the other way, to the Gen7 for the
 operator's screen and the scoreboard. Since Gen7 Swimming v2023 the console can take
@@ -404,7 +404,8 @@ enclosure voids the warranty.[^f1034]
 [^launch]: [Aquatics International, Colorado Time Systems Launches Gen7](https://www.aquaticsintl.com/products/colorado-time-systems-launches-gen7_o) (December 2017).
 [^launch2]: [Aquatics International, Colorado Time System Introduces Gen7 Swim Timing and Scoring](https://www.aquaticsintl.com/products/colorado-time-system-introduces-gen7-swim-timing-and-scoring_o) (April 2017; Serial in-deck system, up to 20 lanes).
 [^hytek]: [Hy-Tek / ACTIVE, Interface with Colorado Gen 7 Timer](https://activenetwork.my.salesforce-sites.com/hytekswimming/articles/en_US/Article/Interface-with-Colorado-Gen-7-Timer).
-[^swimtopia]: [SwimTopia, CTS Gen 7 Timing Consoles: Meet Maestro Setup](https://help.swimtopia.com/hc/en-us/articles/360056845272--IN-BETA-CTS-System-5-6-or-CTS-Gen-7-Timing-Consoles-Meet-Maestro-Setup).
+[^swimtopia]: [Swimtopia, CTS System 6 or Gen7 Timing Consoles](https://help.swimtopia.com/hc/en-us/articles/360056845272-CTS-System-6-or-Gen7-Timing-Consoles-Integration-Setup-and-Running-Your-Meet) (help article, November 2026).
+[^stnotes]: [Swimtopia, Release Notes](https://help.swimtopia.com/hc/en-us/articles/360002898732) (entry of 22 June 2026).
 [^dealer]: Dealer listings: [Recreonics, CTS Gen7 Legacy Swim Timing](https://www.recreonics.com/product/colorado-time-gen7-legacy-swim-timing/); [Team Aquatic Supplies, CTS Gen7 Legacy Timing](https://team-aquatic.com/products/coloroda-time-system-gen7-legacy-timing).
 [^legacyds]: [Colorado Time Systems, Gen7 Legacy Swimming datasheet](https://coloradotime.com/hubfs/PDFs/data%20sheets/Gen7_Legacy_Swimming.pdf).
 [^f1058]: [Colorado Time Systems, Gen7 Legacy Timer User Guide (F1058)](https://coloradotime.com/hubfs/CTS%20Website%20%20Assets/Manuals/Swim%20Timing%20Components/Gen7/Gen7LegacyTimerUserGuide_F1058.pdf).

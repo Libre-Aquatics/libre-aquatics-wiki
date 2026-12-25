@@ -133,6 +133,8 @@ export const nav: NavNode[] = [
                   { title: 'StartTime III', page: 'equipment/swimming/starter/starttime-iii.md' },
                   { title: 'StartTime IV', page: 'equipment/swimming/starter/starttime-iv.md' },
                   { title: 'StartTime V', page: 'equipment/swimming/starter/starttime-v.md' },
+                  { title: 'ASC3 False-Start Detection System', page: 'equipment/swimming/starter/swiss-timing-asc3.md' },
+                  { title: 'MOSTRAC False-Start System', page: 'equipment/swimming/starter/swiss-timing-mostrac.md' },
                   { title: 'Omega ORA2', page: 'equipment/swimming/starter/ora2.md' },
                 ],
               },
@@ -228,6 +230,13 @@ export const nav: NavNode[] = [
                 title: 'Seiko',
                 children: [
                   { title: 'Backstroke Ledge', page: 'equipment/swimming/backstroke-start/seiko-backstroke-ledge.md' },
+                ],
+              },
+              {
+                title: 'S.R. Smith',
+                children: [
+                  { title: 'Backstroke Start System', page: 'equipment/swimming/backstroke-start/srsmith-backstroke-start-system.md' },
+                  { title: 'Backstroke Start Training Device', page: 'equipment/swimming/backstroke-start/srsmith-backstroke-start-training-device.md' },
                 ],
               },
               {
@@ -361,6 +370,10 @@ export const nav: NavNode[] = [
                     title: 'Seiko',
                     children: [
                       { title: 'Lane Box', page: 'equipment/swimming/deck-cabling/seiko-lane-box.md' },
+                      { title: 'Start Box', page: 'equipment/swimming/deck-cabling/seiko-start-box.md' },
+                      { title: 'CB-70 Converter', page: 'equipment/swimming/deck-cabling/seiko-cb-70-converter.md' },
+                      { title: 'Connector Box', page: 'equipment/swimming/deck-cabling/seiko-connector-box.md' },
+                      { title: 'Lane Box Terminator', page: 'equipment/swimming/deck-cabling/seiko-lane-box-terminator.md' },
                     ],
                   },
                   {
@@ -660,6 +673,9 @@ export const nav: NavNode[] = [
                       { title: 'Velocity', page: 'equipment/swimming/starting-blocks/velocity.md' },
                       { title: 'Legacy', page: 'equipment/swimming/starting-blocks/srsmith-legacy.md' },
                       { title: 'Legacy II', page: 'equipment/swimming/starting-blocks/srsmith-legacy-ii.md' },
+                      { title: 'Legacy Launch', page: 'equipment/swimming/starting-blocks/srsmith-legacy-launch.md' },
+                      { title: 'Varsity Deluxe', page: 'equipment/swimming/starting-blocks/srsmith-varsity-deluxe.md' },
+                      { title: 'Anti Wave Starting Blocks', page: 'equipment/swimming/starting-blocks/srsmith-anti-wave-starting-blocks.md' },
                       { title: 'Quikblox', page: 'equipment/swimming/starting-blocks/quikblox.md' },
                     ],
                   },
@@ -794,6 +810,17 @@ export const nav: NavNode[] = [
                         title: 'Paragon Aquatics',
                         children: [
                           { title: 'Colorado Block Adapter Kit', page: 'equipment/swimming/starting-blocks/paragon-colorado-block-adapter-kit.md' },
+                        ],
+                      },
+                    ],
+                  },
+                  {
+                    title: 'Side Handles',
+                    children: [
+                      {
+                        title: 'S.R. Smith',
+                        children: [
+                          { title: 'Side Handles', page: 'equipment/swimming/starting-blocks/srsmith-side-handles.md' },
                         ],
                       },
                     ],
@@ -1022,6 +1049,7 @@ export const nav: NavNode[] = [
                     title: 'Swiss Timing',
                     children: [
                       { title: '9051.8155 Headset', page: 'equipment/swimming/accessories/swiss-timing-9051-8155-headset.md' },
+                      { title: '9051.8162 Headset', page: 'equipment/swimming/accessories/swiss-timing-9051-8162-headset.md' },
                       { title: 'StartTime IV Starter Headsets', page: 'equipment/swimming/accessories/swiss-timing-starter-headsets.md' },
                     ],
                   },
@@ -1201,6 +1229,10 @@ export const nav: NavNode[] = [
                       { title: 'Atlantis External Strobe', page: 'equipment/swimming/accessories/sst-atlantis-external-strobe.md' },
                       { title: 'Atlantis Pole and Wall Mount', page: 'equipment/swimming/accessories/sst-atlantis-pole-wall-mount.md' },
                       { title: 'Starter Microphones', page: 'equipment/swimming/accessories/sst-starter-microphones.md' },
+                      { title: 'Daktronics Deck Cable Power Supply', page: 'equipment/swimming/accessories/sst-daktronics-deck-power-supply.md' },
+                      { title: 'Start Cables', page: 'equipment/swimming/accessories/sst-start-cables.md' },
+                      { title: 'Waterproof Timer Case', page: 'equipment/swimming/accessories/sst-timer-case.md' },
+                      { title: 'Waterproof-to-Banana Adapter', page: 'equipment/swimming/accessories/sst-waterproof-banana-adapter.md' },
                       { title: 'USB-NMC-2.5m', page: 'equipment/swimming/accessories/usb-nmc-2-5m.md' },
                     ],
                   },
@@ -1212,6 +1244,7 @@ export const nav: NavNode[] = [
                       { title: '9051.1344 USB Cable', page: 'equipment/swimming/accessories/swiss-timing-9051-1344-usb-cable.md' },
                       { title: '9051.6339 Tripod', page: 'equipment/swimming/accessories/swiss-timing-9051-6339-tripod.md' },
                       { title: '1893.020 E-gun Extension Cable', page: 'equipment/swimming/accessories/swiss-timing-1893-020-extension-cable.md' },
+                      { title: '1929.020 E-gun Extension Cable', page: 'equipment/swimming/accessories/swiss-timing-1929-020-extension-cable.md' },
                     ],
                   },
                 ],
@@ -2052,6 +2085,7 @@ export const nav: NavNode[] = [
                     children: [
                       { title: '9072.6001 Transportation Case', page: 'equipment/common/accessories/swiss-timing-9072-6001-case.md' },
                       { title: '9072.6005 Transport Case', page: 'equipment/common/accessories/swiss-timing-9072-6005-case.md' },
+                      { title: '9072.6012 Transportation Case', page: 'equipment/common/accessories/swiss-timing-9072-6012-case.md' },
                     ],
                   },
                   {
@@ -2165,7 +2199,8 @@ export const nav: NavNode[] = [
               { title: 'Swimcloud Meet', page: 'software/meet-management/swimcloud-meet.md' },
               { title: 'Swimify', page: 'software/meet-management/swimify.md' },
               { title: 'SwimMeet Manager', page: 'software/meet-management/swimmeet-manager.md' },
-              { title: 'SwimTopia Meet Maestro', page: 'software/meet-management/meet-maestro.md' },
+              { title: 'Swimtopia Meet', page: 'software/meet-management/meet-maestro.md' },
+              { title: 'Swimmingly', page: 'software/meet-management/swimmingly.md' },
               { title: 'SWIMWARE (software)', page: 'software/meet-management/swimware-software.md' },
               { title: 'TeamUnify TouchPad', page: 'software/meet-management/teamunify-touchpad.md' },
               { title: 'WinSwim', page: 'software/meet-management/winswim.md' },
@@ -2243,7 +2278,8 @@ export const nav: NavNode[] = [
               { title: 'Splash Entry Editor', page: 'software/team-management/splash-entry-editor.md' },
               { title: 'Splash Team Manager', page: 'software/team-management/splash-team-manager.md' },
               { title: 'Lane4 HQ', page: 'software/team-management/lane4-hq.md' },
-              { title: 'SwimTopia', page: 'software/team-management/swimtopia.md' },
+              { title: 'Swimtopia', page: 'software/team-management/swimtopia.md' },
+              { title: 'Swim-Team.US', page: 'software/team-management/swim-team-us.md' },
               { title: 'TeamUnify', page: 'software/team-management/teamunify.md' },
             ],
           },
@@ -2400,6 +2436,7 @@ export const nav: NavNode[] = [
               { title: 'Streamline', page: 'software/display/streamline.md' },
               { title: 'dbnetsoft ScreensPro', page: 'software/display/dbnetsoft-screenspro.md' },
               { title: 'Lynx ResulTV', page: 'software/display/lynx-resultv.md' },
+              { title: 'Wahoo! Results', page: 'software/display/wahoo-results.md' },
               { title: 'TriCaster', page: 'software/display/tricaster.md' },
             ],
           },
@@ -2450,6 +2487,7 @@ export const nav: NavNode[] = [
               { title: 'Hy-Tek Commlink', page: 'software/file-formats/commlink.md' },
               { title: 'Generic network file sharing', page: 'software/file-formats/generic-network-file-sharing.md' },
               { title: 'GEN', page: 'software/file-formats/gen.md' },
+              { title: 'SCH', page: 'software/file-formats/sch.md' },
             ],
           },
           {
@@ -2492,6 +2530,7 @@ export const nav: NavNode[] = [
       { title: 'HYV File Reader', page: 'tools/hyv-reader.md' },
       { title: 'REC File Reader', page: 'tools/rec-reader.md' },
       { title: 'STD File Reader', page: 'tools/std-reader.md' },
+      { title: 'GEN File Reader', page: 'tools/gen-reader.md' },
     ],
   },
   {

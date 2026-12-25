@@ -34,6 +34,10 @@ Results of the tests:
   there; exports made in December 2026 have 20. They kept the 20 when most records were marked 19 and when the set
   had no year, so the value follows neither. No file was made with the computer's clock changed to test it. Team
   Manager files and the national age group files of December 1999 leave it blank.
+- Length of the set name, checked again 24 December 2026: swimlib lists it as 18 bytes, with the sample name
+  Canadian Age Group and the sample signature WIN-TM028.0Fd. An earlier version of this page gave 16 for every
+  file. None of the Team Manager files looked at here has a name over 16 characters, so the 18 rests on swimlib.
+  Not tested: what Meet Manager does with a longer name on import or export.
 - Century 19 with year 26 was shown as 1926. Year 99 marked 20 was shown and exported as 1999. A blank
   century gave 2026 for 26 and 1999 for 99.
 - A record is matched to an event of the open meet; the others are dropped without a message.
@@ -86,11 +90,17 @@ from 0.
 | 7 | 6 | Date the file was made, `MMDDYY` |
 | 14 | 1 | Course: `L` long course metres, `S` short course metres, `Y` yards |
 | 15 | 4 | Year of the record set |
-| 19 | 16 | Name of the record set |
-| 35 | 2 | Century of the date the file was made, `19` or `20`; blank in many files |
+| 19 | 18 | Name of the record set. Meet Manager uses the first 16 bytes for the name and the last two, from position 35, for the century of the date the file was made (`19` or `20`) |
 | 37 | 13 | Program and version, such as `WIN-MM038.0Gh`; blank in files from the 1990s |
 
-The rest of the header is spaces. On import, Meet Manager joins the year and the name to make the tag for
+The rest of the header is spaces.
+
+Team Manager does not write the century. The swimlib notes give a set name from a Team Manager 8.0 file,
+`Canadian Age Group`, that fills all 18 bytes.[^swimlibrec] A program reading the file should therefore
+treat the last two bytes as a century only when they hold `19` or `20` and the file did not come from
+Team Manager.
+
+On import, Meet Manager joins the year and the name to make the tag for
 the set and keeps the first 12 characters.
 
 ### Record

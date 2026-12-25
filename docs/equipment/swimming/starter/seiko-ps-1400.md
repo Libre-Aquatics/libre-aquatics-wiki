@@ -185,12 +185,12 @@ gives the newer timer as W480 × H142 × D334 mm; both put the weight at about 8
 catalogue is the more recent document and the one specific to this system, so it is
 preferred here.[^pt9000][^pt8000][^catalogue]
 
-The lane signals travel separately. A lane box is installed for each lane, connecting
+The lane signals travel separately. A [lane box](../deck-cabling/seiko-lane-box.md) is installed for each lane, connecting
 that lane's starting block and [touch plate](../touchpad/seiko-aqua-touch-plate.md) and
 passing to the printing timer both the
 instant the swimmer leaves the block and the instant the touch plate is
 touched.[^catalogue] Signal and power distribution between the equipment runs through
-connector boxes that Seiko builds to suit the competition and the
+[connector boxes](../deck-cabling/seiko-connector-box.md) that Seiko builds to suit the competition and the
 facility.[^catalogue]
 
 Seiko does not publish the connector types or pin assignments for the PS-1400, and
@@ -199,9 +199,10 @@ diagram, so the wiring is documented only at the level described above. The
 illustration draws the starter's position as the pistol, the headset, a small box and
 the main unit, with one cable from the main unit joining the lines that run along the
 deck to the printing timer. It also shows two grey boxes marked S and labelled
-スタートボックス ("start box"), one at the head of each of two rows of numbered lane
+スタートボックス ("[start box](../deck-cabling/seiko-start-box.md)"), one at the head of each of two rows of numbered lane
 boxes: one row wired to the touch plates, the other to the backup grip
-switches. The catalogue does not describe what those boxes do.[^catalogue]
+switches. The catalogue does not describe what those boxes do.[^catalogue] Seiko's page for the
+backup grip switch system uses an `LB-10M` lane box in the start box position.[^gripsys]
 
 ## Starts for deaf and hard-of-hearing swimmers
 
@@ -316,6 +317,7 @@ much better documented record in athletics timing.
 [^jp]: [Seiko Time Creation, 電子式スタート音発生装置 PS-1400](https://www.seiko-stc.co.jp/products/detail/sts_2278.html) (Japanese product page).
 [^en]: [Seiko Time Creation, Electronic Starting System PS-1400](https://www.seiko-stc.co.jp/e/products/detail/sts_2286.html) (English product page).
 [^enps110]: [Seiko Time Creation, Electronic Starting System PS-110J](https://www.seiko-stc.co.jp/e/products/detail/sts_781.html) (the same English name applied to the portable system; it numbers the pistol PS-78 and gives it as 410 g).
+[^gripsys]: [Seiko Time Creation, バックアップ用グリップスイッチシステム](https://www.seiko-stc.co.jp/products/detail/sts_2280.html) (backup system drawing).
 [^catalogue]: [Seiko Time Creation, Swimming Systems Catalogue](https://www.seiko-stc.co.jp/products/uploads/pdf/s_swimming_c.pdf) (December 2025), pp. 2, 5, 6, 7, 8, 10.
 [^disc1300]: [Seiko Time Creation, PS-1300](https://www.seiko-stc.co.jp/support/discontinued_product/detail/sts_1312.html) (discontinued-product listing).
 [^wb2026]: [Internet Archive, Seiko swimming products index, 10 May 2026 snapshot](http://web.archive.org/web/20260510043607if_/https://www.seiko-stc.co.jp/products/sports/swimming/) (PS-1400 and PT-9000 in place of the PS-1300 and PT-8000 listed on 10 February 2026).

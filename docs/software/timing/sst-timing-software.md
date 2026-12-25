@@ -102,7 +102,8 @@ Not verified or not found:
   the 2016 meet, and trademark searches all came up empty. SwimSwam carries a Swimnerd Live piece
   naming SST, but answers automated fetches with HTTP 402, so only its search snippet was seen.
   The testimonials on the Swimnerd bundle listing are seller-published and are not used.
-- Whether the +/-2 PPM clock figure still applies. It appears on the 2013 site only.
+- Whether the +/-2 PPM clock figure still applies. It appears on the 2013 to 2015
+  captures and is gone by September 2017.
 - Whether any governing body has accepted SST for record purposes was not found.
 -->
 
@@ -164,9 +165,9 @@ from 2013.[^mobile2015][^pricing2013]
 
 Timing happens in the box and not in the computer. The SST timer has its own timing chip and
 microcontroller, so the speed of the laptop and whatever else it is running have no effect on
-the times, and the computer clock is not used.[^timer][^faq] The 2013 site gave the reference
+the times, and the computer clock is not used.[^timer][^faq] Product pages from 2013 to 2015 gave the reference
 as accurate to ±2 parts per million, aging by 1 part per million a year; the current site quotes
-no figure.[^pad2013] The original hardware had 44 inputs that software could assign, two of them
+no figure.[^pad2013][^pad2015] The original hardware had 44 inputs that software could assign, two of them
 for the start and backup start.[^home2012] The box takes its power from the
 laptop's USB port, drawing 7 mA typically and up to 500 mA at 5 V, and appears to the computer
 as a virtual serial port.[^manual] SST recommends a laptop so that the battery carries the timer
@@ -199,7 +200,7 @@ can watch the pool while another resolves timing problems and enters disqualific
 It describes three ways to link them:
 
 - [Generic network file sharing](../file-formats/generic-network-file-sharing.md). The meet program writes a
-  `generic.sch` event schedule to a folder that both computers can reach, and SST writes its
+  [`generic.sch`](../file-formats/sch.md) event schedule to a folder that both computers can reach, and SST writes its
   results there for Meet Manager to import.[^manual]
 - Serial emulation. SST presents itself as a Colorado console over a USB null modem cable or,
   in the 2019 manual, a virtual serial port on network port 23000 using a program such as
@@ -418,6 +419,7 @@ Manager.[^stjohns]
 [^home2012]: [Superior Swim Timing, Home](https://web.archive.org/web/20120520053951/http://www.superiorswimtiming.com/) (archived May 2012).
 [^sw2013]: [Superior Swim Timing, SST Timing Software](https://web.archive.org/web/20131208200045/http://superiorswimtiming.com/sst-timing-software.html) (archived December 2013).
 [^pad2013]: [Superior Swim Timing, SST Pad Interface](https://web.archive.org/web/20131208195820/http://superiorswimtiming.com/sst-pad-interface.html) (archived December 2013).
+[^pad2015]: [Superior Swim Timing, Pad Interface](https://web.archive.org/web/20150909215725/http://www.superiorswimtiming.com/SwimFast/pad-interface/) (archived September 2015).
 [^pricing2013]: [Superior Swim Timing, Pricing](https://web.archive.org/web/20131208200205/http://superiorswimtiming.com/pricing.html) (archived December 2013).
 [^company2013]: [Superior Swim Timing, Company Information](https://web.archive.org/web/20131208201843/http://superiorswimtiming.com/company-information.html) (archived December 2013).
 [^sw2014]: [Superior Swim Timing, Timing Software](https://web.archive.org/web/20140812092519/http://www.superiorswimtiming.com/SwimFast/timing-software/) (archived August 2014).

@@ -9,12 +9,14 @@ import { parseCl2, validateCl2 } from '../src/lib/cl2/cl2.mjs';
 import { parseSdif } from '../src/lib/sdif/parse.mjs';
 import { validateSdif } from '../src/lib/sdif/validate.mjs';
 import { parseRec, parseStd, validateRec, validateStd } from '../src/lib/blocks/blocks.mjs';
+import { parseGen, validateGen } from '../src/lib/timing/gen.mjs';
 import { parseEv3, parseHyv, validateEv3, validateHyv } from '../src/lib/events/events.mjs';
 
 // Files altered on purpose: two projects' test files, and our own Team Manager trials.
-const EDITED = /[\\/](hytek-parser|lane4|ev3[\\/]tm|ev3[\\/]vm|blocks[\\/]made)[\\/]/;
+const EDITED = /[\\/](hytek-parser|lane4|ev3[\\/]tm|ev3[\\/]vm|blocks[\\/]made|gen[\\/]made)[\\/]/;
 const REC = [['REC', (b) => validateRec(parseRec(b))]];
 const STD = [['STD', (b) => validateStd(parseStd(b))]];
+const GEN = [['GEN', (b, f) => validateGen(parseGen(b, { fileName: f }))]];
 const SETS = {
   hy3: [['HY3', (b, f) => validateHy3(parseHy3(b, { fileName: f }))]],
   cl2: [
@@ -28,6 +30,8 @@ const SETS = {
   std: STD,
   st2: STD,
   stb: STD,
+  gen: GEN,
+  ge2: GEN,
   sd3: [['SD3', (b, f) => validateSdif(parseSdif(b, { fileName: f }))]],
 };
 
@@ -35,7 +39,7 @@ if (isMainThread) {
   const { groups, unreadable } = listCorpus(Object.keys(SETS));
   const results = await runWorkers(import.meta.url, groups);
   const verbose = process.argv.includes('-v');
-  for (const name of ['HY3', 'CL2', 'SD3', 'CL2-in-SDIF-reader', 'EV3', 'HYV', 'REC', 'STD']) {
+  for (const name of ['HY3', 'CL2', 'SD3', 'CL2-in-SDIF-reader', 'EV3', 'HYV', 'REC', 'STD', 'GEN']) {
     const mine = results.flatMap((r) => r.rows ?? []).filter((r) => r.set === name);
     const tally = {};
     for (const r of mine) for (const k of r.keys ?? []) (tally[k] ??= new Set()).add(r.file);
