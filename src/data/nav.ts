@@ -2470,6 +2470,7 @@ export const nav: NavNode[] = [
           { title: 'hyparse', page: 'software/data-tools/hyparse.md' },
           { title: 'hytek-parser', page: 'software/data-tools/hytek-parser.md' },
           { title: 'SwimmeR', page: 'software/data-tools/swimmer-r.md' },
+          { title: 'swimparse', page: 'software/data-tools/swimparse.md' },
           { title: 'tunas', page: 'software/data-tools/tunas.md' },
         ],
       },

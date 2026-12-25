@@ -146,8 +146,8 @@ does not write HY3. A search summary said it did; its own table says no. Neither
 the body at the time. The tunas field claims were tested separately, in the October update above and
 on tunas.md. The page now names both, and flipturn has its own stub.
 
-Still to research: what the ten unidentified fields in an HYV event line
-carry.
+The HYV fields once listed here as unidentified are settled; hyv.md and ev3.md carry both layouts.
+Only the seventh field of an HYV meet line still has no known purpose.
 -->
 
 HY3 is the file format Hy-Tek's [Meet Manager](../meet-management/hy-tek-meet-manager.md) and
