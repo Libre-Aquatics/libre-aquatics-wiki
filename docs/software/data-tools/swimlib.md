@@ -46,13 +46,18 @@ touchpad time at E2 66-73 was confirmed by a Meet Manager 8.0Gh export on 3 Nove
 its reading of the C2 registering body was not tested in that pass.
 
 Still to research: licence, release history, who dmanusrex is, whether the library is used
-by anything else, and what its STD/ST2 and REC support covers, since those two formats are
-not yet described anywhere on this wiki.
+by anything else.
+
+Its REC and STD/ST2 notes were checked on 24 December 2026 against Hy-Tek's own files and Meet Manager
+8.0Gh. REC agrees, apart from the mixed sex code 0, which it does not list. For STD it gives eight labels
+where the files have ten, and it reads only as many blocks as the header counts, which drops the last
+event of files that count events only. Details are on the STD page.
 -->
 
 This article is a stub. swimlib is an open-source TypeScript library with no runtime
 dependencies that reads and writes the swimming interchange formats, covering
-[SDIF](../file-formats/sdif.md), [HY3](../file-formats/hy3.md), [EV3](../file-formats/ev3.md), REC and STD/ST2, and reading
+[SDIF](../file-formats/sdif.md), [HY3](../file-formats/hy3.md), [EV3](../file-formats/ev3.md), [REC](../file-formats/rec.md)
+and [STD/ST2](../file-formats/std.md), and reading
 [CL2](../file-formats/cl2.md) by relaxing its SDIF parser.
 
 It is the modern counterpart to the volunteer reverse-engineering that documented Hy-Tek's

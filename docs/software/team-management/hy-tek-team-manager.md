@@ -291,6 +291,9 @@ different name at the meet, such as a nickname, does not match and appears on an
 report instead. Splits, reaction times and disqualification codes come across when the meet
 file contains them.[^importres]
 
+Sets of records and time standards move between Team Manager and Meet Manager in separate files,
+[REC](../file-formats/rec.md) and [STD](../file-formats/std.md).
+
 ## Registration and governing bodies
 
 Team Manager also carries a club's paperwork to its governing body. Its registration module

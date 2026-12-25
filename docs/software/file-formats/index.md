@@ -1,8 +1,8 @@
 ---
 title: File formats
 seoTitle: Swimming meet file formats
-description: "Interchange formats for swim meet entries and results: SDIF, XSDIF, Lenex and the DSV-Standard, Hy-Tek's HY3, CL2, HYV and EV3, and scoreboard data feeds."
-updated: 2026-12-11
+description: "Interchange formats for swim meet entries and results: SDIF, XSDIF, Lenex and the DSV-Standard, Hy-Tek's HY3, CL2, HYV, EV3, REC and STD, and scoreboard feeds."
+updated: 2026-12-24
 tags:
   - Software
   - Meet management
@@ -36,6 +36,9 @@ releases before 4.0G and the newer by 4.0G and later. Hy-Tek has published a spe
 for none of them. Each line of an HY3 ends with a checksum the company never documented,
 which the program enforces on import; swimming volunteers worked it out and published it in
 2010, and it has been reproducible ever since.
+
+Records and time standards travel in binary files instead of text. [REC](rec.md) holds a set of records and
+[STD](std.md), with its larger form ST2, a set of time standards. Neither has a checksum.
 
 Hy-Tek's earlier [Commlink](commlink.md) moved entries and results on a diskette and was
 treated as an alternative to SDIF rather than an implementation of it.
@@ -80,8 +83,9 @@ checksum is wrong.[^delano] Volunteers worked out both calculations and posted t
 - [Software](../index.md): the programs that read and write these formats
 - [Data tools](../data-tools/index.md): libraries, validators and converters
 - [SDIF](../../tools/sdif-reader.md), [CL2](../../tools/cl2-reader.md),
-  [HY3](../../tools/hy3-reader.md), [EV3](../../tools/ev3-reader.md) and
-  [HYV](../../tools/hyv-reader.md) file readers: open each kind of file in the browser
+  [HY3](../../tools/hy3-reader.md), [EV3](../../tools/ev3-reader.md),
+  [HYV](../../tools/hyv-reader.md), [REC](../../tools/rec-reader.md) and
+  [STD](../../tools/std-reader.md) file readers: open each kind of file in the browser
 - [Meet management software](../meet-management/index.md) and
   [team management software](../team-management/index.md): the two ends of the exchange
 
