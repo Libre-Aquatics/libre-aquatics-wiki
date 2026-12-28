@@ -2,7 +2,7 @@
 title: Colorado Time Systems SC shot clocks
 seoTitle: CTS SC flip-digit shot clocks
 description: "The SC series is a family of Colorado Time Systems flip-digit shot clocks, sold in pairs for basketball and, in battery form, for water polo."
-updated: 2026-12-19
+updated: 2026-12-28
 tags:
   - Equipment
   - Timing
@@ -141,8 +141,17 @@ F732 cabling figures checked against the page images. New in that pass:
     p. 14: same water polo page as 2008, with the same "SC/SC-5" caption. It moves the last known
     listing from 2008 to 2009. Verified from the page text.
 
+Added 2026-12-28 while building out the P-2 page:
+  - Swimming World, February 1990, printed p. 40 (PDF p. 42): CTS advertisement with a photograph
+    captioned with the P-2 and SC-5 model numbers, flagged as new. Moves the SC-5 from 1991 back
+    to 1990. The caption is missing from the text extraction; read from the page image.
+  - CTS web page for the SC-5 and SC, archived December 2002: corrects the dead end noted above.
+    It names the timer-driven pair SC and gives size, weight and speaker power for both. That the
+    F732 pair is the SC is inferred from its title and its timer connection.
+  - CTS online shop, archived January 2006: one $1,575 entry for both kinds of water polo clock.
+
 Not established: model number of the 1984 clock, introduction date of each SC model, cabinet
-dimensions and weight, which models have 12 in digits, the F732 pair's own part number, and the
+size of the SC-1, SC-2 and SC-4, which models have 12 in digits, the F732 pair's own part number, and the
 Water Polo Software User Guide of 2004 that F732 defers to (the System 5 edition; not held).
 
 Sources:
@@ -166,9 +175,9 @@ The SC series is a family of two-digit shot clocks made by
 [Colorado Time Systems](../../../vendors/colorado-time-systems.md) (CTS) and sold in pairs. The
 digits are flip segments, which reflect light instead of emitting it. The company documented four
 models, the `SC-1`, `SC-2`, `SC-4` and `SC-5`, in a guide dated 1995 that covers both basketball
-and swimming pool use.[^f410] The battery-powered `SC-5` was announced for water polo in
-1991.[^st1991] A 2004 guide describes a water polo pair that runs from a CTS sports timer instead
-of its own console.[^f732] The clocks appear in CTS's 2009 catalogue but not in its 2011
+and swimming pool use.[^f410] The battery-powered `SC-5` was advertised for water polo by
+February 1990.[^sw1990] A further model, the `SC`, is a water polo pair that runs from a CTS sports timer instead
+of its own console.[^websc][^f732] The clocks appear in CTS's 2009 catalogue but not in its 2011
 one.[^mtc2009][^cat2011]
 
 ## Models
@@ -181,12 +190,15 @@ run on mains power. The `SC-2` and `SC-5` have a battery inside each clock.[^f41
 | `SC-1` | Mains | Keyboard console | 1995[^f410] |
 | `SC-2` | Internal battery; mains away from a pool | Keyboard console | 1995, 2000[^f410][^f290] |
 | `SC-4` | Mains | Keyboard console | 1995[^f410] |
-| `SC-5` | Internal battery; mains away from a pool | Keyboard console | 1991–2009[^st1991][^f410][^f290][^mtc2009] |
-| Water polo shot clocks (no model number given) | Internal battery only | CTS sports timer | 2004[^f732] |
+| `SC-5` | Internal battery; mains away from a pool | Keyboard console | 1990–2009[^sw1990][^f410][^f290][^mtc2009] |
+| `SC` | Internal battery only | CTS sports timer | 2002–2009[^websc][^f732][^mtc2009] |
 
 Digits came in two heights, 9 in and 12 in, but the 1995 guide does not say which model has
-which.[^f410] The 1991 announcement gives 9 in for the `SC-5`.[^st1991] The 2008 and 2009 catalogues caption
-their picture of the clocks "SC/SC-5" without explaining the plain "SC".[^mtc2008][^mtc2009] There is no `SC-3`
+which.[^f410] The `SC-5` had 9 in digits.[^st1991][^websc] CTS's website in 2002 separated the two
+water polo pairs: the `SC-5` stood alone with its own console, and the `SC` was run by a
+[System 5](../../swimming/timers/system-5.md) timer.[^websc] The 2004 guide covers the timer-driven
+pair.[^f732] In January 2006 CTS's online shop listed its water polo shot clocks at
+$1,575.[^shop2006] There is no `SC-3`
 clock in the guide; CTS used that number for a [data cable](../../common/accessories/cts-sc-3-cable.md).[^f290]
 
 ## History
@@ -196,8 +208,9 @@ That clock had 12 in yellow flip digits, a horn and PA, a rechargeable battery a
 counting up or down, for $775 with delivery in the United States.[^sw1984] The advertisement gives
 no model number, so whether it was an early SC model is not known.
 
-Early in 1991 Swimming Technique reported the `SC-5` together with the
-[P-2](../scoreboard/cts-p-2.md), a portable water polo scoreboard with the same size of digit. The
+A February 1990 advertisement introduced the `SC-5` together with the
+[P-2](../scoreboard/cts-p-2.md), a portable water polo scoreboard with the same size of
+digit.[^sw1990] Swimming Technique reported the pair a year later. Its
 notice presented the flip digits as suited to pools because they have no lamps to replace and no
 lamp contacts to corrode.[^st1991] Consoles sold after 1 November 1991 also came with two hand-held
 pushbuttons.[^f410]
@@ -216,7 +229,7 @@ clocks a hook-and-loop patch does so.[^f732]
 The control board carries the battery switch, two speaker connectors and two 1/4 in phone jacks for
 data. A weatherproof speaker for each clock slides into a channel in the cabinet, above or
 below the digits, and is driven by a built-in amplifier.[^f410] The 2008 catalogue rates the two speakers at
-20 W.[^mtc2008]
+20 W.[^mtc2008] CTS's 2002 web page gives 20 W for the `SC-5` and 40 W for the `SC`.[^websc]
 
 The digits work only while the clock stands upright. One lying on its back does not display
 correctly.[^f410]
@@ -311,7 +324,12 @@ magnet.[^f410]
 | Data cable | Two shielded pairs, data and audio, on 1/4 in phone plugs[^f410] |
 | Warranty | Two years in the United States, one year elsewhere[^f410] |
 
-Neither guide gives the dimensions or weight of the cabinet.
+Neither guide gives the size of the cabinet. CTS's 2002 web page does:[^websc]
+
+| Model | Dimensions (w × h × d) | Weight |
+|---|---|---|
+| `SC-5` | 28 × 13 × 4 in | 15 lb |
+| `SC` | 36 × 16 × 4 in | 20 lb |
 
 ## Part numbers and accessories
 
@@ -345,5 +363,8 @@ with their Y-connector.[^f732]
 [^mtc2008]: Colorado Time Systems, Making Time Count: High Impact Visual Display Systems (2008 catalogue), pp. 13–14.
 [^mtc2009]: [Colorado Time Systems, Making Time Count](http://varnadisplay.com/technicalspecification/Swimming%20%28Colorado%29.pdf) (2009 catalogue, distributor copy), p. 14.
 [^cat2011]: Colorado Time Systems, Complete Timing, Scoring, Training and Display Solutions (2011 edition).
+[^sw1990]: Swimming World, Colorado Time Systems advertisement, Model P-2 and Model SC-5 (February 1990), p. 40.
+[^websc]: [Colorado Time Systems, SC-5 and SC shot clocks product page](https://web.archive.org/web/20021204145505/http://www.coloradotime.com:80/aquaticproducts/light_reflective/prod_sc5.asp) (archived December 2002).
+[^shop2006]: [Colorado Time Systems online shop, Natatorium scoreboards](https://web.archive.org/web/20060109090951/http://secure.coloradotime.com/cartgenie/prodList.asp?scat=11) (archived January 2006).
 [^st1991]: Swimming Technique, Colorado Water Polo Scoreboard (February–April 1991), p. 38.
 [^sw1984]: Swimming World, Colorado Time Systems advertisement, The Innovators (September 1984).

@@ -144,7 +144,7 @@ sends other licence and update enquiries to an address at swimrankings.net.[^sup
 
 The company's compatibility list covers eight timing makers: [ALGE](alge-timing.md),
 [Colorado](colorado-time-systems.md), [Daktronics](daktronics.md), [Macsha](macsha.md),
-[Seiko](seiko.md), [Stramatel](stramatel.md), [Time-Drops](time-drops.md), and
+[Seiko](seiko.md), [Stramatel](stramatel.md), [Time Drops](time-drops.md), and
 [Swiss Timing](swiss-timing.md) with its Omega brand.[^site] In 2002 its SwimNews advertisement
 gave a shorter list of five: ALGE, Colorado, Daktronics, Longines and Omega.[^sn0207] Both lists
 are the company's own. The Meet Manager article covers the interfaces that Splash documents for

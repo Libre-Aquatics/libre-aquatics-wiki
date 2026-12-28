@@ -104,8 +104,9 @@ On. There is no visible OFF key and no visible CLEAR MEMORY key, which corrobora
 manual: OFF is hidden in the "Colorado Time Systems" lettering above Run Mode, and CLEAR
 MEMORY is under the logo sweep. The faceplate logo reads "Colorado Time Systems, inc."
 
-Still open. What the SASC9 is; it is named twice in F901 and nowhere else in the whole
-corpus, and has its own stub recording that. Whether the controller's protocol is
+The SASC9 is identified: an LED pace and shot clock with its own article (2026-12-28).
+
+Still open. Whether the controller's protocol is
 documented anywhere, since F901 defers entirely to Hy-Tek's own guide. What the 3009
 scoreboard is, named in F819 beside the 4009 and uncovered here. Whether a UPC-C can drive
 the current 2.4 GHz wireless clocks, which F901 predates. Workout Manager was still
@@ -283,7 +284,7 @@ F901, so the guide is not available from CTS to a current buyer.[^manuals]
 
 - [Ultimate Pace Clock](ultimate-pace-clock.md): the system this console was sold as part of
 - [Handheld segment timer](whc-2.md): the later wireless controller for the same job
-- [SASC9](sasc9.md): a display F901 names it as driving
+- [SASC9](sasc9.md): an LED pace clock and shot clock it could program
 - [Pace clocks](index.md): the pace clocks overview
 - [Scoreboards](../scoreboard/index.md): the boards it can drive instead of a pace clock
 - [Colorado Time Systems](../../../vendors/colorado-time-systems.md): the manufacturer

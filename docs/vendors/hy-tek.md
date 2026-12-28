@@ -194,7 +194,7 @@ searching for either.
 - [Meet Manager](../software/meet-management/hy-tek-meet-manager.md), for running a competition
 - [Team Manager](../software/team-management/hy-tek-team-manager.md), for a club's roster and entries
 - [Workout Manager](../software/training/hy-tek-workout-manager.md), for training sessions
-- [Commlink](../software/file-formats/commlink.md) and [The Interface](../software/meet-management/the-interface.md), the
+- [Commlink](../software/file-formats/commlink.md) and [The Interface](../software/meet-management/hy-tek-meet-manager.md#the-interface), the
   data-exchange and timing-console packages of the DOS era
 - [Business Manager](../software/team-management/hy-tek-business-manager.md), for club accounting
 - [Personal Swim Manager](../software/training/hy-tek-personal-swim-manager.md), sold to a swimmer

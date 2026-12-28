@@ -1,7 +1,7 @@
 ---
 title: Colorado Time Systems Ultimate Pace Clock
 description: "The Ultimate Pace Clock is a mid-1990s Colorado Time Systems keypad workout console, sold with or without a portable display, that doubled as a start trainer."
-updated: 2026-11-25
+updated: 2026-12-28
 tags:
   - Equipment
   - Timing
@@ -129,7 +129,11 @@ adapter; 2002 page: 15 ft connector cable; F901 and the datasheet differ again, 
 upc-c.md); the LED display is described by F819 and the SASC9 page but no held or archived
 document gives its size, digit height or colour.
 
-Still open: the LED model's specifications; prices; the exact introduction date (the
+Added 2026-12-28: an older CTS page for the system, archived 15 January 2002, covers both displays and
+settles the LED model's digits (four, 9 in) and power (AC or rechargeable battery). It supersedes the
+statement above that no document gives the LED digit height.
+
+Still open: the LED model's cabinet size, weight and colour; prices; the exact introduction date (the
 1995 copyright and the spring 1996 advert are the bounds found); when the displays were
 withdrawn (between December 2004 and the 2008 catalogue); what the 3009 was.
 -->
@@ -172,9 +176,8 @@ lists the Ultimate Pace Clock as a separate display that the controller can driv
 This section describes the portable display; the console is covered in the next section.
 
 CTS gives the light-reflective display 9 in digits and describes it as readable indoors and
-outdoors. It measures 4 ft wide, 14 in high and 5 in deep and weighs 45 lb.[^ctsult] No
-held or archived CTS document gives the size, digit height or colour of the LED model, which
-the guide and a 2002 CTS page name but do not describe.[^f819][^ctssasc9]
+outdoors. It measures 4 ft wide, 14 in high and 5 in deep and weighs 45 lb.[^ctsult] The LED
+model also has four 9 in digits.[^upc2002] Its cabinet size and digit colour are not documented.
 
 All the display's connections are on one side panel.[^f819fig] From the top, it has:
 
@@ -277,7 +280,8 @@ Controller (UPC) in 2026.[^ctspc]
 
 ## Specifications
 
-This section gives CTS's published figures; it has none for the LED display.
+This section gives CTS's published figures; those for size and weight cover only the light-reflective
+display.
 
 | Item | Value |
 |---|---|
@@ -322,6 +326,7 @@ This section lists the parts the guide and CTS's pages name.
 [^f901]: Colorado Time Systems, Pace Clock Controller User Guide (F901 Rev. 1007, ©2007).
 [^sheet]: Colorado Time Systems, Pace Clock Controller datasheet (Rev 04/14).
 [^ctsult]: [Colorado Time Systems, Ultimate Pace Clock](https://web.archive.org/web/20021204114456/http://www.coloradotime.com:80/aquaticproducts/light_reflective/prod_ultimate.asp) (archived December 2002).
+[^upc2002]: [Colorado Time Systems, Ultimate Pace Clock](https://web.archive.org/web/20020115043605/http://www.coloradotime.com:80/paceclock.htm) (archived January 2002).
 [^ctssasc9]: [Colorado Time Systems, SASC9 Aquatics Pace Clock/Shot Clock](https://web.archive.org/web/20021204152416/http://www.coloradotime.com:80/aquaticproducts/light_reflective/prod_sasc9.asp) (archived December 2002).
 [^cts4009]: [Colorado Time Systems, 4009 Light Reflective Numeric Scoreboard](https://web.archive.org/web/20021003082442/http://www.coloradotime.com:80/aquaticproducts/light_reflective/prod_4009.asp) (archived October 2002).
 [^ctsqs]: [Colorado Time Systems, QuickStart](https://web.archive.org/web/20021204114756/http://www.coloradotime.com:80/aquaticproducts/light_reflective/prod_quickstart.asp) (archived December 2002).

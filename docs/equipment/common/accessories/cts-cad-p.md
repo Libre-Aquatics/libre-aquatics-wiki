@@ -17,6 +17,8 @@ infobox:
     value: Wheeled scoreboard caddy, Unistrut frame on four 8 in wheels
   - label: Used with
     value: 'CTS 60 in portable flip-digit [scoreboards](equipment/common/scoreboard/index.md), including the [P-2](equipment/water-polo/scoreboard/cts-p-2.md)'
+  - label: Dimensions
+    value: 60 × 32 × 11 in (w × h × d), 61 lb
 ---
 
 <!--
@@ -50,8 +52,13 @@ What the held documents say:
 Not the same as the full-size LED / 4009 Scoreboard Caddy (scoreboard-caddy.md, F838 build sheet,
 cross frames of 96.125 or 100.5 in) or the CAD-MINI.
 
-Not established: the CAD-P's own weight (if the catalogue figure is a different caddy), how a
-two-line board sits on it, dates, price.
+Settled 2026-12-28: CTS's own CAD-P web page, archived October 2002
+(web.archive.org/web/20021005225105/http://www.coloradotime.com:80/stadiumproducts/light_reflective/prod_cadp.asp),
+gives the same size and weight as the unnumbered catalogue caddy, so they are one product. It fits the
+P-1, P-2, P-3, P-4, RT-1, RT-5, TC-1 and TC-2. The CTS online shop had it at $500 in January 2006
+(web.archive.org/web/20060109004723/http://secure.coloradotime.com/cartgenie/prodList.asp?scat=20).
+
+Not established: introduction and end-of-sale dates.
 
 Sources:
   - Colorado Time Systems, Scoreboard Installation and Service Manual, F290 Rev 0600 (verified;

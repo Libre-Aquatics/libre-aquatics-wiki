@@ -56,11 +56,15 @@ under its own name, and two that [Swiss Timing](../../vendors/swiss-timing.md) s
   wired judging terminals.
 - [SynchroMM](synchromm.md) and [Gen7 Artistic Swimming](gen7-artistic-swimming.md): Colorado
   Time Systems programs for artistic swimming.
-- [DiveMeets](divemeets.md): a diving entry and results website with a desktop program for
-  running the meet.
+- [DiveMeets](divemeets.md): a diving entry and results website from
+  [Meet Control LLC](../../vendors/meet-control.md) with a Windows program for running the meet, used by
+  the NCAA for championship qualifying.
 - [Dive Live](dive-live.md): a diving meet service with phone apps that can send events to Gen7
   Diving.
 - [eDive](edive.md): a diving meet program from CleanEntries.
+- [DiveRecorder](diverecorder.md): a British diving meet program, maintained by volunteers since late
+  2025.
+- [Divecalc](divecalc.md): a free Java diving competition program first developed in Finland.
 - [ieDive](iedive.md) and [OmadaTrak](omadatrak.md): diving meet programs that Colorado Time
   Systems lists as compatible with its Gen7 Diving software.
 

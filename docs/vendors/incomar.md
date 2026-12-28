@@ -16,7 +16,7 @@ infobox:
 <!--
 Research notes, Incomar.
 
-Created because the-interface.md names it as one of five console makers Hy-Tek's Meet
+Created because the stub on The Interface (now part of hy-tek-meet-manager.md) named it as one of five console makers Hy-Tek's Meet
 Manager could talk to in 1988. It is the thinnest of the five by a wide margin and the page
 says so.
 
@@ -75,5 +75,5 @@ the company among the five console makers its Meet Manager software would connec
 The magazines carry nothing at all after 1988, but the product outlived the coverage:
 Hy-Tek's current documentation still lists the Splash 1 among the timers
 [Meet Manager](../software/meet-management/hy-tek-meet-manager.md) will talk to. See
-[The Interface](../software/meet-management/the-interface.md) for the 1988 announcement and the
+[The Interface](../software/meet-management/hy-tek-meet-manager.md#the-interface) for the 1988 announcement and the
 [vendors](index.md) register for the companies this wiki covers.

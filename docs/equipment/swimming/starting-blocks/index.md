@@ -481,6 +481,8 @@ overview they refer back to.
 | [S.R. Smith Varsity Deluxe](srsmith-varsity-deluxe.md) | S.R. Smith | Not documented here | Not documented here | In the U.S. product directory; not in the 2021 or 2024 brochure charts |
 | [S.R. Smith Anti Wave blocks](srsmith-anti-wave-starting-blocks.md) | S.R. Smith (Australia) | Fixed (600) or five-position (650 Launch) | Not documented here | Listed 2019 |
 | [S.R. Smith Quikblox](quikblox.md) | S.R. Smith | Not documented here | Built-in strobe | Advertised 2002 |
+| [S.R. Smith RecordQuest](srsmith-recordquest.md) | S.R. Smith | Not documented here | None, one or two start strobes | Listed 2012 |
+| [S.R. Smith Universal](srsmith-universal.md) | S.R. Smith | Not documented here | Not documented here | Instructions dated 2006; listed 2014 |
 | [Spectrum Xcellerator](spectrum-xcellerator.md) | Spectrum Aquatics | Footrest, 12 positions | Timing top sold separately (dual post) | First used July 2010, per its trademark; to be retired 31 December 2026 |
 | [Spectrum Record Breaker](spectrum-record-breaker.md) | Spectrum Aquatics | Optional; pre-drilled for a track wedge | Timing top sold separately | Drawn by 2010; to be retired 31 December 2026 |
 | [Spectrum Dash](spectrum-dash.md) | Spectrum Aquatics | Optional; upgrade kit adds the Sprint wedge | Timing top sold separately (dual post) | Introduced August 2026 |
@@ -504,7 +506,8 @@ OSB11 and OSB14 blocks and the OSB12 top share.
 | [Paragon Quickset anchor](paragon-quickset.md) | Paragon Aquatics | Single leg | By hand, no tools | `23302` |
 | [Paragon Paraflyte anchor](paragon-paraflyte-anchor.md) | Paragon Aquatics | Single leg | Bolted, tools needed | `22201`, `22501` |
 | [Paragon Competitor Dual-Wedge anchor](paragon-competitor-anchor.md) | Paragon Aquatics | Two legs | By hand, no tools | `23103DW`, `23140DW` |
-| [S.R. Smith RockSolid anchor](srsmith-rocksolid-anchor.md) | S.R. Smith | Single or dual post | Bolt-tightened wedge | `27-107`, `27-108` |
+| [S.R. Smith RockSolid anchor](srsmith-rocksolid-anchor.md) | S.R. Smith | Single or dual post | Bolt-tightened wedge | `27-107`, `27-107P`, `27-108` |
+| [S.R. Smith dual-post anchor](srsmith-dual-post-anchor.md) | S.R. Smith | Dual post | Two plain sockets with caps | `27-105` |
 | [Seiko SB-10 anchor](seiko-sb-10-anchor.md) | Seiko | `SB-200SL`, `SB-100S` | Frame set into the end wall, four threaded posts | `SB-10` |
 | [Spectrum single-post anchor](spectrum-single-post-anchor.md) | Spectrum Aquatics | Single post | By hand, pin and slot | `21700`, `21700-02` |
 | [Spectrum dual-post anchor](spectrum-dual-post-anchor.md) | Spectrum Aquatics | Dual post | Two sleeves with caps; blocks may add an expansion lock | `24070`, `24071` |

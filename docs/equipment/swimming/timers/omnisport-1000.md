@@ -127,7 +127,7 @@ controller can also take times from an OmniSport 1000 for track.[^as5000]
 ## Meet-management software
 
 The meet computer connects to a 25-pin socket marked PORT 1 on top of the console, through a
-standard RS-232 cable.[^hytek1000] Hy-Tek sold its link, [The Interface](../../../software/meet-management/the-interface.md),
+standard RS-232 cable.[^hytek1000] Hy-Tek sold its link, [The Interface](../../../software/meet-management/hy-tek-meet-manager.md#the-interface),
 as a separate product, and by August 1991 it supported the Daktronics console.[^sw9108hy]
 
 In Hy-Tek's program the times arrive in the background during the meet. A race is saved to the

@@ -27,6 +27,9 @@ Sources, all read 2026-12-19:
     dives may need correcting in Dive Live afterwards; mentions possible limits in Gen7 on sub-events.
   - FAQ, https://scoresandmore.live/faq-3/ . Confirms the CTS link.
 
+  - USA Diving's event organizer procedures of April 2026 accept Dive Live beside DiveMeets for
+    registration at sanctioned events, checking membership by API (see divemeets.md). Verified.
+
 Inferred: the publisher is called Scores and More, from the web and GitHub addresses only.
 Not found: the legal name of the publisher, launch date, price, links to other makers' consoles. The
 site menu also shows a Swimcloud and Hy-Tek integration page, not read.

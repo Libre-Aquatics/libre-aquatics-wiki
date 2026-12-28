@@ -62,7 +62,7 @@ their equipment.
 | [Swiss Timing](swiss-timing.md) | Corgémont, Switzerland | Quantum Aquatics, ARES 21 and OSM timing consoles, StartTime starting devices, in-block loudspeakers, the OBL2 Pro backstroke ledge and Calypso scoreboards, sold under the Omega brand |
 | [Take Your Mark](take-your-mark.md) | Not established | A timing console reached by shared file rather than by cable |
 | [Taroda Industries](taroda-industries.md) | Chicago, Illinois, United States | The Kyroscope meet timer from 1969, its printing successors, the Kyroscope pace clock and the AH-1200 horn start |
-| [Time Drops](time-drops.md) | Walnut Creek, California, United States | A wireless timing system of keyfob buttons and a tablet controller |
+| [Time Drops](time-drops.md) | Walnut Creek, California, United States | A wireless timing system of keyfob buttons, a battery-powered controller and a tablet app |
 | [Wylas Timing](wylas-timing.md) | Not established | A wireless timing system for six to ten lanes, with its own screen displays |
 
 ### Pool and training equipment
@@ -112,6 +112,7 @@ These companies make no equipment. They publish or developed the programs listed
 | [Hy-Tek Sports Software](hy-tek.md) | New Bern, North Carolina, United States | No equipment; the Meet Manager, Team Manager and Workout Manager software the consoles interface with |
 | [Integrated Sports Systems (ISS)](integrated-sports-systems.md) | Not established | No equipment; diving and artistic swimming scoring software, supplied to Swiss Timing as DIV and SWA Scoring Manager |
 | [Lab Software Associates](lab-software-associates.md) | Wilton, Connecticut, United States | No equipment; the LSA SwimMeet and SwimTeam programs |
+| [Meet Control LLC](meet-control.md) | United States | No equipment; the DiveMeets diving entry website and meet program |
 | [Splash Software](splash-software.md) | Spiegel bei Bern, Switzerland | No equipment; Splash Meet Manager, whose author also maintains the Lenex exchange format |
 
 ### Distributors and service
@@ -146,14 +147,19 @@ and display manufacturers supply or recommend.
 |---|---|---|
 | [Cantex](cantex.md) | Fort Worth, Texas, United States | No timing equipment; the 5133707 junction box ALGE-Timing names for its in-deck terminal |
 | [Carlon](carlon.md) | Not established (an ABB brand) | No timing equipment; junction boxes CTS, Daktronics and ALGE-Timing name for deck and wall plates |
+| [Digi International](digi-international.md) | Not established | No timing equipment; the Edgeport converters DiveMeets adapted for judges' key pads |
 | [FTDI](ftdi.md) | Not established | USB interface products named in Superior Swim Timing documentation |
+| [Hangzhou Roombanker Technology](roombanker.md) | China | No timing equipment; the DSBC-110 button whose FCC identifier Time Drops gives for its PB-2 |
 | [IPEX](ipex.md) | Not established | No timing equipment; the Scepter JB446 junction box listed in CTS's architectural guidelines |
 | [Lapp](lapp.md) | Stuttgart, Germany | No timing equipment; the ÖLFLEX CLASSIC 110 CY cable ALGE-Timing names for its in-deck terminal |
+| [MazingTree](mazingtree.md) | Plymouth, England | The JPad wireless keypad for diving judges |
 | [Mityvac](mityvac.md) | Not established | No timing equipment; the hand pump Colorado Time Systems sells as the VP-2 |
 | [MosChip Semiconductor](moschip.md) | India | No timing equipment; the MCS7840 bridge chip that the later Trycom TRP-C08H appears to use |
 | [NovaStar](novastar.md) | Xi'an, China | The MCTRL and VX4 LED display controllers CTS ships with its video boards |
 | [Prolific Technology](prolific.md) | Not established | No timing equipment; the PL-2303 chips whose driver is installed with the INT131 and TRP-C08H |
+| [Radio Shack](radio-shack.md) | Not established | No timing equipment; a USB serial cable DiveMeets supplied a driver for |
 | [Trycom Technology](trycom.md) | Taiwan | USB and serial converters, including the TRP-C08H base unit of the Swiss Timing INT131 |
+| [Verifone](verifone.md) | Not established | No timing equipment; payment key pads that DiveMeets accepts as score pads |
 
 ### Parent companies
 

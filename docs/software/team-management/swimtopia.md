@@ -146,7 +146,7 @@ sites and displaying league standings.[^leaguefeat]
 ## Meet management
 
 Teams run meets in the company's own program, now called Swimtopia Meet and covered on [its own
-page](../meet-management/meet-maestro.md). It is included in the subscription, and
+page](../meet-management/meet-maestro.md). As of November 2026 the help pages described it as included in every subscription, and
 results pass back to the team site when the meet is closed.[^leaguefeat][^results] A meet can also be
 run in another program, using the files described below.
 

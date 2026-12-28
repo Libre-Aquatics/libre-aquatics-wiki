@@ -215,6 +215,7 @@ semi-automatic timing in sanctioned competition since April 13, 2023.[^blog]
 | Product | Manufacturer | Form | Status |
 |---|---|---|---|
 | [Dolphin Wireless Stopwatch Timing System](dolphin.md) | Colorado Time Systems | Wireless stopwatches, synchronized start | Current |
+| [Time Drops](../../../vendors/time-drops.md) | Time Drops | Wireless keyfob buttons, a radio start adapter and a tablet app | Current |
 
 The [DIGI Sport-Event-Timer](digi-sport-event-timer.md) is a semi-automatic system that writes
 its results to files for the [EasyWk](../../../software/meet-management/easywk.md) meet program.
@@ -231,9 +232,12 @@ Other manufacturers sell semi-automatic equipment this wiki has not yet document
 wired buttons as an alternative to touchpads for facilities on smaller budgets, with two
 buttons per lane in place of a pad.[^ist] ALGE-Timing sells its semi-automatic package in
 both a cabled form and a radio form, each covering eight lanes plus the start
-channel, built around its [Timy](../timers/alge-timy.md) timer.[^alge] Time Drops and Wylas Timing are newer entrants whose wireless buttons and
-phone-based watches take the start through an adapter cabled to an existing electronic
-start system.[^timedrops][^wylas]
+channel, built around its [Timy](../timers/alge-timy.md) timer.[^alge] The phone-based watches of
+[Wylas Timing](../../../vendors/wylas-timing.md) take the start from an existing electronic start system,
+as the Time Drops buttons do through a radio adapter plugged into it.[^timedrops][^wylas]
+
+Seiko timing at Japanese championships has used [grip switches](pushbutton/seiko-grip-switch.md) with a
+laptop program, the [DPS](seiko-dps.md), as backup timing.
 
 ## See also
 

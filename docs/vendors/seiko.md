@@ -148,7 +148,7 @@ printing timer that takes the start, touch and relay signals for up to ten lanes
 
 | Kind | Current | Earlier |
 |---|---|---|
-| [Printing timer](../equipment/swimming/timers/index.md) | [PT-9000](../equipment/swimming/timers/seiko-pt-9000.md) | [PT-7000](../equipment/swimming/timers/seiko-pt-7000.md), [PT-8000](../equipment/swimming/timers/seiko-pt-8000.md) |
+| [Printing timer](../equipment/swimming/timers/index.md) | [PT-9000](../equipment/swimming/timers/seiko-pt-9000.md) | [PT-6000](../equipment/swimming/timers/seiko-pt-6000.md), [PT-7000](../equipment/swimming/timers/seiko-pt-7000.md), [PT-8000](../equipment/swimming/timers/seiko-pt-8000.md) |
 | [Start sound generator](../equipment/swimming/starter/index.md) | [PS-1400](../equipment/swimming/starter/seiko-ps-1400.md) | [PS-1200](../equipment/swimming/starter/seiko-ps-1200.md), [PS-1300](../equipment/swimming/starter/seiko-ps-1300.md) |
 | Portable starter, for any sport | [Electronic Starting System](../equipment/swimming/starter/seiko-electronic-starting-system.md) | [PS-105](../equipment/swimming/starter/seiko-ps-105.md), [PS-107](../equipment/swimming/starter/seiko-ps-107.md), [PS-109](../equipment/swimming/starter/seiko-ps-109.md) |
 | Touch plates, Seiko's name for [touchpads](../equipment/swimming/touchpad/index.md) | [AQUA type](../equipment/swimming/touchpad/seiko-aqua-touch-plate.md), [full-frame type](../equipment/swimming/touchpad/seiko-full-frame-touch-plate.md) | |
@@ -159,7 +159,7 @@ printing timer that takes the start, touch and relay signals for up to ten lanes
 | Lap counting | [Underwater lap display](../equipment/swimming/accessories/seiko-underwater-lap-display.md) | |
 | Video | [Underwater high-speed video](../equipment/common/photo-finish/seiko-high-speed-video-system.md) | |
 
-The catalogue also has a light signal for swimmers with a hearing impairment, results software, [scoreboards](../equipment/common/scoreboard/index.md), and systems
+The catalogue also has a light signal for swimmers with a hearing impairment, [results software](../software/meet-management/seiko-result-system.md), [scoreboards](../equipment/common/scoreboard/index.md), and systems
 for diving, artistic swimming and water polo.[^catalogue] The athletics range includes photo-finish cameras, the
 `PS-200` start signal generator, photobeams and wind gauges.[^rikujyo]
 

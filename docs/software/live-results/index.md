@@ -40,6 +40,8 @@ be missing from the other.[^swimcloud]
   [Splash Meet Manager](../meet-management/splash-meet-manager.md).
 - [SST Scoreboard App](sst-scoreboard-app.md): a spectator app fed from the
   [SST App Server](../timing/sst-app-server.md).
+- [Time Drops Live!](time-drops-live.md): a spectator app for meets timed with the
+  [Time Drops](../../vendors/time-drops.md) system.
 - [Swimnerd Live](swimnerd-live.md): live results on internet-connected screens.
 - [Swimrankings](swimrankings.md): the results and rankings database that issues the meet,
   club and athlete identifiers carried in [Lenex](../file-formats/lenex.md) files.

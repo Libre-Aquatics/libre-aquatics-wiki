@@ -94,6 +94,8 @@ Adapters and receivers that carry data to a board are under
 | [TRP-C08E](trycom-trp-c08e.md) | Trycom Technology | USB converter to two RS232 and two RS422/485 ports |
 | [TRP-C08D](trycom-trp-c08d.md) | Trycom Technology | USB converter to one RS232 and one RS422/485 port |
 | [TRP-C08](trycom-trp-c08.md) | Trycom Technology | Single-port USB converter |
+| [Edgeport](digi-edgeport.md) | Digi International | Adds serial ports to a computer over USB; adapted for diving judges' key pads |
+| [USB serial cable](radio-shack-usb-serial-cable.md) | Radio Shack | USB-to-serial cable supported by DiveMeets |
 
 ### Transport and storage
 
@@ -103,6 +105,7 @@ Adapters and receivers that carry data to a board are under
 | [Scoreboard caddy](scoreboard-caddy.md) | Colorado Time Systems | Wheeled frame for up to five full-size LED or light-reflective modules |
 | [Mini scoreboard caddy](cad-mini.md) | Colorado Time Systems | Wheeled frame for four or five scoreboard modules |
 | [WM-4 and WM-5](cts-wm-4.md) | Colorado Time Systems | Wall brackets for flip-digit scoreboard modules and shot clocks |
+| [CA-1 case](time-drops-ca-1.md) | Time Drops | Carrying case for the Time Drops timing system |
 | [CAD-P](cts-cad-p.md) | Colorado Time Systems | Wheeled frame for a 60 in portable flip-digit scoreboard |
 
 ### Audio

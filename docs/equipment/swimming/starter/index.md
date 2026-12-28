@@ -374,10 +374,13 @@ smaller units on the start cable. Its semi-automatic systems use a speaker start
 | [ASC3 start clock](alge-asc3.md) | `ASC3` | LED start clock for interval starts | Current |
 
 [Taroda Industries](../../../vendors/taroda-industries.md) and
-[Kyrotech](../../../vendors/kyrotech.md) sold start systems alongside their meet timers.
+[Kyrotech](../../../vendors/kyrotech.md) sold start systems alongside their meet timers, and
+[Time Drops](../../../vendors/time-drops.md) makes start devices for its wireless timing system.
 
 | Product | Part number | Family / tier | Status |
 |---|---|---|---|
+| [Time Drops SA-1](time-drops-sa-1.md) | `SA-1` | Radio adapter for an existing start system | Current |
+| [Time Drops ST-1 Mini-Starter](time-drops-st-1.md) | `ST-1` | Microphone and start tone for an external speaker | Current |
 | [Kyroscope AH-1200](kyroscope-ah-1200.md) | `AH-1200` | Portable horn start and public address | Introduced 1980 |
 | [Tec-Start](kyrotech-tec-start.md) | Not published | Electronic start and public address with lane speakers | Advertised from 1984 |
 | [Champion P/A-Starter MC 201A](mct-champion-mc-201a.md) | `MC 201A` | Portable start and public address with flash | Advertised 1984 |

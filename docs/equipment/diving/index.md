@@ -51,6 +51,9 @@ their connections.
   hand-held controllers that serve as judge consoles through a base station
 - [Omega MTE judge's keypad](omega-mte-keypads.md): Swiss Timing's handheld ZigBee scoring
   keypad, used with DIV Scoring Manager
+- [JPad](jpad.md): MazingTree's 433 MHz wireless judging keypad
+- [Verifone key pad](verifone-key-pad.md): a payment keypad that
+  [DiveMeets](../../software/diving-artistic-swimming/divemeets.md) accepts as a score pad
 
 ### Base stations and interface boxes
 

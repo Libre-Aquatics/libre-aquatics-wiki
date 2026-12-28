@@ -84,6 +84,8 @@ CTS's 2019 water polo firmware sheet.[^f1026]
   WPO console.
 - [Streamline](streamline.md): scoreboard and live-streaming software offered by JS
   PROdisplays.
+- [Time Drops Scoreboard](time-drops-scoreboard.md): shows lane times from the
+  [Time Drops](../../vendors/time-drops.md) system on a television, tablet or video board.
 - [TriCaster](tricaster.md): the live video production system that SWA Scoring Manager has an
   interface to.
 

@@ -34,6 +34,9 @@ Sources and what each supports:
 - S.R.Smith, Starting Blocks brochure, later undated edition (file 98866; says World Aquatics, formerly FINA, so 2023 or later), held as s-r-smith-starting-blocks-brochure-98866.pdf, from https://srsmith.com/media/phnn1ric/98866_sl_startingblocks_8-5x11_brochure_pages_nocrops.pdf via the Wayback Machine; read in full.
   p. 15: setback 18 in to anchor centre; 17-29.5 in from the edge of the deck up to the front edge of the top;
   footboard 24 x 20 in; part LEGACY IIA.
+- S.R. Smith, Legacy II instructions 06-658 (June 2004), and 2012 catalog; read for srsmith-rocksolid-anchor.md on 2026-12-25.
+  06-658: supplied with the 27-105 anchor, 18 in setback, and the frame lifts straight out. 2012 catalog: a Legacy II Side Mount,
+  dated 2006 in the timeline, setback 16-26 in, on anchor 27-108.
 Not verified: introduction date; how it relates to the Legacy beyond the name.
 -->
 

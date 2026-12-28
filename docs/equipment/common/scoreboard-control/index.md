@@ -114,6 +114,7 @@ than by who made it, so a NovaStar controller and a CTS adapter sit in the same 
 | [WTN-DB](alge-wtn-db.md) | ALGE-Timing | Radio receiver that clips to an ALGE display board | Current |
 | [SST scoreboard adapter](sst-scoreboard-adapter.md) | Superior Swim Timing | USB-to-serial adapter for earlier SST timers | Named in the current SST manual |
 | [SST wireless adapter](sst-wireless-adapter.md) | Superior Swim Timing | Wireless adapter for Daktronics scoreboards | Listed 2026 |
+| [SBA-1](time-drops-sba-1.md) | Time Drops | Wi-Fi adapter for serial numeric scoreboards | Listed 2026 |
 | [WTTC-1](wttc-1.md) | Colorado Time Systems | Tabletop controller for multisport boards and water polo | Current |
 | [D-CKN](alge-d-ckn.md) | ALGE-Timing | Keypad terminal for multisport and water polo boards, wired or radio | Current |
 | [WHC-1](whc-1.md) | Colorado Time Systems | Handheld controller for multisport boards | Documented |

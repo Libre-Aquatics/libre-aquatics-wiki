@@ -24,7 +24,7 @@ export const REDIRECTS = {
   '/team-management/': '/software/team-management/',
   '/software/hy-tek-meet-manager/': '/software/meet-management/hy-tek-meet-manager/',
   '/software/activeworks-swim-manager/': '/software/meet-management/activeworks-swim-manager/',
-  '/software/the-interface/': '/software/meet-management/the-interface/',
+  '/software/the-interface/': '/software/meet-management/hy-tek-meet-manager/',
   '/software/swimtime/': '/software/meet-management/swimtime/',
   '/software/alge-swim-manager/': '/software/meet-management/alge-swim-manager/',
   '/software/splash-meet-manager/': '/software/meet-management/splash-meet-manager/',
@@ -219,4 +219,7 @@ export const REDIRECTS = {
   // 2026-12-09: Paragon platform pages regrouped by catalogue series.
   '/equipment/swimming/starting-blocks/track-start-competitor/': '/equipment/swimming/starting-blocks/paragon-track-start-platforms/',
   '/equipment/swimming/starting-blocks/paragon-paraflyte/': '/equipment/swimming/starting-blocks/paragon-standard-platforms/',
+
+  // 2026-12-28: The Interface merged into the Meet Manager article.
+  '/software/meet-management/the-interface/': '/software/meet-management/hy-tek-meet-manager/',
 };

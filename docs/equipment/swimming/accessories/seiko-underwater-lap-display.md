@@ -19,7 +19,7 @@ infobox:
   - label: Power
     value: '12 V DC'
   - label: Used with
-    value: '[Seiko PT-9000](equipment/swimming/timers/seiko-pt-9000.md)'
+    value: '[Seiko PT-9000](equipment/swimming/timers/seiko-pt-9000.md); [Seiko PT-7000](equipment/swimming/timers/seiko-pt-7000.md)'
 ---
 
 <!--

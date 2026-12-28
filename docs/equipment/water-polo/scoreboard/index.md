@@ -1,7 +1,7 @@
 ---
 title: Water polo scoreboards
-description: "Water polo scoreboards show the score, period, game clock and shot clock, with exclusions on some boards. Covers Daktronics and Swiss Timing Calypso boards."
-updated: 2026-12-11
+description: "Water polo scoreboards show the score, period, game clock and shot clock, with exclusions on some boards. Covers Daktronics, Colorado and Calypso boards."
+updated: 2026-12-28
 tags:
   - Equipment
   - Scoring
@@ -61,7 +61,8 @@ lines in one column. An alphanumeric line can carry the team names. The
 Swiss Timing's earlier ARES timing system and its Saturn controller as compatible
 sources.[^calypso][^calypsods][^wpo] Colorado Time Systems' wireless [Otter](../../common/scoreboard/otter.md)
 numeric boards, launched around 2015, include a water polo version that can also take a cable
-from a System 6 timing console.[^cat2015]
+from a System 6 timing console.[^cat2015] The company's earlier [P-2](cts-p-2.md), sold from about
+1990, was a portable flip-digit board with its own battery and keyboard console.[^p2web]
 
 ## Articles
 
@@ -70,6 +71,7 @@ from a System 6 timing console.[^cat2015]
 | [WP-2101](wp-2101.md) | Daktronics | Scoreboard with game clock, team scores, period, shot clock and timeouts left |
 | [WP-2102](wp-2102.md) | Daktronics | Penalty module mounted below a WP-2101 |
 | [WP-2103](wp-2103.md) | Daktronics | Portable battery-powered display of game time and shot time |
+| [P-2](cts-p-2.md) | Colorado Time Systems | Discontinued portable flip-digit board with game clock, scores and period |
 
 ## See also
 
@@ -93,4 +95,5 @@ See everything tagged [Water polo](../../../categories.md).
 [^calypso]: Swiss Timing, Calypso 8-digit LED Scoreboard User's Manual (3403.500, version 2.2, August 2016), 5.1.
 [^calypsods]: [Swiss Timing, Calypso Modular Scoreboards datasheet](https://www.swisstiming.com/pdfs/DOCM_AQ_CalypsoWhite_1015_EN.pdf) (Calypso_White/10-2015).
 [^wpo]: Swiss Timing, Calypso WPO Console Instructions for Use (3403.504.02, version 2.7, January 2026), shot clock settings.
+[^p2web]: [Colorado Time Systems, Model P-2 product page](https://web.archive.org/web/20021204114522/http://www.coloradotime.com:80/aquaticproducts/light_reflective/prod_p2.asp) (archived December 2002).
 [^cat2015]: Colorado Time Systems, Complete Timing, Scoring, Training and Display Solutions catalogue (2015), Numeric Scoreboards section.

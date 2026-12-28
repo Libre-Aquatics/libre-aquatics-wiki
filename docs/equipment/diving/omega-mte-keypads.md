@@ -51,6 +51,8 @@ either wireless through an XBee connector or cabled through Swiss Timing's INT 1
 second port for a panel split across the pool. DV quick start (2014): wired or wireless.
 SWA Scoring Manager also lists them. The datasheet says ZigBee and the DIV manual XBee; XBee is a
 ZigBee-family radio module, but no source says the MTE master is an XBee.
+DiveRecorder's third-party page (archived 15 September 2024, see diverecorder.md) says the MTE works
+with that program and that several events at once need more than one XBee Pro.
 
 Still to research: introduction date; manual; how the wired option works; whether the keypads
 work with Quantum or other Swiss Timing consoles.

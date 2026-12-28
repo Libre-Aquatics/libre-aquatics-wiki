@@ -68,8 +68,15 @@ boards the Ultimate Pace Clock drove in the 1990s. The Ultimate Pace Clock guide
 4009 and 3009 and its own UPC-LR and UPC-LED displays, not the P-series, so that statement is not
 supported by any held source.
 
-Not established: introduction and end-of-sale dates, the B/S/O indicator type, price, whether a
-P-1 can show a water polo layout.
+Added 2026-12-28: CTS web page for the P-1, archived May 2002
+(web.archive.org/web/20020531113013/http://www.coloradotime.com:80/stadiumproducts/light_reflective/prod_p1.asp),
+repeats the size and weight, lists what comes with the board (stands, console, 40 W speaker,
+microphone, ten tunes, sign strip) and names soccer, lacrosse, football, field
+hockey, basketball and baseball as its sports. The online shop had it at $2,450 in January 2006
+(web.archive.org/web/20060109004723/http://secure.coloradotime.com/cartgenie/prodList.asp?scat=20).
+The P-2 has the same size and weight and differs in its sign strip.
+
+Not established: introduction and end-of-sale dates, the B/S/O indicator type.
 
 Sources:
   - Colorado Display Systems (Colorado Time Systems), Scoreboard Catalog, rev. 03/06 (2006), p. 4 (verified;

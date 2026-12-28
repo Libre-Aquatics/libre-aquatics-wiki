@@ -206,7 +206,7 @@ the shared overview they refer back to.
 | [Slim pace clock](slim-pace-clock.md) | Colorado Time Systems | Wall-mounted LED clock, four or six digits, `MS-0037`–`MS-0040` | Current |
 | [Deck clock](deck-clock.md) | Colorado Time Systems | Portable game, shot and pace clock, `MS-0043`–`MS-0045` | Current |
 | [Pace Clock/Shot Clock](pace-clock-shot-clock.md) | Colorado Time Systems | 10 in LED pace and shot clocks, wired `PC-` and 900 MHz `PCW-`, Standard, Portable and Pro | Current[^f904] |
-| [SASC9](sasc9.md) | Colorado Time Systems | 9 in LED pace clock and water polo shot clock, two or four digits | Listed by CTS 2002–2004 |
+| [SASC9](sasc9.md) | Colorado Time Systems | 9 in LED pace clock and water polo shot clock, two or four digits | Discontinued; listed by CTS 2002–2004 |
 | [Counsilman Pace Clock](counsilman-pace-clock.md) | James Counsilman | Electric sweep-hand clock sold by mail, and the battery Porta-Pace | Advertised 1964–1971[^couns64] |
 | [STS giant pace clock](sts-giant-pace-clock.md) | [Swim Training Supply](../../../vendors/swim-training-supply.md) | 42 in wall or floor clock | Advertised 1962–1977[^sts64][^sts77] |
 | [Kyroscope pace clock](kyroscope-pace-clock.md) | Taroda Industries | Programmable digital pace clock | Advertised 1974–1982[^kyroscope74][^taroda82] |

@@ -2,7 +2,7 @@
 title: Water polo shot clocks
 seoTitle: Water polo shot clocks and horns
 description: "Water polo shot clocks: the deck displays at each end of the pool that show possession time, the horn units that power them, and models by maker."
-updated: 2026-12-11
+updated: 2026-12-28
 tags:
   - Equipment
   - Timing
@@ -76,8 +76,9 @@ product in full, and this page is the shared overview they refer back to.
 | [Deck Clock](../../common/pace-clock/deck-clock.md) | Colorado Time Systems | 10 in shot-time and 5 in game-time digits | 2.4 GHz wireless or cable; also a pace clock |
 | [Pace Clock/Shot Clock](../../common/pace-clock/pace-clock-shot-clock.md) | Colorado Time Systems | 10 in digits | Wired or wireless; also a pace clock |
 | [SC shot clocks](cts-shot-clocks.md) | Colorado Time Systems | Two 9 in or 12 in flip-segment digits | Cabled in pairs to a keyboard console; mains (`SC-1`, `SC-4`) or internal battery (`SC-2`, `SC-5`)[^f410] |
+| [SASC9](../../common/pace-clock/sasc9.md) | Colorado Time Systems | Two or four 9 in LED digits | Cable from a CTS timer; discontinued; four-digit model also a pace clock |
 
-The two Colorado Time Systems LED clocks double as training pace clocks and are filed with the
+The three Colorado Time Systems LED clocks are also training pace clocks and are filed with the
 [pace clocks](../../common/pace-clock/index.md).
 
 ### Related accessories

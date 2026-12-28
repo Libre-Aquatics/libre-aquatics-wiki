@@ -147,6 +147,15 @@ The PowerTime timers are hand-held, and for swimming they run the
 | [PowerTime II](powertime-ii.md) | `3361.900` | [Swimming harness](../deck-cabling/powertime-swimming-harness.md) of pushbutton boxes | Up to 8 | Dates not established |
 | [PowerTime](powertime.md) | Not published | [Swimming harness](../deck-cabling/powertime-swimming-harness.md) of pushbutton boxes | 8 | In service by 1999; succeeded by the PowerTime II |
 
+Seiko's printing timers for swimming are briefcase-style consoles:
+
+| Product | Part number | Deck cabling | Lanes | Status |
+|---|---|---|---|---|
+| [PT-9000](seiko-pt-9000.md) | `PT-9000` | [Seiko lane boxes](../deck-cabling/seiko-lane-box.md) | 10 | Current |
+| [PT-8000](seiko-pt-8000.md) | `PT-8000` | Seiko lane boxes | 10 | Discontinued |
+| [PT-7000](seiko-pt-7000.md) | `PT-7000` | Seiko lane boxes | 10 | Made 1998–2010 |
+| [PT-6000](seiko-pt-6000.md) | `PT-6000` | Not documented here | Not documented here | Advertised as new in 1991; discontinued |
+
 Timers from other makers:
 
 | Product | Part number | Deck cabling | Lanes | Status |
@@ -166,6 +175,7 @@ Timers from other makers:
 | [University of Michigan Automatic Judging and Timing System](avionic-timing-system.md) | Models `AJ`, `AJT1`, `AJT` | Finish pads hinged to the starting blocks | 6 at Michigan | Tried 1961; advertised 1964–1969 |
 | [STS Judge-Aid](sts-judge-aid.md) | Not published | Not documented here | Not documented here | Advertised 1971–1975 |
 | [ZES99](zes99.md) | Not published | Not documented here | Not documented here | Maker not established |
+| [STC-1](time-drops-stc-1.md) | `STC-1` | None; radio buttons and adapters from [Time Drops](../../../vendors/time-drops.md) | Up to 12 | Current |
 | [SST timer](sst-timer.md) | `SST-4P-V3`; `SST-4P-D-V2` (with Daktronics) | [SST](../deck-cabling/sst-lane-harness.md) or Colorado harnesses; Daktronics on the second model | Up to 10 | Current; sold since 2012 or earlier |
 
 Each article covers one console in full (its specifications, connections, and

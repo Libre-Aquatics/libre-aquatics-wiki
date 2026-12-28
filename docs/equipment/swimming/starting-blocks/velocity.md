@@ -200,7 +200,7 @@ above the water.[^brochure2024]
 ## Installation and anchoring
 
 The post models stand in the [RockSolid anchor](srsmith-rocksolid-anchor.md), which is ordered separately: `27-107`
-for one post and `27-108` for two.[^manual] The standard dual-post block can also use a plain anchor,
+for one post and `27-108` for two.[^manual] The standard dual-post block can also use a [plain anchor](srsmith-dual-post-anchor.md),
 `27-105`.[^manual][^spec322]
 
 The instructions cover new and existing decks. In an existing deck, the installer cores a hole at least 6-1/2 in

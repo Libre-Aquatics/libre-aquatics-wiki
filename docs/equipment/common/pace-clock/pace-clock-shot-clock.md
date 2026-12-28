@@ -1,7 +1,7 @@
 ---
 title: Colorado Time Systems Pace Clock/Shot Clock
 description: "The Colorado Time Systems Pace Clock/Shot Clock is a line of portable 10-inch LED clocks, wired or 900 MHz wireless, for training and water polo."
-updated: 2026-10-01
+updated: 2026-12-28
 tags:
   - Equipment
   - Timing
@@ -26,7 +26,7 @@ infobox:
   - label: Power
     value: 110 V AC 60 Hz or 220 V AC 50 Hz; internal battery on Portable and Pro
   - label: Introduced
-    value: By 2006
+    value: By December 2004
   - label: Status
     value: Current (2026); `PCW-PORTABLE` no longer listed
   - label: Manual
@@ -113,7 +113,11 @@ not read, not cited. Wayback Machine offline during this pass.
 
 Not used: the older SC-1/2/4/5 shot clocks (F410, and the timer-driven version in F732, whose title says "SCs" as a plural), a separate product family; see cts-shot-clocks.md.
 
-Still open: first year of sale (before 2006?); firmware 2.0 date; when the PCW-PORTABLE was
+Added 2026-12-28: CTS web pages for the Basic (6 December 2004) and Pro (20 December 2004) clocks and
+the online shop list (9 January 2005), all from the Internet Archive, move the first known date back
+from 2006. Neither page mentions a radio, so these were probably the wired clocks.
+
+Still open: exact first sale date; firmware 2.0 date; when the PCW-PORTABLE was
 dropped (after the 2015 catalogue, before the 07/25 sheet; the 08/12 sheets already omit it);
 digit colour options on the current wireless models; PC-FMK details; the "about 70 lb" figure.
 Maintenance checklist (3 December 2026): F904 (Rev 1106 and 202507), F891, F890 and F910 were read; each gives the same overnight charge after use and nothing else. CTS checklist has no pace-clock rows.
@@ -124,8 +128,8 @@ four 10 in digits, sold for swim training and as water polo shot clocks. It come
 versions, Standard, Portable and Pro, each made wired (`PC-` part numbers) or with a 900 MHz
 radio (`PCW-`).[^ds25][^mtc2008] The Pro adds fifteen training modes driven by touchpads,
 start systems and relay platforms, and shows data from a CTS timing console in several
-sports.[^f904] CTS's guide to the wireless Pro dates back to 2006, and the line is still on
-sale in 2026.[^f904a][^ctstrain]
+sports.[^f904] The first two models were on CTS's website in December 2004, and the line is still on
+sale in 2026.[^basic2004][^pro2004][^ctstrain]
 
 ## Models
 
@@ -293,6 +297,12 @@ shield and an FCC label. A converted clock shows its channel at power-up.[^f917]
 
 This section dates the line and the changes between its documents.
 
+CTS had web pages for a Basic and a Pro Pace Clock in December 2004, a few weeks after the last
+known copy of its page for the earlier [SASC9](sasc9.md).[^basic2004][^pro2004] Both had
+the present case size, and neither page mentions a radio. The Basic became a shot clock with an add-on water polo kit, which
+held a battery and a horn.[^basic2004] In January 2005 CTS's online shop asked $775 for the Basic and
+$975 for the Pro.[^shop2005]
+
 The earliest edition of the wireless Pro guide F904 found is revision 1106, copyright
 2006.[^f904a] The
 University of North Carolina chose wireless clocks in an upgrade it decided on in
@@ -365,6 +375,9 @@ out, and Poolweb the `PCW-PRO` at $2,186.50 with an extended lead time.[^shop][^
 ## References
 
 [^f904]: [Colorado Time Systems, Wireless Pro Pace Clock and Shot Clock User Guide (F904 Rev. 202507)](https://coloradotime.com/hubfs/CTS%20Website%20%20Assets/Manuals/Training%20Tools/Pace%20Clocks/WirelessProPaceClock.pdf).
+[^basic2004]: [Colorado Time Systems, Basic Pace Clock](https://web.archive.org/web/20041206081052/http://www.coloradotime.com:80/aquaticproducts/light_reflective/prod_basic_pace_clock.asp) (archived December 2004).
+[^pro2004]: [Colorado Time Systems, Pro Pace Clock/Shot Clock](https://web.archive.org/web/20041220114306/http://www.coloradotime.com:80/aquaticproducts/light_reflective/prod_pro_pace_clock.asp) (archived December 2004).
+[^shop2005]: [Colorado Time Systems online shop, Pace Clocks](https://web.archive.org/web/20050109121729/http://secure.coloradotime.com:80/cartgenie/prodList.asp?scat=15) (archived January 2005).
 [^f904a]: Colorado Time Systems, Wireless Pro Pace Clock and Shot Clock User Guide (F904 Rev. 1106, ©2006).
 [^f891]: [Colorado Time Systems, Pro Pace Clock and Shot Clock User Guide (F891 Rev. 202008)](https://coloradotime.com/hubfs/CTS%20Website%20%20Assets/Manuals/Shot%20Clocks/ProPaceClock.pdf), appendix.
 [^f890]: [Colorado Time Systems, Basic Pace Clock and Shot Clock User Guide (F890 Rev. 202008)](https://coloradotime.com/hubfs/CTS%20Website%20%20Assets/Manuals/Shot%20Clocks/BasicPaceClock.pdf).

@@ -172,7 +172,7 @@ by 1992, and was listed as a touchpad manufacturer in 1997.[^start][^board][^sys
 
 The 1991 equipment survey describes the Tec-Timer as a ten-lane timer with a built-in
 thermal printer. Kyrotech also promoted it for diving and track. In August 1988,
-Swimming World reported that Hy-Tek's [The Interface](../software/meet-management/the-interface.md)
+Swimming World reported that Hy-Tek's [The Interface](../software/meet-management/hy-tek-meet-manager.md#the-interface)
 would connect Kyrotech equipment to [Meet Manager](../software/meet-management/hy-tek-meet-manager.md).
 The separate IBM PC package supplied a disk and cable. It brought race times and splits
 into the meet program, where they could appear on screen or in a printed report. Hy-Tek

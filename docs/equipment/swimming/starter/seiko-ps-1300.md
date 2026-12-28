@@ -82,7 +82,7 @@ generator: the [PS-1200](seiko-ps-1200.md), then this unit, then the
 Seiko publishes no production dates for it. Its discontinued-product listing gives the
 model, a description and a specification table, but no 製造時期 (manufacturing period)
 and no repair-support end date. Some of Seiko's discontinued listings do carry both:
-the `PT-7000` printing timer, of the previous generation, prints 1998年～2010年 and a
+the [`PT-7000`](../timers/seiko-pt-7000.md) printing timer, of the previous generation, prints 1998年～2010年 and a
 support end of April 2017. Others carry neither, including the `PT-8000` timer that
 ran alongside this unit.[^disc][^pt7000][^pt8000]
 

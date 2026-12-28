@@ -70,7 +70,8 @@ launch notice has no visible date or design credit. Specification SRS-315 was
 written in November 2015. A QuikBlox RecordQuest specification, SRS-305 rev. C,
 documents the combined name by January 2006. It survives on a document mirror.
 The 2012 catalog dates
-initial RockSolid to 2003 and the two-post version to 2009. The RockSolid patent
+initial RockSolid to 2003 and the two-post version to 2009, although the two-post instructions
+(06-704) are dated March 2006. The RockSolid patent
 history distinguishes Svendsen's assignment from the creditors' security entries,
 including the HSBC entry that also lists Custom Molded Products and Zodiac Pool
 Systems. A single-post Velocity page still describes the anchor as patented.
@@ -147,7 +148,8 @@ lists [safety covers](../equipment/swimming/starting-blocks/srsmith-starting-blo
 and a [track start upgrade kit](../equipment/swimming/starting-blocks/srsmith-track-start-upgrade-kit.md).
 An Australian data sheet describes two [Anti Wave retrofit tops](../equipment/swimming/starting-blocks/srsmith-anti-wave-retrofit-platform.md)
 that fit existing Swimplex and PoolDeck frames. Older sources list Quikblox,
-RecordQuest, [Legacy Launch](../equipment/swimming/starting-blocks/srsmith-legacy-launch.md) and Universal. Those names are absent from the
+[RecordQuest](../equipment/swimming/starting-blocks/srsmith-recordquest.md), [Legacy Launch](../equipment/swimming/starting-blocks/srsmith-legacy-launch.md) and
+[Universal](../equipment/swimming/starting-blocks/srsmith-universal.md). Those names are absent from the
 current U.S. starting block directory.[^usblocks][^catalog][^retrofitaus][^catalog2012][^stquik]
 
 S.R. Smith's 2012 product timeline dates its first

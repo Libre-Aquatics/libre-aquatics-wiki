@@ -48,6 +48,7 @@ scoreboards, pace clocks or more than one discipline are under
 | [NLG4](alge-nlg4.md) | ALGE-Timing | Mains charging set for the Timer S4 |
 | [NLG8](alge-nlg8.md) | ALGE-Timing | Mains charging set for the [TdC 8000](../timers/alge-tdc-8000.md) and 8000 plus |
 | [NG13](alge-ng13.md) | ALGE-Timing | Mains charging set for the TdC 8001 |
+| [BA-75](seiko-ba-75.md) | Seiko | 12 V battery listed for the [PT-8000](../timers/seiko-pt-8000.md) printing timer |
 | [NGL13](alge-ngl13.md) | ALGE-Timing | Mains charger for the [STB1 Startbeep](../starter/alge-stb1.md) |
 
 ### Headsets and audio
@@ -104,6 +105,7 @@ scoreboards, pace clocks or more than one discipline are under
 | [MC18](alge-mc18.md) | ALGE-Timing | Banana-socket breakout for the channels of a Timer S4 or TdC 8000 |
 | [OC18](alge-oc18.md) | ALGE-Timing | Opto-isolated channel box for a TdC 8000 |
 | [MC2-S](alge-mc2-s.md) | ALGE-Timing | Adapter for a touchpad and starting platform on each of two lanes, for timing training on a Timy3 |
+| [AT-7000](seiko-at-7000.md) | Seiko | Accessory unit listed with the [PT-8000](../timers/seiko-pt-8000.md) printing timer |
 | [ARES data switcher](ares-data-switcher.md) | Swiss Timing | Option listed for the ARES 21 |
 | [DH-1](dh-1.md) | Swiss Timing | Data handling module for the [OSM6](../timers/osm6.md) |
 
@@ -134,6 +136,7 @@ scoreboards, pace clocks or more than one discipline are under
 | Item | Manufacturer or seller | Use |
 |---|---|---|
 | [Touchpad holders](alge-touchpad-holders.md) | ALGE-Timing | Stainless-steel holders that clamp a [TP touchpad](../touchpad/alge-tp-touchpads.md) to the wall or deck |
+| [Safe-T-Cap](srsmith-safe-t-cap.md) | S.R. Smith | Cover for an empty [RockSolid anchor](../starting-blocks/srsmith-rocksolid-anchor.md) |
 
 ### Transport and storage
 

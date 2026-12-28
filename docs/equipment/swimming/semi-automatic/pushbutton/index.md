@@ -118,6 +118,7 @@ either can be used on either maker's lane wiring.[^dakcompat]
 | [Daktronics Pushbutton](daktronics.md) | Daktronics | Not published | Banana plug into lane module or deck plate | Supplied with deck-cabling systems |
 | [Superior Swim Timing Pushbutton](sst.md) | Superior Swim Timing | Not published | Waterproof connector or banana plug | Current |
 | [Swiss Timing OIT3 Pushbutton](swiss-timing.md) | Swiss Timing | 3 m coiled | Banana plug into a Quantum harness module or deck plate, or a PowerTime | Supplied with Quantum harness sets |
+| [Time Drops PB-2](time-drops-pb-2.md) | Time Drops | None | 2.4 GHz radio to the [STC-1](../../timers/time-drops-stc-1.md) controller | Current |
 | [Omega OIT8 Pushbutton](oit8.md) | Omega Electronics | 5 m | PowerTime | Dates not established |
 
 Each article covers its button in full, its role in the timing layers, how a timer uses

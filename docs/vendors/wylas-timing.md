@@ -45,7 +45,8 @@ function competes with the display vendors this wiki covers.
 This article is a stub. Wylas Timing makes a wireless swimming timing system for six to ten
 lanes that accepts up to three watches per lane alongside touchpads, and whose recorder
 software reaches [Hy-Tek Meet Manager](../software/meet-management/hy-tek-meet-manager.md) over a network
-rather than a serial cable.
+rather than a serial cable. [Swimtopia Meet](../software/meet-management/meet-maestro.md) has supported
+it through a shared folder since October 2021.
 
 The same system drives televisions and large screens around a pool deck as scoreboards; see
 the [semi-automatic timing overview](../equipment/swimming/semi-automatic/index.md) for

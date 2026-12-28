@@ -179,6 +179,8 @@ the shared overview they refer back to.
 | [Databoard](kyrotech-databoard.md) | Kyrotech | Single-line display for the Tec-Timer | Advertised 1985 |
 | [Data-Time scoreboards](data-time-scoreboards.md) | American Sign and Indicator | Numeric eight-lane and portable one-line boards for Data-Time | Advertised 1970–1974 |
 | [Kyroscope digital scoreboard](kyroscope-digital-scoreboard.md) | Taroda Industries | Modular results display for the Kyroscope | Advertised 1973–1976 |
+| [LPS-100](seiko-lps-100.md) | Seiko | Portable electromagnetic board, one display unit per lane | Catalogued 2006 |
+| [ST-306](seiko-st-306.md) | Seiko | Battery-powered six-digit sports timer and display | Manual dated 2009 |
 | [Calypso](calypso.md) | Swiss Timing | Modular LED board of 1–10 lines, eight 24 cm white digits per line, with a 17-character team-name line | Current; datasheet 2015 |
 | [Piccolo](piccolo.md) | Swiss Timing | Indoor alphanumeric board, eight lines of twelve 10 cm characters | Documented 2015 |
 | [Galactica](galactica.md) | Swiss Timing | Alphanumeric scoreboard system for ARES 21 and Quantum Aquatics | Dates not established |

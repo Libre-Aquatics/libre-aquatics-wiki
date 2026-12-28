@@ -364,7 +364,7 @@ This section covers how results left the console for a computer.
 With the optional Data Handling Module, the OSM 6 sent its results to
 [Hy-Tek Meet Manager](../../../software/meet-management/hy-tek-meet-manager.md). The operator could send the
 race just finished, an earlier race, or individual splits.[^sw9108] Hy-Tek's
-[Interface](../../../software/meet-management/the-interface.md) package listed the OSM6 among the consoles it
+[Interface](../../../software/meet-management/hy-tek-meet-manager.md#the-interface) package listed the OSM6 among the consoles it
 supported in 1991.[^sw9108] Hy-Tek's later guide specifies the connection: an OSM 6 Marc II with
 a [DH-1](../accessories/dh-1.md) module, cabled from the data handling socket through a converter from 20 mA to RS-232, at 9600 baud, even parity, seven
 data bits and one stop bit.[^hytek] The link is one way, so Meet Manager cannot test it as it
