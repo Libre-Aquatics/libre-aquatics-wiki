@@ -37,7 +37,10 @@ Sources:
   backplate with 8-1/4 in of travel and 7 positions; a 2015 Campus Rec Magazine and Athletic
   Business announcement of the STS; a Pentair STS brochure, PCA-101. The 5 versus 7 positions
   difference is between the 2015 catalog and the current product page and needs checking.
-Still to research: introduction date of the original PLUS+ kit; read brochure PCA-101.
+- Paragon catalog of May 2010 (held; https://web.archive.org/web/20120905102815/http://www.paragonaquatics.com/images/Paragon_Catalog_051210_reduced.pdf),
+  p. 7, read 2026-12-28: presents PLUS+ as new, with three backplate positions, not the five of 2015. It is not
+  in the catalog of March 2006. Verified. So the kit dates from between March 2006 and May 2010.
+Still to research: exact introduction date of the original PLUS+ kit; read brochure PCA-101.
 -->
 
 This article is a stub. Track Start PLUS+ is a set of [Paragon Aquatics](../../../vendors/paragon-aquatics.md)

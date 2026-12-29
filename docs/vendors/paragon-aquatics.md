@@ -76,7 +76,7 @@ windows (1989). Varsity platforms for the revised NFHS rule (Swimming Technique 
 platform models and new grooved polypropylene top (Swimming Technique February 1991). Redesigned
 water polo goal (Swimming Technique May 1992). 16-page colour catalog (Swimming Technique
 February 1993). Taper-Lock conversion kit for Quickset anchors (Swimming Technique October 1997,
-January 1998). Long Reach Competitor platform credited in Swimming World meet photos, 2000.
+January 1998). Long Reach Competitor platform credited in a swimwear advertisement (H2O Velocity), Swimming World, April, July and August 2000.
 
 Patent: US 5,660,013, Taper-lock anchor, filed 5 Sept 1996, granted 26 Aug 1997, inventors
 Thomas A. Saldarelli, Jerry R. Amato, William J. Duffelmeyer, assignee KDI Paragon Inc (Google

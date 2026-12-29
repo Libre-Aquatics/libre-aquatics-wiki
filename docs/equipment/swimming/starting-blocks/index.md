@@ -471,8 +471,8 @@ overview they refer back to.
 | [Myrtha Track Start Racing Pro](myrtha-track-start-racing-pro.md) | Myrtha Pools | Adjustable footrest | Not documented here | Current |
 | [Myrtha Track Start Absolute](myrtha-track-start-absolute.md) | Myrtha Pools | Five-position footrest | Platform licensed from Omega | Introduced 2009 |
 | [Paragon Standard Platforms](paragon-standard-platforms.md) | Paragon Aquatics | None; STS kit available | Colorado Block adapter kit available | Paraflyte by 1966; catalogued 2015 |
-| [Paragon Track Start Platforms](paragon-track-start-platforms.md) | Paragon Aquatics | Track start top; PLUS+ kit available | Base of the Colorado Block | Catalogued 2015 |
-| [Paragon Competitor](paragon-competitor.md) | Paragon Aquatics | None; STS kit available | Colorado Block adapter kit available | Catalogued 2015 |
+| [Paragon Track Start Platforms](paragon-track-start-platforms.md) | Paragon Aquatics | Track start top; PLUS+ kit available | Base of the Colorado Block | By 1997; current in 2026 |
+| [Paragon Competitor](paragon-competitor.md) | Paragon Aquatics | None; STS kit available | Colorado Block adapter kit available | By 1989; current in 2026 |
 | [Paragon Varsity](paragon-varsity.md) | Paragon Aquatics | Not documented here | Not documented here | Introduced 1990; catalogued 2015 |
 | [S.R. Smith Velocity](velocity.md) | S.R. Smith | Optional five-position wedge, stows under the top | Compatible with CTS and Daktronics timing | Current |
 | [S.R. Smith Legacy](srsmith-legacy.md) | S.R. Smith | None | Not documented here | Listed 2021 |

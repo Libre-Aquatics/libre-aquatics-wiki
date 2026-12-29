@@ -125,6 +125,9 @@ Sources and what each supports:
 - Pentair starting platforms page (fetched 2026-12-09): generic full-height and low-height
   descriptions only; no model names, anchors or spec sheets in the static HTML (product grid is
   script-loaded). Does not confirm the 2015 model list is still current.
+Quickset Dual-Wedge sheet (2 pp., file dated 14 August 2008, still on Pentair's site; held), read 2026-12-28: 14 gauge T304
+body, PVC wedge, 6 in of post in the socket, 6-7/16 in deep overall, for a 2-1/2 in square post. RecSupply lists 22212
+as the cover of the older Quickset anchor and says it does not fit the Dual-Wedge one.
 Dead ends: no Quickset installation sheet or spec sheet SPA 20.90 / SP 10.52 is held; Pentair
 download centre not tried. When the hand-knob Dual-Wedge top replaced the 1997 stamped protrusions
 is not dated by any source (between 1998 and 2015).
@@ -239,8 +242,10 @@ knob by hand. Paragon says the two wedges together stop the platform moving from
 back or from side to side. The wedge assembly is self-contained. When the platform is removed, the assembly stays in the
 socket and the cover (`22213`) is fitted over it. A replacement wedge
 assembly is sold as `23304`. Anchors can be made in custom depths, so that one set of platforms can
-serve pools or ends whose deck stands at different heights above the water.[^pca103] No source
-found dates the change from the 1997 pressed protrusions to the knob-tightened wedge.
+serve pools or ends whose deck stands at different heights above the water.[^pca103] The
+Dual-Wedge version replaced an earlier Quickset anchor, `23301`, between the catalog of March 2006 and August 2008, the
+date of a Paragon sheet that presents the double wedge as new.[^cat2006][^qs2008] That sheet gives the socket as 14 gauge steel and the
+upper wedge as PVC.[^qs2008]
 
 ### Paragon's three anchor styles
 
@@ -276,7 +281,7 @@ Two-legged platforms stand in the Competitor anchor instead, so none of them is 
 ## Installation and mounting
 
 The catalog's sizing procedure starts from the governing body's maximum height above the water.
-The buyer measures B, the distance from the pool wall to the centre of the socket, then chooses
+The buyer measures B, how far the centre of the socket lies behind the pool wall, then chooses
 an A dimension, the height of the top's front edge above the socket, that, added to the height of the deck above the water, stays within that limit. A deck that slopes
 for drainage changes the deck-to-water figure and has to be allowed for.[^pca103]
 
@@ -297,7 +302,7 @@ This section lists add-ons and other equipment that fit Quickset platforms or an
 - Paragon's [safety covers](paragon-platform-safety-covers.md) (`23960` for
   standard tops, `23967` for track start tops) go over the top when the pool is open to the
   public.[^pca103]
-- Quickset basketball hoops (`27001`–`27006`) fit both older and current Quickset anchors and come
+- Quickset [basketball hoops](paragon-basketball-hoops.md) (`27001`–`27006`) fit both older and current Quickset anchors and come
   with or without anchors of their own.[^pca103]
 
 ## Care and maintenance
@@ -355,6 +360,8 @@ Part numbers are those of the 2015 catalog.[^pca103]
 ## References
 
 [^pca103]: [Pentair, Paragon Commercial Swimming Pool Deck Equipment Catalog (PCA-103)](https://flowandfiltrationsolutions.pentair.com/content/dam/extranet/nam/pentair-pool/commercial/deck-equipment/paragon/paragon-deck-catalog-english.pdf) (October 2015).
+[^cat2006]: [Paragon Aquatics, KDI Paragon Swimming Pool Equipment](https://web.archive.org/web/20060423212812/http://www.paragonaquatics.com:80/KDIParagonSwimmingPoolEquipment.pdf) (catalog, March 2006).
+[^qs2008]: [Paragon Aquatics, Quickset Dual-Wedge Starting Platform Anchor](https://www.pentair.com/content/dam/extranet/nam/pentair-pool/commercial/deck-equipment/paragon/paragon-quickset-dual-wedge-starting-platform-anchor.pdf) (file of August 2008).
 [^st8608]: KDI Paragon, QuickSet advertisement, Swimming Technique, August 1986 (repeated to May 1989).
 [^sw8710]: TJ's Swim & Trophy, catalog pages, Swimming World, October 1987, p. 39 (Paragon platforms).
 [^sw8907]: Swimming World, July 1989, "KDI Paragon introduces Quickset platforms", product news.

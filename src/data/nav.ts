@@ -739,6 +739,13 @@ export const nav: NavNode[] = [
                       { title: 'Quickset Anchor', page: 'equipment/swimming/starting-blocks/paragon-quickset.md' },
                       { title: 'Paraflyte Anchor', page: 'equipment/swimming/starting-blocks/paragon-paraflyte-anchor.md' },
                       { title: 'Competitor Dual-Wedge Anchor', page: 'equipment/swimming/starting-blocks/paragon-competitor-anchor.md' },
+                      { title: 'Competitor Anchor Setting Jig', page: 'equipment/swimming/starting-blocks/paragon-setting-jig.md' },
+                      { title: 'Competitor Anchor Wedge Assembly', page: 'equipment/swimming/starting-blocks/paragon-competitor-anchor-wedge.md' },
+                      { title: 'Competitor Anchor Cover', page: 'equipment/swimming/starting-blocks/paragon-competitor-anchor-cover.md' },
+                      { title: 'Anchor Cover Removal Tool', page: 'equipment/swimming/starting-blocks/paragon-anchor-cover-tool.md' },
+                      { title: 'Competitor Anchor Shim', page: 'equipment/swimming/starting-blocks/paragon-competitor-anchor-shim.md' },
+                      { title: 'Competitor Anchor Cap', page: 'equipment/swimming/starting-blocks/paragon-competitor-anchor-cap.md' },
+                      { title: 'Basketball Hoops', page: 'equipment/swimming/starting-blocks/paragon-basketball-hoops.md' },
                     ],
                   },
                   {
@@ -855,6 +862,7 @@ export const nav: NavNode[] = [
                         title: 'Paragon Aquatics',
                         children: [
                           { title: 'Platform Safety Covers', page: 'equipment/swimming/starting-blocks/paragon-platform-safety-covers.md' },
+                          { title: 'Platform Safety Labels', page: 'equipment/swimming/starting-blocks/paragon-platform-safety-labels.md' },
                         ],
                       },
                       {
