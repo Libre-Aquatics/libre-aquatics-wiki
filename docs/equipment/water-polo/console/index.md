@@ -25,7 +25,7 @@ Product facts are from the articles listed in the table, each with its own sourc
 WPO console (Swiss Timing manual 3403.504.02), the WTTC-1 (CTS F1071 and F980), and ARES Water
 Polo (ARES 21 datasheets).
 
-Not covered yet: Daktronics, Seiko and ALGE water polo controllers; manual table equipment
+Not covered yet: Daktronics and ALGE water polo controllers, and Seiko's beyond a stub; manual table equipment
 (exclusion flags, possession indicators).
 -->
 
@@ -82,6 +82,7 @@ product in full, and this page is the shared overview they refer back to.
 | Article | Manufacturer | Type | Sports |
 |---|---|---|---|
 | [Calypso WPO console](calypso-wpo-console.md) | Swiss Timing | Wired keypad console | Water polo |
+| [WP water polo system](seiko-wp-water-polo-system.md) | Seiko (inferred) | Set of wired panels and displays | Water polo |
 | [WTTC-1](../../common/scoreboard-control/wttc-1.md) | Colorado Time Systems | Wireless tabletop controller | Water polo and other sports |
 | [ARES Water Polo](../../../software/timing/ares-water-polo.md) | Swiss Timing | Timing-system software | Water polo |
 

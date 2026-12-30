@@ -159,7 +159,7 @@ printing timer that takes the start, touch and relay signals for up to ten lanes
 | Lap counting | [Underwater lap display](../equipment/swimming/accessories/seiko-underwater-lap-display.md) | |
 | Video | [Underwater high-speed video](../equipment/common/photo-finish/seiko-high-speed-video-system.md) | |
 
-The catalogue also has a light signal for swimmers with a hearing impairment, [results software](../software/meet-management/seiko-result-system.md), [scoreboards](../equipment/common/scoreboard/index.md), and systems
+The catalogue also has a [light start signal](../equipment/swimming/accessories/seiko-light-start-signal-system.md) for swimmers with a hearing impairment, [results software](../software/meet-management/seiko-result-system.md), [scoreboards](../equipment/common/scoreboard/index.md), and systems
 for diving, artistic swimming and water polo.[^catalogue] The athletics range includes photo-finish cameras, the
 `PS-200` start signal generator, photobeams and wind gauges.[^rikujyo]
 

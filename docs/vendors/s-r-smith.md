@@ -68,7 +68,7 @@ Swimming World June 2015 p. 40 (Legacy Launch) and September 2015 p. 33 (Velocit
 The September ad was the earliest dated Velocity result located. The company
 launch notice has no visible date or design credit. Specification SRS-315 was
 written in November 2015. A QuikBlox RecordQuest specification, SRS-305 rev. C,
-documents the combined name by January 2006. It survives on a document mirror.
+documents the combined name by January 2006, and was first written in April 2003. A dealer copy is held.
 The 2012 catalog dates
 initial RockSolid to 2003 and the two-post version to 2009, although the two-post instructions
 (06-704) are dated March 2006. The RockSolid patent
@@ -115,7 +115,7 @@ In November 2013 S.R. Smith bought the assets of Anti Wave Australia, whose rang
 included starting blocks, racing lane lines and water polo goals. The local business
 was to trade as SRS Australia from the Anti Wave factory in Ipswich,
 Queensland.[^antiwave] Two American purchases followed. In August 2018 S.R. Smith took
-over Inter-Fab, a maker of pool furniture and deck equipment, apart from its
+over [Inter-Fab](inter-fab.md), a maker of pool furniture and deck equipment, apart from its
 deck-mounted slides.[^interfab] In February 2021 it announced the purchase of
 Composite Aquatic Innovations, which traded as
 [Stark Bulkheads](stark-bulkheads.md), in Arlington, Washington.[^stark]
@@ -149,8 +149,8 @@ and a [track start upgrade kit](../equipment/swimming/starting-blocks/srsmith-tr
 An Australian data sheet describes two [Anti Wave retrofit tops](../equipment/swimming/starting-blocks/srsmith-anti-wave-retrofit-platform.md)
 that fit existing Swimplex and PoolDeck frames. Older sources list Quikblox,
 [RecordQuest](../equipment/swimming/starting-blocks/srsmith-recordquest.md), [Legacy Launch](../equipment/swimming/starting-blocks/srsmith-legacy-launch.md) and
-[Universal](../equipment/swimming/starting-blocks/srsmith-universal.md). Those names are absent from the
-current U.S. starting block directory.[^usblocks][^catalog][^retrofitaus][^catalog2012][^stquik]
+[Universal](../equipment/swimming/starting-blocks/srsmith-universal.md). The Universal was still
+on the company's website in March 2021. All four names are absent from the current U.S. starting block directory.[^usblocks][^catalog][^retrofitaus][^catalog2012][^stquik][^universal]
 
 S.R. Smith's 2012 product timeline dates its first
 [RockSolid](../equipment/swimming/starting-blocks/srsmith-rocksolid-anchor.md)
@@ -179,6 +179,7 @@ The company's April 2002 Swimming Technique advertisement offered the
 that flashed with the starting tone. Google Patents names Keith Brice as
 inventor of the associated strobe platform design. Its assignment record
 shows transfers to Quikblox TM Inc. and later to [PlayCore](playcore.md) Wisconsin.[^stquik][^quikpatent]
+Brice now sells a different block through [Quikblox Inc.](quikblox-inc.md)[^qbinc]
 
 ## In competition
 
@@ -223,6 +224,7 @@ High School.[^hse][^fishers]
 [^catalog]: [S.R. Smith, Starting Blocks, 98866](https://www.srsmith.com/media/phnn1ric/98866_sl_startingblocks_8-5x11_brochure_pages_nocrops.pdf), 2024, pp. 2–20.
 [^advantage]: [Swimming World, S.R. Smith Expands the Velocity Series](https://www.swimmingworldmagazine.com/news/s-r-smith-expands-the-velocity-starting-block-series), May 8, 2019.
 [^retrofitaus]: [S.R. Smith Australia, Anti Wave Retrofit Platforms](https://www.srsmith.com/media/178821/retrofit-platform-1019.pdf), 2019, p. 1.
+[^universal]: [S.R. Smith, Universal Starting Platform](https://web.archive.org/web/20210304181202/https://srsmith.com/en-us/products/starting-platforms/universal-starting-platform/) (product page, archived March 2021).
 [^catalog2012]: [S.R. Smith, 2012 Product Catalog](https://www.srsmith.com/media/17385/2012-catalog-complete_web_.pdf#page=2), timeline and pp. 110–121.
 [^stquik]: [Swimming Technique, April 2002 issue](https://www.swimmingworldmagazine.com/issues/2002), PDF p. 39, S.R. Smith advertisement.
 [^brochure2021]: S.R. Smith, Starting Blocks (M-E-BRO-170, 2021), printed pp. 2–3.
@@ -231,6 +233,7 @@ High School.[^hse][^fishers]
 [^divinghistory]: [Aquatic Space Activities conference proceedings, Diving, Appendix A](https://noah.nrw/ubbihs/download/pdf/5129256#page=36), 2008, p. 31.
 [^london]: [Organising Committee, London 1948 Official Report](https://stillmed.olympic.org/Documents/Reports/Official%20Past%20Games%20Reports/Summer/1948/ENG/1948-RO-S-London_I.pdf#page=42), pp. 54–55.
 [^quiknews]: [Swimming World, Quikblox Establish New Starting Block Technology](https://www.swimmingworldmagazine.com/news/quikblox-establish-new-starting-block-technology/), April 10, 2000.
+[^qbinc]: [Quikblox Inc., home page](https://quikbloxinc.com/) (December 2026).
 [^usameet]: [USA Swimming, 2000 Rulebook](https://www.usaswimming.org/docs/default-source/governance/governance-lsc-website/rules_policies/rulebooks/2000-rulebook.pdf#page=84), p. 83.
 [^hse]: [Swimming World, Hamilton Southeastern Swimmers Start with Velocity](https://www.swimmingworldmagazine.com/news/hamilton-southeastern-swimmers-start-with-velocity), February 26, 2016.
 [^fishers]: [Towne Post, Southeastern Swim Club Builds Tradition](https://townepost.com/indiana/geist/southeastern-swim-club-builds-tradition-one-stroke-at-a-time/), September 2, 2015.

@@ -197,10 +197,9 @@ speakers, line out, and charger, and the internal flash and speaker sit at the
 rear.[^datasheet][^manual] A cable on winder (article
 [1865.050](../accessories/quantum-start-cable.md)) links the StartTime V to the timing device over a 50 m cable.[^datasheet]
 
-The OMEGA Flash Start, a visual start signal for athletes who are deaf or hard
+The [OMEGA Flash Start](../accessories/omega-flash-start.md), a visual start signal for athletes who are deaf or hard
 of hearing, is powered by the StartTime and connects with a 25 m cable (article
-3481.951.25); a variant with an extension cable is also sold (article
-3481.951.05).[^datasheet]
+3481.951.25).[^datasheet] Article 3481.951.05 is an additional flash with a 5 m cable, and up to ten can be linked.[^flash]
 
 The connectors are as follows:[^manual]
 
@@ -285,7 +284,7 @@ package.[^datasheet][^manual]
   cable ([`9051.1344`](../accessories/swiss-timing-9051-1344-usb-cable.md)), shipped in a transportation case
 - Transportation case: [`9072.6001`](../../common/accessories/swiss-timing-9072-6001-case.md), packed with the e-gun and Recaller versions and the Wireless
   Recaller, but not listed in the microphone-unit package
-- [OMEGA Flash Start](../accessories/omega-flash-start.md): `3481.951.25`; with extension cable, `3481.951.05`
+- [OMEGA Flash Start](../accessories/omega-flash-start.md): `3481.951.25`; additional flash with 5 m cable, `3481.951.05`
 - Cable on winder to the timing device, 50 m: `1865.050`
 - Multipurpose tripod, for loads up to 8 kg: [`9051.6339`](../accessories/swiss-timing-9051-6339-tripod.md)
 - Mobile loudspeaker sets: `3399.933.06` (3 with 6 m cables), `3399.934.06` and `3399.934.03`
@@ -306,6 +305,7 @@ package.[^datasheet][^manual]
 
 [^tones]: [Libre Aquatics Wiki, Start systems: start tones](index.md#start-tones) (recordings measured for the wiki, 2026).
 [^datasheet]: [Swiss Timing, StartTime V Electronic Starting Device datasheet (10-2015)](https://www.swisstiming.com/pdfs/DOCM_MS_StartTimeV_1015_EN.pdf).
+[^flash]: [Swiss Timing, Flash Start LED Starting Signal datasheet](https://www.swisstiming.com/pdfs/DOCM_AQ_FlashLight_0414_EN.pdf) (April 2014).
 [^manual]: [Swiss Timing, StartTime V User's Manual (3481.560.02, Version 1.2, March 2018)](https://www.swisstiming.com/pdfs/3481.560.02.pdf).
 [^egunds]: [Swiss Timing, e-GUN Electronic Starting System datasheet (EGUN_3434_1303, 09-2013)](https://www.swisstiming.com/pdfs/DOCM_MS_EgunStartingSystem_0913_EN.pdf) (the e-gun as a new-generation flash gun replacing the powder gun and its transducer, debuting at the Vancouver Winter Games and run from the earlier StartTime IV).
 [^core77]: [Core77, Omega's Olympic Electronic Starting Pistol Redesign](https://www.core77.com/posts/23073/omegas-olympic-electronic-starting-pistol-redesign-23073) (the electronic gun debuted at the 2010 Vancouver Olympics, makes no report of its own, and sounds only through speakers wired behind each competitor).

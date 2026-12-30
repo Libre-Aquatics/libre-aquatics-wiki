@@ -45,6 +45,16 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
+      # The share-card images, which take most of an uncached build to draw. After
+      # npm ci, which empties node_modules. Cards that have not changed are reused; a
+      # change to package-lock.json starts again, in case the library draws differently.
+      - name: Cache share-card images
+        uses: actions/cache@v6
+        with:
+          path: node_modules/.astro-og-canvas
+          key: og-cards-${{ hashFiles('package-lock.json') }}-${{ hashFiles('docs/**', 'public/**', 'src/**') }}
+          restore-keys: og-cards-${{ hashFiles('package-lock.json') }}-
+
       - name: Build site
         run: npm run build
 

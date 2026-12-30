@@ -31,7 +31,10 @@ infobox:
     value: 'Earliest manual 2002; the 2018 manual was still on ALGE''s site in 2026'
   - label: Manual
     value: '[Printer P5 manual (E181221, archived)](https://web.archive.org/web/20260124151727/https://alge-timing.com/downloads/userGuides/P5-BE.pdf)'
-maintenance: none
+maintenance:
+  - task: Look over every connection and plug, and have an authorised electrician replace any damaged lead
+    intervals: [before-use]
+    cite: [m2018]
 ---
 
 <!--
@@ -78,7 +81,7 @@ P5-8, 5 lines a second); SwimTime change log V2.5.4.1 (V1.7.12.1, 11 December 20
 wait for P5 printouts; later fixes for missing lines and rounding; backup times printed); Comet
 manual E-2004-05-13 (cable 058-02 carries data and supply to a P5-5 printer).
 Maintenance checklist (8 December 2026): all four editions checked; cleaning advice only, no task
-with an interval. maintenance: none.
+with an interval. The safety page asks for connections and plugs to be checked before use, which is a task (30 December 2026).
 Not established: launch and end dates (earliest edition December 2002), paper part number, whether
 the P5-8's TdC and TM-SWIM use came with a hardware change, why the TM-SWIM moved to the P6-8.
 -->
@@ -166,8 +169,11 @@ The documents disagree on these points:
 
 ## Care and maintenance
 
+ALGE asks for the connections and plugs to be looked over before use, and for an authorised
+electrician to replace any damaged lead at once.[^m2018]
+
 ALGE says to clean the outside of the printer with a soft cloth only. It warns against detergents,
-a wet cloth, immersion and hosing down.[^m2018] The manuals give no task with an interval.
+a wet cloth, immersion and hosing down.[^m2018] The manuals do not say how often to clean it.
 
 ## Specifications
 

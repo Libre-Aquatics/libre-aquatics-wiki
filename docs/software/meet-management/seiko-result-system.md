@@ -28,6 +28,14 @@ Verified:
     (April 2005) work from its data. Only the opening pages were read.
     https://aquatics.or.jp/old/11_committee/14_system/pdf/kiroku2.pdf
 
+  - Saitama Prefecture lists of 2022 give part numbers for results-room equipment beside Seiko timers. The maker is not printed;
+    that they belong to this system is inferred. SMP-100 terminal, SMP-101 server, SMP-102 printer, SMP-103 timing signal
+    controller, SMP-104 power backup, SMP-105 swimming software, SMP-106 water polo software, SMP-107 artistic swimming and diving
+    software, SMP-108 signal converter, SMP-109 data buffer, SMP-110-1, -2 and -3 television results computer, terminal and
+    software, CB-1(A)(B) and CBS-002 signal repeaters; SMDP-100 video board results display, in the September list only.
+    September, items 62-75, 120 and 121: https://www.pref.saitama.lg.jp/documents/222810/08bessi7.pdf
+    December, items 65-82: https://www.pref.saitama.lg.jp/documents/226818/057.pdf
+
 Lead, not opened: Seiko's listing at https://pr.www.ipros.com/seiko-stc/product/detail/2001512817/.
 Not established: official product name in English, current version, price, who wrote it.
 -->

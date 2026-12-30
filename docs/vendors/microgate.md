@@ -107,7 +107,7 @@ Microgate dates its founding to 1989 and names the brothers Vinicio and Roberto 
 founders. Its first product was a ski timer that sent its signals by radio, which removed the
 need for a cable along the course. Microgate calls it the world's first wireless
 stopwatch.[^company][^vertical] The FIS list of approved timers from October 2010
-includes the early models REI, Racetime2 and REI 2.[^fisold]
+includes the early models [REI](../equipment/swimming/timers/microgate-rei.md), Racetime2 and REI 2.[^fisold]
 
 The company later moved into other fields. From 1995 it worked on control systems for
 telescope mirrors, which it now supplies through AdOptica, a consortium with ADS

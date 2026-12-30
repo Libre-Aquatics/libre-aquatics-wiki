@@ -201,7 +201,7 @@ water.[^st9008]
 
 The [Track Start PLUS+](../equipment/swimming/starting-blocks/track-start-plus.md) kits add an
 adjustable backplate and side hand grips to track start platforms. The STS version brings a
-sliding backplate to standard-size tops.[^pca103] Tops can be ordered in Pantone colors with
+sliding backplate to standard-size tops.[^pca103] Pentair received a US patent on a sliding backplate in 2017.[^us9623272] Tops can be ordered in Pantone colors with
 custom logos, and the company refinishes older tops with the current groove pattern.[^pca103]
 
 ### Anchors
@@ -319,4 +319,5 @@ American Games in Guadalajara.[^pca103]
 [^fu-as]: [Funding Universe, Anthony & Sylvan Pools Corporation History](https://www.fundinguniverse.com/company-histories/anthony-sylvan-pools-corporation-history/).
 [^pentair8k]: [Pentair, Inc., Form 8-K](https://www.sec.gov/Archives/edgar/data/0000077360/000104746999033663/0001047469-99-033663.txt) (filed 25 August 1999), acquisition of Essef.
 [^taperlock]: [US Patent 5,660,013, Taper-lock anchor](https://patents.google.com/patent/US5660013A/en) (filed 1996, granted 1997; assigned to KDI Paragon).
+[^us9623272]: [US Patent 9,623,272, Adjustable plate for starting block](https://patents.google.com/patent/US9623272B2/en) (filed 2014, granted 2017; assigned to Pentair Water Pool and Spa).
 [^d471945]: [US Design Patent D471,945 S, Swimmer's starting block](https://patents.google.com/patent/USD471945S1/en) (filed 2002; assigned to CTS and Paragon Aquatics).

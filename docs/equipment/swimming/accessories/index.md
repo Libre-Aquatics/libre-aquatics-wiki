@@ -33,6 +33,7 @@ scoreboards, pace clocks or more than one discipline are under
 
 | Item | Manufacturer or seller | Use |
 |---|---|---|
+| [P6](alge-p6.md) | ALGE-Timing | Thermal printer in versions for the Start Judge, Timy and PC |
 | [P6-8](alge-p6-8.md) | ALGE-Timing | Thermal printer that logs impulses from a [TM-SWIM](../timers/alge-tm-swim.md) |
 | [P5](alge-p5.md) | ALGE-Timing | Thermal printer in four plug versions, used with the [SWIM 2000](../timers/alge-swim-2000.md), the Timer S4 and, before the P6-8, the TM-SWIM |
 | [P4](alge-p4.md) | ALGE-Timing | Electrosensitive printer for the [Timer S4](../timers/alge-timer-s4.md) |
@@ -49,6 +50,7 @@ scoreboards, pace clocks or more than one discipline are under
 | [NLG8](alge-nlg8.md) | ALGE-Timing | Mains charging set for the [TdC 8000](../timers/alge-tdc-8000.md) and 8000 plus |
 | [NG13](alge-ng13.md) | ALGE-Timing | Mains charging set for the TdC 8001 |
 | [BA-75](seiko-ba-75.md) | Seiko | 12 V battery listed for the [PT-8000](../timers/seiko-pt-8000.md) printing timer |
+| [BC-07S](seiko-bc-07s.md) | Seiko | Charger for the internal battery of the [PT-8000](../timers/seiko-pt-8000.md) printing timer |
 | [NGL13](alge-ngl13.md) | ALGE-Timing | Mains charger for the [STB1 Startbeep](../starter/alge-stb1.md) |
 
 ### Headsets and audio
@@ -76,6 +78,8 @@ scoreboards, pace clocks or more than one discipline are under
 | [SM6](alge-sm6.md) | ALGE-Timing | Earlier start microphone, shown with the Timer S4 |
 | [OCD1](alge-ocd1.md) | ALGE-Timing | Device named as a 5 V supply for the SM8 start microphone |
 | [IU](alge-iu.md) | ALGE-Timing | Impulse converter that turns a gunshot into a timing impulse |
+| [OMEGA Flash Start](omega-flash-start.md) | Swiss Timing | LED light fired by a StartTime start system, for deaf and hard-of-hearing swimmers |
+| [Light start signal system](seiko-light-start-signal-system.md) | Seiko | Start lamps, flash lights and display boards for deaf swimmers |
 | [FLASH XL](alge-flash-xl.md) | ALGE-Timing | LED flash that gives a visual start signal |
 
 ### Wireless links
@@ -84,6 +88,7 @@ scoreboards, pace clocks or more than one discipline are under
 |---|---|---|
 | [WTN](alge-wtn.md) | ALGE-Timing | Radio network that replaces timing cables |
 | [WTN-WS](alge-wtn-ws.md) | ALGE-Timing | WTN unit for a track-and-field wind anemometer |
+| [TED2](alge-ted2.md) | ALGE-Timing | Long-range 433 MHz timing radio, documented for rowing, canoeing and land sports |
 | [PR1aW](alge-pr1aw.md) | ALGE-Timing | Photocell with a built-in WTN radio |
 
 ### Photocells and start gates
@@ -95,6 +100,10 @@ scoreboards, pace clocks or more than one discipline are under
 | [STSc](alge-stsc.md) | ALGE-Timing | Start-gate series with a speech amplifier, named with the Timer S4 and TdC 8000 |
 | [STSn](alge-stsn.md) | ALGE-Timing | Start-gate series with manual or automatic reset and optional amplifier |
 | [LA3](alge-la3.md) | ALGE-Timing | Adapter that puts a photocell on the two-wire timing line |
+| [PR1a](alge-pr1a.md) | ALGE-Timing | Infrared photocell, shown by ALGE for whitewater canoeing |
+| [REF-C](alge-ref-c.md) | ALGE-Timing | Reflector for the PR1a, listed for canoeing |
+| [TRI128](alge-tri128.md) | ALGE-Timing | Tripod for photocells, reflectors and cameras |
+| [B-S1](alge-b-s1.md) | ALGE-Timing | Screw-on holder for a photocell or reflector |
 
 ### Interface units
 
@@ -120,6 +129,7 @@ scoreboards, pace clocks or more than one discipline are under
 | [R-015-027 cable](cts-r-015-027-cable.md) | Colorado Time Systems | Joins a speedlight [relay judging platform](../relay-judging/cts.md) to the deck cabling |
 | [USB-NMC-2.5m](usb-nmc-2-5m.md) | Superior Swim Timing | FTDI null modem cable tested for the link between the [SST timing software](../../../software/timing/sst-timing-software.md) and a meet computer |
 | [1865 start cable](quantum-start-cable.md) | Swiss Timing | Carries start and ready signals to the timer from an [ODB10-SW](../deck-cabling/odb10-sw.md) box or a StartTime start device |
+| [PT-800C](seiko-pt-800c.md) | Seiko | Listed with the [light start signal system](seiko-light-start-signal-system.md) |
 
 ### Service tools
 
@@ -137,6 +147,14 @@ scoreboards, pace clocks or more than one discipline are under
 |---|---|---|
 | [Touchpad holders](alge-touchpad-holders.md) | ALGE-Timing | Stainless-steel holders that clamp a [TP touchpad](../touchpad/alge-tp-touchpads.md) to the wall or deck |
 | [Safe-T-Cap](srsmith-safe-t-cap.md) | S.R. Smith | Cover for an empty [RockSolid anchor](../starting-blocks/srsmith-rocksolid-anchor.md) |
+| [Universal Plastic Anchor](srsmith-universal-plastic-anchor.md) | S.R. Smith | Deck anchor for pool rails and water games |
+
+### Coatings
+
+| Item | Manufacturer or seller | Use |
+|---|---|---|
+| [SwimDek](swimdek.md) | Hyperform | Non-slip foam surface |
+| [Thermo Plastic Coating](inter-fab-thermo-plastic-coating.md) | Inter-Fab | Textured finish for pool rails and ladders |
 
 ### Transport and storage
 

@@ -116,6 +116,7 @@ either can be used on either maker's lane wiring.[^dakcompat]
 | [ALGE-Timing WTN-PB radio push button](alge-wtn-pb.md) | ALGE-Timing | None | WTN radio | Current |
 | [Colorado Time Systems Pushbutton](cts.md) | Colorado Time Systems | 6 ft | Banana plug into deck plate or cable harness | Current |
 | [Daktronics Pushbutton](daktronics.md) | Daktronics | Not published | Banana plug into lane module or deck plate | Supplied with deck-cabling systems |
+| [Seiko grip switch](seiko-grip-switch.md) | Seiko | 5.5 m (`GS-72`); 2.5, 5.5 or 10 m (`GS-51` to `GS-53`) | Round plug into a Seiko lane box | Current |
 | [Superior Swim Timing Pushbutton](sst.md) | Superior Swim Timing | Not published | Waterproof connector or banana plug | Current |
 | [Swiss Timing OIT3 Pushbutton](swiss-timing.md) | Swiss Timing | 3 m coiled | Banana plug into a Quantum harness module or deck plate, or a PowerTime | Supplied with Quantum harness sets |
 | [Time Drops PB-2](time-drops-pb-2.md) | Time Drops | None | 2.4 GHz radio to the [STC-1](../../timers/time-drops-stc-1.md) controller | Current |

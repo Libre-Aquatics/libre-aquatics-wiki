@@ -34,7 +34,7 @@ Sources and what each supports (all read; Australian sheets dated January 2019):
 - Eurospapoolnews, 23 November 2013
   (https://www.eurospapoolnews.com/actualites_piscines_spas-en/44272-sr,smith,anti,wave,australia.htm), as cited on
   the S.R. Smith vendor page: S.R. Smith bought the assets of Anti Wave Australia.
-Related: the retrofit tops of the same two names have their own page, srsmith-anti-wave-retrofit-platform.md.
+Related: the Anti Wave 550 has its own page, srsmith-anti-wave-550.md. The retrofit tops of the same two names have their own page, srsmith-anti-wave-retrofit-platform.md.
 Seen in search results only, not read: an Australian LR850 long reach block sheet
 (https://srsmith.com/media/179542/lr850-lr-sb-1019.pdf) and a SwimSwam item on new Anti Wave blocks.
 Not verified: when either block was introduced; whether both predate the 2013 purchase; current status.
@@ -45,5 +45,5 @@ made in Australia by [S.R. Smith](../../../vendors/s-r-smith.md), the first with
 second with a five-position wedge that stores under the top, and their anchor holes match those of the Australian
 [Velocity](velocity.md#australian-version).
 
-See the [starting blocks overview](index.md) for the shared background that applies to every
+See also the stainless steel [Anti Wave 550](srsmith-anti-wave-550.md), and the [starting blocks overview](index.md) for the shared background that applies to every
 starting block.

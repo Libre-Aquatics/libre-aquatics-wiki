@@ -72,7 +72,8 @@ domain searched for powertime-ii.md has nothing):
   handling such as Splash or Meet Manager can connect.
 - Captures from February 2003 (page "last update 9th of December 2002") to August 2009: TOP-8
   user manual version 2.0 offered; TOP-8 3.0 still the latest. No 3.2 seen on the Omega pages.
-- The archived manual PDFs and zips themselves were not captured.
+- The manual PDFs and the program disk were archived under another address (found 2026-12-29); links are on
+  equipment/swimming/timers/powertime.md.
 So: 1.x before April 2002; 2.0 by 24 April 2002; 2.1 and 3.0 by 17 July 2002 (3.0 at the
 latest by the October 2002 capture); 3.2 by February 2010 (French manual).
 
@@ -128,7 +129,7 @@ scoreboard, and sends results to a PC, where [Hy-Tek Meet Manager](../meet-manag
 This section traces the program's versions through Omega's download page and the manuals.
 
 TOP-8 began as an Omega Electronics program for the original PowerTime, distributed on a
-floppy program disk and loaded into the timer from a PC.[^omega02] In April 2002 Omega's
+floppy program disk and loaded into the timer from a PC.[^omega02] The download page offered version 1.6 by January 2001.[^omega01] In April 2002 Omega's
 download page listed version 2.0 as current. Its new feature let the operator rearm every lane
 after the finishes so that each lap could be timed, and the matching user manual was then at
 version 1.1.[^omega02] By the page's update of July 2002 it listed version 3.0, with results shown page by page
@@ -297,6 +298,7 @@ model or the TOP-8 version it was tested with.
 [^top8old]: [Omega Electronics, User Manual TOP-8 (3361-511-02, version 2.0)](https://manualzilla.com/doc/5821748/user-manual-top-8) (ManualZilla copy).
 [^general]: [Swiss Timing, PowerTime II General User's Manual (3462.501.02, version 1.0)](https://www.swisstiming.com/pdfs/3462.501.02.pdf).
 [^stlist]: [Swiss Timing, Instruction manuals](https://www.swisstiming.com/download/instruction-manuals/), PowerTime II.
+[^omega01]: [Omega Electronics, PowerTime download page](https://web.archive.org/web/20010124015700/http://www.omega-electronics.ch:80/dwnlPowertime.htm) (January 2001, archived).
 [^omega02]: [Omega Electronics, Sports downloads: Power Time](https://web.archive.org/web/20020511021258/http://www.omega-electronics.ch:80/sports/powertime.shtml) (April 2002, archived).
 [^omegaoct02]: [Omega Electronics, Sports downloads: Power Time](https://web.archive.org/web/20021025204243/http://www.omega-electronics.ch/sports/powertime.shtml) (July 2002, archived).
 [^omega03]: [Omega Electronics, Sports downloads: Power Time](https://web.archive.org/web/20030224061121/http://www.omega-electronics.ch/sports/powertime.shtml) (December 2002, archived).

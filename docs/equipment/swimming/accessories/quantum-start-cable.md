@@ -3,7 +3,7 @@ title: Swiss Timing 1865 start cable
 seoTitle: Swiss Timing 1865 start cable
 description: >-
   The 1865 start cable is the Swiss Timing 4-pin Tuchel cable that carries the start and ready
-  signals to a timer, sold in 10 m, 50 m and 100 m lengths, the longer two on a winder.
+  signals to a timer, or links a StartTime to a start light.
 tags:
   - Equipment
   - Timing
@@ -13,7 +13,7 @@ infobox:
   - label: Manufacturer
     value: Swiss Timing
   - label: Part numbers
-    value: '`1865.010` (10 m, inferred); `1865.050` (50 m, on winder); `1865.100` (100 m, on winder)'
+    value: '`1865.010` (10 m, inferred); `1865.025` (25 m, inferred); `1865.050` (50 m, on winder); `1865.100` (100 m, on winder)'
   - label: Type
     value: Start-signal cable
   - label: Connection
@@ -21,7 +21,7 @@ infobox:
   - label: Not to be confused with
     value: '[`1893.020`](equipment/swimming/accessories/swiss-timing-1893-020-extension-cable.md) e-gun extension cable'
   - label: Used with
-    value: '[ODB10-SW](equipment/swimming/deck-cabling/odb10-sw.md) and [Quantum](equipment/swimming/timers/quantum.md); [StartTime IV](equipment/swimming/starter/starttime-iv.md) and [StartTime V](equipment/swimming/starter/starttime-v.md)'
+    value: '[ODB10-SW](equipment/swimming/deck-cabling/odb10-sw.md) and [Quantum](equipment/swimming/timers/quantum.md); [StartTime IV](equipment/swimming/starter/starttime-iv.md) and [StartTime V](equipment/swimming/starter/starttime-v.md); [OMEGA Flash Start](equipment/swimming/accessories/omega-flash-start.md)'
 ---
 
 <!--
@@ -52,6 +52,9 @@ Other lengths (added 2026-12-11):
     Tuchel START wiring and the job of carrying the start signal to the timer. That the 1865.010
     has the same cross-section and connector genders as the winder versions is inferred; the
     ODB10-SW manual gives only the pinning and a drawing.
+  - LED Flash manual 3481.502 v1.1 (July 2015, held; https://www.swisstiming.com/pdfs/3481.502.pdf), drawing on p. 4: 1865.025
+    joins the FLASH output of a StartTime to the first flash. Verified. The Flash Start datasheet (April 2014) supplies a 25 m
+    cable with the flash, so .025 is read as 25 m (inferred). Added 2026-12-29.
   - Not to be confused with 1893.020, a 20 m extension between the e-gun and the start device.
 
 Still to research: whether other suffixes exist, and the cable type of 1865.010.
@@ -62,6 +65,6 @@ carries the start and ready signals to a timer: `1865.010` joins an
 [ODB10-SW](../deck-cabling/odb10-sw.md) distribution box to a [Quantum Aquatics](../timers/quantum.md)
 timer, and the 50 m `1865.050` and 100 m `1865.100` on winders link a
 [StartTime IV](../starter/starttime-iv.md) or [StartTime V](../starter/starttime-v.md) to the
-timing device.
+timing device. The `1865.025` connects a StartTime to an [OMEGA Flash Start](omega-flash-start.md) light.
 
 See the [deck cabling overview](../deck-cabling/index.md) for the shared background on fixed in-deck wiring.

@@ -29,6 +29,9 @@ What the held sources say:
     TimeManager, TM-SWIM or Start Judge. Verified.
   - E-START pages (recorded on alge-e-start.md): the e-Start connects to a Start Judge SJ; SJ2 and
     SJS2 start-block sensors named for athletics. Verified there.
+  - General catalogue D-250107 (held), p. 17: the speakers of the SJ2 false-start system give the start sound when an
+    e-Start is triggered, and a WTN-PB button can signal a false start. Athletics. The P6-USB product page gives the SJ2 as
+    one of the units that printer serves. Verified.
 Not established: what the SJ and SJ2 measure, dates, approvals; whether it has any swimming use.
 
 Sources:

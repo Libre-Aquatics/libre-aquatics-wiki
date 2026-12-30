@@ -10,7 +10,7 @@ tags:
 infoboxTitle: 5000 series basketball scoreboards
 infobox:
   - label: Manufacturer
-    value: '[Colorado Time Systems](vendors/colorado-time-systems.md) (Colorado Display Systems division); drawings by OES, Inc.'
+    value: '[Colorado Time Systems](vendors/colorado-time-systems.md) (Colorado Display Systems division); drawings by [OES, Inc.](vendors/oes.md)'
   - label: Part number
     value: '`5200`, `5210`, `5240`; unnumbered LED shot clocks'
   - label: Type

@@ -29,7 +29,10 @@ infobox:
     value: 'Current'
   - label: Manual
     value: '[Start Unit SU3 manual (E-23-11-02)](https://alge-timing.com/downloads/userGuides/SU3_BE.pdf)'
-maintenance: none
+maintenance:
+  - task: Look over every connection and plug, and have an authorised electrician replace any damaged lead
+    intervals: [before-use]
+    cite: [manual]
 ---
 
 <!--
@@ -110,7 +113,7 @@ review or user report found; Nevco page not checked for the SU3 specifically.
 
 Not stubbed: Start Judge SJ2 and TimeManager TM (athletics and multi-sport devices, referred to
 generically in the body); WTN-DB and BANG-HS (not named in the body); P5-8 (named only in these notes).
-Maintenance checklist (3 December 2026): manual E23-11-02 and the swimming system manual 5.7.2 were read; cleaning "from time to time" only. So maintenance: none.
+Maintenance checklist (3 December 2026): manual E23-11-02 and the swimming system manual 5.7.2 were read; cleaning "from time to time" only. The safety page asks for connections and plugs to be checked before use, which is a task (30 December 2026).
 -->
 
 The SU3 is the start unit made by [ALGE-Timing](../../../vendors/alge-timing.md) of Lustenau,
@@ -191,6 +194,11 @@ and the 100 m `KT199Z10` reel; see [swimming cable sets](../deck-cabling/alge-sw
 ALGE currently lists the [HS4-1 and HS4-2](../accessories/alge-hs4-1.md) headsets as SU3 accessories.
 Its 2015 brochure and the SU3 manual's wiring example show an earlier
 [HS3-2](../accessories/alge-hs3-2.md) headset instead.[^product][^athl2015][^manual]
+
+## Care and maintenance
+
+ALGE asks for the connections and plugs to be looked over before use, and for an authorised
+electrician to replace any damaged lead at once.[^manual]
 
 ## Specifications
 

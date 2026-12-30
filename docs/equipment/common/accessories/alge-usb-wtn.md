@@ -29,7 +29,10 @@ infobox:
     value: 'Current'
   - label: Manual
     value: '[USB-WTN manual (E200228)](https://alge-timing.com/downloads/userGuides/USB-WTN-BE.pdf)'
-maintenance: none
+maintenance:
+  - task: Look over every connection and plug, and have an authorised electrician replace any damaged lead
+    intervals: [before-use]
+    cite: [manual]
 ---
 
 <!--
@@ -90,10 +93,10 @@ Web (read 2026-12-08):
 - alge-timing.com/alge/download/uC/Change_WTN.txt: no entry names the USB-WTN. RS485 and
   display-baud entries (13.82, 18.C1) concern the WTN-WS and CKN.
 - No product pages found for 302-02, 166-10, 037-10 or the ASC3 (site search URLs 404).
-Maintenance checklist (8 December 2026): the manual's only care text is the general cleaning
+Maintenance checklist (8 December 2026): the manual's care text is the general cleaning
 boilerplate (soft dry cloth on the outside, no detergent, no immersion, no wet cloth, no hose or
-pressure washer), with no interval. The product page and catalogues give none. So
-maintenance: none.
+pressure washer), with no interval. The product page and catalogues give none.
+The safety page asks for connections and plugs to be checked before use, which is a task (30 December 2026).
 Discrepancies: mini USB (manual, USB-MINI cable page) against "USB-Micro" (USB-WTN product page);
 dimensions 70 x 66 x 32 mm (manual drawing) against 75 x 65 x 35 mm (product page); about 0.1 kg
 against 88 g; automatic driver install (manual) against install-first (product page); the
@@ -217,9 +220,12 @@ ALGE's documents disagree on these points:
 
 ## Care and maintenance
 
+ALGE asks for the connections and plugs to be looked over before use, and for an authorised
+electrician to replace any damaged lead at once.[^manual]
+
 The manual's general instructions allow cleaning only on the outside, with a soft cloth. They rule
 out detergents, a wet cloth, immersion, and cleaning with a hose or pressure washer.[^manual]
-Neither the manual nor the product page gives an interval for any care task.
+Neither the manual nor the product page gives an interval for cleaning.
 
 ## Specifications
 

@@ -216,8 +216,9 @@ the bolt is loosened by two turns only, because the wedge comes apart if it is o
 S.R. Smith lists every American Velocity model as compatible with [Colorado Time
 Systems](../../../vendors/colorado-time-systems.md) and [Daktronics](../../../vendors/daktronics.md)
 timing.[^brochure2024] Its specifications and instructions do not show how a
-[relay take-off platform](../relay-judging/index.md) or speaker is attached. The earlier Legacy Launch needed a
-separate version, `LAUNCHR-SP-9999A`, to work with Colorado equipment.[^cat2012]
+[relay take-off platform](../relay-judging/index.md) or speaker is attached. The earlier
+[Legacy Launch](srsmith-legacy-launch.md#use-with-timing-equipment) had a separate version for timing systems,
+`LAUNCHR-SP-9999A`, which the 2012 catalog lists for Colorado equipment.[^cat2012]
 
 ## Governing-body requirements
 
@@ -258,7 +259,8 @@ cleaner.[^advmanual]
 - VR part number: the 2021 brochure prints `VELOLR-VR-SA` where the specification and the 2024 brochure have
   `VELO-VR-SA`.[^brochure2021][^spec336][^brochure2024]
 - VR bolts: the parts list in the instructions shows bronze bolts, `A40215-1`. The last step of the same document
-  and the specification call for `A41659-0`, which the specification describes as chrome plated.[^vrmanual][^spec336]
+  and the specification call for `A41659-0`, which the specification describes as chrome plated. Elsewhere that is the number of the
+  complete [flush anchor](srsmith-flush-anchor.md) set.[^vrmanual][^spec336]
 - Advantage shipping weight: 98 lb in the specification and 117 lb in the brochures.[^spec334][^brochure2024]
 - Distance from the anchor to the edge of the slab: at least 6 in according to the instructions and 5 in according to
   the 2017 order form.[^manual][^order2017]

@@ -43,6 +43,7 @@ while a race is being timed. Most timing consoles are dedicated hardware, covere
 ### Swiss Timing
 
 - [TOP-8](top-8.md): the timing program for the PowerTime and PowerTime II hand-held timers.
+- [Standard, Ski and Dual](powertime-programs.md): the general, skiing and linked-timer programs for the PowerTime.
 - [ARES-Print](ares-print.md): prints race results for the ARES 21 system.
 - [ARES Water Polo](ares-water-polo.md): the water polo program for the ARES 21 system.
 

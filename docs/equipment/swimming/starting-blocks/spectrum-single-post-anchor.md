@@ -28,7 +28,7 @@ infobox:
   - label: Warranty
     value: 'Two years, limited'
   - label: Accessories
-    value: '[Anchor set tool](equipment/swimming/starting-blocks/spectrum-anchor-set-tool.md) `35033` (earlier `21705`)'
+    value: '[Anchor set tool](equipment/swimming/starting-blocks/spectrum-anchor-set-tool.md) `35033`; [alignment tool](equipment/swimming/starting-blocks/spectrum-anchor-alignment-tool.md) `21705`'
 maintenance: none
 ---
 
@@ -84,8 +84,8 @@ sources/vendors/spectrum-aquatics/catalogs-brochures/ unless noted, each read in
   That it is the patent Spectrum means is inferred: no Spectrum document gives a number.
 
 Discrepancies kept in the text: setback ranges differ by document; core size 5 in (anchor manual)
-against 4 in (Fusion and Record Breaker manuals); set tool 21705 (brochure) against 35033 (2026
-catalogue), with no source saying whether one replaced the other.
+against 4 in (Fusion and Record Breaker manuals). The 21705 and 35033 tools are separate parts: the Record
+Breaker and other product pages list both (December 2026).
 
 Not verified: whether the 21700-02 differs from the 21700 in anything but the part number and
 supplied cap (no drawing of the original was found); whether the Dash's single post uses this
@@ -102,14 +102,14 @@ every deck anchor is on the [starting blocks overview](index.md).
 ## Naming and models
 
 Spectrum sells the anchor as part `21700`. Its undated Starting Platforms brochure lists the
-anchor with a stainless steel cover plate, next to a `21705` alignment tool for new construction,
+anchor with a stainless steel cover plate, next to a `21705` [alignment tool](spectrum-anchor-alignment-tool.md) for new construction,
 and the 2014 installation manual (Rev B) carries the same part number.[^brochure][^om21700]
 
 The August 2026 catalogue lists a Series 2 anchor, `21700-02`, from an engineering sheet dated 31
 July 2025. The part number is older than that sheet: Spectrum's website listed it in April
 2016.[^web2016] It comes with a stainless lid and a removal tool, and the catalogue offers an optional
-[anchor set tool](spectrum-anchor-set-tool.md) under a different number, `35033`.[^cat2026] No
-source says whether `35033` replaced `21705`. The same catalogue page lists a
+[anchor set tool](spectrum-anchor-set-tool.md) under a different number, `35033`.[^cat2026] Spectrum's product
+pages list both tools.[^prb] The same catalogue page lists a
 [square single-post anchor](spectrum-square-single-post-anchor.md) (`193401`) and a
 [bulkhead anchor](spectrum-bulkhead-anchor.md) (`42057`).[^cat2026]
 
@@ -213,7 +213,7 @@ place.[^om21700][^cat2026]
 |---|---|
 | `21700` | Single-post anchor with stainless cover plate[^brochure][^om21700] |
 | `21700-02` | Series 2 single-post anchor, with lid and removal tool[^cat2026] |
-| `21705` | Alignment tool for new construction[^brochure] |
+| `21705` | [Alignment tool](spectrum-anchor-alignment-tool.md) for new construction[^brochure] |
 | `35033` | [Anchor set tool](spectrum-anchor-set-tool.md), optional[^cat2026] |
 | `193401` | [Square single-post anchor](spectrum-square-single-post-anchor.md)[^cat2026] |
 | `42057` | [Bulkhead anchor](spectrum-bulkhead-anchor.md)[^cat2026] |
@@ -239,3 +239,4 @@ place.[^om21700][^cat2026]
 [^care2014]: [Spectrum Aquatics, Maintenance and Care for Spectrum Starting Platforms](https://spectrumproducts.com/hubfs/Manuals/Maintenance-and-Care-for-Stainless-Steel-Spectrum-Starting-Platforms.pdf) (October 2014).
 [^pat7058994]: [US Patent 7,058,994 B2, Starting platform and anchor system](https://patents.google.com/patent/US7058994B2/en) (Spectrum Products, granted 13 June 2006).
 [^web2016]: [Spectrum Products, Quicksilver Low Profile Starting Platform](https://web.archive.org/web/20160419065456/http://www.spectrumproducts.com/product/quicksilver-low-profile-starting-platform/) (archived 19 April 2016).
+[^prb]: [Spectrum Aquatics, Record Breaker Starting Block](https://spectrumproducts.com/products/record-breaker-starting-block) (product page, December 2026).

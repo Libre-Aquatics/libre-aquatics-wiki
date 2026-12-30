@@ -459,6 +459,8 @@ covers the product itself, and this page is the shared overview they refer back 
 | [Quantum harness cable](quantum-harness-cable.md) | Swiss Timing | Harness-to-console cable | On-deck |
 | [Quantum harness terminator](quantum-harness-terminator.md) | Swiss Timing | Bus terminator | On-deck |
 | [PowerTime swimming harness](powertime-swimming-harness.md) | Swiss Timing | Pushbutton harness, one start and eight lanes | On-deck |
+| [PowerTime extension boxes](powertime-extension-boxes.md) | Omega Electronics | Input boxes, one start and two, four or eight stops | On-deck |
+| [StartTime loudspeaker harness](omega-2850-616-loudspeaker-harness.md) | Omega Electronics | Cables from the StartTime to two or four loudspeakers | On-deck |
 | [Swiss Timing deck plate](swiss-timing-deck-plate.md) | Swiss Timing | Deck plate | In-deck |
 | [ODB10-SW](odb10-sw.md) | Swiss Timing | Distribution box | In-deck |
 | [ODB10](odb10.md) | Swiss Timing | ARES-era distribution box, discontinued | In-deck |

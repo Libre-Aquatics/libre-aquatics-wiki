@@ -30,7 +30,10 @@ infobox:
     href: https://alge-timing.com/downloads/userGuides/ASC3-BE.pdf
   - label: Status
     value: Current
-maintenance: none
+maintenance:
+  - task: Look over every connection and plug, and have an authorised electrician replace any damaged lead
+    intervals: [before-use]
+    cite: [care]
 ---
 
 <!--
@@ -100,10 +103,8 @@ Maintenance: Checked the ASC3 manual throughout, particularly the general safety
 text on p. 2 and the battery guidance on pp. 7–8, plus leaflet p. 1 and aquatic catalogue
 pp. 16 and 23. Page 2 calls for a pre-use electrical connection check and dry cloth cleaning
 without detergent or spray. Page 8 gives a condition for battery replacement if the charge
-indicator remains lit beyond 12 h after charging an empty battery. These are a general
-electrical safety check, cleaning guidance without a schedule and a fault condition. No
-product-specific maintenance interval is stated. The page uses maintenance: none, following
-the existing ALGE start-system articles' treatment of the general safety text.
+indicator remains lit beyond 12 h after charging an empty battery. The connection check is
+the one task. The cleaning advice has no schedule, and the battery advice is for a fault.
 
 Unresolved: The documents give no swimming-specific program or procedure. The WTN diagram
 establishes the external radio arrangement. Onboard WTN, the reason for the conflicting figures
@@ -177,6 +178,9 @@ specifies a [280-series cable](../../common/accessories/alge-cable-280.md) at ea
 and a [USB-MINI cable](../../common/accessories/alge-usb-mini.md) from the adapter to the PC.[^wtn]
 
 ## Care and maintenance
+
+ALGE asks for the connections and plugs to be looked over before use, and for an authorised
+electrician to replace any damaged lead at once.[^care]
 
 ALGE asks for the outside to be cleaned with a dry cloth only, with no detergent and no hose or
 pressure washer.[^care] A full charge takes about 12 hours. If the charging light is still on well

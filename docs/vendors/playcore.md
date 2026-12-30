@@ -34,6 +34,9 @@ Everlast Climbing Industries, Inc. is the PlayCore company that holds the paperw
 Aquatics trademark (registration 2608879), US 10,035,034, and, by assignment effective 8 December
 2010, US 7,058,994. The Gen7 timing patents name it as doing business as Colorado Time Systems.
 
+PlayCore Wisconsin, Inc. took the Quikblox strobe block patents (US 7,193,167, RE42,339 and D464,699) in an assignment recorded
+23 May 2013 (https://patents.google.com/patent/US7193167B1/en, verified). No PlayCore block with a strobe is known.
+
 Still to check: founding date and history before Irving Place Capital; its other aquatic brands;
 whether Everlast needs its own page.
 -->

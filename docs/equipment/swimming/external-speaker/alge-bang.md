@@ -31,6 +31,9 @@ infobox:
   - label: Manual
     value: '[Speaker System BANG2 manual (E23-11-14)](https://alge-timing.com/downloads/userGuides/BANG2-BE.pdf)'
 maintenance:
+  - task: Look over every connection and plug, and have an authorised electrician replace any damaged lead
+    intervals: [before-use]
+    cite: [manual]
   - task: Charge the batteries fully, for 12 hours
     intervals: [monthly]
     cite: [manual]
@@ -288,6 +291,9 @@ BANG2 figures are from its manual unless marked; earlier-model figures are from 
 and 2017 catalogue.[^manual][^leaflet][^product][^athl2015][^cat2017]
 
 ## Care and maintenance
+
+ALGE asks for the connections and plugs to be looked over before use, and for an authorised
+electrician to replace any damaged lead at once.[^manual]
 
 ALGE warns that the lead-gel batteries can be damaged by deep discharge, either when the BANG2 sits
 uncharged for a long period or when it is left permanently on mains power. It recommends a full

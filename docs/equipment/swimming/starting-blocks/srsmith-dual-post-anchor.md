@@ -37,7 +37,13 @@ Sources, all read:
   (https://www.srsmith.com/en-us/products/parts-and-accessories/dual-post-starting-platform-anchor/): recommended only for the
   standard Legacy II. This conflicts with the 2021 and 2024 brochures, which offer it for other Standard dual-post blocks.
 - Poolweb page for 27-105: calls it all stainless steel, with 304 given as the grade. Verified as listed.
-Still to check: a dimensioned drawing (none found); overall depth; date introduced (in use by June 2004); part number of the caps.
+- Legacy II Side Mount instructions 06-666, August 2005 (held;
+  https://www.poolsupplyunlimited.com/Products/Manuals/94954_201783111926.pdf): also supplied with 27-105. By the 2012 catalog that
+  block is listed with 27-108. Verified 2026-12-29.
+- Legacy II specification SRS-301, rev. C, August 2013 (held): calls the anchor optional, all stainless, with two sockets, a
+  1/4-20 grounding screw and flush caps, and refers to specification SRS-901 for it. The drawing gives 19.50 in between posts
+  and 6.00 in of post below the deck. Verified 2026-12-29.
+Still to check: SRS-901 (not found); overall depth; date introduced (in use by June 2004); part number of the caps.
 -->
 
 This article is a stub. The S.R. Smith dual-post anchor (`27-105`) is a stainless steel deck anchor with two round sockets

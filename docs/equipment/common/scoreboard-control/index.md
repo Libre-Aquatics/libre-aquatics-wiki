@@ -108,7 +108,7 @@ than by who made it, so a NovaStar controller and a CTS adapter sit in the same 
 | [WA-2](wa-2.md) | Colorado Time Systems | Wireless scoreboard adapter | Superseded |
 | [WA-3](wa-3.md) | Colorado Time Systems | 2.4 GHz wireless scoreboard adapter | Current |
 | [ISC850](cts-isc850.md) | Colorado Time Systems | Colorado Display Systems scoreboard controller | Catalogued 2006 |
-| [ISC85X](cts-isc85x.md) | Colorado Time Systems | Colorado Display Systems keypad scoreboard controller | Catalogued 2006 |
+| [ISC85X](cts-isc85x.md) | Colorado Time Systems, [OES](../../../vendors/oes.md) | Keypad scoreboard controller for LED team-sport boards | Catalogued 2006–2009 |
 | [ISC-HH](cts-isc-hh.md) | Colorado Time Systems | Colorado Display Systems handheld radio controller | Catalogued 2006 |
 | [Dolphin Scoreboard Adapter](dolphin-scoreboard-adapter.md) | Colorado Time Systems | Receiver linking a Dolphin stopwatch system to a numeric scoreboard | Current |
 | [WTN-DB](alge-wtn-db.md) | ALGE-Timing | Radio receiver that clips to an ALGE display board | Current |

@@ -135,7 +135,7 @@ unit on deck.[^datasheet] The [e-gun](../accessories/swiss-timing-e-gun.md) is s
 and a microphone).[^datasheet] The separate e-GUN datasheet numbers the one-ear headset
 3431.921 instead; it is not clear which number is current.[^egun]
 
-The OMEGA Flash Start (article 3399.951), a visual start signal for deaf and
+The [OMEGA Flash Start](../accessories/omega-flash-start.md) (article 3399.951), a visual start signal for deaf and
 hard-of-hearing swimmers, is powered by the StartTime IV and connects with a 25 m
 cable.[^datasheet] For portable installations, mobile loudspeakers (article 3399.931)
 are placed near each starting block and sold as harnessed sets for two to ten speakers

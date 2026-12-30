@@ -25,7 +25,10 @@ infobox:
     value: 'Between 2013 and April 2017'
   - label: Status
     value: 'Current'
-maintenance: none
+maintenance:
+  - task: Look over every connection and plug, and have an authorised electrician replace any damaged lead
+    intervals: [before-use]
+    cite: [manual]
 ---
 
 <!--
@@ -97,7 +100,7 @@ Sources:
   - ALGE-Timing, History file for Time Manager Swim (https://alge-timing.com/alge/download/uC/Change_TMS.txt)
   - ALGE-Timing, History file for SwimTime (https://alge-timing.com/alge/download/software/Change_SwimTime.txt)
 
-Maintenance checklist (25 November 2026): the TM-SWIM manual (E24-08-29) section 5.5.2 was read and cleans the terminal occasionally, with no interval.
+Maintenance checklist (25 November 2026): the TM-SWIM manual (E24-08-29) section 5.5.2 was read and cleans the terminal occasionally, with no interval. The safety page asks for connections and plugs to be checked before use, which is a task (30 December 2026).
 -->
 
 The SWT3 is the lane terminal of the [TM-SWIM](../timers/alge-tm-swim.md) swimming timing system
@@ -182,6 +185,9 @@ the terminals and fixed an error in its two-edge impulse check.[^tms] Since late
 can flag a touchpad whose resistance is falling before it fails.[^tms][^swimtime]
 
 ## Care and maintenance
+
+ALGE asks for the connections and plugs to be looked over before use, and for an authorised
+electrician to replace any damaged lead at once.[^manual]
 
 The manual recommends wiping the terminal with a dry cloth from time to time and putting a little
 silicone grease on the contacts to keep them from corroding.[^manual]

@@ -51,7 +51,11 @@ What the held documents say:
 
 Accessories tied to it: the Portable Scoreboard Caddy for P-1, P-3 and P-4 (see cts-cad-p.md).
 
-Not established: power arrangement (AC only or battery), dates, price, and whether the 23 in height
+Found 2026-12-29: CTS's 2002 page for this model makes an internal rechargeable battery an option, and
+includes the stand, console, 40 W speaker, microphone, tunes and sign panel; can also be set up to read PERIOD where it has INNING.
+https://web.archive.org/web/20021005230736/http://www.coloradotime.com:80/stadiumproducts/light_reflective/prod_p3.asp
+
+Not established before that: power arrangement (AC only or battery), dates, price, and whether the 23 in height
 is one module.
 
 Sources:

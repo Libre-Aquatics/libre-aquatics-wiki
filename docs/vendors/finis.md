@@ -39,7 +39,8 @@ Patents confirmed on Google Patents: US 7,081,809 (pace device), US 7,677,939 (a
 US 7,798,876 (kickboard, John Mix). Not found: the snorkel, Freestyler paddle and SwiMP3 patents. The company
 called the SwiMP3 patent pending in 2007 and patented in 2009 advertising.
 A John Mix in 1976-77 Swimming World results may or may not be the founder; not used.
-Still open: whether FINIS's Quikblox brand is the S.R. Smith block line; Zoomers ownership date; who made the pace clocks.
+Quikblox (2026-12-29): the name now belongs to the blocks of Quikblox Inc., Lakeport, California (vendors/quikblox-inc.md), whose
+site does not mention FINIS. Still open: what the brand entry on the FINIS site stands for; Zoomers ownership date; who made the pace clocks.
 -->
 
 FINIS, Inc. is an American manufacturer of swim training and pool equipment,

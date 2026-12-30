@@ -33,6 +33,14 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
+      # Share-card images saved by deploy.yml; read only, so pull requests add no caches.
+      - name: Restore share-card images
+        uses: actions/cache/restore@v6
+        with:
+          path: node_modules/.astro-og-canvas
+          key: og-cards-${{ hashFiles('package-lock.json') }}-${{ hashFiles('docs/**', 'public/**', 'src/**') }}
+          restore-keys: og-cards-${{ hashFiles('package-lock.json') }}-
+
       - name: Check types
         run: npm run check
 

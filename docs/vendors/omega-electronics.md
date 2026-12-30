@@ -17,7 +17,7 @@ Research notes, Omega Electronics. Stub created 2026-12-22 while rewriting swiss
   supplied equipment and technical help to Swiss Timing.
 - Swiss Timing milestones (https://www.swisstiming.com/company/history-milestones/): created 1973; took in Longines' timing departments in 1988;
   sport department moved to Swiss Timing in 2005.
-- Products credited to it on this wiki: OSM6, ARES 21, PowerTime, StartTime II, OSB-3, OSB6, UNT4, UNT6, DH-1, OIT8.
+- Products credited to it on this wiki: OSM6, ARES 21, PowerTime, StartTime, StartTime II, UNT7, RollerTime, TransTime, OSB-3, OSB6, UNT4, UNT6, DH-1, OIT8.
 Not settled: 1973 against the earlier SSIH Equipment date; what became of the passenger information business; the site was still online in 2012.
 -->
 

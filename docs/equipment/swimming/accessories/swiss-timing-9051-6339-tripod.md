@@ -36,7 +36,8 @@ What the sources say:
   - The StartTime V user's manual 3481.560.02 v1.2 does not list the tripod in its package lists
     or its options chapter. Verified absence.
   - AVK Group's OMEGA Flash Start page mentions a tripod and ball head as options for the flash,
-    without article numbers; whether that is this tripod is not established.
+    without article numbers. The Flash Start datasheet (April 2014) gives a different tripod for it,
+    9051.6336, rated 2.5 kg. Added 2026-12-29.
 
 What it carries: the StartTime IV sheet ties tripod mounting to the start system itself, and an
 8 kg rating covers the StartTime V main unit at 5.8 kg. Neither datasheet says what the tripod

@@ -52,6 +52,8 @@ their connections.
 - [Omega MTE judge's keypad](omega-mte-keypads.md): Swiss Timing's handheld ZigBee scoring
   keypad, used with DIV Scoring Manager
 - [JPad](jpad.md): MazingTree's 433 MHz wireless judging keypad
+- [SYD judging system](seiko-syd-judging-system.md): panels and terminals named in Japanese pool lists,
+  probably made by Seiko
 - [Verifone key pad](verifone-key-pad.md): a payment keypad that
   [DiveMeets](../../software/diving-artistic-swimming/divemeets.md) accepts as a score pad
 

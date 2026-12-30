@@ -44,7 +44,7 @@ What the held documents say:
   - Making Time Count catalogue (2008), Basic Numeric Scoreboard Controllers, printed p. 22: the
     same shared entry; p. 23 repeats the 9200's built-in ISC850.
   - Basketball Scoreboard 5240 Electric Drawings and ISC-85X Operator Instructions (CDS,
-    undated, drawings dated 2001 to 2005): covers the ISC85X only; no ISC850 content.
+    undated, drawings dated 2003): covers the ISC85X only; no ISC850 content.
   - Not in the 2011 or 2015 catalogues.
 
 Inferred: ISC presumably stands for intelligent scoreboard controller, the phrase the

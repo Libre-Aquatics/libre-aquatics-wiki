@@ -82,7 +82,8 @@ platform may be older. Its photograph shows the two-legged frame. No earlier men
 
 Patents: the tops are "patent-pending" in the 2008 sheet and "patented" by 2010, but no patent number was
 found. US 6,523,188 (a grooved platform top) is Kiefer's. Pentair design patent D742,984, Swimmer
-starting platform, was filed January 2014; its drawings were not compared with these models.
+starting platform, was filed January 2014; its drawings show a platform with a narrow sliding backplate like the STS
+(see track-start-plus.md).
 
 Not established: first year sold; weight; sheet SP 10.60.6 (long reach), whose frame material, post spacing and
 backstroke bar height are therefore not stated here; warranty term for the platforms; independent accounts of

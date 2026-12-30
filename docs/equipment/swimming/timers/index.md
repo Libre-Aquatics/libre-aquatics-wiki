@@ -135,6 +135,7 @@ The other ALGE timers covered here are hand-held or multi-sport timers and timin
 | [Self Timer SF2](alge-sf2.md) | `SF2` | Not documented here | Not documented here | Current in 2001 |
 | [Timer S1](alge-timer-s1.md) | `S1`, `S1-II` | Not documented here | Not documented here | Earlier than the S3; dates not established |
 | [TdC 8000](alge-tdc-8000.md) | `TdC 8000`, `TdC 8000 plus`, `TdC 8001` | None; multi-sport timing computer with ten channels | Not a lane timer | In use by 1998; TdC 8001 in the 2017 catalogue, not listed in 2026 |
+| [MT1](alge-mt1.md) | `MT1-F` | None; GPS-set timer with two inputs that uploads times over the mobile network | Not a lane timer | Sold in 2026; documented for whitewater canoeing, not swimming |
 | [TdC 4000](alge-tdc-4000.md) | `TdC 4000` | None; multi-sport timing computer with start, finish and intermediate inputs | Not a lane timer | In use by 1986; listed as a past product by 2001 |
 | [TdC 2000](alge-tdc-2000.md) | `TdC 2000` | Not documented here | Not documented here | Introduced 1978 or 1979; discontinued |
 | [Comet](alge-comet.md) | `Comet` | None; handheld timer and terminal with four timing inputs | Not a lane timer | Manuals from 1990; current in 2001, not listed in 2018 |
@@ -144,15 +145,18 @@ The PowerTime timers are hand-held, and for swimming they run the
 
 | Product | Part number | Deck cabling | Lanes | Status |
 |---|---|---|---|---|
+| [Power Time III](powertime-iii.md) | Not found | Not established | Not established | On the FIS timer list, June 2026 |
 | [PowerTime II](powertime-ii.md) | `3361.900` | [Swimming harness](../deck-cabling/powertime-swimming-harness.md) of pushbutton boxes | Up to 8 | Dates not established |
-| [PowerTime](powertime.md) | Not published | [Swimming harness](../deck-cabling/powertime-swimming-harness.md) of pushbutton boxes | 8 | In service by 1999; succeeded by the PowerTime II |
+| [PowerTime](powertime.md) | `3361.601` | [Swimming harness](../deck-cabling/powertime-swimming-harness.md) of pushbutton boxes | 8 | Listed by February 1998; succeeded by the PowerTime II |
+| [OGM5005](omega-ogm5005.md) | `OGM5005` | Not established | Not established | Listed in 2001 for land and snow sports; no swimming use found |
+| [OTR7](omega-otr7.md) | `OTR7` | Not established | Not established | On the FIS timer list, October 2010 |
 
 Seiko's printing timers for swimming are briefcase-style consoles:
 
 | Product | Part number | Deck cabling | Lanes | Status |
 |---|---|---|---|---|
-| [PT-9000](seiko-pt-9000.md) | `PT-9000` | [Seiko lane boxes](../deck-cabling/seiko-lane-box.md) | 10 | Current |
-| [PT-8000](seiko-pt-8000.md) | `PT-8000` | Seiko lane boxes | 10 | Discontinued |
+| [PT-9000](seiko-pt-9000.md) | `PT-9000`, `PT-9000X` | [Seiko lane boxes](../deck-cabling/seiko-lane-box.md) | 10 | Current |
+| [PT-8000](seiko-pt-8000.md) | `PT-8000`, `PT-8000X` | Seiko lane boxes | 10 | On Seiko's website by October 2011; discontinued |
 | [PT-7000](seiko-pt-7000.md) | `PT-7000` | Seiko lane boxes | 10 | Made 1998–2010 |
 | [PT-6000](seiko-pt-6000.md) | `PT-6000` | Not documented here | Not documented here | Advertised as new in 1991; discontinued |
 

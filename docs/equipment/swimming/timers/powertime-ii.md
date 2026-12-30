@@ -122,7 +122,7 @@ only): GEMINI scoreboard 3449.961 (AVK: 6 or 9 digits at 24 cm or 12 alphanumeri
 (AVK lists an OST4 start transducer as 3431.901, 11.3 x 7.2 x 3.8 cm, 700 g; cable 1712.001
 runs from its Tuchel 4-pin socket to the PowerTime's banana start input).
 
-Still to research: launch dates of both models; whether 3361.900 also covered the first
+Still to research: launch dates of both models; the original was 3361.601, see powertime.md; whether 3361.900 ever covered the first
 PowerTime; what 3462.700 is; prices.
 Maintenance checklist (3 December 2026): the PowerTime II general and Top 8 manuals and the datasheet were read; cleaning cautions and battery replacement with no interval. So maintenance: none.
 -->
@@ -308,8 +308,8 @@ a carrying bag with its system software installed.[^general]
 | Scoreboard cable, 3 m | `3361.626`[^datasheet] |
 | Cable to two scoreboards, 3 m | `3361.627`[^datasheet] |
 | Cable to a scoreboard and a PC, 3 m | `3361.628`[^datasheet] |
-| Extension box, 1 start and 4 stops | `3361.608`[^general] |
-| Extension box, 1 start and 8 stops | `3361.609`[^general] |
+| [Extension box](../deck-cabling/powertime-extension-boxes.md), 1 start and 4 stops | `3361.608`[^general] |
+| [Extension box](../deck-cabling/powertime-extension-boxes.md), 1 start and 8 stops | `3361.609`[^general] |
 | [Swimming harness](../deck-cabling/powertime-swimming-harness.md), 1 start and 8 stops | `3361.611`[^general] |
 | [OIT3 pushbutton](../semi-automatic/pushbutton/swiss-timing.md), normally open, 3 m coiled cable | `2872.003`[^datasheet][^general] |
 | Start cable, Tuchel 4-pin to two banana plugs, from a Swiss Timing start unit | `1712.001`[^datasheet] |

@@ -190,7 +190,7 @@ backup lane boxes, and boxes of the same kind are connected in series to their o
 device, so a fault in one line does not lose the times.[^patent] The patent does not name a
 product.
 
-Equipment lists from Saitama Prefecture show two other backup parts used in `PT-8000` systems: a `BG-9S`
+Equipment lists from Saitama Prefecture show two other backup parts used in `PT-8000` systems: a [`BG-9S`](../semi-automatic/seiko-bg-9s.md)
 set of backup lane boxes and grip switches, and the `CB-70`
 [three-to-one converter](seiko-cb-70-converter.md).[^saitama][^saitama2]
 

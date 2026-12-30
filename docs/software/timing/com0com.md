@@ -16,6 +16,8 @@ and baud rate emulation on the sending port. The 2019 manual also offers a netwo
 always on port 23000, as an alternative to a USB null cable. A September 2019 build of that manual uses [HW VSP3] as its example, saying any such program will
 do. A link between com0com and that option is inferred. No com0com project document has been read, so its author, license and
 versions are not recorded here.
+ALGE's MT1 manual E25-04-10 (p. 19) and Time.NET Connector manual E23-11-14 (p. 7) also recommend com0com, for running the Connector and
+the timing program on one PC, and say that it can be downloaded from ALGE's site.
 -->
 
 This article is a stub. com0com is a virtual serial port program that the

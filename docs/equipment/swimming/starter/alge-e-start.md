@@ -29,6 +29,9 @@ infobox:
   - label: Manual
     value: '[e-Start manual (E23-10-31)](https://alge-timing.com/downloads/userGuides/e-Start-BE.pdf)'
 maintenance:
+  - task: Look over every connection and plug, and have an authorised electrician replace any damaged lead
+    intervals: [before-use]
+    cite: [manual, manualw]
   - task: Make sure the built-in battery is charged, using the PS12A power supply
     when: e-Start W only
     intervals: [before-use]
@@ -113,7 +116,7 @@ FinishLynx and Freelap products instead); one reseller listing (eternytime.store
 
 Not stubbed: TdC8001/TdC8000, OPTIc2, OCD2, SV4/SM, Start Judge SJ/SJ2 (athletics and multi-sport
 devices, referred to generically in the body, as on alge-su3.md). Stubbed: PS12A.
-Maintenance checklist (3 December 2026): e-Start and e-Start W manuals (E23-10-31) and the swimming system manual 5.8.2 were read; only the W version has a timed step.
+Maintenance checklist (3 December 2026): e-Start and e-Start W manuals (E23-10-31) and the swimming system manual 5.8.2 were read; only the W version has a timed battery step. The safety page asks for connections and plugs to be checked before use, which is a task (30 December 2026).
 -->
 
 The E-START is a hand-held electronic starting device made by
@@ -260,9 +263,12 @@ other ALGE document.[^manual][^manualw]
 
 ## Care and maintenance
 
+ALGE asks for the connections and plugs to be looked over before use, and for an authorised
+electrician to replace any damaged lead at once.[^manual][^manualw]
+
 ALGE asks for the battery inside the wireless e-Start W to be charged on the PS12A power supply
-before the unit is put into service.[^manualw] The cabled e-Start has no care step with a
-stated time; the system manual asks only for occasional cleaning and silicone grease on the
+before the unit is put into service.[^manualw] The cabled e-Start has no other care step with
+a stated time; the system manual asks only for occasional cleaning and silicone grease on the
 contacts.[^system]
 
 ## Specifications

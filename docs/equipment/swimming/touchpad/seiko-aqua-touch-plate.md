@@ -176,10 +176,10 @@ assignment.
 Timekeepers' pushbuttons run through the same box. Seiko sells a backup [grip switch](../semi-automatic/pushbutton/seiko-grip-switch.md)
 system in which three timekeepers per lane operate grip switches feeding the printing
 timer, using an `LB-10M` lane box and `GS-72` grip switches on a 5.5 m cable, with
-twelve lane boxes and thirty grip switches in a ten-lane configuration. The timer
-resolves the manual times by rule: where two of the three agree it takes that time,
-where all three differ it takes the middle one, where only two are available it averages
-them, and where only one is available it takes that.[^grip] Seiko's English lane
+twelve lane boxes and thirty grip switches in a ten-lane configuration. Seiko
+gives a rule for the manual times: where two of the three agree, that time is used,
+where all three differ, the middle one, where only two are available, their average, and
+where only one is available, that one.[^grip] Seiko's English lane
 box page covers a different design, the `LB-90` range, which sorts five signals from touch pads, relay take-off
 sensors and three grip switches.[^enlanebox]
 

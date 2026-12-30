@@ -10,11 +10,10 @@
 // and roughly doubled the size of each page. They stay in nav.ts, in breadcrumbs
 // and prev/next, and appear here on their own once built out. A stub still
 // lists itself while it is the page being viewed.
-import { getCollection } from 'astro:content';
 import { nav, isGroup, type NavNode } from '../data/nav';
 import { pageToId, isOnTrail, pruneNav } from '../lib/navigation';
 import { docPathToRoute } from '../lib/routes';
-import { resolveNoindex } from '../lib/stub.mjs';
+import { stubIds } from '../lib/stubIds';
 
 interface Props {
   currentId: string;
@@ -24,14 +23,7 @@ interface Props {
 }
 const { currentId, nodes: given, depth = 1, root = true } = Astro.props;
 let nodes = given ?? nav;
-if (root) {
-  const stubs = new Set(
-    (await getCollection('articles'))
-      .filter((article) => resolveNoindex(article.data.noindex, article.body))
-      .map((article) => article.id),
-  );
-  nodes = pruneNav(nav, stubs, currentId);
-}
+if (root) nodes = pruneNav(nav, await stubIds(), currentId);
 const level = Math.min(depth, 4);
 ---
 

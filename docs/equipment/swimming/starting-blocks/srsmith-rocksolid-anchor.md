@@ -148,7 +148,7 @@ one.[^brochure2024]
 | Velocity and Legacy, dual post, Standard | `27-108`, or the plain [`27-105`](srsmith-dual-post-anchor.md)[^m656][^brochure2024] |
 | Velocity and Legacy, dual post, Long Reach | `27-108` required[^brochure2024] |
 | [Legacy II](srsmith-legacy-ii.md) | `27-105` as standard, or `27-108`[^brochure2024] |
-| Legacy II Side Mount | `27-108`[^cat2012] |
+| Legacy II Side Mount | `27-108`; `27-105` in 2005[^cat2012][^m666] |
 | [Legacy Launch](srsmith-legacy-launch.md), [RecordQuest](srsmith-recordquest.md) and [Universal](srsmith-universal.md) | `27-107`[^cat2012] |
 
 The plain `27-105` also has two sockets for 1.90 in posts, but no wedge.[^m658] S.R. Smith's website recommends it only for
@@ -268,6 +268,7 @@ assembly (`20-240P`).[^m674p]
 [^m674p]: [S.R. Smith, RockSolid Single Post Anchor for Pavers, 06-674P](https://www.srsmith.com/media/180352/rocksolid-single-post-anchor-for-pavers-installation-instructions_06-674p.pdf) (July 2021).
 [^m704]: [S.R. Smith, RockSolid Dual Post Anchor Installation Instructions, 06-704](https://www.srsmith.com/media/180353/rocksolid-dual-post-anchor-installation-instructions_06-704.pdf) (March 2006; footing drawing August 2021).
 [^m656]: [S.R. Smith, Legacy and Velocity Starting Platform Installation Instructions, 06-656](https://srsmith.com/media/179208/06-656.pdf) (April 2018).
+[^m666]: [S.R. Smith, Legacy II Side Mount Installation Instructions, 06-666](https://www.poolsupplyunlimited.com/Products/Manuals/94954_201783111926.pdf) (August 2005).
 [^m658]: [S.R. Smith, Legacy II Starting Platforms Installation Instructions, 06-658](https://www.srsmith.com/media/48021/legacyii_installation.pdf) (June 2004).
 [^srs920]: [S.R. Smith, Adjustable Single Post Anchor Assembly, SRS-920](https://www.srsmith.com/media/50057/rocksolid_anchor_specs.pdf) (specification, rev. C, November 2004).
 [^srs951]: S.R. Smith, RockSolid Anchor Assembly, [SRS-951](https://www.srsmith.com/media/180363/srs-951-13in-rocksolid-anchor-single-post.pdf) and [SRS-952](https://www.srsmith.com/media/180364/srs-952-14in-rocksolid-anchor-single-post.pdf) (specifications, August 2021).

@@ -61,6 +61,8 @@ What the sources say:
     antenna as the first-generation EncRadio. Verified. That HiLink succeeds LinkGate is
     inferred from this and from LinkGate no longer appearing on microgate.it.
 
+Racetime 2 User Manual, release 2.10 (2006), pp. 31-36, 106 and 107: Encoder 110 g, 110 x 50 x 27 mm, 127 channels, 14 lap codes, within
+0.4 ms, lithium battery good for about six years at 50 events a day; Decoder 120 g, 65 x 50 x 30 mm. Read 2026-12-30.
 Not established: introduction date; operating frequency (the HiLink uses 433 MHz; LinkGate's band
 not found); part numbers; whether it is still sold.
 

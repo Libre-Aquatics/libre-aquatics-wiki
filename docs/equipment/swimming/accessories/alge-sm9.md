@@ -29,7 +29,10 @@ infobox:
     value: 'Current'
   - label: Manual
     value: '[Startmicrophone SM9 manual (E23-11-14)](https://alge-timing.com/downloads/userGuides/SM9_BE.pdf)'
-maintenance: none
+maintenance:
+  - task: Look over every connection and plug, and have an authorised electrician replace any damaged lead
+    intervals: [before-use]
+    cite: [manual]
 ---
 
 <!--
@@ -51,7 +54,7 @@ line. Active-low output, 3 to 10 V DC, max 100 mA switching current; -20 to +60 
 its protective grommet, 20 mm max diameter, about 100 g including the 2 m cable; CE. Delivery: the
 microphone with strap and cable. Page headers read "Bedienungsanleitung" though the text is English.
 General section has cleaning instructions (dry soft cloth, no detergent, never submerge or hose) but
-no interval, and no other care task, so maintenance: none.
+no interval. The safety page asks for connections and plugs to be checked before use, which is a task (30 December 2026).
 
 ALGE product page 4820 (read 2026-11-19 and again 2026-12-09): "New" badge; one-line description of
 the shot producing an impulse that starts the timer; bullets for banana-plug cable, no SV4/SM
@@ -196,6 +199,11 @@ The SM9 has a single two-wire connection.[^manual]
 |---|---|---|
 | Banana plug pair, 2 m cable | Start channel C0 on an ALGE timer | Channel must have a pull-up; the line powers the microphone |
 | Banana plug pair, 2 m cable | One green-black banana pair of a speech amplifier | The start line goes into the amplifier's other pair |
+
+## Care and maintenance
+
+ALGE asks for the connections and plugs to be looked over before use, and for an authorised
+electrician to replace any damaged lead at once.[^manual]
 
 ## Specifications
 

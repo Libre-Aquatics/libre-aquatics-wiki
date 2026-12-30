@@ -27,7 +27,10 @@ infobox:
     value: 'Current'
   - label: Manual
     value: '[Installation Manual SWT-DP (E25-05-13)](https://alge-timing.com/downloads/userGuides/Swimming-SWT-DP-Installation-BE.pdf)'
-maintenance: none
+maintenance:
+  - task: Look over every connection and plug, and have an authorised electrician replace any damaged lead
+    intervals: [before-use]
+    cite: [manual]
 ---
 
 <!--
@@ -92,7 +95,8 @@ none of their labels. Verified from it:
   - Section 5, care: damp cloth only; rinse mildew-cleaner or similar residue off with clean water;
     no high-pressure cleaner; no cleaning machine driven over it; do not stand or jump on it; a
     loose banana contact is cured by twisting the plug both ways, never by drilling. General
-    section: soft cloth, no detergent, no hose. No interval anywhere, so maintenance: none.
+    section: soft cloth, no detergent, no hose. No cleaning interval anywhere.
+    The safety page asks for connections and plugs to be checked before use, which is a task (30 December 2026).
   - Section 6: audio 9-24 V DC, 1.25 A max; 4-8 ohm speakers; class D; 20 W at 4 ohm (SPP2) or 10 W
     at 8 ohm max; digital 12 V from the TM-SWIM; contacts 5 V, normally open for touchpad and
     buttons, normally closed for the block. 6.1: at least 4 and at most 16 per bus, tested to 12;
@@ -241,13 +245,16 @@ is corrosive enough to destroy unsealed joints quickly.[^manual]
 
 ## Care and maintenance
 
+ALGE asks for the connections and plugs to be looked over before use, and for an authorised
+electrician to replace any damaged lead at once.[^manual]
+
 The manual asks for the SWT-DP to be cleaned only with a damp cloth. If mildew remover or another
 harsh chemical has been used on the deck, its residue must be rinsed off with clean water. ALGE
 rules out high-pressure cleaners, driving cleaning machines over the terminal, and standing or
 jumping on it.[^manual]
 
 If a banana plug makes poor contact, ALGE says to twist it briefly in both directions. Drilling out
-the socket or similar would damage the contact surface.[^manual] The manual gives no maintenance
+the socket or similar would damage the contact surface.[^manual] The manual gives no cleaning
 interval.
 
 ## Compared with the SWT3

@@ -1,77 +1,25 @@
-import { execFileSync } from 'node:child_process';
+import { fileHistory } from './git-history.mjs';
 
 // Last-updated dates from git history, replacing the MkDocs
 // git-revision-date-localized plugin (date only, fallback to build date).
 // CI must check out with fetch-depth: 0 or every date becomes the build date.
-const cache = new Map<string, string>();
-
-// Commits that only move pages and rewrite their links. They touch hundreds of
-// articles without changing what any of them says, so they do not count as an
-// update; otherwise one would fill the Recent changes page, the feed and the
-// Main Page. Matched by subject prefix.
-const STRUCTURAL_COMMIT = /^Reorganize wiki sections\b/;
 
 /**
- * ISO 8601 date of the file's last commit, or '' when git has none. Structural
- * commits are skipped (unless the file has no other), and `--follow` reaches
- * the commits made under the file's earlier path. The subjects are filtered
- * here rather than with `--invert-grep`, which would hide the rename itself
- * from `--follow`.
+ * ISO 8601 date of the file's last commit, or '' when git has none. Commits that
+ * only move pages are skipped (unless the file has no other), and commits made under
+ * the file's earlier path count.
  */
 export function lastUpdatedISO(filePath: string | undefined): string {
-  const key = filePath ?? '';
-  const hit = cache.get(key);
-  if (hit !== undefined) return hit;
-
-  let iso = '';
-  if (filePath) {
-    try {
-      const commits = execFileSync(
-        'git',
-        ['log', '--follow', '--format=%cI%x09%s', '--', filePath],
-        { encoding: 'utf8' },
-      )
-        .split('\n')
-        .filter(Boolean)
-        .map((line) => line.split('\t'));
-      const content = commits.find(([, subject]) => !STRUCTURAL_COMMIT.test(subject ?? ''));
-      iso = (content ?? commits[0])?.[0] ?? '';
-    } catch {
-      iso = '';
-    }
-  }
-  cache.set(key, iso);
-  return iso;
+  return fileHistory(filePath).updated;
 }
-
-const firstCache = new Map<string, string>();
 
 /**
  * ISO 8601 date of the commit that added the file, or '' when git has none.
- * Used by the Main Page's "New articles" list. `--follow` keeps a moved
- * article's original date rather than the date of the move.
+ * Used by the Main Page's "New articles" list. A moved article keeps its original
+ * date rather than the date of the move.
  */
 export function firstCommittedISO(filePath: string | undefined): string {
-  const key = filePath ?? '';
-  const hit = firstCache.get(key);
-  if (hit !== undefined) return hit;
-
-  let iso = '';
-  if (filePath) {
-    try {
-      const dates = execFileSync(
-        'git',
-        ['log', '--follow', '--diff-filter=A', '--format=%cI', '--', filePath],
-        { encoding: 'utf8' },
-      ).trim();
-      // Newest first; the last line is the original addition.
-      iso = dates.split('\n').pop() ?? '';
-    } catch {
-      iso = '';
-    }
-  }
-  firstCache.set(key, iso);
-  return iso;
+  return fileHistory(filePath).added;
 }
 
 /**

@@ -1,6 +1,5 @@
 import { createHash } from 'node:crypto';
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
-import { execFileSync } from 'node:child_process';
 import matter from 'gray-matter';
 import { defineConfig } from 'astro/config';
 import react from '@astrojs/react';
@@ -12,6 +11,7 @@ import rehypeExternalLinks from 'rehype-external-links';
 import remarkWikiLinks from './src/plugins/remark-wiki-links.mjs';
 import rehypeMaintenance from './src/plugins/rehype-maintenance.mjs';
 import rehypeHeaderlessTables from './src/plugins/rehype-headerless-tables.mjs';
+import { fileHistory } from './src/lib/git-history.mjs';
 import { resolveNoindex } from './src/lib/stub.mjs';
 import { tagSlug } from './src/lib/tags.mjs';
 import { CATEGORY_PAGES, categoryPage } from './src/data/categories.mjs';
@@ -43,19 +43,7 @@ function fileLastmod(file) {
   } catch {
     // Unreadable front matter: fall through to git.
   }
-  if (!result) {
-    try {
-      const dates = execFileSync(
-        'git',
-        ['log', '--follow', '--diff-filter=A', '--format=%cI', '--', file],
-        { encoding: 'utf8' },
-      ).trim();
-      // Newest first; the last line is the original addition.
-      result = dates.split('\n').pop() || undefined;
-    } catch {
-      // git unavailable: leave the entry without lastmod.
-    }
-  }
+  if (!result) result = fileHistory(file).added || undefined;
   fileLastmodCache.set(file, result);
   return result;
 }

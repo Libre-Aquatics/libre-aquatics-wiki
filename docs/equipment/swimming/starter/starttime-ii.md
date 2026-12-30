@@ -190,7 +190,8 @@ hear.
 
 The microphone cable can be extended to 30 m, and the loudspeaker cables to 30 m with
 0.75 mm² cable or 50 m with 1 or 1.5 mm² cable.[^manual] An auxiliary flash connects
-directly to the unit and can be positioned near an athlete who is deaf or hard of hearing.
+directly to the unit and can be positioned near an athlete who is deaf or hard of hearing.[^manual]
+Swiss Timing's later LED flash, the [OMEGA Flash Start](../accessories/omega-flash-start.md), also works with the StartTime II.[^flash]
 An external loudspeaker (article 2850.712) and mobile loudspeaker harness sets (articles
 3399.902 through 3399.910, carrying two to ten speakers on 1.5 mm² cable) place a speaker
 near each starting block for portable installations, and extension cables (articles
@@ -255,6 +256,7 @@ Main unit:
 ## References
 
 [^manual]: Swiss Timing, StartTime II User's Manual (document 3399.502.02, Version 2.1, July 2007).
+[^flash]: [Swiss Timing, LED Flash User's Manual](https://www.swisstiming.com/pdfs/3481.502.pdf) (3481.502, Version 1.1, July 2015).
 [^stiii]: Swiss Timing, StartTime III User's Manual (document 3399.504.02, Version 1.1, August 2009).
 [^stiv]: Swiss Timing, StartTime IV Electronic Starting Device datasheet (document 3481.0511-01).
 [^wafr]: [World Aquatics, Facilities Rules 2021–2025](https://resources.fina.org/fina/document/2022/02/08/77c3058d-b549-4543-8524-ad51a857864e/210805-Facilities-Rules_clean.pdf), FR 2.3.3.3 (loudspeakers at each starting block).

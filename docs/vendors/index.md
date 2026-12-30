@@ -53,6 +53,7 @@ their equipment.
 | [Microgate](microgate.md) | Bolzano, Italy | REI2 and ReiPro timers and LinkPod lane modules; the owner of ALGE-Timing |
 | [Microplus](microplus.md) | Marene, Italy | No equipment; data processing at the 2014 European swimming championships |
 | [Nevco](nevco.md) | Edwardsville, Illinois, United States | Aquatic timing and scoring systems built on ALGE-Timing equipment |
+| [OES](oes.md) | London, Ontario, Canada | Scoreboards; the [ISC85X](../equipment/common/scoreboard-control/cts-isc85x.md) controller, also sold by Colorado Time Systems |
 | [Omega Electronics](omega-electronics.md) | Biel, Switzerland | OSM consoles, ARES 21 and Omega scoreboards until 2005 |
 | [Seiko](seiko.md) | Tokyo, Japan | PS-series electronic starters and the AQUA and Full-Frame touch plates |
 | [Sportronic](sportronic.md) | Germany | A swimming timing system with an STM-11 control unit, and transponder lap counting |
@@ -79,6 +80,7 @@ equipment rather than timing systems.
 | [Mini-Gym](mini-gym.md) | Independence, Missouri, United States | The Super Mini-Gym exerciser and the Mini-Gym Swim Bench |
 | [Myrtha Pools](myrtha-pools.md) | Castiglione delle Stiviere, Italy | No timing equipment; modular stainless steel pools and the Track Start starting blocks |
 | [Paragon Aquatics](paragon-aquatics.md) | LaGrangeville, New York, United States | No timing equipment; starting platforms, including the Track Start Competitor block used in the Colorado Block |
+| [Quikblox Inc.](quikblox-inc.md) | Lakeport, California, United States | No timing equipment; the Conquest starting block, its anchor and options |
 | [S.R. Smith](s-r-smith.md) | Canby, Oregon, United States | No timing equipment; the Velocity and Legacy starting blocks, the RockSolid anchor and block add-ons |
 | [Spectrum Aquatics](spectrum-aquatics.md) | Missoula, Montana, United States | No timing equipment; starting blocks including the Fusion with a built-in CTS relay platform, deck anchors and block add-ons |
 
@@ -136,6 +138,8 @@ These companies sell, represent or maintain equipment made by others.
 | [Swimnerd](swimnerd.md) | Not established | A seller of pace clocks and timing equipment, including Superior Swim Timing products |
 | [Thrifty Timing](thrifty-timing.md) | Eau Claire, Wisconsin, United States | No equipment of its own; a 1970s dealer that first advertised the Kyroscope pace clock |
 | [Timing Products, Inc.](timing-products.md) | Cupertino, California, United States | No equipment of its own; a dealer in Chronomix timers and Cronus stopwatches from 1979 to 1981 |
+| [Toyo Denshi](toyo-denshi.md) | Not established | Role not established; named for a start-list computer beside a Seiko PT-8000 in 2020 |
+| [Waterline Technologies](waterline-technologies.md) | Santa Ana, California, United States | No equipment of its own; sells the [Quikblox Conquest](../equipment/swimming/starting-blocks/quikblox-conquest.md) starting block |
 | [The Woodchester Company](woodchester-company.md) | Mississauga, Ontario, Canada | No equipment of its own; the 1984 Canadian distributor of the Kyrotech AutoCoach |
 
 ### Component and tool makers
@@ -145,18 +149,23 @@ and display manufacturers supply or recommend.
 
 | Vendor | Headquarters | Equipment documented here |
 |---|---|---|
+| [Belden](belden.md) | United States | No timing equipment; the 9502 cable specified for the ISC85X scoreboard controller |
+| [Brady](brady.md) | Not established | No timing equipment; the wire label on the OES data cable for the ISC85X |
 | [Cantex](cantex.md) | Fort Worth, Texas, United States | No timing equipment; the 5133707 junction box ALGE-Timing names for its in-deck terminal |
 | [Carlon](carlon.md) | Not established (an ABB brand) | No timing equipment; junction boxes CTS, Daktronics and ALGE-Timing name for deck and wall plates |
 | [Digi International](digi-international.md) | Not established | No timing equipment; the Edgeport converters DiveMeets adapted for judges' key pads |
 | [FTDI](ftdi.md) | Not established | USB interface products named in Superior Swim Timing documentation |
 | [Hangzhou Roombanker Technology](roombanker.md) | China | No timing equipment; the DSBC-110 button whose FCC identifier Time Drops gives for its PB-2 |
+| [Hyperform](hyperform.md) | Rockledge, Florida, United States | No timing equipment; the SeaDek foam on the [Quikblox Conquest](../equipment/swimming/starting-blocks/quikblox-conquest.md) starting block |
 | [IPEX](ipex.md) | Not established | No timing equipment; the Scepter JB446 junction box listed in CTS's architectural guidelines |
 | [Lapp](lapp.md) | Stuttgart, Germany | No timing equipment; the ÖLFLEX CLASSIC 110 CY cable ALGE-Timing names for its in-deck terminal |
 | [MazingTree](mazingtree.md) | Plymouth, England | The JPad wireless keypad for diving judges |
 | [Mityvac](mityvac.md) | Not established | No timing equipment; the hand pump Colorado Time Systems sells as the VP-2 |
 | [MosChip Semiconductor](moschip.md) | India | No timing equipment; the MCS7840 bridge chip that the later Trycom TRP-C08H appears to use |
+| [Neutrik](neutrik.md) | Liechtenstein | No timing equipment; the NC4FX and NC4MX plugs specified for the ISC85X data cable |
 | [NovaStar](novastar.md) | Xi'an, China | The MCTRL and VX4 LED display controllers CTS ships with its video boards |
 | [Prolific Technology](prolific.md) | Not established | No timing equipment; the PL-2303 chips whose driver is installed with the INT131 and TRP-C08H |
+| [Quectel](quectel.md) | Not established | No timing equipment; cellular modems named in the firmware log of the ALGE MT1 |
 | [Radio Shack](radio-shack.md) | Not established | No timing equipment; a USB serial cable DiveMeets supplied a driver for |
 | [Trycom Technology](trycom.md) | Taiwan | USB and serial converters, including the TRP-C08H base unit of the Swiss Timing INT131 |
 | [Verifone](verifone.md) | Not established | No timing equipment; payment key pads that DiveMeets accepts as score pads |
@@ -172,7 +181,7 @@ These companies owned [Paragon Aquatics](paragon-aquatics.md) at different times
 | [KDI Corporation](kdi-corporation.md) | Cincinnati, Ohio, United States | No equipment of its own; owner of Paragon, traded as KDI Paragon, from about 1970 |
 | [Pentair](pentair.md) | Not established | No timing equipment; owner of Paragon Aquatics since 1999 |
 
-[PlayCore](playcore.md), of Chattanooga, Tennessee, owns [Colorado Time Systems](colorado-time-systems.md) and [Spectrum Aquatics](spectrum-aquatics.md). [Fluidra](fluidra.md), of Spain, owns [S.R. Smith](s-r-smith.md), which bought [Stark Bulkheads](stark-bulkheads.md) in 2021.
+[PlayCore](playcore.md), of Chattanooga, Tennessee, owns [Colorado Time Systems](colorado-time-systems.md) and [Spectrum Aquatics](spectrum-aquatics.md). [Fluidra](fluidra.md), of Spain, owns [S.R. Smith](s-r-smith.md), which bought assets of [Inter-Fab](inter-fab.md) in 2018 and [Stark Bulkheads](stark-bulkheads.md) in 2021. [Patrick Industries](patrick-industries.md), of Elkhart, Indiana, has owned [Hyperform](hyperform.md) since 2021.
 
 ### Federations
 

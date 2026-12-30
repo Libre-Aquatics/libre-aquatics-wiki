@@ -12,7 +12,7 @@ infobox:
   - label: Manufacturer
     value: '[Spectrum Aquatics](vendors/spectrum-aquatics.md)'
   - label: Part number
-    value: '`35033` (2026 catalogue); `21705` (alignment tool, earlier brochure)'
+    value: '`35033`'
   - label: Type
     value: 'Installation tool for deck anchors'
 ---
@@ -34,17 +34,18 @@ Sources (held under sources/vendors/spectrum-aquatics/catalogs-brochures/, each 
   anchor set tool, part 35033, listed as optional beside anchors 21700-02, 193401 and 42057.
   Verified.
 
-Discrepancy: 21705 (brochure, "alignment tool") against 35033 (2026, "anchor set tool"). No source
-says whether these are the same tool renumbered, or which anchors the 35033 fits beyond the
-single-post anchor it is listed with.
+- Product pages of five round-post blocks (Record Breaker, Quicksilver, Grizzly, Growler, single-post Xcellerator), December 2026: the
+  35033 and the 21705 are separate accessories on each. The 21705 is on spectrum-anchor-alignment-tool.md. Verified.
+
+Which anchors the 35033 fits, beyond the ones it is listed beside, is not stated.
 
 Still to check: what the tool looks like and how it is used (no drawing or instructions found);
 price; whether it fits the square or bulkhead anchors.
 -->
 
-This article is a stub. The Spectrum anchor set tool (`35033`, listed earlier as the `21705`
-alignment tool) is an optional aid sold by [Spectrum Aquatics](../../../vendors/spectrum-aquatics.md)
-for setting a [single-post anchor](spectrum-single-post-anchor.md) in a new deck with its
-locating slots parallel to the pool wall.
+This article is a stub. The Spectrum anchor set tool (`35033`) is an optional aid sold by
+[Spectrum Aquatics](../../../vendors/spectrum-aquatics.md) for setting a deck anchor such as the
+[single-post anchor](spectrum-single-post-anchor.md). The company lists the
+[alignment tool](spectrum-anchor-alignment-tool.md) (`21705`) as a separate part.
 
 See the [starting blocks overview](index.md) for the shared background on deck anchors.

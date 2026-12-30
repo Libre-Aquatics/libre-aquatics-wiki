@@ -122,7 +122,7 @@ commands and the start tone are given through the same equipment.[^catalogue]
 
 ## Operation
 
-Pulling the trigger generates the start sound and sends the start signal. Seiko
+Pulling the trigger produces the start sound and signals the timer. Seiko
 states that the start signal reaches the printing timer at the same time as the
 sound is produced, and that two start sounds are selectable, an imitation gunshot
 and a beep.[^en][^jp] The unit also produces an alarm tone, used for
@@ -173,8 +173,9 @@ that timer the `PT-9000`, which replaced the `PT-8000` in the same 2026 refresh 
 replaced the [PS-1300](seiko-ps-1300.md) with this starter.[^wb2026] The English
 swimming pages still list a `PT-8000X` instead, a number that appears nowhere in the
 current Japanese material and whose 400-race memory matches neither the `PT-9000` nor the
-`PT-8000`, both of which Seiko gives as 600 races. It is not simply the English name for
-the same machine.[^swimidx][^enpt][^pt9000][^pt8000] The `PT-9000` is the only printing
+`PT-8000`, both of which Seiko gives as 600 races.[^swimidx][^enpt][^pt9000][^pt8000] The
+[PT-8000](../timers/seiko-pt-8000.md) article compares the two versions. Seiko's English brochure of
+November 2026 names a `PT-9000X` in its place.[^bro2026] The `PT-9000` is the only printing
 timer in the current catalogue.[^catalogue] The timer is rated for up to 10 lanes,
 resolves finishes to a hundredth of a second, and can measure reaction time at the
 start.[^pt9000]
@@ -206,7 +207,7 @@ backup grip switch system uses an `LB-10M` lane box in the start box position.[^
 
 ## Starts for deaf and hard-of-hearing swimmers
 
-Seiko sells a light-stimulus start signal system, 光刺激スタート合図システム, for
+Seiko sells a [light-stimulus start signal system](../accessories/seiko-light-start-signal-system.md), 光刺激スタート合図システム, for
 competitions involving athletes with disabilities. It receives a start signal
 interlocked with the printing timer and presents it on display boards, flash lights
 and start lamps, and it can also be operated manually. For an eight-lane pool the
@@ -325,6 +326,7 @@ much better documented record in athletics timing.
 [^spe]: [Seiko Time Creation, スピーカー拡張ボックス SPE-1300](https://www.seiko-stc.co.jp/products/detail/sts_2279.html) (its loaded-weight note names the PS-1300 where the catalogue names the PS-1400).
 [^swimidx]: [Seiko Time Creation, swimming products](https://www.seiko-stc.co.jp/e/products/sports/swimming/) (English index naming the PT-8000X alongside the current PS-1400).
 [^enpt]: [Seiko Time Creation, Printing Timer PT-8000X](https://www.seiko-stc.co.jp/e/products/detail/sts_1395.html) (English page; 400 races, and "In accordance with FINA Rules").
+[^bro2026]: [Seiko Time Creation, Aquatics Systems Catalogue](https://www.seiko-stc.co.jp/e/uploads/docs/swimming_e.pdf) (November 2026), pp. 2, 7 and 8.
 [^pt9000]: [Seiko Time Creation, 競泳用自動審判計時装置 PT-9000](https://www.seiko-stc.co.jp/products/detail/sts_2275.html) (600 races, and the PT-8000's case dimensions).
 [^pt8000]: [Seiko Time Creation, PT-8000](https://www.seiko-stc.co.jp/support/discontinued_product/detail/sts_1448.html) (discontinued listing; 600 races, W474×H136×D328mm).
 [^block]: [Seiko Time Creation, Starting Block SB-400](https://www.seiko-stc.co.jp/e/products/detail/sts_1394.html) (built-in speaker listed as an option).

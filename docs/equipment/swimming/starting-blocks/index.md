@@ -75,7 +75,7 @@ Second pass, 2026-10-14 (expanded on request):
     the pad as they retract.
   - de Jesus et al., Journal of Swimming Research 22(1), 2014 (held in reference/biomechanics/):
     backstroke start variants at London 2012 and Barcelona 2013.
-Still to research: Paragon's Track Start Plus kit and Spectrum's wedges from primary pages;
+Still to research: Spectrum's wedges from primary pages;
 pre-1980 block history (Olympic reports held for 1960-1972); anchors and setback in US pools.
 Add-ons section, 2026-12-09. Moved in from a short-lived separate add-ons overview (never
 published) when the user made add-ons a sub-category of starting blocks. Scope: products sold on
@@ -138,7 +138,7 @@ international meets.[^garcia][^murrell]
 US rules also allow back plates. The NCAA permits track-style blocks with wedges, and USA Swimming
 and the NFHS set rules for how a back plate or wedge may be used at relay
 take-overs.[^ncaa][^usas][^nfhs] US makers now sell blocks with a wedge. S.R. Smith's
-[Velocity](velocity.md), advertised from September 2015, has a wedge that folds away under the footboard when
+[Velocity](velocity.md), advertised from September 2015, has a wedge that swings out of the way beneath the top when
 it is not wanted.[^velocity] Swimming World quoted a coach in 2013 who credited the wedge with
 changing how starts are taught.[^sw2013]
 
@@ -473,16 +473,18 @@ overview they refer back to.
 | [Paragon Standard Platforms](paragon-standard-platforms.md) | Paragon Aquatics | None; STS kit available | Colorado Block adapter kit available | Paraflyte by 1966; catalogued 2015 |
 | [Paragon Track Start Platforms](paragon-track-start-platforms.md) | Paragon Aquatics | Track start top; PLUS+ kit available | Base of the Colorado Block | By 1997; current in 2026 |
 | [Paragon Competitor](paragon-competitor.md) | Paragon Aquatics | None; STS kit available | Colorado Block adapter kit available | By 1989; current in 2026 |
-| [Paragon Varsity](paragon-varsity.md) | Paragon Aquatics | Not documented here | Not documented here | Introduced 1990; catalogued 2015 |
+| [Paragon Varsity](paragon-varsity.md) | Paragon Aquatics | None | None documented | Introduced 1990; current in 2026 |
 | [S.R. Smith Velocity](velocity.md) | S.R. Smith | Optional five-position wedge, stows under the top | Compatible with CTS and Daktronics timing | Current |
-| [S.R. Smith Legacy](srsmith-legacy.md) | S.R. Smith | None | Not documented here | Listed 2021 |
-| [S.R. Smith Legacy II](srsmith-legacy-ii.md) | S.R. Smith | None | Not documented here | Listed 2021 |
-| [S.R. Smith Legacy Launch](srsmith-legacy-launch.md) | S.R. Smith | Adjustable wedge, stows under the top | Separate version for CTS timing | Introduced 2011; last listed 2016 |
-| [S.R. Smith Varsity Deluxe](srsmith-varsity-deluxe.md) | S.R. Smith | Not documented here | Not documented here | In the U.S. product directory; not in the 2021 or 2024 brochure charts |
+| [S.R. Smith Legacy](srsmith-legacy.md) | S.R. Smith | None; Velocity top fits single-post frames | Daktronics listed in 2016 | By 2003; current |
+| [S.R. Smith Legacy II](srsmith-legacy-ii.md) | S.R. Smith | None | None documented | By 2003; current |
+| [S.R. Smith Legacy Launch](srsmith-legacy-launch.md) | S.R. Smith | Adjustable wedge, stows under the top | Separate version for timing systems | Introduced 2011; discontinued, last listed 2016 |
+| [S.R. Smith Varsity Deluxe](srsmith-varsity-deluxe.md) | S.R. Smith | None | None documented | By 2003; current |
 | [S.R. Smith Anti Wave blocks](srsmith-anti-wave-starting-blocks.md) | S.R. Smith (Australia) | Fixed (600) or five-position (650 Launch) | Not documented here | Listed 2019 |
-| [S.R. Smith Quikblox](quikblox.md) | S.R. Smith | Not documented here | Built-in strobe | Advertised 2002 |
-| [S.R. Smith RecordQuest](srsmith-recordquest.md) | S.R. Smith | Not documented here | None, one or two start strobes | Listed 2012 |
-| [S.R. Smith Universal](srsmith-universal.md) | S.R. Smith | Not documented here | Not documented here | Instructions dated 2006; listed 2014 |
+| [S.R. Smith Quikblox](quikblox.md) | S.R. Smith | None documented | Built-in start strobes | Introduced 2000; no longer listed |
+| [S.R. Smith RecordQuest](srsmith-recordquest.md) | S.R. Smith | None documented | None, one or two start strobes | By 2003; last listed 2012 |
+| [S.R. Smith Varsity Cantilever](srsmith-varsity-cantilever.md) | S.R. Smith | Not documented here | Not documented here | Listed 2003–2006 by a dealer |
+| [Quikblox Conquest](quikblox-conquest.md) | Quikblox Inc. | Optional kickplate, single or dual | Speaker and deck plate options listed by one dealer | Documents from 2020; current |
+| [S.R. Smith Universal](srsmith-universal.md) | S.R. Smith | None | None documented | Documents from 2006; new in 2008, per S.R. Smith; product page seen March 2021 |
 | [Spectrum Xcellerator](spectrum-xcellerator.md) | Spectrum Aquatics | Footrest, 12 positions | Timing top sold separately (dual post) | First used July 2010, per its trademark; to be retired 31 December 2026 |
 | [Spectrum Record Breaker](spectrum-record-breaker.md) | Spectrum Aquatics | Optional; pre-drilled for a track wedge | Timing top sold separately | Drawn by 2010; to be retired 31 December 2026 |
 | [Spectrum Dash](spectrum-dash.md) | Spectrum Aquatics | Optional; upgrade kit adds the Sprint wedge | Timing top sold separately (dual post) | Introduced August 2026 |
@@ -508,10 +510,12 @@ OSB11 and OSB14 blocks and the OSB12 top share.
 | [Paragon Competitor Dual-Wedge anchor](paragon-competitor-anchor.md) | Paragon Aquatics | Two legs | By hand, no tools | `23103DW`, `23140DW` |
 | [S.R. Smith RockSolid anchor](srsmith-rocksolid-anchor.md) | S.R. Smith | Single or dual post | Bolt-tightened wedge | `27-107`, `27-107P`, `27-108` |
 | [S.R. Smith dual-post anchor](srsmith-dual-post-anchor.md) | S.R. Smith | Dual post | Two plain sockets with caps | `27-105` |
+| [Quikblox rotational anchor](quikblox-rotational-anchor.md) | Quikblox Inc. | [Conquest](quikblox-conquest.md) | Expands inside an existing anchor; head swivels 10° | Not established |
+| [Quikblox square deck anchor](quikblox-square-anchor.md) | Quikblox Inc. | [Conquest](quikblox-conquest.md) | Not documented here | `30-65719` |
 | [Seiko SB-10 anchor](seiko-sb-10-anchor.md) | Seiko | `SB-200SL`, `SB-100S` | Frame set into the end wall, four threaded posts | `SB-10` |
 | [Spectrum single-post anchor](spectrum-single-post-anchor.md) | Spectrum Aquatics | Single post | By hand, pin and slot | `21700`, `21700-02` |
 | [Spectrum dual-post anchor](spectrum-dual-post-anchor.md) | Spectrum Aquatics | Dual post | Two sleeves with caps; blocks may add an expansion lock | `24070`, `24071` |
-| [Spectrum square single-post anchor](spectrum-square-single-post-anchor.md) | Spectrum Aquatics | Square single post | Not documented here | `193401` |
+| [Spectrum square single-post anchor](spectrum-square-single-post-anchor.md) | Spectrum Aquatics | Square single post | Plain square socket, 6 in deep, with cap | `193401` |
 | [Spectrum Expansion Post Anchoring System](spectrum-expansion-post-anchor.md) | Spectrum Aquatics | Dual round post, square single post | Wedges spread the post in the anchor; bolt | Not sold separately |
 
 ### Add-ons
@@ -525,7 +529,7 @@ OSB11 and OSB14 blocks and the OSB12 top share.
 | [Swiss Timing OSB12](osb12.md) | Retrofit top | Swiss Timing (Omega) | Existing blocks; adjustable footrest, optional RBD contact | Current |
 | [FINIS Swim Block Track-Start](finis-swim-block-track-start.md) | Retrofit top | FINIS | Blocks at least 50 cm wide and 50–81 cm long | Undated datasheet |
 | [Kiefer HT foot chock](kiefer-ht-foot-chock.md) | Wedge | Sold by Adolph Kiefer & Associates | Kiefer HT starting block tops | Current |
-| [Paragon Track Start PLUS+](track-start-plus.md) | Backplate and hand grips | Paragon Aquatics | Paragon track start tops; STS for standard tops | Catalogued 2015 |
+| [Paragon Track Start PLUS+](track-start-plus.md) | Backplate and hand grips | Paragon Aquatics | Paragon track start tops; STS for standard tops | Introduced by May 2010; current |
 | [S.R. Smith track start upgrade kit](srsmith-track-start-upgrade-kit.md) | Wedge | S.R. Smith | Velocity blocks ordered without the wedge | Listed 2021 |
 | [S.R. Smith side handles](srsmith-side-handles.md) | Handles | S.R. Smith | Velocity and Legacy blocks | Listed 2024 |
 | [Spectrum Record Breaker to Xcellerator upgrade kit](spectrum-xcellerator-upgrade-kit.md) | Wedge and side rails | Spectrum Aquatics | Spectrum Record Breaker | Instructions dated 2019 |

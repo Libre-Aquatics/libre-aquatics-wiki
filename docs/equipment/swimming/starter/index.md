@@ -325,6 +325,7 @@ in 2015; the IV and V are not cross-compatible.
 
 | Product | Article number | Family / tier | Status |
 |---|---|---|---|
+| [StartTime](starttime.md) | `2850.737` | Electronic starting device (acoustic) | Listed by 1999; followed by the StartTime II |
 | [StartTime II](starttime-ii.md) | Not published | Electronic starting device (acoustic) | Discontinued (superseded by StartTime III) |
 | [StartTime III](starttime-iii.md) | Not published | Electronic starting device (acoustic) | Discontinued (superseded by StartTime IV) |
 | [StartTime IV](starttime-iv.md) | 3481.900 (microphone unit), 3481.901 (e-gun) | Electronic starting device | Discontinued (superseded by StartTime V) |

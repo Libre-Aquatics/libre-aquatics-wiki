@@ -26,7 +26,7 @@ Verified:
     edition of the same manual replaces it with the GEMINI.
 Related, not the same board:
   - The PowerTime II General User's Manual 3462.501.02 (held) gives Calypso or UNT7 as multiline
-    examples. UNT7 has no page; it is named only there.
+    examples. UNT7 has its own page, unt7.md.
   - The UNT4 (unt4.md) is a 1980s Omega multi-line board whose name lives on as a protocol. Whether
     UNT6 belongs to the same series, or is also a protocol name, is not established.
 A web search on 2026-11-16 ("Omega UNT6 scoreboard") found nothing beyond the manual.

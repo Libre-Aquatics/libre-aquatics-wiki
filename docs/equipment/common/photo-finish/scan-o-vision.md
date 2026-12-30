@@ -35,6 +35,8 @@ used at Paris 2024, records up to 40,000 images per second; press reports from 2
 Rio camera at 10,000 per second.
 Daktronics SW-2000 manual (held; cited on osm6.md): an addressing table lists "Omega OSM6 or
 Scan'O'Vision" as one protocol choice.
+Omega's product list, 2002 capture: the Scan'O'Vision Bridge is a box with the camera's power supply, electronics, camera
+connection and track connections. The UNT7 brochure calls it a serial multiplexer (common/accessories/omega-unt7-accessories.md).
 Still to research: first model and date; how it is used in swimming; the ULTIMATE from a primary
 source.
 -->

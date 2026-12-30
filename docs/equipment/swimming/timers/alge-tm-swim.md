@@ -36,6 +36,9 @@ infobox:
   - label: Manual
     value: '[Swimming Timing System Manual (Version E24-08-29)](https://alge-timing.com/downloads/userGuides/Swimming-BE.pdf)'
 maintenance:
+  - task: Look over every connection and plug, and have an authorised electrician replace any damaged lead
+    intervals: [before-use]
+    cite: [manual]
   - task: 'Recharge the TM-SWIM''s internal batteries'
     when: While the system is out of use
     intervals: [three-monthly]
@@ -113,7 +116,7 @@ programs; SV4 speech amplifiers. PCD Multisport and JS PROdisplays now have page
 All are in the source tracker's products column.
 
 Still to research: introduction date, price, which US pools run it, and the Nevco arrangement.
-Maintenance checklist (3 December 2026): Swimming Timing System manual E24-08-29 section 5.1.2 was read; the other parts' care intervals in that manual belong to their own pages.
+Maintenance checklist (3 December 2026): Swimming Timing System manual E24-08-29 section 5.1.2 was read; its safety page asks for connections and plugs to be checked before use (added 30 December 2026); the other parts' care intervals in that manual belong to their own pages.
 -->
 
 The TM-SWIM is the swim [timing console](index.md) made by
@@ -293,6 +296,9 @@ Other network settings cover IDCam video backup and the D-RTNM boards.[^manual] 
 has synchronized [IDCam](../../common/photo-finish/alge-idcam.md) units and OPTIc3 cameras.[^swimlog]
 
 ## Care and maintenance
+
+ALGE asks for the connections and plugs to be looked over before use, and for an authorised
+electrician to replace any damaged lead at once.[^manual]
 
 ALGE asks for the TM-SWIM's internal batteries to be recharged every three months while the system
 is idle, and for the unit to be wiped with a dry cloth from time to time.[^manual]

@@ -221,6 +221,7 @@ the shared overview they refer back to.
 | [PC-2002](pc-2002.md) | Daktronics | Mains-powered wall-mounted indoor version of the PC-2001 | Documented 2003–2021 |
 | [TI-2022](ti-2022.md) | Daktronics | Portable LED timer on the PC-2001 cabinet, with general sports programs | Documented 2003–2023 |
 | [TI-2101](ti-2101.md) | Daktronics | Four-digit indoor timing display with 13 in digits, usable as a pace clock | Listed 2026 |
+| [PM-300](pm-300.md) | Not established | Analog pace clock | Named in Japanese pool lists of 2022 |
 
 The [multisport portable scoreboard](../scoreboard/multisport-portable-scoreboard.md) is
 the third display a segment timer drives, and is filed with the scoreboards. The counting

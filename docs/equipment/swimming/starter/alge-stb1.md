@@ -31,7 +31,10 @@ infobox:
     value: 'Current'
   - label: Manual
     value: '[Startbeep STB1 manual (E23-11-02)](https://alge-timing.com/downloads/userGuides/STB1-BE.pdf)'
-maintenance: none
+maintenance:
+  - task: Look over every connection and plug, and have an authorised electrician replace any damaged lead
+    intervals: [before-use]
+    cite: [manual]
 ---
 
 <!--
@@ -102,7 +105,7 @@ before 2011; whether the 1990s ALGE start devices (SA1) are related. No independ
 Not stubbed: SSD1 start door, contact mats (non-swimming, named
 only here). Stubbed: NGL13 charger; since then also the ASC3 start clock (alge-asc3.md) and
 the TED radio link (alge-ted.md).
-Maintenance checklist (3 December 2026): manual E23-11-02 and the 2025 leaflet were read; a charge time but no interval. So maintenance: none.
+Maintenance checklist (3 December 2026): manual E23-11-02 and the 2025 leaflet were read; a charge time but no interval. The safety page asks for connections and plugs to be checked before use, which is a task (30 December 2026).
 -->
 
 The STB1 Startbeep is a portable start horn made by
@@ -203,6 +206,11 @@ starts with the audible start signal.[^manual] The DIN socket uses pin 1 for the
 pin 3 for ground and pin 4 for the external supply; the other pins are unused.[^manual] ALGE's
 2015 brochure describes the external supply as a 12 V battery, as does the current product
 page.[^athl2015][^product]
+
+## Care and maintenance
+
+ALGE asks for the connections and plugs to be looked over before use, and for an authorised
+electrician to replace any damaged lead at once.[^manual]
 
 ## Specifications
 

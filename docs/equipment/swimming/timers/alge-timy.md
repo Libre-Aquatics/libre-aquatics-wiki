@@ -30,7 +30,10 @@ infobox:
     value: 'Timy2 PXE, November 2010'
   - label: Manual
     value: '[Timy3 General (E25-03-10)](https://alge-timing.com/downloads/userGuides/Timy3-Allgemein-BE.pdf)'
-maintenance: none
+maintenance:
+  - task: Look over every connection and plug, and have an authorised electrician replace any damaged lead
+    intervals: [before-use]
+    cite: [timy, timy2, timy3]
 ---
 
 <!--
@@ -116,7 +119,8 @@ Web (2026-11-11):
 Named but not stubbed (accessories with no further source): NC-TIMY and NM-TIMY2 battery packs,
 PS12/PS12A chargers, GPS-TY, TIDO docking station, KS-TY1 case, RTP paper, MC2-S adapter.
 Still to research: launch date of the original Timy; price; Timy3 firmware history.
-Maintenance checklist (3 December 2026): the Timy, Timy2 and Timy3 general manuals and the swim trainer, PC-Timer and TrackTimer manuals were read; cleaning and charging with no interval. So maintenance: none.
+Maintenance checklist (3 December 2026): the Timy, Timy2 and Timy3 general manuals and the swim trainer, PC-Timer and TrackTimer manuals were read; cleaning and charging with no interval. The safety page of each asks for
+connections and plugs to be checked before use, which is a task (30 December 2026).
 -->
 
 The Timy is a hand-held timer made by [ALGE-Timing](../../../vendors/alge-timing.md) of
@@ -267,6 +271,11 @@ The timer can set its clock from a GPS receiver to 1/10,000 second, or from anot
 through the start channel. Two Timy3s can also keep each other in time over WTN. In the Backup
 and PC-Timer programs it can send a synchronizing pulse to other devices every full
 minute.[^timy3]
+
+## Care and maintenance
+
+ALGE asks for the connections and plugs to be looked over before use, and for an authorised
+electrician to replace any damaged lead at once.[^timy][^timy2][^timy3]
 
 ## Specifications
 

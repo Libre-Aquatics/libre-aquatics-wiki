@@ -32,7 +32,10 @@ Sources and what each supports:
 - S.R.Smith, Starting Blocks brochure, later undated edition (2023 or later), held as s-r-smith-starting-blocks-brochure-98866.pdf (Wayback copy of https://srsmith.com/media/phnn1ric/98866_sl_startingblocks_8-5x11_brochure_pages_nocrops.pdf); read in full.
   p. 18: same covers; replacement labels 02-260-R ("Keep Off", pair) and 60-262-R ("Do Not Sit",
   pair).
-Not verified: dimensions; colours other than white.
+- S.R. Smith, 2012 Product Catalog (held; https://www.srsmith.com/media/17385/2012-catalog-complete_web_.pdf), printed p. 122,
+  read 2026-12-29: domed acrylic covers for 24 x 32 in tops, BLCVR-2432-GRY (gray) and BLCVR-2432-WHT (white), with warnings
+  on four sides and bungee cords at two corners. Whether BLCVR-1317-WHT is the same cover renumbered is not known.
+Not verified: dimensions of the current covers.
 -->
 
 This article is a stub. S.R. Smith's starting block safety covers are acrylic covers sold by

@@ -52,7 +52,11 @@ Discrepancy, minor: the P-1 and the P-4 are both listed at 66 lb, but in kilogra
 
 Accessories tied to it: the Portable Scoreboard Caddy for P-1, P-3 and P-4 (see cts-cad-p.md).
 
-Not established: power arrangement, dates, price.
+Found 2026-12-29: CTS's 2002 page for this model makes an internal rechargeable battery an option, and
+includes the stand, console, 40 W speaker, microphone, tunes and sign panel; shown on the CAD-P caddy.
+https://web.archive.org/web/20020531232957/http://www.coloradotime.com:80/stadiumproducts/light_reflective/prod_p4.asp
+
+Not established before that: power arrangement, dates, price.
 
 Sources:
   - Colorado Display Systems (Colorado Time Systems), Scoreboard Catalog, rev. 03/06 (2006), p. 4 (verified;
