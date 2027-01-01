@@ -32,6 +32,13 @@ Timing its StartTime units.[^f849][^dak][^seikops110][^st5]
 
 ## History and the acoustic problem
 
+<figure class="wiki-figure">
+  <a href="/assets/starting-pistol-1961.webp">
+    <img src="/assets/starting-pistol-1961.webp" fetchpriority="high" width="483" height="301" alt="A small revolver with a light-coloured grip, photographed from the side." />
+  </a>
+  <figcaption>A .22 blank starting pistol, sold by Wolverine School Supply. Swimming World, April 1961, p. 2.</figcaption>
+</figure>
+
 Races were once started by a single poolside signal: a whistle, a gun, or a horn. A
 single sound source reaches the far lanes later than the near ones. The relevant
 distance is the width of the course, across which the blocks are ranged, rather than

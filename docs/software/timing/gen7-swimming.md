@@ -4,7 +4,7 @@ seoTitle: CTS Gen7 Swimming timing software
 description: >-
   Gen7 Swimming is the Colorado Time Systems Windows program that operates the Gen7 Serial and
   Gen7 Legacy swim timers and exports their race results.
-updated: 2026-12-19
+updated: 2027-01-01
 tags:
   - Software
   - Timing
@@ -69,6 +69,10 @@ Not established: price, the terms or length of the R-470-118 plan, the text of t
 agreement, processor and memory requirements, Windows on ARM, and whether the program opens a
 meet with no timer connected. Looked for on CTS's site, its FAQ and its shop, and at a dealer
 whose page for R-470-118 is gone.
+
+Added January 2027: a screenshot of v2026.0.5 running on a computer with no timer attached. The
+Available Timers list opens over the main window while the program scans, and the status bar
+behind it reads Timer: Disconnected. Whether a meet can be opened from there was not tried.
 
 Other sources found: F1022 (Gen7 Diving) names the sibling sport programs. CTS has tutorial
 videos on timing, general, printing and scoreboard settings on its YouTube channel, not viewed.
@@ -135,9 +139,17 @@ gives the procedure.
 
 The timer is switched on first and takes about 30 seconds to become ready. The program then
 searches the network and lists the timers it finds by serial number, firmware version and IP
-address.[^f1034] A timer with a fixed address can be entered by hand. Where several are listed,
+address.[^f1034] A timer with a fixed address can be entered by hand, through the Manual
+button under the list.[^timerwin] Where several are listed,
 the operator can give a timer's case lights a different colour to see which unit is
 selected.[^f1034]
+
+<figure class="wiki-figure">
+  <a href="/assets/gen7-swimming-2026-available-timers.webp">
+    <img src="/assets/gen7-swimming-2026-available-timers.webp" loading="lazy" decoding="async" width="622" height="352" alt="The Available Timers panel. An empty list has columns for serial number, version, IP address and case lights, and a note above it reads Scanning for Timers. Below are Manual and Cancel Scan buttons, an unticked Auto Connect box, a dimmed OK button and an Exit button." />
+  </a>
+  <figcaption>The Available Timers list in v2026.0.5, scanning with no timer connected. The interface belongs to Colorado Time Systems and is not covered by this wiki's licence.</figcaption>
+</figure>
 
 An automatic connection option skips the list and joins the first timer found. CTS advises
 against it where one network holds two or more timers, such as a building with two
@@ -273,6 +285,7 @@ the starting lights, appear only in the Serial guide and rely on its deckplates.
 [^legacyds]: [Colorado Time Systems, Gen7 Legacy Swimming datasheet](https://coloradotime.com/hubfs/PDFs/data%20sheets/Gen7_Legacy_Swimming.pdf) (Rev 05/26).
 [^downloads]: [Colorado Time Systems, Software Downloads](https://coloradotime.com/support/software-downloads), Gen7.
 [^installer]: [Colorado Time Systems, Gen7 Swimming v2026.0.5 installer](https://coloradotime.com/support/software-downloads), setup package contents and terms of use.
+[^timerwin]: Colorado Time Systems, Gen7 Swimming v2026.0.5, Select Timer Connection window.
 [^release]: [Colorado Time Systems, Gen7 Swim Timing Software Release](https://coloradotime.com/blog/gen7-swim-timing-software-release) (April 2026).
 [^serialpage]: [Colorado Time Systems, Gen7 Swim Timing (Serial)](https://coloradotime.com/products/gen7-swim-timing-serial).
 [^legacypage]: [Colorado Time Systems, Gen7 Swim Timing (Legacy)](https://coloradotime.com/products/gen7-swim-timing-legacy).

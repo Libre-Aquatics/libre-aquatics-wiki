@@ -39,4 +39,7 @@ Tommy and Margareta Malmsten in 1974. It took a licence from Kiefer McNeil in 19
 trace back to [Adolph Kiefer](kiefer.md), and says
 it owns the [Competitor](competitor-swim-products.md) brand in markets other than North America.
 
+Its [lane lines](../equipment/common/lane-lines/index.md) include the [Gold](../equipment/common/lane-lines/malmsten-gold.md) and
+[Gold PRO](../equipment/common/lane-lines/malmsten-gold-pro.md).
+
 See the [vendors](index.md) register for the companies this wiki covers.

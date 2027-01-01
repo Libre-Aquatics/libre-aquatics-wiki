@@ -16,7 +16,8 @@ import sharp from 'sharp';
 
 const dir = fileURLToPath(new URL('../public/assets/', import.meta.url));
 const widths = [480, 800];
-const isVariant = /-\d+\.webp$/;
+// Only the widths above: a name may end in a year (…-1961.webp).
+const isVariant = new RegExp(`-(${widths.join('|')})\\.webp$`);
 
 const exists = (p) => access(p).then(() => true, () => false);
 

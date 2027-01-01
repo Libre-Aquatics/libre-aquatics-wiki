@@ -44,6 +44,14 @@ material that infringes your rights, email info@libreaquatics.org.
   written permission.
 - Do not publish images scraped from catalogs, manuals, or the web. An entry is
   useful text-first; add a photo only once it is properly licensed.
+- Images from an American magazine published before 1964 may be used when its copyright was not renewed, which
+  places the issue in the public domain in the United States. Search the Copyright Office records for the magazine, the
+  advertiser and any named photographer first. Leave out pictures credited to a newspaper, an agency, another magazine or a
+  photographer abroad. Crop out logos. [Historical images](historical-images.md) holds the images cleared this way.
+- A screenshot of a program's own window may be used under fair use when the article discusses
+  that program or version. Logos and artwork that are part of the window may stay in it. Reduce
+  a full-window screenshot to 800 pixels wide or less, and crop out personal details such as
+  user names and file paths. A logo on its own is still not reproduced.
 - Credit and license every non-original image, and remove anything on a rights
   holder's request. The running list is on [Image credits](credits.md).
 - Give every image descriptive `alt` text so screen-reader users get the same

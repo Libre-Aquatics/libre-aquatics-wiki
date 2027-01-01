@@ -139,8 +139,8 @@ Coaches paced swimmers before there were pace clocks. Writing in 1961, the Grinn
 coach Irv Simone named Armbruster of the University of Iowa as the inventor of the
 earliest swimming pacer he knew of, a flag tied to a cord that ran the length of a 50 m pool on pulleys.
 Simone also describes a moving spotlight that some Big Ten and Big Eight coaches tried and
-gave up on, and his own pacer of 1959–60, a row of lights and horns along the pool switched
-by timers.[^simone61]
+gave up on. His own [El Conejito](../../swimming/accessories/el-conejito.md) used timed signals along the pool.[^simone61] From 1961 Swim Training Supply sold the
+[Swim-Pacer](../../swimming/accessories/sts-swim-pacer.md), which used a balloon or flag on a motor-driven line.[^pacing62]
 
 Who built the first pace clock is disputed. Australian sources credit Forbes Carlile, then
 working with his mentor Frank Cotton at the University of Sydney. Swim News placed "the
@@ -154,21 +154,16 @@ Indiana University gives 1959 as the year the first Counsilman clock was sold.[^
 Other claims appear in passing, for the Canadian coach Howard Firby and for Counsilman jointly
 with Jim Montrella.[^swimnews91][^swimnews90]
 
-The first detailed description found in print is from 1961. Dick Threlfall, coach of the
-Fremont Hills Swim Club in California, had clocks made by a Sunnyvale firm that stood 3½ ft
-tall, with black figures readable from over 100 ft, a red second hand and a black minute
-hand, both reset by a knob at the back. A pull cord started and stopped them. Threlfall put
-one at each end of a 50 m pool and had swimmers read their own repeat times, and George
-Haines of the Santa Clara Swim Club and Peter Daland of the University of Southern California
-were quoted praising the arrangement.[^threlfall61] By 1964 a column of the American Swimming
+In 1961 Dick Threlfall described using a pair of [electric pace clocks](threlfall-swimming-timer.md) to
+let swimmers time their own repeats at Fremont Hills Swim Club.[^threlfall61] By 1964 a column of the American Swimming
 Coaches Association noted that Counsilman, Daland and Haines all trained with a large pacing
 clock.[^asca64]
 
-Commercial clocks followed. Swim Training Supply, a New Jersey company, offered a giant
-clock in 1962 and advertised "Giant Pace Clocks" from 1964, with a pair installed at
-Princeton.[^sts62][^sts64] A 1962 article on pacing equipment already set dial clocks against
+Commercial clocks followed. Swim Training Supply advertised a [large dial clock](sts-giant-pace-clock.md)
+from 1962.[^sts62] A 1962 article on pacing equipment already set dial clocks against
 digital ones, which it called easier to read but more costly.[^pacing62] Counsilman sold a
-clock of his own by mail from Bloomington, Indiana. An improved model with a stronger 60 Hz
+clock of his own by mail from Bloomington, Indiana. It was advertised by March 1962 at $59.00, when more than
+100 teams were said to be using it.[^couns62] An improved model with a stronger 60 Hz
 motor was advertised in October 1964 at $65.00; by late 1965 the advertisement claimed more
 than 1,000 sold, and by 1967 it gave the face as 3 ft square, alongside a 12 in battery
 "Porta-Pace" model at $40.00. The advertisements ran until 1971.[^couns64][^couns65][^couns67]
@@ -178,8 +173,8 @@ sold a Kyroscope digital programmable pace clock at $350, later $395. Kyroscope 
 of Taroda Industries of Chicago, whose [meet timer](../../swimming/timers/kyroscope.md) carried the name, and in 1976 Taroda
 advertised a programmable digital pace clock from $395 with 7 in digits and programmable
 interval sequences; it sold the clock as the Model 2001A until 1982.[^kyroscope74][^kyroscope71][^taroda76][^taroda82] Analog clocks carried on beside them: Recreonics advertised
-a clock 40 in square in 1977 with an optional tone that sounded at a preset interval, Maric a range of
-battery quartz clocks in 1978, and Kiefer McNeil its Competitor clocks, electric or battery,
+a clock 40 in square in 1977 with an optional tone that sounded at a preset interval, [Maric, Inc.](../../../vendors/maric.md) a range of
+battery and mains clocks in 1978, and Kiefer McNeil its Competitor clocks, electric or battery,
 in 1980. Competitor clocks were still advertised in 1996.[^recreonics77][^maric78][^kiefer80][^kiefer96]
 
 By the early 1980s the clock could hold a workout. Kyrotech's AutoCoach of 1982, a
@@ -207,14 +202,17 @@ the shared overview they refer back to.
 | [Deck clock](deck-clock.md) | Colorado Time Systems | Portable game, shot and pace clock, `MS-0043`–`MS-0045` | Current |
 | [Pace Clock/Shot Clock](pace-clock-shot-clock.md) | Colorado Time Systems | 10 in LED pace and shot clocks, wired `PC-` and 900 MHz `PCW-`, Standard, Portable and Pro | Current[^f904] |
 | [SASC9](sasc9.md) | Colorado Time Systems | 9 in LED pace clock and water polo shot clock, two or four digits | Discontinued; listed by CTS 2002–2004 |
-| [Counsilman Pace Clock](counsilman-pace-clock.md) | James Counsilman | Electric sweep-hand clock sold by mail, and the battery Porta-Pace | Advertised 1964–1971[^couns64] |
-| [STS giant pace clock](sts-giant-pace-clock.md) | [Swim Training Supply](../../../vendors/swim-training-supply.md) | 42 in wall or floor clock | Advertised 1962–1977[^sts64][^sts77] |
+| [Counsilman Pace Clock](counsilman-pace-clock.md) | James Counsilman | Electric sweep-hand clock sold by mail, and the battery Porta-Pace | Advertised 1962–1971[^couns62] |
+| [Threlfall swimming timer](threlfall-swimming-timer.md) | [Small-Craft Industries](../../../vendors/small-craft-industries.md) | 3½ ft electric sweep-hand clock | Described 1961[^threlfall61] |
+| [STS giant pace clock](sts-giant-pace-clock.md) | [Swim Training Supply](../../../vendors/swim-training-supply.md) | 42 in wall or floor clock | Advertised 1962–1977[^sts62][^sts77] |
 | [Kyroscope pace clock](kyroscope-pace-clock.md) | Taroda Industries | Programmable digital pace clock | Advertised 1974–1982[^kyroscope74][^taroda82] |
 | [Recreonics pace clock](recreonics-pace-clock.md) | Recreonics | 40 in sweep-hand clock with interval tone | Advertised 1977[^recreonics77] |
-| [Maric Paceclox](maric-paceclox.md) | Maric | Battery and mains sweep-hand clocks | Advertised 1978[^maric78] |
+| [Scott Repeater](scott-products-training-clock.md) | [Scott Products](../../../vendors/scott-products.md) | 42 in training clock | Advertised 1967–1970[^scott68] |
+| [Maric Paceclox](maric-paceclox.md) | [Maric, Inc.](../../../vendors/maric.md) | Battery and mains sweep-hand clocks | Advertised 1978[^maric78] |
 | [Competitor pace clocks](kiefer-competitor-pace-clock.md) | Kiefer McNeil | Electric and battery sweep-hand clocks | Advertised 1980; brand still sold 1996[^kiefer80][^kiefer96] |
 | [Kiefer pace clocks](kiefer-pace-clocks.md) | Adolph Kiefer & Associates | Convertible sweep-hand clocks in 15, 31 and 36 in sizes | Listed 2026 |
 | [AutoCoach](kyrotech-autocoach.md) | Kyrotech | Microprocessor-programmed digital pace clock | Advertised from 1982[^autocoach82]; on sale until at least 2015 |
+| [SWIMCLOCK](ist-swimclock.md) | [International Sports Timing](../../../vendors/international-sports-timing.md) | Four-digit programmable pace and game clock, with wired and Bluetooth versions | Advertised by 1994; Bluetooth announced in 2015 |
 | [Daktronics LED timer](daktronics-led-timer.md) | Daktronics | LED timer designed as a pace clock | Announced 1995[^dak95] |
 | [FINIS pace clocks](finis-pace-clocks.md) | [FINIS](../../../vendors/finis.md) | Solar-powered deck clock and small underwater clock | Listed 2008–2012 |
 | [PC-2001](pc-2001.md) | Daktronics | Portable battery LED pace clock with eleven programs, including start and relay reaction timers | Introduced 2003; manual revised 2023 |
@@ -257,8 +255,8 @@ Items listed under [common cables and accessories](../accessories/index.md):
 [^usas10320]: [USA Swimming, 2026 Rulebook](https://www.usaswimming.org/docs/default-source/governance/governance-lsc-website/rules_policies/rulebooks/2026-rulebook.pdf), 103.20 Pace Clocks (warm-up and warm-down areas).
 [^f509]: Colorado Time Systems, Pace Clock for the System 5 Sports Timer Software User Guide (F509 Rev. 0698).
 [^f925]: Colorado Time Systems, Counting Clock Pro User Guide (F925).
-[^simone61]: Irv Simone, "Pacing Devices", Junior Swimmer–Swimming World, March 1961.
-[^threlfall61]: Dick Threlfall, "Swimming Timer", Junior Swimmer–Swimming World, March 1961.
+[^simone61]: Irv Simone, "Pacing Devices As Aids in Competitive Swimming", Swimming World, March 1961, pp. 6, 15.
+[^threlfall61]: Dick Threlfall, "Swimming Timer", Swimming World, March 1961, p. 7.
 [^swimnews93]: Swim News, October 1993, on Sydney's swimming history.
 [^carlile]: [Carlile Swim, How Forbes Carlile became one of sport's most influential and innovative leaders](https://www.carlile.com.au/how-forbes-carlile-became-one-of-sports-most-influential-and-innovative-leaders/) (2019).
 [^sw1604]: Michael J. Stott, "Coaching Lessons with the Legends: Forbes Carlile", Swimming World, April 2016.
@@ -268,10 +266,11 @@ Items listed under [common cables and accessories](../accessories/index.md):
 [^swimnews90]: Swim News, September 1990.
 [^iu]: [Indiana University, Marge Counsilman honoree page](https://honorsandawards.iu.edu/awards/honoree/6097.html).
 [^asca64]: Mike Milliman, "Counsilman, Daland & Haines: a study in methods", Swimming World, March 1964.
-[^sts62]: Swim Training Supply, advertisement, Swimming World, September 1962.
-[^sts64]: Swim Training Supply, advertisements, Swimming World, January 1964 to 1967.
+[^sts62]: Swim Training Supply, advertisement, Swimming World, September 1962, PDF p. 16.
+[^sts64]: Swim Training Supply, pace clock advertisement, Swimming World, December 1964, PDF p. 48.
 [^sts77]: Swim Training Supply, advertisement, Swimming World, March 1977, PDF p. 47.
 [^pacing62]: Swimming World, November 1962, article on pacing devices (dial and digital pacing clocks).
+[^couns62]: James E. Counsilman, pace clock advertisement, Swimming World, March 1962, p. 22.
 [^couns64]: James Counsilman, "The New Counsilman Pace Clock", advertisement, Swimming World, October 1964.
 [^couns65]: James Counsilman, advertisement, Swimming World, November 1965.
 [^couns67]: James Counsilman, advertisement (Counsilman Pace Clock and Porta-Pace Clock), Swimming World, January 1967.
@@ -280,7 +279,8 @@ Items listed under [common cables and accessories](../accessories/index.md):
 [^taroda76]: Taroda Industries, advertisement (programmable digital pace clock), Swimming World, November 1976.
 [^taroda82]: Taroda Industries, Kyroscope Mark II advertisement (pace clock Model No. 2001 A), Swimming World, April 1982.
 [^recreonics77]: Recreonics, new-products advertisement, Swimming World, April 1977.
-[^maric78]: Maric Paceclox, advertisement, Swimming World, September 1978.
+[^maric78]: Maric, Inc., training clocks advertisement, Swimming World, September 1978, PDF p. 95.
+[^scott68]: Scott Products, advertisements, Swimming World, October 1967, PDF p. 32, and January 1970, PDF p. 47.
 [^kiefer80]: Kiefer McNeil, Competitor Pace Clocks advertisement, Swimming World, January 1980.
 [^kiefer96]: Competitor Pace Clocks advertisement, Swimming Technique, May 1996.
 [^autocoach82]: Kyrotech, AutoCoach advertisement, Swimming World, September 1982.

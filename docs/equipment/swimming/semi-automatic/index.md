@@ -21,6 +21,13 @@ automatic timing and above watches.
 
 ## History and the move from watches
 
+<figure class="wiki-figure">
+  <a href="/assets/timers-at-the-finish-1961.webp">
+    <img src="/assets/timers-at-the-finish-1961.webp" fetchpriority="high" width="779" height="617" alt="Officials with stopwatches stand at the edge of an indoor pool as swimmers reach the wall, with spectators behind." />
+  </a>
+  <figcaption>Timers with stopwatches at a finish at the Clark Memorial pool in Winchendon, Massachusetts. Swimming World, April 1961, p. 10.</figcaption>
+</figure>
+
 Semi-automatic timing is older than the touchpad. Omega's Swim Eight-O-Matic, used at
 the 1956 Melbourne Olympic Games, is described by the company as the first
 semi-automatic swimming timer: its electronic counters were started by the starting

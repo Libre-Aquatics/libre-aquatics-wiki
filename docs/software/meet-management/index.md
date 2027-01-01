@@ -38,8 +38,10 @@ from a
 |---|---|---|
 | [Hy-Tek Meet Manager](hy-tek-meet-manager.md) | [Hy-Tek Sports Software](../../vendors/hy-tek.md), part of [The Active Network](../../vendors/active-network.md) since 2008 | Advertised since 1986 and the program most American consoles were built to talk to; reads Dolphin `DO3` and `DO4` files as either the primary or the backup source |
 | [Swimtopia Meet](meet-maestro.md) | [Swimtopia](../team-management/swimtopia.md) | Named Meet Maestro until September 2026; runs in a browser, with a Windows application for timing systems; reads Dolphin CSV files and sends event and heat details to the Dolphin software |
-| [Swimmingly](swimmingly.md) | Swimmingly, LLC | App that runs timing, judging and scoring on phones and tablets |
 | [Splash Meet Manager](splash-meet-manager.md) | [Splash Software](../../vendors/splash-software.md), Spiegel bei Bern | Compulsory for meets in Switzerland and distributed through federation agreements in Europe and Quebec; reads Dolphin result files |
+
+[Swimmingly](swimmingly.md), from [Swimmingly Inc.](../../vendors/swimmingly.md), runs its own
+timing, judging, and scoring on phones and tablets.
 
 ### Hy-Tek and The Active Network
 

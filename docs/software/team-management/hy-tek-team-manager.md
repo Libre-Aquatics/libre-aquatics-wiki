@@ -2,7 +2,7 @@
 title: Hy-Tek Team Manager
 seoTitle: Hy-Tek Team Manager swim team software
 description: "Hy-Tek Team Manager 8.0 is a Windows program for a swim club's roster, best times and meet entries. The Lite edition sends entries to Meet Manager hosts."
-updated: 2026-12-24
+updated: 2027-01-01
 tags:
   - Software
   - Team management
@@ -152,6 +152,11 @@ the hy-tekltd.com years) gives the edition the same two jobs as the 2001 notice,
 way to send entries, but does not say one became the other. TM.Net: no dated page names it. Swim
 Manager: no source calls it a replacement, and Hy-Tek's support policy lists both as supported.
 
+Added January 2027: opening screen of the 8.0Gf evaluation edition, read from the running program.
+Its release box also reads Pro, Single-User and Admin. Also the opening screen of TM II Lite 2.1Ja,
+run on 32-bit Windows 10. A welcome message before it gives the edition two uses, a demo and a free
+way for clubs to send entries by diskette or over the internet, and offers TM II and TM II Pro for sale.
+
 Still to research: when Team Connect Online began, beyond its being on sale by June 2010; and what
 TM.Net was.
 -->
@@ -213,7 +218,15 @@ release to April 1998.[^st9801][^news0008] WIN-TM reached release 1.6R before Hy
 replaced it with a complete 32-bit rewrite, Team Manager II, which began shipping on 30 April
 2001. Hy-Tek priced the upgrade from WIN-TM at $69 and gave away a cut-down edition, TM II
 Lite, so that clubs without the program could still send entries to a meet
-electronically.[^news0008][^whatsnew01]
+electronically.[^news0008][^whatsnew01] The menu bar of TM II Lite 2.1Ja includes Web Browser and
+Workout Manager, and the window has no toolbar.[^tm2win]
+
+<figure class="wiki-figure">
+  <a href="/assets/hy-tek-team-manager-ii-lite-opening-screen.webp">
+    <img src="/assets/hy-tek-team-manager-ii-lite-opening-screen.webp" loading="lazy" decoding="async" width="800" height="438" alt="The Team Manager II Lite main window. Below a menu bar is a photograph of a butterfly swimmer seen from the front with both arms spread. Red lettering at the upper left reads Team Manager II Lite for Windows by Hy-Tek, Ltd. A black box at the lower left gives the release." />
+  </a>
+  <figcaption>Team Manager II Lite, release 2.1Ja, with the black margin around the photograph trimmed. The interface belongs to Hy-Tek and is not covered by this wiki's licence.</figcaption>
+</figure>
 
 Team Manager II went through releases numbered 2 and 3, the third out by December 2002, and
 was followed by Team Manager 4.0 in March 2004, which Hy-Tek said added over a hundred
@@ -253,6 +266,16 @@ The count contains a small conflict. The conversion page places versions 5.0 to 
 fifth to seventh generations, which makes 8.0 the eighth, but the introduction to the same
 guide calls 8.0 the seventh generation.[^convert][^intro] The introduction appears to have
 been carried over from the 7.0 guide, and this article follows the conversion page.
+
+The opening screen of 8.0 gives the version number and advertises Meet Mobile. A box at the lower
+left gives the exact release and the edition.[^tmwin]
+
+<figure class="wiki-figure">
+  <a href="/assets/hy-tek-team-manager-8-opening-screen.webp">
+    <img src="/assets/hy-tek-team-manager-8-opening-screen.webp" loading="lazy" decoding="async" width="800" height="428" alt="The Team Manager 8.0 main window. Below the menu bar and toolbar is a dark blue picture of a swimmer bent forward in a dive from a starting block, with the words Team Manager 8.0 for Swimming, a line about Meet Mobile, and App Store and Google Play badges. A box at the lower left gives the release." />
+  </a>
+  <figcaption>Team Manager 8.0, release 8.0Gf, evaluation edition. The interface belongs to Hy-Tek and is not covered by this wiki's licence.</figcaption>
+</figure>
 
 Upgrading is not always possible. A TM 8.0 program opens any database from 5.0 onward
 unchanged and converts one from 4.0 or Team Manager II automatically, backing up the old
@@ -454,6 +477,8 @@ Active's other products.[^teamconnect][^swtcompat]
 [^product]: [HY-TEK, Team Manager for Swimming](https://hytek.active.com/swimming-management-software.html) (product page).
 [^store]: [HY-TEK, Team Manager 8.0 store page](https://hytek.active.com/store/swim/TM8.html) (release date and prices, as of 2026).
 [^relnotes]: [HY-TEK, TEAM MANAGER 8.0 service pack release notes](https://hytek.active.com/swim/tmII/TM8ReleaseNotes/current_update.htm) (8.0Ca 2015 to 8.0Gf 2026).
+[^tm2win]: Hy-Tek, Team Manager II Lite, release 2.1Ja, main window.
+[^tmwin]: Hy-Tek, Team Manager evaluation edition, release 8.0Gf, opening screen.
 [^rn6]: [HY-TEK, TEAM MANAGER 6.0 release notes](https://web.archive.org/web/20160604195330/http://hy-tekltd.com/swim/tmII/TM6ReleaseNotes/current_update.htm) (archived).
 [^rn7]: [HY-TEK, TEAM MANAGER 7.0 release notes](https://hytek.active.com/swim/tmII/TM7ReleaseNotes/current_update.htm).
 [^tm6page]: [Hy-Tek, TEAM MANAGER 6.0](https://web.archive.org/web/20100613014519/http://www.hy-tekltd.com:80/swim/TMII/TM6.html) (archived June 2010).

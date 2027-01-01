@@ -1,6 +1,6 @@
 ---
 title: Counsilman Pace Clock
-description: "The Counsilman Pace Clock was a sweep-hand training clock sold by mail by Indiana University coach James Counsilman, advertised from 1964 to 1971."
+description: "The Counsilman Pace Clock was a sweep-hand training clock sold by mail by Indiana University coach James Counsilman, advertised from 1962 to 1971."
 tags:
   - Equipment
   - Timing
@@ -18,7 +18,7 @@ infobox:
   - label: Power
     value: '60 Hz mains; Porta-Pace one flashlight battery'
   - label: Introduced
-    value: 'By 1964 (improved model)'
+    value: 'By March 1962; improved model 1964'
   - label: Status
     value: 'Last advertised August 1971'
 maintenance:
@@ -28,6 +28,11 @@ maintenance:
 <!--
 Research notes, Counsilman Pace Clock. Surfaced in the pace clock history pass (September 2026);
 built out into a full article 2026-11-17. All from sources/periodicals/ unless marked.
+
+Corrected 2027-01-01: the clock was on sale before October 1964. Swimming World March 1962 PDF p. 22 (page image checked) and July
+1963 p. 16 carry a Counsilman ad at $59.00, shipping paid by rail: balanced hands, heavy-duty 60-cycle motor with a switch,
+brackets for a wall or a stand for the deck, wall version advised as the safer one. More than 100 teams named as users, among
+them West Point, Annapolis, Michigan State, Princeton and Evanston High School. The photograph is from the March 1962 ad.
 
 Swimming World advertisements, read in every issue they appear (page images checked for October
 1964 p. 28, November 1965 p. 16, January 1967 p. 38, October 1970 p. 37):
@@ -52,8 +57,7 @@ Swimming World advertisements, read in every issue they appear (page images chec
   - Prices: clock $65.00 to July 1970, $75.00 from August 1970; Porta-Pace $40.00 to about
     July 1970, $45.00 by October 1970.
   - Last advertisement: August 1971. None from September 1971 on.
-No Counsilman ad offering a clock was found in 1962-1964 before October 1964, though a March 1964
-ASCA column (Mike Milliman) says Counsilman, Daland and Haines each trained with a large pacing
+A March 1964 ASCA column (Mike Milliman) says Counsilman, Daland and Haines each trained with a large pacing
 clock, set at an end of the pool or at each end.
 
 Later: Counsilman Company, Inc. ads (from 1972; R.R. 12 Box 200, then 2606 E. Second Street,
@@ -80,15 +84,22 @@ Patents: a search summary (patentleaderboard.com, 2026-11-17) lists only US 4,18
 (programmable acceleration exerciser, with Evan R. Flavell) and US 4,302,007 (swimmer's drag belt,
 with George Oprean) under Counsilman. Both read on Google Patents 2026-12-22; neither is a clock. No pace
 clock patent found.
-Still to research: who built the clocks (no maker named in any ad); pre-1964 models; sales after
+Still to research: who built the clocks (no maker named in any ad); models before 1962; sales after
 1971; whether the Indiana University archives hold anything.
 -->
 
 The Counsilman Pace Clock was a large sweep-hand clock for swim training that James "Doc"
 Counsilman, the Indiana University swimming coach, sold by mail from Bloomington, Indiana. It was
-advertised in Swimming World from October 1964, when it was already described as an improved
-model, until August 1971. From 1967 it was sold with a smaller battery model, the Porta-Pace
-Clock.[^sw6410][^sw6701][^sw7108]
+advertised in Swimming World from March 1962 until August 1971, with an improved model from
+October 1964. From 1967 it was sold with a smaller battery model, the Porta-Pace
+Clock.[^sw6203][^sw6410][^sw6701][^sw7108]
+
+<figure class="wiki-figure">
+  <a href="/assets/counsilman-pace-clock-1962.webp">
+    <img src="/assets/counsilman-pace-clock-1962.webp" fetchpriority="high" width="501" height="393" alt="A man in a dark shirt stands beside a large square clock with a round dial numbered in seconds." />
+  </a>
+  <figcaption>The Counsilman Pace Clock. Swimming World, March 1962, p. 22.</figcaption>
+</figure>
 
 ## Role in training
 
@@ -104,9 +115,8 @@ time every swimmer with a stopwatch.[^asca64]
 
 An Indiana University profile of Marge Counsilman, James Counsilman's wife, says the first clock was sold in
 1959 and that she ran the clock and film business from then on.[^iu] The earliest printed record of the clock found is
-the October 1964 advertisement. It called the clock
-an improved model and compared its motor with the one in earlier models, so earlier versions
-existed, but none was found in print.[^sw6410]
+an advertisement of March 1962, which said that more than 100 teams were using it. They included Princeton, Michigan State
+and the academies at West Point and Annapolis.[^sw6203]
 
 Other accounts date Counsilman's first pace clock about ten years earlier, and they disagree with each other.
 A 1994 Swimming World tribute dates both his introduction of interval training and his design of
@@ -121,8 +131,9 @@ Cotton; the [pace clocks overview](index.md) sets out those claims.
 This section describes the clocks as Counsilman's advertisements present them.
 
 The main clock was an electric dial clock with a minute hand and a sweep second hand, both set by
-hand. The 1964 model had a face that the advertisement called easier to read, a 60 Hz motor said to
-be three times as strong as the one used before, and a switch for starting and stopping it.[^sw6410] From late 1965 the hands were balanced and the clock came with wall brackets and a
+hand. The clock of 1962 had balanced hands, a 60 Hz motor and an on-off switch, and came with wall brackets or a deck stand. The
+advertisement advised the wall version on safety grounds.[^sw6203] The 1964 model had a face that the advertisement called easier to read, a 60 Hz motor said to
+be three times as strong as the one used before, and a switch for starting and stopping it.[^sw6410] From late 1965 the clock came with wall brackets and a
 swivel leg for standing it on the deck, which also made it easier to store.[^sw6511] The 1967
 advertisement gives the face as 3 ft square and asks buyers to say whether they wanted the wall,
 deck or combined version.[^sw6701]
@@ -140,6 +151,7 @@ advertised alongside his stroke-analysis and starts-and-turns films.[^sw6410][^s
 
 | Period | Pace clock | Porta-Pace | Order address (Bloomington, Indiana) |
 |---|---|---|---|
+| March 1962 – July 1963 | $59.00 | Not offered | 1917 Marilyn Drive[^sw6203][^sw6307] |
 | October 1964 – 1966 | $65.00 | Not offered | 1917 Marilyn Drive[^sw6410] |
 | January 1967 – February 1969 | $65.00 | $40.00 | 1917 Marilyn Drive[^sw6701] |
 | March – May 1969 | $65.00 | $40.00 | 208 N. Washington Street[^sw6903] |
@@ -175,7 +187,7 @@ Figures are from Counsilman's advertisements.
 | Mounting | Wall brackets, swivel deck leg, or both | Portable |
 | Case | Not stated | Plexiglass |
 | Weight | Not stated | Under 5 lb |
-| Price | $65.00, later $75.00 | $40.00, later $45.00 |
+| Price | $59.00, later $65.00 and $75.00 | $40.00, later $45.00 |
 
 ## See also
 
@@ -187,6 +199,8 @@ Figures are from Counsilman's advertisements.
 
 ## References
 
+[^sw6203]: James E. Counsilman, pace clock advertisement, Swimming World, March 1962, p. 22.
+[^sw6307]: James E. Counsilman, pace clock advertisement, Swimming World, July 1963, p. 16.
 [^sw6410]: James Counsilman, "The New Counsilman Pace Clock", advertisement, Swimming World, October 1964, p. 28.
 [^sw6511]: James Counsilman, advertisement, Swimming World, November 1965, p. 16.
 [^sw6701]: James E. Counsilman, advertisement (Pace Clock and Porta-Pace Clock), Swimming World, January 1967, p. 38.

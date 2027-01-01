@@ -38,6 +38,7 @@ The work covers four areas:
 | [Swimtopia](swimtopia.md) | Team Topia, Inc. | Web-based team management begun for summer-league teams |
 | [Swim-Team.US](swim-team-us.md) | Swim-Team.US | Mostly free web-based team management, bought by Swimtopia's maker in 2017 |
 | [Splash Team Manager](splash-team-manager.md) | [Splash Software](../../vendors/splash-software.md) | Windows club program for members, entries, results and records; compulsory for entering swimmers in Switzerland |
+| [Splash Entry Editor](splash-entry-editor.md) | [Splash Software](../../vendors/splash-software.md) | Free Windows program for completing Lenex meet invitations with individual and relay entries |
 | [EasyClub](easyclub.md) | Björn Stickan | Club administration and best times, sold alongside [EasyWk](../meet-management/easywk.md) |
 
 Hy-Tek's training programs are listed under [training software](../training/index.md).

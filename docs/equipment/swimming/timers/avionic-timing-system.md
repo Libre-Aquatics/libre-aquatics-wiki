@@ -112,7 +112,35 @@ the way until the swimmer had made the last turn. For backstroke starts the pad 
 This differs from the later [Data-Time touch pads](../touchpad/data-time-touch-pads.md), which stayed in place and were
 switched on for the finish.
 
+<div class="wiki-figure-row">
+<figure class="wiki-figure">
+  <a href="/assets/michigan-contact-unit-lowered.webp">
+    <img src="/assets/michigan-contact-unit-lowered.webp" fetchpriority="high" width="480" height="665" alt="A flat rectangular touch pad hanging from two arms on a box starting block, down at the water." />
+  </a>
+  <figcaption>The University of Michigan contact unit lowered to the water for the finish. Swimming World, January 1962, p. 7.</figcaption>
+</figure>
+<figure class="wiki-figure">
+  <a href="/assets/michigan-contact-unit-raised.webp">
+    <img src="/assets/michigan-contact-unit-raised.webp" loading="lazy" decoding="async" width="528" height="443" alt="The same pad folded up against the front of the starting block, clear of the water." />
+  </a>
+  <figcaption>The contact unit folded up against the block, where it stayed until the last length. Swimming World, January 1962, p. 7.</figcaption>
+</figure>
+<figure class="wiki-figure">
+  <a href="/assets/michigan-contact-unit-swung-aside.webp">
+    <img src="/assets/michigan-contact-unit-swung-aside.webp" loading="lazy" decoding="async" width="480" height="693" alt="The pad hanging at an angle from one arm, leaving the wall below the block clear." />
+  </a>
+  <figcaption>The contact unit swung to one side to clear the wall for a backstroke start. Swimming World, January 1962, p. 7.</figcaption>
+</figure>
+</div>
+
 ## Judging and timing circuits
+
+<figure class="wiki-figure">
+  <a href="/assets/michigan-timer-sign-and-sequence-unit.webp">
+    <img src="/assets/michigan-timer-sign-and-sequence-unit.webp" loading="lazy" decoding="async" width="480" height="673" alt="A lit scoreboard on a pool wall above a starting block with a lowered pad and a cabinet of electronics on a table." />
+  </a>
+  <figcaption>The timer sign, the sequence and timer cabinet, and a lowered contact unit at the Michigan pool. Swimming World, January 1962, p. 7.</figcaption>
+</figure>
 
 Judging and timing were separate. The judging circuit gave each lane a counter. Whenever a pad was touched, the
 counters of all the lanes still swimming moved on by one, so each counter stopped at its swimmer's

@@ -45,6 +45,7 @@ the Time Window was; whether any starting blocks were its own make.
 This article is a stub. Competitor Swim Products is an American maker of racing lanes and pool equipment that grew out of
 the Kiefer McNeil division once linked to [Adolph Kiefer](kiefer.md). Richey Industries of Medina,
 Ohio sold it in November 2012, and its earlier goods included the
-[Competitor pace clocks](../equipment/common/pace-clock/kiefer-competitor-pace-clock.md).
+[Competitor pace clocks](../equipment/common/pace-clock/kiefer-competitor-pace-clock.md) and
+[Competitor racing lanes](../equipment/common/lane-lines/kiefer-competitor-racing-lanes.md).
 
 See the [vendors](index.md) register for the companies this wiki covers.

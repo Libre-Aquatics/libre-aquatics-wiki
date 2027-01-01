@@ -36,8 +36,9 @@ drawing read from the rendered p. 3):
     with the R-0002-0428 alone, also ordered separately; switch 1 up, switch 2 down. The
     DisplayLink computer is assumed to have a native serial port (inferred, since no USB adapter
     is listed for it).
-  - Wireless Water Polo Horn User Instructions F953 Rev. 20110901: does not name this cable or
-    the 015-467; it covers only the R-2DC timer link. Checked because the brief listed it.
+  - Wireless Water Polo Horn User Instructions F953 Rev. 20110901, p. 3: explicitly lists
+    R-0002-0428 for a receiving DisplayLink computer, ordered separately. The guide does not
+    name 015-467. Corrected after a full read of F953; the earlier absence note was wrong.
 
 Inferred: the WA-1's RS232 jack takes the same 1/4 in phone plug as the R-2DC, so this cable is
 probably a DB9 to 1/4 in phone plug lead. Neither connector is stated.
@@ -52,7 +53,7 @@ Sources:
   - Colorado Time Systems, Sky-Fi Wireless Adapter (WA-1) User Instructions, F929 Rev. 201401
     (verified; drawing read from the rendered page).
   - Colorado Time Systems, Wireless Water Polo Horn User Instructions, F953 Rev. 20110901
-    (verified absence).
+    (verified DisplayLink receiver cable reference on p. 3; no 015-467 reference).
 -->
 
 This article is a stub. The `R-0002-0428` is an RS-232 serial cable sold separately by

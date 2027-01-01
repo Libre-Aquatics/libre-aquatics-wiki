@@ -31,6 +31,13 @@ Water polo equipment is grouped by role:
 
 ## Field of play and goals
 
+<figure class="wiki-figure">
+  <a href="/assets/high-school-water-polo-block-1962.webp">
+    <img src="/assets/high-school-water-polo-block-1962.webp" srcset="/assets/high-school-water-polo-block-1962-480.webp 480w, /assets/high-school-water-polo-block-1962-800.webp 800w, /assets/high-school-water-polo-block-1962.webp 936w" sizes="(max-width: 600px) 100vw, 400px" fetchpriority="high" width="936" height="596" alt="A water polo player in a light cap raises an arm to block a throw beside the pool wall." />
+  </a>
+  <figcaption>A blocked throw in a southern California high school water polo match. Swimming World, February 1963, p. 8.</figcaption>
+</figure>
+
 World Aquatics sets the length of play, goal line to goal line, at 20 to 30 m for men and 20
 to 25 m for women, with a width of 10 to 20 m and water at least 1.80 m deep
 throughout. The federation running a match may allow exceptions to the field

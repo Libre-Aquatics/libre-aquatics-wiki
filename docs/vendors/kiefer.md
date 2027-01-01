@@ -123,9 +123,9 @@ Illinois.[^trademark][^capital][^contact]
 
 ## Products
 
-Kiefer credits its founder with developing a nylon swimsuit and improving racing lane lines.
+Kiefer credits its founder with developing a nylon swimsuit and improving racing [lane lines](../equipment/common/lane-lines/index.md).
 His patent for floats designed to limit turbulence in a pool was filed in 1964 and granted in
-1967. Kiefer Aquatics lists the Advantage I and Wave Eater II racing lanes in its current
+1967. Kiefer Aquatics lists the [Advantage I and Wave Eater II](../equipment/common/lane-lines/kiefer-wave-eater-ii.md) racing lanes in its current
 catalogue.[^about][^lanepatent][^lanes]
 
 Kiefer McNeil advertised a 42 in Pacer clock in 1975 and a redesigned

@@ -1,7 +1,7 @@
 ---
 title: Data tools
 seoTitle: Swim meet data tools
-description: "Tools that work on swim meet files without defining them: an SDIF validator, a TypeScript library for SDIF and Hy-Tek files, and a DSV-Standard converter."
+description: "Swimming meet data tools include an SDIF validator, libraries for reading Hy-Tek files and PDF results, and a converter for German DSV-Standard files."
 updated: 2026-12-24
 tags:
   - Software
@@ -16,6 +16,7 @@ of their own.
 - Libraries, which other programs use to read and write the formats.
 - Converters, which turn a meet file into another form such as a spreadsheet.
 - Viewers, which display a file without a meet program.
+- Report parsers, which extract results from published pages and documents.
 
 ## Why files need checking
 
@@ -39,6 +40,8 @@ switches that test off for [CL2](../file-formats/cl2.md).[^swimlib]
   and programs as SDIF.
 - [swimlib](swimlib.md): an open-source TypeScript library that reads and writes SDIF,
   [HY3](../file-formats/hy3.md) and [EV3](../file-formats/ev3.md).
+- [SwimmeR](swimmer-r.md): an R package for importing and analyzing swimming and diving results
+  from PDF and HTML reports and HY3 files.
 - [libreDSV6.reader](libredsv6-reader.md): converts a Format 6 file of the
   [DSV-Standard](../file-formats/dsv-standard.md) into a spreadsheet.
 - [Splash Result Viewer](splash-result-viewer.md): a discontinued free Windows program that

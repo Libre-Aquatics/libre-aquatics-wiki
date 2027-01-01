@@ -36,6 +36,9 @@ the [shot clocks overview](../shot-clock/index.md#how-a-shot-clock-works).
 | [Team-name module (3400.740)](calypso-team-name-module.md) | Swiss Timing | Lets the [Calypso WPO console](../console/calypso-wpo-console.md) send team names to the scoreboard |
 | [Coyote horn](coyote-horn.md) | Swiss Timing | Horn and power unit for [water polo shot clocks](../shot-clock/swiss-timing-shot-clocks.md) |
 | [Water Polo Interface Box (WP-RS2R)](cts-wp-rs2r.md) | Colorado Time Systems | Game clock switch and shot clock reset buttons for a [System 6](../../swimming/timers/system-6.md) timer |
+| [Water Polo Horn (HWPS-110)](cts-water-polo-horn.md) | Colorado Time Systems | Wall-mounted horn cabled to the scoreboard |
+| [Wireless Water Polo Horn](cts-wireless-water-polo-horn.md) | Colorado Time Systems | Horn that also sends or receives scoreboard data by radio |
+| [Keyboard insert (012-415)](cts-012-415-keyboard-insert.md) | Colorado Time Systems | Water polo key labels for a System 6 |
 | [Y-adaptor (015-383)](cts-015-383-y-adaptor.md) | Colorado Time Systems | Splits a timer's scoreboard output between a scoreboard and shot clocks |
 
 Hand switches that also serve other sports, such as the Colorado Time Systems

@@ -120,6 +120,13 @@ Adapters and receivers that carry data to a board are under
 | [XBee](digi-xbee.md) | Digi International | Radio modules named in the links of several wireless judging keypads |
 | [USB serial cable](radio-shack-usb-serial-cable.md) | Radio Shack | USB-to-serial cable supported by DiveMeets |
 
+### Lane line fittings
+
+| Item | Manufacturer or seller | Use |
+|---|---|---|
+| [Mr. Tensioner](mr-tensioner.md) | Lyle and Vicki Draves, Inc. | Spring unit for keeping a lane line tight, 1965 |
+| [Stor-Lane Reel](kiefer-stor-lane-reel.md) | Kiefer McNeil | Wheeled storage reel for lane lines, from 1972 |
+
 ### Transport and storage
 
 | Item | Manufacturer or seller | Use |

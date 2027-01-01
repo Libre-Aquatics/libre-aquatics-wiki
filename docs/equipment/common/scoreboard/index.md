@@ -84,6 +84,25 @@ cable from a System 6.[^cat2015] Smaller installations use the compact
 [mini LED scoreboard](mini-scoreboard.md), a two-line board sold in portable and fixed
 forms.[^mini]
 
+Before electronic boards were common, lane times were also shown by hand. In 1961 Swimming World offered free plans for a
+stand that carried the time on number cards.[^treadway61] The [Dutch Made lane time board](dutch-made-lane-time-board.md),
+advertised from 1962 to 1968, used four dials in place of cards.[^dutch62][^dutch68]
+
+<div class="wiki-figure-row">
+<figure class="wiki-figure">
+  <a href="/assets/digital-timer-scoreboard-1962.webp">
+    <img src="/assets/digital-timer-scoreboard-1962.webp" fetchpriority="high" width="687" height="413" alt="A scoreboard with lit digits for the running time, event and heat, and a place and time for each of six lanes." />
+  </a>
+  <figcaption>A scoreboard with lit digits. The same readings appear on the Michigan timer sign pictured in January 1962. Swimming World, November 1962, p. 5.</figcaption>
+</figure>
+<figure class="wiki-figure">
+  <a href="/assets/flip-card-lane-time-stand.webp">
+    <img src="/assets/flip-card-lane-time-stand.webp" loading="lazy" decoding="async" width="798" height="350" alt="A stand showing the time 2:06.9 on number cards hung from rings." />
+  </a>
+  <figcaption>A lane time stand with number cards on rings. Swimming World, June 1961, p. 11.</figcaption>
+</figure>
+</div>
+
 ## Matrix boards
 
 A matrix board replaces fixed digits with a grid of addressable pixels, so the same surface
@@ -181,6 +200,7 @@ the shared overview they refer back to.
 | [SW-88](daktronics-sw-88.md) | Daktronics | One-line swimming board | Advertised from 1977 |
 | [Databoard](kyrotech-databoard.md) | Kyrotech | Single-line display for the Tec-Timer | Advertised 1985 |
 | [Data-Time scoreboards](data-time-scoreboards.md) | American Sign and Indicator | Numeric eight-lane and portable one-line boards for Data-Time | Advertised 1970–1974 |
+| [Lane time board](dutch-made-lane-time-board.md) | Dutch Made | Hand-set board with four dials, one per lane | Advertised 1962–1968 |
 | [Kyroscope digital scoreboard](kyroscope-digital-scoreboard.md) | Taroda Industries | Modular results display for the Kyroscope | Advertised 1973–1976 |
 | [LPS-100](seiko-lps-100.md) | Seiko | Portable electromagnetic board, one display unit per lane | Catalogued 2006 |
 | [ST-306](seiko-st-306.md) | Seiko | Battery-powered six-digit sports timer and display | Manual dated 2009 |
@@ -224,6 +244,9 @@ See everything tagged [Scoring](../../../categories.md).
 
 ## References
 
+[^treadway61]: Swimming World, "Plans for Time Stands Available", June 1961, p. 11.
+[^dutch62]: Dutch Made, lane time board advertisement, Swimming World, August 1962, PDF p. 7.
+[^dutch68]: Dutch Made, lane time board advertisement, Swimming World, February 1968, PDF p. 36.
 [^ledsheet]: Colorado Time Systems, LED and Light Reflective Scoreboards datasheet (Rev. 08/12), specifications table.
 [^f218]: [Colorado Time Systems, Single and Multi-line Scoreboard Display Modules Installation Guide (F218 Rev. 201705)](https://coloradotime.com/hubfs/CTS%20Website%20%20Assets/Manuals/Aquatic%20Electronic%20Scoreboards/4009%20+%20LED-R/4009_LED_Installation_Guide_F218.pdf).
 [^f853]: Colorado Time Systems, Myriad/Mercury16 Display Manual (F853 Rev. 0100), sections 1 and 2.

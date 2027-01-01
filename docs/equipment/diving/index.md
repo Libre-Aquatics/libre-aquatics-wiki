@@ -27,14 +27,16 @@ Diving equipment is grouped by role:
   surface so divers can read its position, and the related aeration used in
   training.
 
-Springboards, platforms, and the diving well itself are the field of play, not
-equipment, and are out of scope here.
+- [Diving boards](diving-boards/index.md), the springboards themselves, with their history and the rules on them.
+- [Dryland training equipment](dryland-training/index.md), the dryboards, landing pits and spotting rigs
+  used for practice away from the water.
+
+Platforms and the diving well are part of the pool and are not covered here.
 
 ## Articles
 
 Diving scoring hardware is made by the same timing vendors that supply swimming, listed on
-the [Vendors](../../vendors/index.md) page. The articles so far cover judging terminals and
-their connections.
+the [Vendors](../../vendors/index.md) page. The articles also cover diving boards and dryland training.
 
 ### Judging systems and terminals
 
@@ -64,6 +66,18 @@ their connections.
 - [RC-100 base station](rc-100-base-station.md) and
   [RC-200 base station](rc-200-base-station.md): the Daktronics radio receivers for those
   hand-held controllers
+
+### Diving boards
+
+[Diving boards](diving-boards/index.md) explains how a board, fulcrum and stand work together. It links to pages on the
+[Lifetime](diving-boards/lifetime-diving-board.md), [Champion](diving-boards/champion-diving-board.md),
+[Duraflex](diving-boards/duraflex-springboard.md) and [Maxiflex Model B](diving-boards/maxiflex-model-b.md) boards.
+
+### Dryland training
+
+[Dryland diving training](dryland-training/index.md) covers practice away from the water. It links to pages on the
+[Penn dry diving bed](dryland-training/penn-dry-diving-bed.md), the [Port-A-Pit](dryland-training/port-a-pit.md), the
+[Miniboard](dryland-training/miniboard.md) and the [Hartman training rig](dryland-training/hartman-training-rig.md).
 
 ### Cables and accessories
 

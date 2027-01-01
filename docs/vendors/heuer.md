@@ -124,7 +124,7 @@ Independent sources:
 - Europa Star 1979 fair report on the Microsplit LCD as official stopwatch of Lake Placid: search
   summary only (401 on fetch).
 
-Pages not created: Feldmar Watch Co., Clossco, Libco, Vanco, H. E. Hughes and Van Dervoorts (US
+Pages not created: Clossco, Libco, Vanco, H. E. Hughes and Van Dervoorts (US
 dealers and service agents named only in ad small print); Leonidas; TAG. Named in the comment only.
 Still to research: Heuer's US importers before 1971; when Heuer Time & Electronics stopped selling
 stopwatches; whether any Heuer timing console or pool equipment was used in swimming.
@@ -213,14 +213,22 @@ advertised in the United States.
 
 ## In swim timing
 
+<figure class="wiki-figure">
+  <a href="/assets/heuer-572-split-timer.webp">
+    <img src="/assets/heuer-572-split-timer.webp" fetchpriority="high" width="480" height="645" alt="Drawing of a round stopwatch with a crown, two side buttons, two sweep hands and a small minute dial." />
+  </a>
+  <figcaption>The Heuer No. 572, a tenth-second split timer. Swimming World, May 1963, p. 10.</figcaption>
+</figure>
+
 Heuer timers were sold for the manual side of swim timing. In the 1960s dealers offered them for
-official AAU timing, and in 1966 one sold three Heuer timers together with a Minerva
-tri-timer board.[^sw6404][^sw6603] The digital Microsplits were advertised for
+official AAU timing, and in 1966 [Feldmar Watch Co.](feldmar.md) sold three Heuer timers together with a
+[Minerva](minerva.md) [Tri-Timer board](../equipment/swimming/accessories/tri-timer-board.md) for timing laps.[^sw6404][^sw6603] Heuer had a similar
+board of its own, the [Multi-Sequence](../equipment/swimming/accessories/heuer-multi-sequence-timing-board.md), which was used in motor racing.[^otdboard] The digital Microsplits were advertised for
 swimming among other sports, and Heuer described the water-protected Microsplit 1020 of 1981 as
 suited to swimming events.[^sw7505][^sw8112] In Canada the Quebec swimming federation offered
 electronic Heuer and Seiko stopwatches to its clubs in 1977.[^sn7706]
 
-Heuer reached swimmers through several distributors. In 1973–1975 the Microsplit was handled by
+Heuer reached swimmers through several distributors. In 1960 [Feldmar Watch Co.](feldmar.md) of Los Angeles advertised the brand.[^sw6005] In 1973–1975 the Microsplit was handled by
 regional agents in California, Michigan and New Jersey. Heuer Time & Electronics then advertised
 under its own name from 1976, and [Seagull Enterprises](seagull.md) distributed Heuer stopwatches
 in 1977 and 1978.[^sw7309][^sw7505][^sw7610][^sn7808] Its rivals in the digital stopwatch market
@@ -245,6 +253,7 @@ included [Accusplit](accusplit.md), [Cronus](cronus.md) and [Siliconix](siliconi
 [^sw6005]: Feldmar Watch Co., stopwatch advertisement, Swimming World, May 1960.
 [^sw6305]: Heuer No. 572 dealer advertisement, Swimming World, May 1963.
 [^sw6404]: Stopwatch dealer advertisement, Swimming World, April 1964.
+[^otdboard]: [OnTheDash, Inspirations for the New Carrera Calibre 36 Flyback](https://www.onthedash.com/carrera-calibre-36-flyback/), 12 May 2013.
 [^sw6603]: Heuer and Minerva tri-timer board dealer advertisement, Swimming World, March 1966.
 [^sw6807]: "Olympic time is Heuer time" dealer advertisement, Swimming World, July 1968.
 [^sw7103]: Heuer Time & Electronics Corporation advertisement, Swimming World, March 1971.

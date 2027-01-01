@@ -27,7 +27,7 @@ function lastDayOfMonth(date) {
 // A monthly event on the 29th to 31st skips the months without one, and a yearly one
 // on 29 February skips three years in four, so those fall on the month's last day.
 function schedule(rule, date) {
-  if (Number(date.slice(8)) <= 28 || rule === 'FREQ=WEEKLY') return { rule, date };
+  if (Number(date.slice(8)) <= 28 || rule === 'FREQ=DAILY' || rule === 'FREQ=WEEKLY') return { rule, date };
   // Every rule that repeats by years, with or without an INTERVAL, counts as yearly here.
   if (rule.startsWith('FREQ=YEARLY')) {
     return date.slice(5) === '02-29' ? { rule: `${rule};BYMONTH=2;BYMONTHDAY=-1`, date } : { rule, date };

@@ -162,6 +162,15 @@ scoreboards, pace clocks or more than one discipline are under
 | [SwimDek](swimdek.md) | Hyperform | Non-slip foam surface |
 | [Thermo Plastic Coating](inter-fab-thermo-plastic-coating.md) | Inter-Fab | Textured finish for pool rails and ladders |
 
+### Timing boards and lap counters
+
+| Item | Manufacturer or seller | Use |
+|---|---|---|
+| [Heuer Multi-Sequence timing board](heuer-multi-sequence-timing-board.md) | Heuer | Three-stopwatch lap timing board used in motor racing |
+| [San-Dell diving computer](san-dell-swim-computer.md) | Stark's Aquatics | Pocket scoring aid for diving and synchronized swimming, 1960s |
+| [Stark's Video Counter](stark-video-counter.md) | Stark's Aquatics | Lap counter with large plastic numerals, 1965–1969 |
+| [Tri-Timer board](tri-timer-board.md) | Feldmar Watch Co. | Clipboard with three stopwatches and one lever, for timing laps, 1961–1970 |
+
 ### Transport and storage
 
 | Item | Manufacturer or seller | Use |
@@ -176,8 +185,12 @@ scoreboards, pace clocks or more than one discipline are under
 
 | Item | Manufacturer or seller | Use |
 |---|---|---|
-| [Swim-Pacer](sts-swim-pacer.md) | Swim Training Supply | Towed a balloon along the lane for a swimmer to follow, from 1961 |
-| [Swimulator](sts-swimulator.md) | Swim Training Supply | Exercise machine for training out of the water, from 1961 |
+| [El Conejito](el-conejito.md) | Irv Simone | Row of lights and horns that paced a swimmer, used 1959–60 |
+| [Swim-Pacer](sts-swim-pacer.md) | Swim Training Supply | Towed a balloon or flag along the lane for a swimmer to follow, 1961–1967 |
+| [Swim-Pacer (1971)](optimal-control-swim-pacer.md) | Optimal Control Corporation | Row of pacing lights on the pool floor, 1971–1975 |
+| [Swimulator](sts-swimulator.md) | Swim Training Supply | Bench with cords and pulleys for training out of the water, 1961–1976 |
+| [Swimulator (1995)](aquatic-advantage-swimulator.md) | Aquatic Advantage | Dry-land swimming machine with a turning chest support |
+| [Swim-Sled](swim-sled.md) | Not known | Sled on a sloping track, pulled by hand, described 1963 |
 | [Super Mini-Gym](super-mini-gym.md) | Mini-Gym | Rope-pull exerciser for a wall or floor, 1970s and 1980s |
 | [Mini-Gym Swim Bench](mini-gym-swim-bench.md) | Mini-Gym | Bench for practicing arm strokes against two exercisers, from 1973 |
 | [Biokinetic Swim Bench](biokinetic-swim-bench.md) | Isokinetics, Inc. | Bench with an electromagnetic speed regulator, from 1978 |

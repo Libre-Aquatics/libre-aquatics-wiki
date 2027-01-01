@@ -103,6 +103,31 @@ hub.[^wa-fr][^usas][^garcia]
 
 This section covers the change from flat blocks to blocks with a back plate.
 
+Pools of the early 1960s used several kinds of block. Photographs from 1960 to 1962 show open wooden frames with a sloping top
+and closed numbered boxes. By 1961 [Goodyear Aircraft](../../../vendors/goodyear-aircraft.md) was advertising
+[one-piece fiberglass platforms](goodyear-starting-platforms.md) in the United States, which it said it had first supplied in 1953.[^goodyear61][^goodyear64]
+
+<div class="wiki-figure-row">
+<figure class="wiki-figure">
+  <a href="/assets/wooden-starting-blocks-1960.webp">
+    <img src="/assets/wooden-starting-blocks-1960.webp" srcset="/assets/wooden-starting-blocks-1960-480.webp 480w, /assets/wooden-starting-blocks-1960-800.webp 800w, /assets/wooden-starting-blocks-1960.webp 1200w" sizes="(max-width: 600px) 100vw, 400px" fetchpriority="high" width="1200" height="898" alt="Swimmers swing their arms on a row of sloping starting platforms on open wooden frames beside an outdoor pool." />
+  </a>
+  <figcaption>A start from open-framed platforms at an outdoor pool. Photograph by Frank Rogers. Swimming World, September 1960, p. 1.</figcaption>
+</figure>
+<figure class="wiki-figure">
+  <a href="/assets/box-starting-blocks-arlington-1962.webp">
+    <img src="/assets/box-starting-blocks-arlington-1962.webp" srcset="/assets/box-starting-blocks-arlington-1962-480.webp 480w, /assets/box-starting-blocks-arlington-1962-800.webp 800w, /assets/box-starting-blocks-arlington-1962.webp 1200w" sizes="(max-width: 600px) 100vw, 400px" loading="lazy" decoding="async" width="1200" height="570" alt="Swimmers leave numbered white box starting blocks at an indoor pool." />
+  </a>
+  <figcaption>Numbered box blocks at the Thanksgiving meet in Arlington, Virginia, November 1962. Swimming World, January 1963, p. 12.</figcaption>
+</figure>
+<figure class="wiki-figure">
+  <a href="/assets/michigan-pool-starting-blocks-1961.webp">
+    <img src="/assets/michigan-pool-starting-blocks-1961.webp" srcset="/assets/michigan-pool-starting-blocks-1961-480.webp 480w, /assets/michigan-pool-starting-blocks-1961-800.webp 800w, /assets/michigan-pool-starting-blocks-1961.webp 929w" sizes="(max-width: 600px) 100vw, 400px" loading="lazy" decoding="async" width="929" height="1226" alt="A coach stands beside a row of dark box starting blocks above swimmers in the water." />
+  </a>
+  <figcaption>Box starting blocks at the University of Michigan pool, with coach Gus Stager on deck. Swimming World, December 1961, p. 7.</figcaption>
+</figure>
+</div>
+
 Before the back plate, a competition block had a flat, gently sloped top. Swimmers used either
 the grab start, feet side by side at the front edge, or the track start, with one foot set back on
 the same surface.[^yang][^welcher] Writing in 1986, Richard J. LaRue said the track start had been
@@ -426,7 +451,8 @@ section: [relay take-off platforms](../relay-judging/index.md) and
 A retrofit top is a new standing surface bolted onto an existing block or base, usually to add a
 footrest for the kick start without replacing the whole block. The Swiss Timing
 [OSB12](osb12.md) is one: a footrest top made to fit an existing block, with or without a relay
-contact.
+contact. The FINIS [Swim Block Track-Start](finis-swim-block-track-start.md) goes on top of the block instead of
+replacing its surface, and can be strapped on and taken off again.
 
 ### Backplates and wedges
 
@@ -467,6 +493,7 @@ overview they refer back to.
 | [AVK Classic starting block](avk-classic.md) | Sold by AVK Group; maker not named | None, or track start (`AVML1033`) | Opening for electronics | Current |
 | [Colorado Block](colorado-block.md) | Paragon Aquatics and Colorado Time Systems | Track start platform | Relay platform, speaker, connection hub | See article |
 | [Fusion Starting Platform](fusion-starting-platform.md) | Spectrum Aquatics and Colorado Time Systems | Track start wedge, 12 positions | Built-in relay platform | By 2010; no page in the 2026 catalogue |
+| [Goodyear starting platforms](goodyear-starting-platforms.md) | Goodyear Aircraft Corporation | None | None documented | First supplied 1953; advertised 1961–1965 |
 | [Kiefer HT starting blocks](kiefer-ht-starting-blocks.md) | Sold by Adolph Kiefer & Associates | HT foot chock available | Not documented here | Current |
 | [Myrtha Track Start Racing Pro](myrtha-track-start-racing-pro.md) | Myrtha Pools | Adjustable footrest | Not documented here | Current |
 | [Myrtha Track Start Absolute](myrtha-track-start-absolute.md) | Myrtha Pools | Five-position footrest | Platform licensed from Omega | Introduced 2009 |
@@ -497,6 +524,7 @@ overview they refer back to.
 | [Swiss Timing OSB9](osb9.md) | Swiss Timing (Omega) | None | Relay contact | Discontinued by 2015 |
 | [Swiss Timing OSB11](osb11.md) | Swiss Timing (Omega) | Adjustable footrest | Optional RBD contact, in-block speaker | Current |
 | [Swiss Timing OSB14](osb14.md) | Swiss Timing (Omega) | Adjustable footrest | Optional RBD contact, in-block speaker | Current |
+| [Steelcraft starting platform](steelcraft-starting-platform.md) | L.A. Steelcraft Products | None | None documented | Advertised from 1966 |
 
 The OSB11 article also holds the relay contact adjustment and the maintenance schedule that the
 OSB11 and OSB14 blocks and the OSB12 top share.
@@ -527,7 +555,7 @@ OSB11 and OSB14 blocks and the OSB12 top share.
 | [Spectrum Sprint with Rapid Lock](spectrum-sprint-rapid-lock.md) | Retrofit top | Spectrum Aquatics | Spectrum bases and, Spectrum says, most others | Introduced 2025; also sold as a complete block |
 | [Spectrum Sprint adapters](spectrum-sprint-adapters.md) | Adapter | Spectrum Aquatics | Cougar, Growler, Bighorn and Grizzly frames | Catalogued 2026 |
 | [Swiss Timing OSB12](osb12.md) | Retrofit top | Swiss Timing (Omega) | Existing blocks; adjustable footrest, optional RBD contact | Current |
-| [FINIS Swim Block Track-Start](finis-swim-block-track-start.md) | Retrofit top | FINIS | Blocks at least 50 cm wide and 50–81 cm long | Undated datasheet |
+| [FINIS Swim Block Track-Start](finis-swim-block-track-start.md) | Retrofit top | FINIS | Blocks at least 50 cm wide and 50–81 cm long | By November 2019; current |
 | [Kiefer HT foot chock](kiefer-ht-foot-chock.md) | Wedge | Sold by Adolph Kiefer & Associates | Kiefer HT starting block tops | Current |
 | [Paragon Track Start PLUS+](track-start-plus.md) | Backplate and hand grips | Paragon Aquatics | Paragon track start tops; STS for standard tops | Introduced by May 2010; current |
 | [S.R. Smith track start upgrade kit](srsmith-track-start-upgrade-kit.md) | Wedge | S.R. Smith | Velocity blocks ordered without the wedge | Listed 2021 |
@@ -548,6 +576,8 @@ OSB11 and OSB14 blocks and the OSB12 top share.
 
 ## References
 
+[^goodyear64]: Goodyear Aerospace Corporation, starting platform advertisement, Swimming World, January 1964, p. 29.
+[^goodyear61]: Goodyear Aircraft Corporation, starting platform advertisement, Swimming World, July 1961, pp. 9–10.
 [^wa-fr]: [World Aquatics, Facilities Rules 2021–2025](https://resources.fina.org/fina/document/2022/02/08/77c3058d-b549-4543-8524-ad51a857864e/210805-Facilities-Rules_clean.pdf), FR 2.1.4, 2.1.8, 2.1.9 and 2.2.4.
 [^ncaa]: [NCAA, Swimming and Diving Rules Book 2025–26 and 2026–27](https://ncaaorg.s3.amazonaws.com/championships/sports/swimdive/rules/PRXSW_RulesBook.pdf), Rule 1, Art. 8.
 [^usas]: [USA Swimming, 2026 Rules and Regulations](https://www.usaswimming.org/rulebook), 101.7 and 103.14.

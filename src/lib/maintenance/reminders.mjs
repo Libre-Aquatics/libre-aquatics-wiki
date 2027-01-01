@@ -3,6 +3,7 @@
 
 /** How each interval's reminder repeats. Those not here have no reminder. */
 export const REPEATS = {
+  daily: { rule: 'FREQ=DAILY', every: 'every day' },
   weekly: { rule: 'FREQ=WEEKLY', every: 'every week' },
   monthly: { rule: 'FREQ=MONTHLY', every: 'every month' },
   'six-monthly': { rule: 'FREQ=MONTHLY;INTERVAL=6', every: 'every six months' },
@@ -10,6 +11,8 @@ export const REPEATS = {
   'end-of-season': { rule: 'FREQ=YEARLY', every: 'every year' },
   yearly: { rule: 'FREQ=YEARLY', every: 'every year' },
   'three-monthly': { rule: 'FREQ=MONTHLY;INTERVAL=3', every: 'every three months' },
+  // A range: the reminder falls at its earliest point.
+  'three-to-six-monthly': { rule: 'FREQ=MONTHLY;INTERVAL=3', every: 'every three months (the source gives three to six)' },
   // A range: the reminder falls at its earliest point.
   'monthly-to-yearly': { rule: 'FREQ=MONTHLY', every: 'every month (the source gives monthly to yearly)' },
   // A range: the reminder falls at its earliest point.

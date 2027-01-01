@@ -54,6 +54,13 @@ contested, which is the argument for letting the swimmer's own touch stop the cl
 button arrangement Rome used is covered on the
 [semi-automatic timing overview](../semi-automatic/index.md).
 
+<figure class="wiki-figure">
+  <a href="/assets/michigan-contact-unit-lowered.webp">
+    <img src="/assets/michigan-contact-unit-lowered.webp" fetchpriority="high" width="480" height="665" alt="A flat rectangular touch pad hanging from two arms on a box starting block, down at the water." />
+  </a>
+  <figcaption>The University of Michigan contact unit lowered to the water for the finish. Swimming World, January 1962, p. 7.</figcaption>
+</figure>
+
 In the United States, William C. Parkinson and Gus Stager of the University of Michigan tried an oil-filled rubber pad at
 a high school meet in March 1961. It hung from the starting block and was lowered for the finish. It was sold from the
 mid-1960s as part of the [Michigan judging and timing system](../timers/avionic-timing-system.md).[^um62]
@@ -305,6 +312,7 @@ name and the model number.[^ocp5ds][^ocp5man]
 | [Multizone pads](multizone.md) | None published | Not published | Not published | Announced 2008; no evidence of production |
 | [TP touchpads](alge-tp-touchpads.md) | ALGE-Timing `TP2400C`, `TP2300C`, `TP1890C`, `TP914C` | Perforated PVC slats in a stainless steel case; four tape switches | Banana plugs to an SWT3 terminal | Named by 1997; current |
 | [T-7000 series touchpad](t-7000.md) | Daktronics `T-7060`–`T-7096`, `FT-7150`–`FT-7240T` | Non-slip textured stainless steel; three conductive plates | Dual banana plug; OmniSport 2000 | Documented; also listed under Daktronics' discontinued-product resources |
+| [IST touchpad](ist-touchpad.md) | International Sports Timing `TP6022`, `TP7822` | Two sealed conductive plates with a textured vinyl face | Dual banana plug; IST deck cable | Listed by 2006; current |
 | [Data-Time touch pads](data-time-touch-pads.md) | None published | Stainless steel; three conductive plates | Not published; Data-Time timers | Advertised 1970–1988 |
 | [Kyroscope touch pads](kyroscope-touch-pads.md) | None published | Not published | Plug-in; Kyroscope timers | Advertised from 1971 |
 | [Kyrotech touchpads](kyrotech-touchpads.md) | None published | Not published | Not published; used with the Tec-Timer | Listed 1984–1997 |

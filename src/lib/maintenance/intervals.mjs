@@ -18,7 +18,9 @@ export const INTERVALS = [
   // rounding it to the nearest one. The tool offers an interval only when a product on
   // the reader's list has a task at it (availableIntervals), so these appear only for
   // the products whose sources state them. Give each one a REPEATS rule in reminders.mjs.
+  { id: 'daily', label: 'Daily', short: 'Daily', productOnly: true },
   { id: 'three-monthly', label: 'Every three months', short: 'Three-monthly', productOnly: true },
+  { id: 'three-to-six-monthly', label: 'Every three to six months', short: 'Three-to-six-monthly', productOnly: true },
   { id: 'monthly-to-yearly', label: 'Every month to every year', short: 'Monthly-to-yearly', productOnly: true },
   { id: 'three-to-five-yearly', label: 'Every three to five years', short: 'Three-to-five-yearly', productOnly: true },
   { id: 'four-yearly', label: 'Every four years', short: 'Four-yearly', productOnly: true },

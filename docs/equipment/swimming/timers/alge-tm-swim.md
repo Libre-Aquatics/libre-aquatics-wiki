@@ -213,7 +213,8 @@ end of the pool.[^cat2013][^cat2026][^manual]
 Start audio goes to [SPA2 and SPP2 lane speakers](../external-speaker/alge-spa2-spp2.md). An active
 SPA2 stands behind each odd lane and drives a passive SPP2 behind the next even lane, and cable
 `201-07` links the SPA2 units in series from either of the console's two active-speaker
-sockets.[^manual] The console charges the SPA2 batteries while it is on the mains.[^manual]
+sockets.[^manual] The manual's diagrams instead label the active speakers behind the even lanes at the
+start end.[^manual] The console charges the SPA2 batteries while it is on the mains.[^manual]
 
 The published port lists do not agree, and no source explains the differences:
 

@@ -1,7 +1,7 @@
 ---
 title: Hy-Tek Meet Manager
 seoTitle: Hy-Tek Meet Manager swim meet software
-updated: 2026-12-28
+updated: 2027-01-01
 description: >-
   Hy-Tek Meet Manager is the meet-management program that seeds and scores swimming
   competitions and reads race times from the timing equipment on the deck.
@@ -234,6 +234,11 @@ Added in December 2026 from Hy-Tek's archived pages, its feature list for each v
   - Vendor claims left out of the body: more than 35,000 licensed customers (2009 company page), and
     running the 2006 FINA World Masters (What's New page, August 2006).
 
+Added January 2027: opening screens of the evaluation editions of 1.4Jg, 4.0Cf, 5.0Ca and 8.0Gh, each read
+from the running program. The release comes from the box at the lower left of each window. The
+toolbar of 5.0 and 8.0 has a button marked MMo that 4.0 lacks; what it opens was not checked.
+1.4Jg has a menu bar and no toolbar, and was run on 32-bit Windows 10.
+
 Still to research: whether Commlink survived SDIF or was replaced by it; pricing before 1999 beyond the
 1988 figure; when the DOS program was withdrawn; the track and field products, which are out of scope
 here but share the code base; and Hy-Point Software's SwimMeet Manager, a competitor whose
@@ -306,6 +311,16 @@ The 1.4 series ran for years and gained features in small updates. During 2003 t
 medal count, a separate result code for a declared false start, and proof-of-performance forms for
 NCAA meets.[^rn14]
 
+The 1.4 window had a menu bar but no toolbar. Its opening screen names the program only as Meet
+Manager for Windows by Hy-Tek, Ltd., and leaves the release to a box at the lower left.[^mmwin]
+
+<figure class="wiki-figure">
+  <a href="/assets/hy-tek-meet-manager-1-4-opening-screen.webp">
+    <img src="/assets/hy-tek-meet-manager-1-4-opening-screen.webp" loading="lazy" decoding="async" width="800" height="428" alt="The Meet Manager 1.4 main window. Below a menu bar is a photograph of swimmers bent forward on numbered starting blocks beside an outdoor pool, with officials seated behind them. Red lettering at the top reads Meet Manager for Windows by Hy-Tek, Ltd. A black box at the lower left gives the release." />
+  </a>
+  <figcaption>Meet Manager 1.4, release 1.4Jg, evaluation edition, with the black margin around the photograph trimmed. The interface belongs to Hy-Tek and is not covered by this wiki's licence.</figcaption>
+</figure>
+
 Version 2.0 was the first large revision of the Windows program, and Hy-Tek counted more than 100 new
 features in it.[^mm20] The database could no longer be opened by other software, although its contents
 could still be exported to Microsoft Access. Only the last 1.4 releases could open a 2.0
@@ -328,6 +343,24 @@ different makes at once, one for each pool, and send to two scoreboards.[^new5] 
 officials' names, so that disqualifications could be listed by the official who called
 them.[^new5]
 
+The opening screens of both versions advertise Meet Mobile: each pictures a phone running the app
+beside the version number.[^mmwin]
+
+<div class="wiki-figure-row">
+<figure class="wiki-figure">
+  <a href="/assets/hy-tek-meet-manager-4-opening-screen.webp">
+    <img src="/assets/hy-tek-meet-manager-4-opening-screen.webp" loading="lazy" decoding="async" width="800" height="428" alt="The Meet Manager 4.0 main window. Below the menu bar and toolbar are photographs of a butterfly swimmer, a backstroke start and a hand holding a stopwatch, with a phone showing Meet Mobile results. A blue band below reads Meet Manager 4.0 for Swimming." />
+  </a>
+  <figcaption>Meet Manager 4.0, release 4.0Cf, evaluation edition. The interface belongs to Hy-Tek and is not covered by this wiki's licence.</figcaption>
+</figure>
+<figure class="wiki-figure">
+  <a href="/assets/hy-tek-meet-manager-5-opening-screen.webp">
+    <img src="/assets/hy-tek-meet-manager-5-opening-screen.webp" loading="lazy" decoding="async" width="800" height="428" alt="The Meet Manager 5.0 main window with no database open. Below the menu bar and toolbar are tinted photographs of two swimmers and a hand holding a phone. A grey band below shows a phone running Meet Mobile and reads Meet Manager 5.0 for Swimming." />
+  </a>
+  <figcaption>Meet Manager 5.0, release 5.0Ca, evaluation edition. The interface belongs to Hy-Tek and is not covered by this wiki's licence.</figcaption>
+</figure>
+</div>
+
 Version 6.0 mainly changed the Run screen. The operator could move a whole set of splits left or
 right after a missed touch, and could enter the real start time of an event to have the rest of the
 session's timeline recalculated.[^new6]
@@ -343,6 +376,17 @@ Version 8.0 added para-swimming multi-class divisions, an extra final heat that 
 remaining swimmers across age groups, notes on events, intervals set event by event, and a check
 of split times against records. It shares its database format with versions 3.0 to 7.0 and
 converts a 2.0 database when it opens one.[^new8]
+
+The opening screen of 8.0 drops the photographs and the large version number of 4.0 and 5.0. It
+shows the Hy-Tek name above those of Meet Manager, Meet Mobile and Swim Manager, and the release
+appears only in a small box at the lower left.[^mmwin]
+
+<figure class="wiki-figure">
+  <a href="/assets/hy-tek-meet-manager-8-opening-screen.webp">
+    <img src="/assets/hy-tek-meet-manager-8-opening-screen.webp" loading="lazy" decoding="async" width="800" height="428" alt="The Meet Manager 8.0 main window. Below the menu bar and toolbar is a pale blue geometric background with the Hy-Tek Sports Software logo at the centre, linked by an orange ring to the Meet Manager, Meet Mobile and Swim Manager logos. App Store and Google Play badges are at the lower right." />
+  </a>
+  <figcaption>Meet Manager 8.0, release 8.0Gh, evaluation edition. The interface belongs to Hy-Tek and is not covered by this wiki's licence.</figcaption>
+</figure>
 
 Later updates changed what the program sends out. Since March 2022 a swimmer can be marked as
 anonymous, which hides the name and age in [Meet Mobile](../live-results/meet-mobile.md) and in web
@@ -991,6 +1035,7 @@ by Hy-Tek's interface guides, because Daktronics publishes nothing for them.
 [^rn7]: [HY-TEK, MEET MANAGER 7.0 release notes](https://hytek.active.com/swim/mm/MM7ReleaseNotes/currentupdates.htm).
 [^rn8]: [HY-TEK, MEET MANAGER 8.0 release notes](https://hytek.active.com/swim/mm/MM8ReleaseNotes/currentupdates.htm).
 [^new8]: [HY-TEK, New in MEET MANAGER 8.0](https://hytek.active.com/user_guides_html/swmm8/newinmeetmanager8_0.htm).
+[^mmwin]: Hy-Tek, Meet Manager evaluation editions, releases 1.4Jg, 4.0Cf, 5.0Ca and 8.0Gh, opening screens.
 [^support]: [HY-TEK, Technical support policy](https://activenetwork.my.salesforce-sites.com/hytekswimming/articles/en_US/Article/Hy-Tek-Technical-Support-Policy).
 [^news00]: [Hy-Tek swim newsletter, August 2000](https://web.archive.org/web/20010719031554/http://www.hy-tekltd.com/swim/newsaug00/newsau00main.html) (WIN-MM at 1.4G; DOS features completed May 2000).
 [^store01]: [Hy-Tek online store, MEET MANAGER for Windows](https://web.archive.org/web/20030416140849/http://www.hy-tekltd.com/store/swim/mmwin.html) (archived 16 April 2003).

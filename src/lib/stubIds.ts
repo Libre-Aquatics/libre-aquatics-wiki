@@ -1,6 +1,7 @@
-// Ids of the articles that carry noindex, which the sidebar leaves out.
+// Ids of the stubs, which the sidebar leaves out. A page that is noindexed on
+// purpose (about/credits.md) is not a stub and stays in the sidebar.
 import { getCollection } from 'astro:content';
-import { resolveNoindex } from './stub.mjs';
+import { isStub, resolveNoindex } from './stub.mjs';
 
 let cache: Promise<Set<string>> | undefined;
 
@@ -8,7 +9,7 @@ async function findStubIds(): Promise<Set<string>> {
   const articles = await getCollection('articles');
   return new Set(
     articles
-      .filter((article) => resolveNoindex(article.data.noindex, article.body))
+      .filter((article) => isStub(article.body) && resolveNoindex(article.data.noindex, article.body))
       .map((article) => article.id),
   );
 }

@@ -904,6 +904,23 @@ html { scroll-behavior: smooth; }
   margin: 0;
 }
 
+/* A gallery of many small figures (about/historical-images). Columns keep one width,
+   so a lone figure on the last line is not stretched past its scan size. */
+.wiki-article .wiki-figure-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  align-items: start;
+  gap: 1em;
+  margin: 1.2em 0;
+}
+.wiki-article .wiki-figure-grid > figure.wiki-figure {
+  float: none;
+  clear: none;
+  width: auto;
+  max-width: none;
+  margin: 0;
+}
+
 /* A panorama (a connector panel) is unreadable squeezed into the 400px float, but
    at full column width it costs a whole band of its own. A wider float splits the
    difference: the labels stay legible and the section's text runs alongside. */

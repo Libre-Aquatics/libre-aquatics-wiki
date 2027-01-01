@@ -22,6 +22,7 @@ Common equipment is grouped by role:
   scores, and standings for any sport.
 - Scoreboard control, the adapters, controllers and consoles that feed a board.
 - Pace clocks, the training-side displays and the controllers that program them.
+- Lane lines, the floating lines that separate swimming lanes and calm the water.
 - Photo finish, the camera systems that record a finish line.
 - Cables and accessories, the switches, junction boxes, cables, power supplies and converters
   that go with the rest.
@@ -76,6 +77,11 @@ Boards made only for water polo are under
   training workout and play it out on a clock or a board.
 - [PC-2001](pace-clock/pc-2001.md), [PC-2002](pace-clock/pc-2002.md) and
   [TI-2022](pace-clock/ti-2022.md), from Daktronics.
+
+### Lane lines
+
+[Lane lines](lane-lines/index.md) covers how lane lines are built, their history and the rules on them, with pages for products from Stark's Aquatics, Kiefer, Swimquip,
+AntiWave and Malmsten.
 
 ### Photo finish
 

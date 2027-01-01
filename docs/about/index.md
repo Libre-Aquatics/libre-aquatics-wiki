@@ -53,11 +53,12 @@ both its sport and its subject. The full tag index is on the
 
 Products and companies are named nominatively, to identify the equipment a page
 describes, without implying any endorsement. The wiki does not reproduce vendor logos
-or host vendor manuals; it links each source at the publisher instead. Infoboxes are
-text-only, and any image must be original or cleared for reuse, credited, and
-licensed. The full policy is on the [Sources & citations](sources.md)
+on their own or host vendor manuals; it links each source at the publisher instead. Infoboxes
+are text-only. Any image must be original or cleared for reuse, credited, and licensed, except
+that screenshots of vendor software are used under fair use. The full policy is on the [Sources & citations](sources.md)
 page, and each image in use is listed with its author and licence on
-[Image credits](credits.md).
+[Image credits](credits.md). Public-domain pictures from the early 1960s are collected on
+[Historical images](historical-images.md).
 
 ## Contributing
 
