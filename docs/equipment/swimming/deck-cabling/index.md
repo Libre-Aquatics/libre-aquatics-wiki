@@ -440,6 +440,7 @@ covers the product itself, and this page is the shared overview they refer back 
 | [Gen7 Serial cable harness](gen7-serial-cable-harness.md) | Colorado Time Systems | Serial lane harness | On-deck |
 | [QuickConnect deck plate](cts-quickconnect-deck-plate.md) | Colorado Time Systems | Deck connector and block-mounted hub (discontinued) | In-deck |
 | [Titanium Deckplate](cts-titanium-deckplate.md) | Colorado Time Systems | Deck plate (passive and intelligent) | In-deck |
+| [TDPS-200](cts-tdps-200.md) | Colorado Time Systems | Titanium start deck plate | In-deck |
 | [DP-7 deck plate](cts-dp-7-deck-plate.md) | Colorado Time Systems | Deck plate | In-deck |
 | [Gen7 serial connect hubs](gen7-serial-connect-hubs.md) | Colorado Time Systems | Bus connection hubs | In-deck |
 | [Colorado Time Systems wall plate](cts-wall-plate.md) | Colorado Time Systems | Wall plate | In-deck |
@@ -461,6 +462,8 @@ covers the product itself, and this page is the shared overview they refer back 
 | [PowerTime swimming harness](powertime-swimming-harness.md) | Swiss Timing | Pushbutton harness, one start and eight lanes | On-deck |
 | [PowerTime extension boxes](powertime-extension-boxes.md) | Omega Electronics | Input boxes, one start and two, four or eight stops | On-deck |
 | [StartTime loudspeaker harness](omega-2850-616-loudspeaker-harness.md) | Omega Electronics | Cables from the StartTime to two or four loudspeakers | On-deck |
+| [2850.617 harness cable](omega-2850-617-harness-cable.md) | Omega Electronics | StartTime cable for four loudspeakers | On-deck |
+| [2850.717 harness cable](omega-2850-717-harness-cable.md) | Omega Electronics | StartTime cable for two loudspeakers | On-deck |
 | [Swiss Timing deck plate](swiss-timing-deck-plate.md) | Swiss Timing | Deck plate | In-deck |
 | [ODB10-SW](odb10-sw.md) | Swiss Timing | Distribution box | In-deck |
 | [ODB10](odb10.md) | Swiss Timing | ARES-era distribution box, discontinued | In-deck |

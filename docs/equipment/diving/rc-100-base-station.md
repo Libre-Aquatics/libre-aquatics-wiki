@@ -335,7 +335,7 @@ This section lists the part numbers the drawings give.
 - `0A-1110-0035`, a base station named in the installation drawing for scoreboards built before April 2015.[^install]
 - `0A-1110-0104`, the outdoor base station in remote start/stop kit `0A-1110-0106`.[^rss]
 - [`W-1823`](accessories/w-1823-cable.md), the cable from the tabletop unit to the OmniSport 2000.[^riser]
-- `W-2913`, the adapter from the 6-pin plug to an older driver's 5-pin radio jack.[^install][^outdoor]
+- [`W-2913`](../common/accessories/daktronics-w-2913.md), the adapter from the 6-pin plug to an older driver's 5-pin radio jack.[^install][^outdoor]
 
 ## See also
 

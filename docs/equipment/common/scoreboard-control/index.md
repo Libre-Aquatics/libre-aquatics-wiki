@@ -121,6 +121,7 @@ than by who made it, so a NovaStar controller and a CTS adapter sit in the same 
 | [GameLink console](gamelink-console.md) | Colorado Time Systems | Keyboard console for team-sport data entry | Discontinued |
 | [All Sport 1600](all-sport-1600.md) | Daktronics | Scoreboard control console | Released 2000 |
 | [All Sport 3000](all-sport-3000.md) | Daktronics | Scoreboard control console | Discontinued |
+| [All Sport 4000](all-sport-4000.md) | Daktronics | Scoreboard control console for many sports | Released 1996 |
 | [All Sport 5000](all-sport-5000.md) | Daktronics | Keyboard scoreboard console with sport inserts, including water polo | Released 2000 |
 | [All Sport 5500](all-sport-5500.md) | Daktronics | Keyboard console for ColorSmart scoreboards | Discontinued |
 | [Gen VI radio](gen-vi-radio.md) | Daktronics | 2.4 GHz radio link from All Sport and OmniSport consoles to display receivers | Introduced 2011–2012 |

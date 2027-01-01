@@ -1,7 +1,7 @@
 ---
 title: Swiss Timing StartTime II
 description: "Swiss Timing StartTime II (StartTime 2) starter: specs, DIP-switch setup, microphone unit, audio, connectors, and how it differs from the StartTime III and IV."
-updated: 2026-10-01
+updated: 2026-12-31
 tags:
   - Equipment
   - Timing
@@ -27,7 +27,7 @@ infobox:
   - label: Protection
     value: IP41
   - label: Introduced
-    value: c. 2007
+    value: By December 2003
   - label: Succeeded by
     value: StartTime III (c. 2009)
   - label: Manual
@@ -39,6 +39,8 @@ maintenance:
 ---
 <!--
 Maintenance checklist (3 December 2026): the manual's caution notes were read; it has no maintenance chapter.
+Introduction date (31 December 2026): this page used to say about 2007, the year of manual version 2.1. Version 1.1 of the manual is
+dated February 2004, and Omega's archived product list has the unit on 31 December 2003 but not on 18 August 2003.
 -->
 
 The StartTime II is an electronic starting device made by Swiss Timing Ltd of Corgémont,
@@ -49,9 +51,9 @@ A single case houses both the light and the sound source, and the starter gives 
 start from a microphone unit or from the device itself. The unit predates the electronic
 e-gun trigger, which Swiss Timing introduced with the later
 [StartTime IV](starttime-iv.md), and it is set up with a bank of DIP switches rather than
-the menu-driven display of the later units.[^manual][^stiii][^stiv] It is the earliest
-documented member of the StartTime family and the predecessor of the
-[StartTime III](starttime-iii.md). Swiss Timing no longer publishes the manual for the
+the menu-driven display of the later units.[^manual][^stiii][^stiv] It replaced the
+original [StartTime](starttime.md) on Omega Electronics' product list between August and December
+2003,[^list2003][^listii] and it was followed by the [StartTime III](starttime-iii.md). Swiss Timing no longer publishes the manual for the
 discontinued device online, so this article cites it by document number rather than
 hosting a copy.[^manual] Although this wiki treats the unit as swimming equipment,
 Swiss Timing did not sell it that way: its 2007 product catalogue files the StartTime II
@@ -192,7 +194,7 @@ The microphone cable can be extended to 30 m, and the loudspeaker cables to 30 m
 0.75 mm² cable or 50 m with 1 or 1.5 mm² cable.[^manual] An auxiliary flash connects
 directly to the unit and can be positioned near an athlete who is deaf or hard of hearing.[^manual]
 Swiss Timing's later LED flash, the [OMEGA Flash Start](../accessories/omega-flash-start.md), also works with the StartTime II.[^flash]
-An external loudspeaker (article 2850.712) and mobile loudspeaker harness sets (articles
+An external loudspeaker (article [2850.712](../external-speaker/omega-2850-712.md)) and mobile loudspeaker harness sets (articles
 3399.902 through 3399.910, carrying two to ten speakers on 1.5 mm² cable) place a speaker
 near each starting block for portable installations, and extension cables (articles
 3399.630, 3399.631, and 3399.632 at 6, 10, and 20 m) join the harnesses.[^manual] These
@@ -244,6 +246,7 @@ Main unit:
 
 ## See also
 
+- [StartTime](starttime.md): the predecessor
 - [StartTime III](starttime-iii.md): the successor electronic starting device
 - [StartTime IV](starttime-iv.md): the later unit that introduced the e-gun
 - [StartTime V](starttime-v.md): the current-generation electronic starting device
@@ -256,6 +259,8 @@ Main unit:
 ## References
 
 [^manual]: Swiss Timing, StartTime II User's Manual (document 3399.502.02, Version 2.1, July 2007).
+[^list2003]: [Omega Electronics, Sport products](https://web.archive.org/web/20030818134017/http://www.omega-electronics.ch:80/sports/products-list.shtml) (archived 18 August 2003).
+[^listii]: [Omega Electronics, Sport products](https://web.archive.org/web/20031231042841/http://www.omega-electronics.ch:80/sports/products-list.shtml) (archived 31 December 2003).
 [^flash]: [Swiss Timing, LED Flash User's Manual](https://www.swisstiming.com/pdfs/3481.502.pdf) (3481.502, Version 1.1, July 2015).
 [^stiii]: Swiss Timing, StartTime III User's Manual (document 3399.504.02, Version 1.1, August 2009).
 [^stiv]: Swiss Timing, StartTime IV Electronic Starting Device datasheet (document 3481.0511-01).

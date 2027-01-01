@@ -289,7 +289,7 @@ label, while one tennis riser gives `0A-1110-0068`.[^manual]
 - `0A-1110-0067` and `0A-1110-0068`, outdoor base station, as above.[^manual]
 - `0A-1110-0069`, remote start/stop base station, part of kit `0A-1110-0074`.[^manual]
 - [`W-1823`](accessories/w-1823-cable.md), cable from the tabletop unit to the OmniSport 2000.[^manual]
-- `W-2913`, adapter from the 6-pin plug to a pre-2015 driver's 5-pin jack.[^manual]
+- [`W-2913`](../common/accessories/daktronics-w-2913.md), adapter from the 6-pin plug to a pre-2015 driver's 5-pin jack.[^manual]
 - `A-3430138`, wall pack, given as 18 V DC in the remote start/stop kit and as 12 V AC in a
   tennis kit list.[^manual]
 

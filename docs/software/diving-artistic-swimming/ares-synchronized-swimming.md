@@ -22,10 +22,12 @@ Research notes, ARES Synchronized Swimming. Surfaced while building out ares-21.
     console (MTL in the .RA edition, MTS or MTO in the UK edition), drawing 100 mA per console.
   - Swiss Timing, Concept ARES 21 Swimming User's Manual (3330.560.02, v3.30, April 2008): the PC
     loads a sport "module" into the IF-ARES; module updates were free downloads.
+  - Swiss Timing, MTE user manual (3474.500.02, v1.2, January 2010, held), pp. 3 and 7: works with the MTE judge's keypad
+    (omega-mte-keypads.md), one for each judge or one shared by an artistic and a technical judge.
 
 No manual found. The sport was renamed artistic swimming in 2017. Its successor is presumably
 Swiss Timing's SWA Scoring Manager (swa-scoring-manager.md), but no source says so. Still to
-research: the manual, judge keypads used, and dates.
+research: the manual and dates.
 -->
 
 This article is a stub. ARES Synchronized Swimming, part number `3330.634`, is the Swiss Timing

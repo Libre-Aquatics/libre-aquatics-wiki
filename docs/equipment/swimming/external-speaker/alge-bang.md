@@ -266,8 +266,8 @@ collector and as a normally open contact.[^manual] Every WTN device in one syste
 same team number; a BANG2 leaves the factory on team 1.[^manual]
 
 The earlier BANG models had the same two 7-pin LTW sockets and banana socket, plus a 5-pin DIN
-socket.[^athl2015][^cat2017] ALGE's cable pages list the 20 m `199-20` cable and the
-100 m `KT199Z10` reel for linking a BANG, BANG CW or BANG2 to the timing device or to another
+socket.[^athl2015][^cat2017] ALGE's cable pages list the 20 m [`199-20`](../accessories/alge-cable-199-20.md) cable and the
+100 m [`KT199Z10`](../accessories/alge-kt199z10.md) reel for linking a BANG, BANG CW or BANG2 to the timing device or to another
 BANG.[^cable]
 
 ## Specifications
@@ -315,7 +315,7 @@ This section lists the BANG2 and its companion parts.[^manual][^leaflet][^produc
 | Weather cover | `BANG2-BAG` (earlier models: `BANG-BAG`) | None |
 | Start unit | `SU3` | [SU3](../starter/alge-su3.md) |
 | Electronic starting device | `E-START`, `E-START W` | [E-START](../starter/alge-e-start.md) |
-| Connection cable and reel | `199-20`, `KT199Z10` | [Swimming cable sets](../deck-cabling/alge-swim-cable-sets.md) |
+| Connection cable and reel | `199-20`, `KT199Z10` | [199-20](../accessories/alge-cable-199-20.md), [KT199Z10](../accessories/alge-kt199z10.md) |
 
 ## See also
 

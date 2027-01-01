@@ -158,7 +158,7 @@ This section covers the earlier PowerTime and what the documents show about the 
 dates.
 
 An Omega PowerTime was in use before the PowerTime II. A Daktronics wiring drawing dated July
-1999 gives the address settings for driving its SW-2000 lane displays from a PowerTime.[^sw2000]
+1999 gives the address settings for driving its [SW-2000](../../common/scoreboard/daktronics-sw-2000.md) lane displays from a PowerTime.[^sw2000]
 An Omega Electronics edition of the TOP-8 manual, document 3361-511-02, describes the same lane
 and non-lane modes and lists the same swimming harness (`3361.611`) and nine-input box
 (`3361.609`) as the current manual.[^top8old][^top8] The StartTime II start system's 2004

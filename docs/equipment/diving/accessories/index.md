@@ -43,6 +43,8 @@ adapter or on the six-position charging station.[^rc200][^charger]
 | [JC-100 junction box](jc-100-junction-box.md) | Daktronics | Connects a [JC-100](../jc-100.md) to a pace clock |
 | [Judging control J-box cover](daktronics-judging-jbox-cover.md) | Daktronics | Sockets for judge consoles and a scoreboard at a wall box |
 | [W-1823 cable](w-1823-cable.md) | Daktronics | Connects the judging port of an OmniSport 2000 to a wall plate or base station |
+| [MTE master unit](swiss-timing-mte-master-unit.md) | MaxStream, supplied by Swiss Timing | Receives scores from [MTE keypads](../omega-mte-keypads.md) by radio |
+| [3474.600 RS232 cable](swiss-timing-3474-600-rs232-cable.md) | Swiss Timing | Connects an [MTE keypad](../omega-mte-keypads.md) to an RS232 port and power |
 
 The [INT131](../../common/accessories/swiss-timing-int131.md) converter, which links Omega MTE
 keypads to Swiss Timing's scoring programs in diving and artistic swimming, is with the

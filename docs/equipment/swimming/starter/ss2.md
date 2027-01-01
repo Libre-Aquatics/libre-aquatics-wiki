@@ -73,7 +73,7 @@ module:[^f503]
 
 The SS2 was the middle member of a series. The System 5 swimming software
 guide of 1998 lists three families of CTS electronic start system,
-the `SS-1`, the SS2, and the LS systems, alongside the `ST-15` start-pistol
+the `SS-1`, the SS2, and the [LS systems](cts-ls-systems.md), alongside the [`ST-15`](../accessories/cts-st-15-transducer.md) start-pistol
 transducer.[^f506] The SS2 manual's warranty covers the "Model SS-xx Series"
 start-system modules as a family.[^f503] The name remained in use after the
 product was discontinued: the current System 6 swimming software guide still
@@ -84,7 +84,7 @@ CTS's current power-supply compatibility list names two legacy start systems,
 `SS-01` and `SS-02`.[^psu] Those are CTS's later catalog numbers for the
 [`SS-1`](ss-1.md) and the SS2. Its start-system troubleshooting page covers both
 under SS1 and SS2 headings while calling the units Model SS-01 and Model SS-02,
-and it sells a kit that brings an SS-01 up to SS-02 standard: a new battery,
+and it sells a [kit](../accessories/cts-ss-01-upgrade-kit.md) that brings an SS-01 up to SS-02 standard: a new battery,
 circuit board, strobe and cabling, and an `M-25` microphone.[^ctsts] One detail
 there conflicts with F503. When diagnosing a weak battery, the page suggests
 running the start system from its AC charging supply and lists an internal power
@@ -267,6 +267,7 @@ checklist, which names only current start systems.
 
 ## See also
 
+- [SS-1](ss-1.md): the predecessor, new in 1984
 - [Championship Start System (CHAMP-SSM)](champ-ssm.md): the pre-2005
   deck-wired generation that followed the SS series
 - [Championship Start System](championship-start-system.md) and

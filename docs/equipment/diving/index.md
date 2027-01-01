@@ -49,8 +49,8 @@ their connections.
   which also programs Daktronics pace clocks
 - [Daktronics RC-100](rc-100.md) and [RC-200](rc-200.md): the 900 MHz and 2.4 GHz wireless
   hand-held controllers that serve as judge consoles through a base station
-- [Omega MTE judge's keypad](omega-mte-keypads.md): Swiss Timing's handheld ZigBee scoring
-  keypad, used with DIV Scoring Manager
+- [Omega MTE judge's keypad](omega-mte-keypads.md): Swiss Timing's discontinued handheld
+  keypad for diving and artistic swimming, linked by ZigBee radio or cable
 - [JPad](jpad.md): MazingTree's 433 MHz wireless judging keypad
 - [SYD judging system](seiko-syd-judging-system.md): panels and terminals named in Japanese pool lists,
   probably made by Seiko

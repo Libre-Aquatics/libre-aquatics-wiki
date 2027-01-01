@@ -253,7 +253,7 @@ Where the board has fewer than eight lines, a page time setting cycles through t
 page at a time and sets how long each page stays up.[^top8] A "dh run time" setting, when on,
 sends the running time to the PC output as well as to the board.[^top8]
 
-Equipment from other makers also takes PowerTime output. Daktronics drew the address settings for its SW-2000 lane displays to take a PowerTime in July 1999, and
+Equipment from other makers also takes PowerTime output. Daktronics drew the address settings for its [SW-2000](../../equipment/common/scoreboard/daktronics-sw-2000.md) lane displays to take a PowerTime in July 1999, and
 its [All Sport 5000](../../equipment/common/scoreboard-control/all-sport-5000.md) controller reads
 PowerTime data through a Venus 7000 computer, with the timer set to a one-line multiline
 board.[^sw2000][^as5000] Swiss Timing lists its

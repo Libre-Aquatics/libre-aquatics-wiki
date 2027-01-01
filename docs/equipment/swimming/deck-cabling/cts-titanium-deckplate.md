@@ -339,6 +339,7 @@ sheet as the more specific source. CTS has not reconciled the three.
 This section lists the parts used with the plate.
 
 - `TDP`, Titanium Deckplate; `TDP-200` in dealer listings.[^tdpsheet][^dealer]
+- [`TDPS-200`](cts-tdps-200.md), a titanium start deck plate named in a 2024 project specification.[^design]
 - `DP-7`, the older 7.5 in square plate it replaces; see [DP-7 deck plate](cts-dp-7-deck-plate.md).[^tdpsheet]
 - `R-015-046`, three-pin cable from a speedlight relay platform to the plate's relay judging jack.[^f968]
 - `TDPI-T1`, `TDPI-S2`, `TDPI-BH3`, `TDPI-BH4`, `TDPI-SC5`, the Gen7 connect hubs used with the
@@ -377,3 +378,4 @@ This section lists the parts used with the plate.
 [^f1023]: [Colorado Time Systems, Cleaning Wall Plates and Titanium Deck Plates (F1023 Rev. 201602)](https://coloradotime.com/hubfs/CTS%20Website%20%20Assets/Manuals/Misc/Maintenance/Cleaning_titanium_deck_plates_F1023.pdf).
 [^checklist]: [Colorado Time Systems, Maintenance Checklist](https://www.coloradotime.com/hubfs/CTS%20Website%20%20Assets/Datasheets/Maintenance-Checklist.pdf) (September 2024).
 [^dealer]: Dealer listings: [Just In Timing, TDP-200](https://justintiming.com/product/colorado-time-systems-titanium-deckplate/); [HS Sports, Colorado Titanium Deck Plate](https://hssports.co.uk/sales/colorado-titanium-deck-plate/).
+[^design]: [Gibraltar Design, Pool Timing System](https://www.skillmanplanroom.com/View/ViewFiles.aspx?file_id=179741) (June 2024), §2.1.

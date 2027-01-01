@@ -94,7 +94,7 @@ approved and intended for mobile cabling around the starting block.[^avk] The tw
 dealers disagree on one number: the optical start signal for hearing-impaired
 swimmers is 3399.951 in the Australian listing and 3481.951 in the Austrian
 one.[^hts][^avk] The older article numbers this page cites from the 2007 and 2015
-documents, including the external loudspeaker 2850.712 and the 3399.902 to 3399.910
+documents, including the external loudspeaker [2850.712](omega-2850-712.md) and the 3399.902 to 3399.910
 harnesses, appear in no dealer catalogue and rest on Swiss Timing's own
 documentation.
 

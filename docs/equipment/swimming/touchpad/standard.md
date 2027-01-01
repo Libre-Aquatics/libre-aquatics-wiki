@@ -225,7 +225,7 @@ AquaGrip version of the same size, with the `G` added, wherever one exists.[^dat
 - `TPM-D`, touchpad test meter (it also checks the scoreboard, deck plates,
   pushbuttons and cable harness).
 - [`VP-2`](../accessories/cts-vp-2-vacuum-pump.md), vacuum pump for adjusting pad air.
-- `CAD-TP-P`, touchpad caddy (holds up to ten pads).
+- [`CAD-TP/P`](../accessories/cts-cad-tp-p-caddy.md), touchpad caddy (holds up to ten pads).
 - `R-025-045`, replacement dual banana plug.
 
 ## See also

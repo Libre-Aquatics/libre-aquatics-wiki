@@ -189,8 +189,8 @@ The SU3 has three sockets:[^manual]
 
 In a swimming installation the SU3 and a [FLASH XL](../accessories/alge-flash-xl.md) stand at the starter's
 position. A `199-20` cable or the `KT199Z10` cable reel runs from the TM-SWIM to the FLASH XL, the
-SU3 or both.[^system] ALGE's cable pages list the 20 m `199-20` and the 30 m `199-30` for this link,
-and the 100 m `KT199Z10` reel; see [swimming cable sets](../deck-cabling/alge-swim-cable-sets.md).[^cable]
+SU3 or both.[^system] ALGE's cable pages list the 20 m [`199-20`](../accessories/alge-cable-199-20.md) and the 30 m [`199-30`](../accessories/alge-cable-199-30.md) for this link,
+and the 100 m [`KT199Z10`](../accessories/alge-kt199z10.md) reel; see [swimming cable sets](../deck-cabling/alge-swim-cable-sets.md).[^cable]
 ALGE currently lists the [HS4-1 and HS4-2](../accessories/alge-hs4-1.md) headsets as SU3 accessories.
 Its 2015 brochure and the SU3 manual's wiring example show an earlier
 [HS3-2](../accessories/alge-hs3-2.md) headset instead.[^product][^athl2015][^manual]
@@ -227,7 +227,7 @@ This section lists the SU3's companion parts that have articles here.[^product][
 | Electronic start trigger | `E-START` | [E-START](alge-e-start.md) |
 | Start microphone | `SM8` | [SM8](../accessories/alge-sm8.md) |
 | Headsets | `HS4-1`, `HS4-2` | [HS4 headsets](../accessories/alge-hs4-1.md) |
-| Connection cables and reel | `199-20`, `199-30`, `KT199Z10` | [Swimming cable sets](../deck-cabling/alge-swim-cable-sets.md) |
+| Connection cables and reel | `199-20`, `199-30`, `KT199Z10` | [199-20](../accessories/alge-cable-199-20.md), [199-30](../accessories/alge-cable-199-30.md), [KT199Z10](../accessories/alge-kt199z10.md) |
 | Start flash | `FLASH XL` | [FLASH XL](../accessories/alge-flash-xl.md) |
 | Speaker start system | `BANG2` | [BANG](../external-speaker/alge-bang.md) |
 

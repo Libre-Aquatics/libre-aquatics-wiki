@@ -299,7 +299,7 @@ This section lists the E-START's companion parts that have articles here.[^produ
 | Power supply and charger for `E-START W` | `PS12A` | [PS12A](../accessories/alge-ps12a.md) |
 | Start unit | `SU3` | [SU3](alge-su3.md) |
 | Speaker start system | `BANG2` | [BANG](../external-speaker/alge-bang.md) |
-| Connection cable | `199-20` | [Swimming cable sets](../deck-cabling/alge-swim-cable-sets.md) |
+| Connection cable | `199-20` | [199-20](../accessories/alge-cable-199-20.md) |
 | Radio network | `WTN` | [WTN](../accessories/alge-wtn.md) |
 
 ## See also

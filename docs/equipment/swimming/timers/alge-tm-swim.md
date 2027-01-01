@@ -203,7 +203,7 @@ terminals together, cable `200-20` or the `KT200Z10` reel links the nearest term
 and an `SWT-END` terminator closes the chain.[^manual] See the
 [ALGE swimming cable sets](../deck-cabling/alge-swim-cable-sets.md) page for the lane sets.
 
-The start equipment hangs off a separate line. Cable `199-20` or the `KT199Z10` reel joins the
+The start equipment hangs off a separate line. Cable [`199-20`](../accessories/alge-cable-199-20.md) or the [`KT199Z10`](../accessories/alge-kt199z10.md) reel joins the
 console to the [SU3 start unit](../starter/alge-su3.md), the [FLASH XL](../accessories/alge-flash-xl.md)
 or both, and the SU3 takes all of its power over that cable.[^manual][^su3] An
 [E-START](../starter/alge-e-start.md) plugs into the SU3.[^su3] The 2013 and 2026 catalogues

@@ -41,8 +41,8 @@ Start systems drive several kinds of speaker, usually on separate circuits:
 - Far-end speaker: a second large speaker placed at the far side of the pool,
   or wherever the start system's own speaker does not reach, on a long cable.
 - Underwater speaker: a submerged speaker that broadcasts an underwater recall
-  tone and lets a coach address swimmers mid-pool. These are documented with
-  the start systems that drive them.
+  tone and lets a coach address swimmers mid-pool. Colorado Time Systems sells
+  one as the [SP-UND](cts-sp-und.md).
 
 Most start systems also contain a built-in speaker of their own, typically a
 40 watt unit. Whether a given model has one, and its rating, is documented in
@@ -73,7 +73,7 @@ example, accepts any speaker combination presenting between 3.2 and
 
 ## Products
 
-Six manufacturers sell, or have sold, lane speakers for swimming start
+Seven companies sell, or have sold, lane speakers for swimming start
 systems. Each has its own article:
 
 | Article | Manufacturer | Lane speaker | OEM horn | Status |
@@ -82,6 +82,7 @@ systems. Each has its own article:
 | [Colorado Time Systems](cts.md) | Colorado Time Systems | `SP-6/45` (6 W, 45 Ω) | Fourjay 306-45 | Current |
 | [Daktronics](daktronics.md) | Daktronics | `306-45-54` (`DS-1059`) | Fourjay 306-45 | Current |
 | [International Sports Timing](ist.md) | International Sports Timing | `SPEAKER6W` (6 W), `SPKRBLOCK` system | Not disclosed | Not in current catalog |
+| [Omega Electronics](omega-2850-712.md) | Omega Electronics | `2850.712` (40 W, 16 Ω) | Not disclosed | Listed until at least 2009 |
 | [Superior Swim Timing](sst.md) | Superior Swim Timing | SST Lane Speaker | Not disclosed | Current |
 | [Swiss Timing](swiss-timing.md) | Swiss Timing | In-block loudspeaker (3399.600); mobile sets | Not disclosed | Current |
 

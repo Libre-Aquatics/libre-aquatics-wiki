@@ -288,7 +288,7 @@ This section lists the parts Daktronics names. No document seen gives a part num
 VI transmitter or receiver themselves.
 
 - `0P-1110-0013`, radio/wire switch card for indoor boards.[^manual]
-- `W-2913`, adapter harness from the receiver's 6-pin plug to the display's 5-pin
+- [`W-2913`](../accessories/daktronics-w-2913.md), adapter harness from the receiver's 6-pin plug to the display's 5-pin
   connector.[^manual][^pc2001]
 - `W-2914`, splitter cable for a receiver and a base station on one driver.[^manual]
 - `W-2909`, radio lead on boards with Gyrus driver trays, drawn from 2015.[^manual]

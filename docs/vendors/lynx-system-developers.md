@@ -37,6 +37,10 @@ Merge: FinishLynx is the company's product name for its photo-finish line (camer
 software), not a separate company. It is covered here rather than on a page of its own; give it
 one if a page needs to describe the software itself.
 
+Link to Daktronics boards (added 2026-12-31): the SW-2000 manual ED-12156 Rev 14 (2015), drawing A-104300, feeds an SW-2000 track board from a FinishLynx
+computer through signal converter 0A-1065-0173, using a Lynx script named OMNI1000PLACE.LSS at 9600 baud, seven data bits, even parity and two stop bits. Rows take
+addresses 1 to 10, event and heat 11.
+
 What the sources say (read 2026-12-11):
   - Lynx, About us (finishlynx.com/about-us/): Lynx System Developers, Haverhill,
     Massachusetts, with a European service centre in France run by a partner; founded 1992; the

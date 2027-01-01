@@ -145,6 +145,7 @@ diving, and links to meet software.[^omni]
 | [HS-100](../equipment/swimming/starter/daktronics-hs-100.md) | Start system | November 1990[^st9011] |
 | [LED Timer](../equipment/common/pace-clock/daktronics-led-timer.md) | Pace clock and timer | February 1995[^sw9502] |
 | [OmniSport 6000](../equipment/swimming/timers/omnisport-6000.md) | Timing console | January 1996[^sw9601] |
+| [SW-2000 series](../equipment/common/scoreboard/daktronics-sw-2000.md) | Modular LED scoreboards | March 2000[^sw2000] |
 | [OmniSport 2000](../equipment/swimming/timers/omnisport-2000.md) | Timing console | August 2002[^revhist] |
 
 The OmniSport 2000 was sold with the [T-7000 series touchpads](../equipment/swimming/touchpad/t-7000.md),
@@ -215,3 +216,4 @@ of Maryland in November 1999, where OmniSport 6000 consoles were used.[^st0004]
 [^sw9601]: Swimming World, Daktronics advertisement, January 1996, PDF p. 52.
 [^st9801]: Swimming Technique, Daktronics advertisement, January 1998, PDF p. 32.
 [^st0004]: Swimming Technique, "OmniSport 6000 Timers", April-June 2000, PDF p. 25.
+[^sw2000]: [Daktronics, SW-2000 manual (ED-12156 Rev 14, 2015)](https://www.daktronics.com/web-documents/customer-service-manuals/ed12156.pdf), drawings 129639, 130101 and 130102.

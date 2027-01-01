@@ -61,7 +61,7 @@ Sources:
 
 This article is a stub. ALGE-Timing sells deck wiring for the
 [TM-SWIM](../timers/alge-tm-swim.md) as `SWCBL` terminal sets and `SWSPA` speaker sets, made up
-of numbered `200-xx` and `201-xx` cables, with `199-xx` cables and `KT` reels for the start
-line.
+of numbered `200-xx` and `201-xx` cables, with `199-xx` cables ([`199-20`](../accessories/alge-cable-199-20.md), [`199-30`](../accessories/alge-cable-199-30.md))
+and `KT` reels ([`KT199Z10`](../accessories/alge-kt199z10.md)) for the start line.
 
 See the [deck-cabling overview](index.md) for the shared background on lane wiring.

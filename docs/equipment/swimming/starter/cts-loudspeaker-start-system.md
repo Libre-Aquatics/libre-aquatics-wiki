@@ -27,7 +27,7 @@ SW = Swimming World, ST = Swimming Technique (sources/periodicals/). PDF pages. 
 - *SW September 1976 p. 114: control box with microphone jacks, hand microphone and a row of horn speakers. $600, $700 or $800 for six,
   eight or ten lanes. Pitch: gunshot sound reaches the far lane almost 1/10 s late, and blanks cost money and can injure.
 - SW November 1978 p. 13: listed in a coupon as CTS Loudspeaker Start Systems.
-- The System 5 guide F506 names an "LS" start system beside the SS-1 and SS2; whether LS is this product is not known.
+- The System 5 guide F506 names an "LS" start system beside the SS-1 and SS2; whether LS is this product is not known (cts-ls-systems.md).
 - Archived company history (2001) counts four generations of horn start. This looks like the first, by inference.
 Not found: model number, manual, end of sale.
 -->

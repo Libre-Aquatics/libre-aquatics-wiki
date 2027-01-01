@@ -137,7 +137,7 @@ that has an "NVI ERTD" input.[^revhist]
 The sources give the RTD link's physical layer for each setup but no single pinout for ERTD.
 
 - On an OmniSport 2000 the RTD output is the J5 connector. Where the console sits beside the
-  Venus 7000 computer, it plugs straight into a COM port with a W-1267 9-pin male-to-female cable. Over longer runs it
+  Venus 7000 computer, it plugs straight into a COM port with a [W-1267](../../equipment/common/accessories/daktronics-w-1267.md) 9-pin male-to-female cable. Over longer runs it
   goes through deck wall plates using current loop, with a signal converter at the Venus
   end.[^dakguide] The [0A-1240-0032 cable](../../equipment/common/accessories/daktronics-rtd-cable.md)
   is a Daktronics cable for that J5 port.

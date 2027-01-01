@@ -272,7 +272,7 @@ update, and a mock race to prove the inputs and outputs.[^maint]
 - `0A-1240-0096`, OmniSport 2000e Ethernet timing console kit (dealer
   listing).[^dealer]
 - `0A-1240-0003`, console maintenance kit: cleaning brush, `LU-1002` silicone
-  lubricant, and the `W-1267` serial cable.[^manual]
+  lubricant, and the [`W-1267`](../../common/accessories/daktronics-w-1267.md) serial cable.[^manual]
 - `A-1801`, USB-to-serial adapter for computers without a serial port.[^manual]
 - `0A-1240-0032`, 50 ft (15.2 m) 9-pin-to-1/4 in cable for matrix displays.[^manual]
 - `SF-1034`, thermal printer paper.[^manual]

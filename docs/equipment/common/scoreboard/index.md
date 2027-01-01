@@ -176,6 +176,9 @@ the shared overview they refer back to.
 | [4000](cts-4200-soccer.md), [5000](cts-5200-basketball.md), [6000](cts-6200-hockey.md), [7000](cts-7200-baseball.md) and [8000](cts-8200-football.md) series | Colorado Time Systems | Colorado Display Systems LED soccer, basketball, hockey, baseball and football boards | Catalogued 2006 |
 | [Countdown Clock](cts-countdown-clock.md) | Colorado Time Systems | LED countdown display | Catalogued 2006 |
 | [Shot on Goal Counter Clock](cts-shot-on-goal-clock.md) | Colorado Time Systems | Colorado Display Systems LED shot counter | Catalogued 2006 |
+| [SW-2000 series](daktronics-sw-2000.md) | Daktronics | Modular LED boards with 10 in digits for swimming, diving and water polo | Model drawings from 2000; restricted sale in 2024 |
+| [SW-31xx](daktronics-sw-31xx.md) | Daktronics | Compact LED swimming boards with 5 in digits | Catalogued 2018 |
+| [SW-88](daktronics-sw-88.md) | Daktronics | One-line swimming board | Advertised from 1977 |
 | [Databoard](kyrotech-databoard.md) | Kyrotech | Single-line display for the Tec-Timer | Advertised 1985 |
 | [Data-Time scoreboards](data-time-scoreboards.md) | American Sign and Indicator | Numeric eight-lane and portable one-line boards for Data-Time | Advertised 1970–1974 |
 | [Kyroscope digital scoreboard](kyroscope-digital-scoreboard.md) | Taroda Industries | Modular results display for the Kyroscope | Advertised 1973–1976 |

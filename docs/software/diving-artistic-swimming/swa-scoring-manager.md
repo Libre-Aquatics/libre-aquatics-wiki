@@ -86,6 +86,12 @@ Held and read in full (sources/vendors/swiss-timing/software/):
     (ISS_SCB_Synchro.zip), an ISS Figures Viewer (named, not described), and an ISS program that
     copies Standings.xml to another location. Keeps the MTE chapter and still dates the 3-panel
     system to November 2013.
+  - swiss-timing-swa-scoring-manager-3480.512.02-rev-2.3 (filed 2026-12-31 from ISS's site,
+    https://www.integratedsports.net/synchro/download/SWA_Scoring_Manager.pdf, an address that is overwritten): v2.3, revision table 23 December 2022, 30 pp.
+    Section 5.11, p. 25: MTE keypads discontinued and tied to the old scoring system; i-Judge for the new one. The earliest edition
+    found with that notice. Has separate scoring sections for the 2017-2021 and 2022-2025 systems.
+  - v2.7, May 2024, read 2026-12-31 at https://www.swisstiming.com/pdfs/3480.512.02.pdf, which is also overwritten: repeats the notice. No
+    complete archived copy exists, so the article cites it without a link.
   The 2026 edition labels that 3-panel system "2017-2021"; the 2017 and 2022 editions date it to
   November 2013. Both may be right (introduced 2013, still in use through 2021); the body
   gives both. A capture of the same URL from August 2024 is truncated at 1 MiB and unreadable.
@@ -120,8 +126,8 @@ Web (October 2026):
   - Wikipedia, Synchronized swimming: renamed artistic swimming by FINA in July 2017.
 
 Not found: a Swiss Timing product page or price; which World Aquatics events have used the Swiss
-Timing edition rather than ISS's own; whether the 2026 edition still drives MTE keypads (the
-chapter was dropped, nothing says support ended); how SWA version numbers map to ISS MMS
+Timing edition rather than ISS's own; whether the 2026 edition still drives MTE keypads under the
+old rules (v2.3 and v2.7 limit them to the old scoring system; v2.8 drops the chapter); how SWA version numbers map to ISS MMS
 Artistic Swimming's 6.x; any link to ARES Synchronized Swimming.
 -->
 
@@ -244,9 +250,10 @@ This section covers how judges' awards reach the program.
   [INT131](../../equipment/common/accessories/swiss-timing-int131.md) converter at 19,200 baud, with a
   second port for judges seated on the far side of a 50 m pool.[^sy2017][^manual] For a wireless
   panel the 2017 manual advises calling the judges as the music ends and pausing two seconds
-  between the five calls a technical routine needs.[^sy2017] The keypad chapter is in the 2017 and
-  2022 editions but not in the 2026 one, which mentions the keypads only in its version
-  history.[^sy2017][^swa2022][^manual] A dealer lists a Swiss Timing artistic swimming package of
+  between the five calls a technical routine needs.[^sy2017] The keypad chapter is in the
+  editions of 2017 to 2024 but not in the 2026 one, which mentions the keypads only in its version
+  history.[^sy2017][^swa2022][^swa2024][^manual] Since version 2.3 of December 2022 the chapter has said that the keypads are discontinued
+  and work only with the scoring system used before the 2022–2025 rules.[^swa23][^swa2024] A dealer lists a Swiss Timing artistic swimming package of
   MTE keypads with competition software, for up to two panels of five or seven judges.[^avk]
 
 ## Scoreboards and displays
@@ -336,6 +343,8 @@ Swimming](gen7-artistic-swimming.md), and Daktronics' is
 
 [^manual]: Swiss Timing, Aquatics SWA Scoring Manager User's Manual (3480.512.02, version 2.8, February 2026).
 [^swa2022]: [Swiss Timing, Aquatics SWA Scoring Manager User's Manual](https://web.archive.org/web/20230315150630/https://www.swisstiming.com/fileadmin/Resources/Instruction_Manuals/3480.512.02.pdf) (3480.512.02, version 2.2, January 2022).
+[^swa23]: Swiss Timing, SWA Scoring Manager User's Manual (3480.512.02, version 2.3, December 2022), section 5.11, p. 25.
+[^swa2024]: Swiss Timing, SWA Scoring Manager User's Manual (3480.512.02, version 2.7, May 2024), section 5.11.
 [^sy2017]: [Swiss Timing, SY Scoring Manager User Manual](https://web.archive.org/web/20170919050815/http://www.swisstiming.com/fileadmin/Resources/Instruction_Manuals/3480.512.02.pdf) (3480.512.02, version 1.9, July 2017).
 [^display]: Integrated Sports Systems, Display Results, enhanced for Swiss Timing (3480.516.02, version 11.0, January 2015).
 [^div]: Swiss Timing, Aquatics DIV Scoring Manager User's Manual (3480.513.02, version 1.9, January 2022).

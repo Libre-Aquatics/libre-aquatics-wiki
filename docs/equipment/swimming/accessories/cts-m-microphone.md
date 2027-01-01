@@ -16,7 +16,7 @@ infobox:
   - label: Type
     value: Wired start-system microphone
   - label: Used with
-    value: '[SS2](equipment/swimming/starter/ss2.md), [Infinity](equipment/swimming/starter/infinity-start-system.md) and [Championship](equipment/swimming/starter/championship-start-system.md) start systems'
+    value: '[SS-1](equipment/swimming/starter/ss-1.md) (through the [upgrade kit](equipment/swimming/accessories/cts-ss-01-upgrade-kit.md)), [SS2](equipment/swimming/starter/ss2.md), [Infinity](equipment/swimming/starter/infinity-start-system.md) and [Championship](equipment/swimming/starter/championship-start-system.md) start systems'
   - label: Status
     value: 'Superseded by the [M2 series](equipment/swimming/accessories/cts-m2-microphone.md)'
 ---

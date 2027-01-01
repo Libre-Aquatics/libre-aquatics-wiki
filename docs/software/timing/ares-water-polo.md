@@ -23,6 +23,8 @@ Research notes, ARES Water Polo. Surfaced while building out ares-21.md (October
     loads a sport "module" into the IF-ARES; module updates were free downloads.
   - Swiss Timing, Water polo shot clocks manual (3403.511): the kit's cable links its horn and
     power unit either to a Saturn console or to an ARES, so ARES could run the shot clocks.
+  - Swiss Timing, MTE user manual (3474.500.02, v1.2, January 2010, held), pp. 3 and 7: works with the MTE keypad
+    (omega-mte-keypads.md) at addresses 1 and 2. What the two keypads did is not stated.
 
 No manual found. Still to research: the manual; whether it ran the game clock, shot clocks and
 scoreboard together; how it relates to the Saturn and Calypso WPO consoles.

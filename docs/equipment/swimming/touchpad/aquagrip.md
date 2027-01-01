@@ -227,8 +227,10 @@ scheme.
 - `TPM-D`, touchpad test meter (also tests pushbuttons, cable harness, deck plates,
   and scoreboard).
 - [`VP-2`](../accessories/cts-vp-2-vacuum-pump.md), vacuum pump for adjusting pad air.
-- `CAD-TP-P`, touchpad caddy (holds up to ten pads).
+- [`CAD-TP/P`](../accessories/cts-cad-tp-p-caddy.md), touchpad caddy (holds up to ten pads).
 - `R-025-045`, replacement dual banana plug.
+- [`4000-0040`](../accessories/cts-4000-0040-bracket.md), touchpad bracket, and
+  [`TP-SYS-6`](../accessories/cts-tp-sys-6.md), accessory package, both named in a project specification of 2024.[^design]
 
 ## See also
 
@@ -255,3 +257,4 @@ scheme.
 [^patent799]: [US Patent 5,702,799, Slip resistant texture for wet skin contact surfaces](https://patents.google.com/patent/US5702799A/en) (inventors David Brown, Paul von der Lippe, Susan von der Lippe; assignee Colorado Time Systems, now Everlast Climbing Industries; filed 1995, granted 1997).
 [^frules]: [World Aquatics, Facilities Rules 2021–2025](https://resources.fina.org/fina/document/2022/02/08/77c3058d-b549-4543-8524-ad51a857864e/210805-Facilities-Rules_clean.pdf), FR 2.3 Automatic Officiating Equipment for Swimming (touch panels: FR 2.3.4).
 [^checklist]: [Colorado Time Systems, Maintenance Checklist](https://www.coloradotime.com/hubfs/CTS%20Website%20%20Assets/Datasheets/Maintenance-Checklist.pdf) (September 2024).
+[^design]: [Gibraltar Design, Pool Timing System](https://www.skillmanplanroom.com/View/ViewFiles.aspx?file_id=179741) (June 2024), §2.7.

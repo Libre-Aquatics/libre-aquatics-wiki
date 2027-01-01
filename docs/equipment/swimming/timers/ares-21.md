@@ -160,7 +160,8 @@ is on the [timers overview](index.md).
 The IF-ARES sits between the pool and the computer. Each lane's touchpad, relay take-off
 platform and backup pushbutton connect to a lane module on a harness, and up to two harnesses
 plug into the box, one at each end of the pool. A start system such as the
-[StartTime II](../starter/starttime-ii.md) feeds the start input.[^ares][^ds][^st2] The box
+[StartTime](../starter/starttime.md) or
+[StartTime II](../starter/starttime-ii.md) feeds the start input.[^ares][^ds][^stbro][^st2] The box
 records each contact with a code for its source and holds it in an internal buffer; result
 lists, records, printouts and scoreboard pages are all produced on the PC.[^ds]
 
@@ -272,9 +273,9 @@ sends record and split comparisons (ahead of the start and of the finish, and af
 intermediate) to a scoreboard or a television character generator; inputs on the box can
 trigger its Clear and Manual commands.[^ares]
 
-Daktronics boards also accept its output. The SW-2000 manual gives one protocol setting
+Daktronics boards also accept its output. The [SW-2000](../../common/scoreboard/daktronics-sw-2000.md) manual gives one protocol setting
 for an "Omega Ares 21 or Quantum" and an address-configuration drawing for ARES, and a Daktronics
-support article sets the SW-2006 event and heat driver to address 11 for ARES 21 and 18 for
+support article sets the [SW-2006](../../common/scoreboard/daktronics-sw-2006.md) event and heat driver to address 11 for ARES 21 and 18 for
 Quantum.[^dak][^dakkb] Swiss Timing's [Calypso](../../common/scoreboard/calypso.md) manuals
 list ARES as a compatible source.[^calypso]
 
@@ -474,6 +475,7 @@ Sources: Swiss Timing datasheets.[^ds][^dsuk]
 [^milestones]: [Swiss Timing, Innovation milestones](https://www.swisstiming.com/company/innovation-milestones/) (1995, ARES).
 [^swatch05]: [Swatch Group, Enhanced synergies in the non-watchmaking sector](https://www.swatchgroup.com/en/services/archive/2005/swatch-group-enhanced-synergies-non-watchmaking-sector) (5 August 2005).
 [^relay]: [Swiss Timing, Relay break detection in swimming](https://aquaticsgb.com/documents/350/Swiss_Timing_Relay_Break_Detection_Communication.pdf) (official communication 307.225, October 2001).
+[^stbro]: [Omega Electronics, Starting System START TIME (2850-541-02B)](https://web.archive.org/web/20040316001244/http://www.omega-electronics.ch:80/cstData/owxv3/file/STARTTIME.pdf) (scan made May 2003).
 [^st2]: Swiss Timing, StartTime II User's Manual (document 3399.502.02, Version 2.1, July 2007).
 [^st3]: Swiss Timing, StartTime III User's Manual (document 3399.504.02).
 [^st4]: Swiss Timing, StartTime IV E-Gun User's Manual (3481.501.02).

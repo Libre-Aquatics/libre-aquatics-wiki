@@ -102,12 +102,12 @@ than 1 percent distortion and a maximum 2 x 19 W at 10 percent distortion. A SPE
 output drives a chain of loudspeakers so that the start signal reaches each athlete as
 closely and simultaneously as possible.[^manual] In swimming, those outputs drive Swiss
 Timing's [in-block and mobile lane speakers](../external-speaker/swiss-timing.md),
-positioned so that all swimmers hear the start at the same instant.[^manual]
+positioned so that the start reaches every swimmer at the same instant.[^manual]
 
 ## Connections
 
 The microphone cable can be extended to 30 m and the loudspeaker cables to 50 m.[^manual]
-An external loudspeaker (article 2850.712) and mobile loudspeaker harness sets (article
+An external loudspeaker (article [2850.712](../external-speaker/omega-2850-712.md)) and mobile loudspeaker harness sets (article
 3399.9xx, where xx is the number of speakers, from 02 to 10, on 1.5 mm² cable) place a
 speaker near each starting block for portable installations. The manual also lists an
 auxiliary flash, a visual start signal for deaf and hard-of-hearing athletes, placed

@@ -159,6 +159,7 @@ and display manufacturers supply or recommend.
 | [Hyperform](hyperform.md) | Rockledge, Florida, United States | No timing equipment; the SeaDek foam on the [Quikblox Conquest](../equipment/swimming/starting-blocks/quikblox-conquest.md) starting block |
 | [IPEX](ipex.md) | Not established | No timing equipment; the Scepter JB446 junction box listed in CTS's architectural guidelines |
 | [Lapp](lapp.md) | Stuttgart, Germany | No timing equipment; the ÖLFLEX CLASSIC 110 CY cable ALGE-Timing names for its in-deck terminal |
+| [MaxStream](maxstream.md) | Lindon, Utah | No timing equipment; the radio modem Swiss Timing supplied with the MTE judge's keypad |
 | [MazingTree](mazingtree.md) | Plymouth, England | The JPad wireless keypad for diving judges |
 | [Mityvac](mityvac.md) | Not established | No timing equipment; the hand pump Colorado Time Systems sells as the VP-2 |
 | [MosChip Semiconductor](moschip.md) | India | No timing equipment; the MCS7840 bridge chip that the later Trycom TRP-C08H appears to use |

@@ -174,8 +174,8 @@ CTS dates its all-plastic "New Generation" touchpad to 1978.[^st8508] The later
 The first CTS electronic starter was the
 [Loudspeaker Start System](../equipment/swimming/starter/cts-loudspeaker-start-system.md) of 1976, which put a horn behind
 each lane so that all the swimmers heard the start together.[^sw7609] The portable
-[SS-1](../equipment/swimming/starter/ss-1.md) was on sale by 1984 and was followed by the
-[SS2](../equipment/swimming/starter/ss2.md).[^st8508] The
+[SS-1](../equipment/swimming/starter/ss-1.md) was advertised as new in October 1984 and was followed by the
+[SS2](../equipment/swimming/starter/ss2.md).[^sw8410][^st8508] The
 [Infinity](../equipment/swimming/starter/infinity-start-system.md), with a wireless microphone, was new in June
 1998.[^sw9806] The deck-wired [CHAMP-SSM](../equipment/swimming/starter/champ-ssm.md) came before the
 [Championship](../equipment/swimming/starter/championship-start-system.md), which was advertised as new in
@@ -246,6 +246,7 @@ Smithsonian.[^wiki-cts][^blog]
 [^sw7609]: Swimming World, Colorado Time Systems advertisement, September 1976, PDF p. 114.
 [^sw7808]: Swimming World, Colorado Time Systems advertisement, August 1978, PDF p. 35.
 [^sw7908]: Swimming World, news column, August 1979, PDF p. 22.
+[^sw8410]: Swimming World, Colorado Time Systems advertisement, October 1984, p. 92.
 [^st8502]: Swimming Technique, Colorado Time Systems advertisement, February 1985, PDF p. 2.
 [^st8508]: Swimming Technique, Colorado Time Systems advertisement, August 1985, PDF p. 2.
 [^sw8907]: Swimming World, Colorado Time Systems advertisement, July 1989, PDF p. 70.

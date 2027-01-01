@@ -66,6 +66,7 @@ scoreboards, pace clocks or more than one discipline are under
 | [SV5-BT](alge-sv5-bt.md) | ALGE-Timing | Rechargeable speech amplifier for Bluetooth and USB-C headsets |
 | [HS-BT1](alge-hs-bt1.md) | ALGE-Timing | Bluetooth headset that pairs with the SV5-BT |
 | [SV3](alge-sv3.md) | ALGE-Timing | Earlier speech amplifier shown with the Timer S4 |
+| [SP-UND transformer](cts-sp-und-transformer.md) | Colorado Time Systems | Joins the [SP-UND](../external-speaker/cts-sp-und.md) underwater speaker to a start system |
 | [HS2-2, HS2-1](alge-hs2.md) | ALGE-Timing | Headsets for the SV4 between the Q34 and the HS4 |
 
 ### Start microphones and lights
@@ -123,6 +124,9 @@ scoreboards, pace clocks or more than one discipline are under
 | Item | Manufacturer or seller | Use |
 |---|---|---|
 | [KT cable reels](alge-kt-cable-reels.md) | ALGE-Timing | Reels of 150, 300 and 500 m of two-wire line |
+| [199-20](alge-cable-199-20.md) and [199-30](alge-cable-199-30.md) start cables | ALGE-Timing | Join a [TM-SWIM](../timers/alge-tm-swim.md) to the [SU3](../starter/alge-su3.md), [FLASH XL](alge-flash-xl.md) or BANG; 20 m and 30 m |
+| [KT199Z10](alge-kt199z10.md) | ALGE-Timing | 100 m start-cable reel for the same connections |
+| [LTW connections](alge-ltw-connections.md) | ALGE-Timing | Seven-pin sockets and plugs of the start line |
 | [Cable 309-2.5](alge-cable-309.md) | ALGE-Timing | Joins a [TP touchpad](../touchpad/alge-tp-touchpads.md) to a lane terminal |
 | [Timer-to-wallplate cable](cts-timer-wallplate-cable.md) | Colorado Time Systems | Joins a [CTS wall plate](../deck-cabling/cts-wall-plate.md) to a parallel-wired console |
 | [CMP-WP cable](cts-cmp-wp-cable.md) | Colorado Time Systems | Joins a Championship or Championship Elite start system to a wall plate |
@@ -139,6 +143,7 @@ scoreboards, pace clocks or more than one discipline are under
 | [TPM-D test meter](cts-tpm-d-test-meter.md) | Colorado Time Systems | Finds faults in touchpads, pushbuttons and lane wiring |
 | [VP-2 vacuum pump](cts-vp-2-vacuum-pump.md) | Colorado Time Systems | Adjusts the air sealed inside a CTS [touchpad](../touchpad/index.md) |
 | [VP-1 vacuum pump](cts-vp-1-vacuum-pump.md) | Colorado Time Systems | Adjusts the air sealed inside a CTS touchpad |
+| [TP-SYS-6](cts-tp-sys-6.md) | Colorado Time Systems | Package with a six-lane harness, pushbuttons, vacuum pump and test meter |
 | [Programmer AQ](programmer-aq.md) | Swiss Timing | RFID tool that sets the lane number in [Quantum Aquatics](../timers/quantum.md) lane hardware |
 
 ### Mounting hardware
@@ -146,6 +151,7 @@ scoreboards, pace clocks or more than one discipline are under
 | Item | Manufacturer or seller | Use |
 |---|---|---|
 | [Touchpad holders](alge-touchpad-holders.md) | ALGE-Timing | Stainless-steel holders that clamp a [TP touchpad](../touchpad/alge-tp-touchpads.md) to the wall or deck |
+| [4000-0040](cts-4000-0040-bracket.md) | Colorado Time Systems | Touchpad bracket named in a 2024 specification |
 | [Safe-T-Cap](srsmith-safe-t-cap.md) | S.R. Smith | Cover for an empty [RockSolid anchor](../starting-blocks/srsmith-rocksolid-anchor.md) |
 | [Universal Plastic Anchor](srsmith-universal-plastic-anchor.md) | S.R. Smith | Deck anchor for pool rails and water games |
 
@@ -163,6 +169,7 @@ scoreboards, pace clocks or more than one discipline are under
 | [TN-SWIM](alge-tn-swim.md) | ALGE-Timing | Transport box for the TM-SWIM system |
 | [CADDY BSA](alge-caddy-bsa.md) | ALGE-Timing | Wheeled stand for [BSA](../backstroke-start/alge-bsa.md) backstroke start aids |
 | [CADDY X](alge-caddy-x.md) | ALGE-Timing | Trolley that holds up to 12 TP touchpads |
+| [CAD-TP/P](cts-cad-tp-p-caddy.md) | Colorado Time Systems | Wheeled caddy for up to ten gutter-hung [touchpads](../touchpad/aquagrip.md) |
 | [Finish pad storage cart](sts-finish-pad-storage-cart.md) | Swim Training Supply | Cart of the 1960s for the pads of the [Michigan system](../timers/avionic-timing-system.md) |
 
 ### Training devices

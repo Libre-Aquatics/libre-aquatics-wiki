@@ -417,10 +417,10 @@ This section lists the parts the manual names.
 - `0A-1166-0003`, main clock start/stop/horn switch.[^manual]
 - `0A-1196-0031`, shot clock control, which replaced `0A-1166-0004`.[^manual]
 - `0A-1196-0013`, dual 1/4 in phone junction box with shunt jack.[^manual]
-- `W-1340`, `W-1236`, `W-1238`, `W-1237` and `W-1381`, signal cords of 10, 20, 30, 50 and
+- `W-1340`, `W-1236`, `W-1238`, `W-1237` and `W-1381`, signal [cords](../accessories/daktronics-signal-cords.md) of 10, 20, 30, 50 and
   100 ft.[^manual]
-- `W-1077`, one-pair 22 AWG shielded signal cable.[^manual]
-- `W-1267` (9-pin to 9-pin) and `W-1249` (9-pin to 25-pin), serial cables for driver
+- [`W-1077`](../accessories/daktronics-w-1077.md), one-pair 22 AWG shielded signal cable.[^manual]
+- [`W-1267`](../accessories/daktronics-w-1267.md) (9-pin to 9-pin) and `W-1249` (9-pin to 25-pin), serial cables for driver
   updates; `A-2221`, USB-to-serial adapter.[^bootload]
 
 ## See also

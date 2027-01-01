@@ -42,6 +42,8 @@ team management program.
   individual swimmer, announced in 1999.
 - [QSTART](qstart.md): a Colorado Time Systems DOS program that logged results from the
   [QuickStart](../../equipment/common/pace-clock/quickstart.md) training display.
+- [Gen7 Pace Clock Program](gen7-pace-clock-program.md): training software named in a 2024 specification for a Colorado Time
+  Systems Gen7 timing system.
 - [Swim Training](powertime-swim-training.md): a Swiss Timing program that times practice
   swims on the [PowerTime II](../../equipment/swimming/timers/powertime-ii.md).
 - [WORKWARE3](workware3.md): International Sports Timing software that sends sets to its scoreboards

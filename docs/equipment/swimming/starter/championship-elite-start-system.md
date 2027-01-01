@@ -232,7 +232,7 @@ unit stay plugged in, indoors in a cool, dry room, whenever it is not in use.[^f
 - `R-015-706-xx`, Gen7 starter cable to a TDPI-S2/WPI-S2 node, 8 m or 15 m.[^f1064]
 - [`R-LS40-x`](../deck-cabling/cts-ls40-speaker-harness.md), lane-speaker cable harness for 6, 8, or 10 lanes; `R-SP-6-45`,
   6-watt, 45-ohm lane speaker with 26 ft cable; `R-SP-xxx`, external 40 W
-  speaker, 125 ft or 200 ft; `SP-UND`, underwater speaker.[^datasheet]
+  speaker, 125 ft or 200 ft; [`SP-UND`](../external-speaker/cts-sp-und.md), underwater speaker.[^datasheet]
 - [`EVI`](../accessories/cts-evi.md), External Visual Indicator; [`EVI-FPM`](../accessories/cts-evi-fpm.md), its pole mount;
   [`R-015-747-xx`](../accessories/cts-r-015-747-cable.md), EVI connection cable (15, 33, 125, or 165 ft);[^datasheet]
   [`R-015-752`](../accessories/cts-r-015-752-splitter.md), Y-splitter to run EVIs and legacy speedlights together;

@@ -380,7 +380,7 @@ This section covers the console's output format as other systems adopted it.
 Swiss Timing's later [ARES 21](ares-21.md) can send results in an OSM6 mode at the
 same 9600 baud, seven bits and even parity. Hy-Tek supports it under the same entry as the
 OSM 6.[^ares][^hytek] [Quantum Aquatics](quantum.md) keeps a one-way OSM6 data handling
-output for results systems.[^sw] Daktronics' SW-2000 scoreboards have an address setting for
+output for results systems.[^sw] Daktronics' [SW-2000](../../common/scoreboard/daktronics-sw-2000.md) scoreboards have an address setting for
 the OSM6 protocol.[^dak] Swiss Timing's [StartTime II](../starter/starttime-ii.md) start system
 can be set to refuse a start until an ARES or OSM6 has been cleared.[^st2]
 

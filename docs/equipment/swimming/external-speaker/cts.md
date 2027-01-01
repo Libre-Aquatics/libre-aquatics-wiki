@@ -45,9 +45,9 @@ start system drives up to twelve of them, wired in parallel on one speaker
 circuit, so the start tone and the starter's commands reach every lane
 together.[^f875] The speaker itself is not made by CTS; it is the 306 Series
 reflex horn made by [Fourjay Industries](#the-fourjay-306-horn) of Dayton,
-Ohio, and CTS resells it under its own part number.[^fourjay306] The auxiliary,
-far-lane, and underwater speakers CTS sells for the same start systems are
-covered in each start system's article; shared background on lane speakers is
+Ohio, and CTS resells it under its own part number.[^fourjay306] The auxiliary
+and far-lane speakers CTS sells for the same start systems are
+covered in each start system's article, and the underwater speaker in the [SP-UND](cts-sp-und.md) article; shared background on lane speakers is
 in the overview of [starter speakers](index.md).
 
 ## Use across the CTS start line

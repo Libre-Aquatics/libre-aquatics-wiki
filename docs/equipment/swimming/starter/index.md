@@ -269,15 +269,16 @@ series of loudspeaker start systems, the [SS-1](ss-1.md) and then the
 | [Infinity Start System](infinity-start-system.md) | `INF-SSM` | Infinity, portable, entry | Discontinued 2024 |
 | [Infinity Pro Start System](infinity-pro-start-system.md) | `INF-PRO` | Infinity, portable, entry | Current |
 | [Loudspeaker Start System](cts-loudspeaker-start-system.md) | Not published | Loudspeaker with a horn for each lane | Advertised 1976–1978 |
-| [SS-1](ss-1.md) | `SS-1` | SS series, loudspeaker, legacy | Advertised 1991; succeeded by the SS2 |
+| [SS-1](ss-1.md) | `SS-1` | SS series, loudspeaker, legacy | Advertised 1984–1991; succeeded by the SS2 |
 | [SS2 Electronic Start System](ss2.md) | `SS2-1` … `SS2-10` | SS series, loudspeaker, legacy | Discontinued |
+| [LS systems](cts-ls-systems.md) | Not published | Electronic, named beside the SS-1 and SS2 | Named in a 1998 guide |
 | [Championship Start System (CHAMP-SSM)](champ-ssm.md) | `CHAMP-SSM` | Championship, deck-wired, legacy | Discontinued (pre-2005) |
 | [Championship Start System](championship-start-system.md) | `SS` | Championship, deck-wired, full | Discontinued |
 | [Championship Elite Start System](championship-elite-start-system.md) | `SSE` | Championship, deck-wired, full | Current |
 
 Within each family the newer model succeeds the older one. The
-[SS-1](ss-1.md) is the oldest CTS system covered here, followed by the [SS2](ss2.md) of the
-1990s; both come from the SS series that preceded the two families. The Infinity Pro replaced the Infinity. The
+[Loudspeaker Start System](cts-loudspeaker-start-system.md) of 1976 is the oldest CTS system covered here. The
+[SS-1](ss-1.md) of 1984 and the [SS2](ss2.md) of the 1990s both come from the SS series that preceded the two families. The Infinity Pro replaced the Infinity. The
 Championship line runs through three generations, the legacy
 [CHAMP-SSM](champ-ssm.md), the current-era
 [Championship](championship-start-system.md) (`SS`), and today's
@@ -315,7 +316,8 @@ directly and through SwimNerd, with lane speakers and harnesses as accessories.
 
 Swiss Timing, whose equipment appears under the Omega brand at international
 meets, makes electronic starting devices for swimming, athletics, and speed
-skating. They drive in-block lane speakers or mobile loudspeaker sets. The
+skating. They drive in-block lane speakers or mobile loudspeaker sets. The first
+of the line, the [StartTime](starttime.md), was an Omega Electronics product. The
 [StartTime II](starttime-ii.md) and [StartTime III](starttime-iii.md) are the
 earlier acoustic units, operated from a microphone unit and configured by DIP switch
 (the II) or a setup menu (the III). The [StartTime IV](starttime-iv.md) succeeded
@@ -325,7 +327,7 @@ in 2015; the IV and V are not cross-compatible.
 
 | Product | Article number | Family / tier | Status |
 |---|---|---|---|
-| [StartTime](starttime.md) | `2850.737` | Electronic starting device (acoustic) | Listed by 1999; followed by the StartTime II |
+| [StartTime](starttime.md) | `2850.737` | Electronic starting device (acoustic) | Discontinued (StartTime II listed in its place by December 2003) |
 | [StartTime II](starttime-ii.md) | Not published | Electronic starting device (acoustic) | Discontinued (superseded by StartTime III) |
 | [StartTime III](starttime-iii.md) | Not published | Electronic starting device (acoustic) | Discontinued (superseded by StartTime IV) |
 | [StartTime IV](starttime-iv.md) | 3481.900 (microphone unit), 3481.901 (e-gun) | Electronic starting device | Discontinued (superseded by StartTime V) |

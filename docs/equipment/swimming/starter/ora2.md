@@ -31,7 +31,7 @@ Research notes, ORA2. Surfaced while building out osm6.md (October 2026).
   - Web searches for ORA2, ORA 2 and ORA-2 with Omega found nothing (October 2026).
 
 Still to research: what the unit was (horn, light, microphone), its documents, and its
-successor; Swiss Timing's StartTime II is the earliest Swiss Timing start system on this wiki.
+successor. The next Omega start system on this wiki is the StartTime (starttime.md), listed by 1999; nothing links the two.
 -->
 
 This article is a stub. The ORA2 is an Omega start system named among the swimming equipment
